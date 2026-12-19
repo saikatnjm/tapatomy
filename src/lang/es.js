@@ -11,7 +11,7 @@ export default {
   regionLabel: "Región del cuerpo",
   loadingLayer: "Cargando…",
   topicsNav: "Temas clínicos y de examen",
-  topicsShort: "Temas", calcShort: "Calculadoras", scanShort: "Visor de imágenes", ecgShort: "Entrenador de ECG", medsShort: "Escáner de medicamentos", vaxShort: "Vacunas", woundShort: "Medir heridas", about: "Acerca de", menuBody: "Cuerpo", sexName: { m: "Hombre", f: "Mujer" }, femaleNote: "Cuerpo femenino: se añaden mamas, útero, ovarios y trompas. Huesos, músculos, nervios y vasos son el mismo modelo.", installMsg: "Instala Tapatomy: funciona sin conexión y se abre como una app", installGo: "Instalar", installIos: "Para instalar: toca Compartir y luego «Añadir a pantalla de inicio»", menuInstall: "Instalar app",
+  topicsShort: "Temas", calcShort: "Calculadoras", scanShort: "Visor de imágenes", ecgShort: "Entrenador de ECG", medsShort: "Escáner de medicamentos", vaxShort: "Vacunas", labsShort: "Análisis", woundShort: "Medir heridas", about: "Acerca de", menuBody: "Cuerpo", sexName: { m: "Hombre", f: "Mujer" }, femaleNote: "Cuerpo femenino: se añaden mamas, útero, ovarios y trompas. Huesos, músculos, nervios y vasos son el mismo modelo.", installMsg: "Instala Tapatomy: funciona sin conexión y se abre como una app", installGo: "Instalar", installIos: "Para instalar: toca Compartir y luego «Añadir a pantalla de inicio»", menuInstall: "Instalar app",
   popular: "Temas populares",
   levelSimple: "Sencillo", levelDoctor: "Médico",
   searchSimple: "Buscar: collarbone, heart, knee…",

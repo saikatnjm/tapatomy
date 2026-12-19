@@ -11,7 +11,7 @@ export default {
   regionLabel: "Région du corps",
   loadingLayer: "Chargement…",
   topicsNav: "Sujets cliniques et d'examen",
-  topicsShort: "Sujets", calcShort: "Calculateurs", scanShort: "Visionneuse d'imagerie", ecgShort: "Entraînement ECG", medsShort: "Scanner de médicaments", vaxShort: "Vaccins", woundShort: "Mesure de plaie", about: "À propos", menuBody: "Corps", sexName: { m: "Homme", f: "Femme" }, femaleNote: "Corps féminin : seins, utérus, ovaires et trompes sont ajoutés. Os, muscles, nerfs et vaisseaux restent le même modèle.", installMsg: "Installez Tapatomy : fonctionne hors ligne et s'ouvre comme une appli", installGo: "Installer", installIos: "Pour installer : touchez Partager, puis « Sur l'écran d'accueil »", menuInstall: "Installer l'appli",
+  topicsShort: "Sujets", calcShort: "Calculateurs", scanShort: "Visionneuse d'imagerie", ecgShort: "Entraînement ECG", medsShort: "Scanner de médicaments", vaxShort: "Vaccins", labsShort: "Analyses", woundShort: "Mesure de plaie", about: "À propos", menuBody: "Corps", sexName: { m: "Homme", f: "Femme" }, femaleNote: "Corps féminin : seins, utérus, ovaires et trompes sont ajoutés. Os, muscles, nerfs et vaisseaux restent le même modèle.", installMsg: "Installez Tapatomy : fonctionne hors ligne et s'ouvre comme une appli", installGo: "Installer", installIos: "Pour installer : touchez Partager, puis « Sur l'écran d'accueil »", menuInstall: "Installer l'appli",
   popular: "Sujets populaires",
   levelSimple: "Simple", levelDoctor: "Médecin",
   searchSimple: "Rechercher : collarbone, heart, knee…",
