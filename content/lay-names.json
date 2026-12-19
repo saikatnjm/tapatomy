@@ -1,0 +1,2506 @@
+{
+ "Clavicle": {
+  "lay": "Collarbone",
+  "plain": "The long bone across the top of your chest that links your arm to your body. It is one of the most commonly broken bones, often from a fall onto the shoulder."
+ },
+ "Scapula": {
+  "lay": "Shoulder blade",
+  "plain": "The flat, triangle-shaped bone on your upper back. It forms the socket of the shoulder joint and lets your arm move in many directions."
+ },
+ "Humerus": {
+  "lay": "Upper arm bone",
+  "plain": "The long bone of your upper arm, running from the shoulder to the elbow."
+ },
+ "Radius": {
+  "lay": "Forearm bone (thumb side)",
+  "plain": "One of the two forearm bones, on the thumb side. Its end near the wrist is one of the most often broken spots when people fall on an outstretched hand."
+ },
+ "Ulna": {
+  "lay": "Forearm bone (little-finger side)",
+  "plain": "One of the two forearm bones, on the little-finger side. The bony point of your elbow is the top of this bone."
+ },
+ "Femur": {
+  "lay": "Thigh bone",
+  "plain": "The bone of your thigh, running from hip to knee. It is the longest and strongest bone in the body."
+ },
+ "Patella": {
+  "lay": "Kneecap",
+  "plain": "The small round bone at the front of your knee. It protects the knee and helps your thigh muscles straighten the leg."
+ },
+ "Tibia": {
+  "lay": "Shin bone",
+  "plain": "The big bone at the front of your lower leg. You can feel its sharp edge just under the skin of your shin."
+ },
+ "Fibula": {
+  "lay": "Calf bone (outer)",
+  "plain": "The thin bone on the outer side of your lower leg, next to the shin bone. Its lower end forms the bump on the outside of your ankle."
+ },
+ "Hip bone": {
+  "lay": "Hip bone",
+  "plain": "The large bone on each side of your pelvis. It is made of three bones that join together as you grow, and it forms the socket of the hip joint."
+ },
+ "Sacrum": {
+  "lay": "Base of the spine",
+  "plain": "A triangle-shaped bone at the bottom of your spine, made of five vertebrae joined together. It connects the spine to the hip bones."
+ },
+ "Coccyx": {
+  "lay": "Tailbone",
+  "plain": "The small bone at the very bottom of your spine. It can be bruised or broken by falling hard onto your bottom."
+ },
+ "Frontal bone": {
+  "lay": "Forehead bone",
+  "plain": "The skull bone that forms your forehead and the top of your eye sockets."
+ },
+ "Parietal bone": {
+  "lay": "Top-of-skull bone",
+  "plain": "One of two bones forming the top and sides of your skull. In babies, the main soft spot sits where these bones meet the forehead bone, before they join."
+ },
+ "Occipital bone": {
+  "lay": "Back-of-skull bone",
+  "plain": "The bone at the back and base of your skull. It has a large hole where the spinal cord joins the brain."
+ },
+ "Temporal bone": {
+  "lay": "Temple bone",
+  "plain": "The skull bone at each side of your head, around the ear. It holds the hearing and balance parts of your inner ear."
+ },
+ "Sphenoid bone": {
+  "lay": "Butterfly-shaped skull bone",
+  "plain": "A butterfly-shaped bone in the middle of the skull base, behind the eyes. It cradles the pituitary gland, a small gland that controls many hormones."
+ },
+ "Ethmoid bone": {
+  "lay": "Bone between the eyes",
+  "plain": "A light, spongy bone between your eye sockets. It forms part of the roof and walls of your nose and holds small air spaces (sinuses)."
+ },
+ "Mandible": {
+  "lay": "Lower jaw",
+  "plain": "The bone of your lower jaw. It is the only skull bone that moves, letting you chew and talk, and it holds your lower teeth."
+ },
+ "Maxilla": {
+  "lay": "Upper jaw",
+  "plain": "The bone of your upper jaw. It holds your upper teeth and forms part of your cheeks, the roof of your mouth and the floor of your eye sockets."
+ },
+ "Zygomatic bone": {
+  "lay": "Cheekbone",
+  "plain": "The bone that forms the bump of your cheek and the outer edge of your eye socket."
+ },
+ "Nasal bone": {
+  "lay": "Bridge of the nose",
+  "plain": "The two small bones that form the hard bridge of your nose. They are the most commonly broken bones in the face."
+ },
+ "Vomer": {
+  "lay": "Nose-divider bone",
+  "plain": "A thin, flat bone that forms the back and lower part of the wall dividing your nose into left and right sides."
+ },
+ "Lacrimal bone": {
+  "lay": "Tear-duct bone",
+  "plain": "A tiny, thin bone on the inner wall of each eye socket. It has a groove that holds part of the tear drainage system."
+ },
+ "Palatine bone": {
+  "lay": "Back of the mouth roof",
+  "plain": "A small L-shaped bone that forms the back part of the hard roof of your mouth and part of the nose floor."
+ },
+ "Inferior nasal concha bone": {
+  "lay": "Nose turbinate bone",
+  "plain": "A curled bone on the side wall inside your nose. It helps warm and moisten the air you breathe in."
+ },
+ "Hyoid bone": {
+  "lay": "Throat bone",
+  "plain": "A small U-shaped bone in your upper neck that supports the tongue. It is not joined directly to any other bone; muscles and ligaments hold it in place."
+ },
+ "Sinus of frontal bone": {
+  "lay": "Forehead sinus",
+  "plain": "An air-filled space inside the forehead bone, above the eyes. When it is swollen during a cold, you may feel pressure in your forehead."
+ },
+ "Sinus of sphenoid bone": {
+  "lay": "Deep sinus behind the nose",
+  "plain": "An air-filled space deep in the skull, behind the nose. It is one of the sinuses that can get blocked during a cold."
+ },
+ "Malleus": {
+  "lay": "Hammer (ear bone)",
+  "plain": "The first of three tiny bones in your middle ear. It is attached to the eardrum and passes sound vibrations to the next bone."
+ },
+ "Incus": {
+  "lay": "Anvil (ear bone)",
+  "plain": "The middle of the three tiny bones in your middle ear. It passes sound vibrations from the hammer to the stirrup."
+ },
+ "Stapes": {
+  "lay": "Stirrup (ear bone)",
+  "plain": "The last of three tiny ear bones, shaped like a stirrup. It passes sound into the inner ear and is the smallest bone in the body."
+ },
+ "Manubrium of sternum": {
+  "lay": "Top of the breastbone",
+  "plain": "The wide top part of your breastbone. Your collarbones and first ribs attach to it."
+ },
+ "Body of sternum": {
+  "lay": "Breastbone",
+  "plain": "The long, flat middle part of the bone at the centre of your chest. Most of your ribs connect to it through cartilage."
+ },
+ "Xiphoid process": {
+  "lay": "Tip of the breastbone",
+  "plain": "The small pointed tip at the bottom of your breastbone. It starts as cartilage and slowly turns to bone with age."
+ },
+ "Thyroid cartilage": {
+  "lay": "Adam's apple",
+  "plain": "The largest cartilage of the voice box. Its front bump, the Adam's apple, is usually bigger in men."
+ },
+ "Cricoid cartilage": {
+  "lay": "Ring cartilage of the throat",
+  "plain": "A ring of firm cartilage just below the Adam's apple. It is the only complete ring around the airway."
+ },
+ "Arytenoid cartilage": {
+  "lay": "Voice box cartilage",
+  "plain": "A small pair of cartilages at the back of the voice box. Your vocal cords attach to them, and they move to open and close the cords."
+ },
+ "Nasal septal cartilage": {
+  "lay": "Nose-divider cartilage",
+  "plain": "The flexible cartilage at the front of the wall dividing your nose into two sides. If it leans to one side, it is called a deviated septum."
+ },
+ "Major alar cartilage": {
+  "lay": "Nostril cartilage",
+  "plain": "The curved, bendy cartilage that shapes the tip of your nose and the edges of your nostrils."
+ },
+ "Atlas (C1)": {
+  "lay": "Top neck bone (atlas)",
+  "plain": "The first bone of your spine, which holds up your skull. It lets you nod your head 'yes'."
+ },
+ "Axis (C2)": {
+  "lay": "Second neck bone (axis)",
+  "plain": "The second bone of your spine. It has a peg that the top neck bone pivots on, letting you turn your head 'no'."
+ },
+ "Vertebra C3": {
+  "lay": "Neck vertebra (C3)",
+  "plain": "One of the bones of your neck, number 3 counting down from the skull. The seven neck bones support your head and let it move."
+ },
+ "Vertebra C4": {
+  "lay": "Neck vertebra (C4)",
+  "plain": "One of the bones of your neck, number 4 counting down from the skull. The seven neck bones support your head and let it move."
+ },
+ "Vertebra C5": {
+  "lay": "Neck vertebra (C5)",
+  "plain": "One of the bones of your neck, number 5 counting down from the skull. The seven neck bones support your head and let it move."
+ },
+ "Vertebra C6": {
+  "lay": "Neck vertebra (C6)",
+  "plain": "One of the bones of your neck, number 6 counting down from the skull. The seven neck bones support your head and let it move."
+ },
+ "Vertebra C7": {
+  "lay": "Neck vertebra (C7)",
+  "plain": "One of the bones of your neck, number 7 counting down from the skull. It is the bump you can feel at the base of the back of your neck."
+ },
+ "Vertebra T1": {
+  "lay": "Upper-back vertebra (T1)",
+  "plain": "Bone number 1 of the upper and middle back (chest) part of your spine. Each of the twelve chest vertebrae has a pair of ribs attached."
+ },
+ "Vertebra T2": {
+  "lay": "Upper-back vertebra (T2)",
+  "plain": "Bone number 2 of the upper and middle back (chest) part of your spine. Each of the twelve chest vertebrae has a pair of ribs attached."
+ },
+ "Vertebra T3": {
+  "lay": "Upper-back vertebra (T3)",
+  "plain": "Bone number 3 of the upper and middle back (chest) part of your spine. Each of the twelve chest vertebrae has a pair of ribs attached."
+ },
+ "Vertebra T4": {
+  "lay": "Upper-back vertebra (T4)",
+  "plain": "Bone number 4 of the upper and middle back (chest) part of your spine. Each of the twelve chest vertebrae has a pair of ribs attached."
+ },
+ "Vertebra T5": {
+  "lay": "Upper-back vertebra (T5)",
+  "plain": "Bone number 5 of the upper and middle back (chest) part of your spine. Each of the twelve chest vertebrae has a pair of ribs attached."
+ },
+ "Vertebra T6": {
+  "lay": "Upper-back vertebra (T6)",
+  "plain": "Bone number 6 of the upper and middle back (chest) part of your spine. Each of the twelve chest vertebrae has a pair of ribs attached."
+ },
+ "Vertebra T7": {
+  "lay": "Mid-back vertebra (T7)",
+  "plain": "Bone number 7 of the upper and middle back (chest) part of your spine. Each of the twelve chest vertebrae has a pair of ribs attached."
+ },
+ "Vertebra T8": {
+  "lay": "Mid-back vertebra (T8)",
+  "plain": "Bone number 8 of the upper and middle back (chest) part of your spine. Each of the twelve chest vertebrae has a pair of ribs attached."
+ },
+ "Vertebra T9": {
+  "lay": "Mid-back vertebra (T9)",
+  "plain": "Bone number 9 of the upper and middle back (chest) part of your spine. Each of the twelve chest vertebrae has a pair of ribs attached."
+ },
+ "Vertebra T10": {
+  "lay": "Mid-back vertebra (T10)",
+  "plain": "Bone number 10 of the upper and middle back (chest) part of your spine. Each of the twelve chest vertebrae has a pair of ribs attached."
+ },
+ "Vertebra T11": {
+  "lay": "Mid-back vertebra (T11)",
+  "plain": "Bone number 11 of the upper and middle back (chest) part of your spine. Each of the twelve chest vertebrae has a pair of ribs attached."
+ },
+ "Vertebra T12": {
+  "lay": "Mid-back vertebra (T12)",
+  "plain": "Bone number 12 of the upper and middle back (chest) part of your spine. It is the last of the chest vertebrae, just above the lower back."
+ },
+ "Vertebra L1": {
+  "lay": "Lower-back vertebra (L1)",
+  "plain": "Bone number 1 of the lower back part of your spine. The five lower-back bones are the biggest in the spine because they carry the most weight."
+ },
+ "Vertebra L2": {
+  "lay": "Lower-back vertebra (L2)",
+  "plain": "Bone number 2 of the lower back part of your spine. The five lower-back bones are the biggest in the spine because they carry the most weight."
+ },
+ "Vertebra L3": {
+  "lay": "Lower-back vertebra (L3)",
+  "plain": "Bone number 3 of the lower back part of your spine. The five lower-back bones are the biggest in the spine because they carry the most weight."
+ },
+ "Vertebra L4": {
+  "lay": "Lower-back vertebra (L4)",
+  "plain": "Bone number 4 of the lower back part of your spine. This is a common level for slipped discs and back pain."
+ },
+ "Vertebra L5": {
+  "lay": "Lower-back vertebra (L5)",
+  "plain": "Bone number 5 of the lower back part of your spine. This is a common level for slipped discs and back pain."
+ },
+ "First rib": {
+  "lay": "First rib",
+  "plain": "Rib number 1 of 12 on each side, counted from the top. It is the shortest and most curved rib, sitting under the collarbone."
+ },
+ "Second rib": {
+  "lay": "Second rib",
+  "plain": "Rib number 2 of 12 on each side, counted from the top. It is a 'true rib', joined straight to the breastbone by its own cartilage."
+ },
+ "Third rib": {
+  "lay": "Third rib",
+  "plain": "Rib number 3 of 12 on each side, counted from the top. It is a 'true rib', joined straight to the breastbone by its own cartilage."
+ },
+ "Fourth rib": {
+  "lay": "Fourth rib",
+  "plain": "Rib number 4 of 12 on each side, counted from the top. It is a 'true rib', joined straight to the breastbone by its own cartilage."
+ },
+ "Fifth rib": {
+  "lay": "Fifth rib",
+  "plain": "Rib number 5 of 12 on each side, counted from the top. It is a 'true rib', joined straight to the breastbone by its own cartilage."
+ },
+ "Sixth rib": {
+  "lay": "Sixth rib",
+  "plain": "Rib number 6 of 12 on each side, counted from the top. It is a 'true rib', joined straight to the breastbone by its own cartilage."
+ },
+ "Seventh rib": {
+  "lay": "Seventh rib",
+  "plain": "Rib number 7 of 12 on each side, counted from the top. It is a 'true rib', joined straight to the breastbone by its own cartilage."
+ },
+ "Eighth rib": {
+  "lay": "Eighth rib",
+  "plain": "Rib number 8 of 12 on each side, counted from the top. It is a 'false rib', joined to the breastbone only through the cartilage of the rib above."
+ },
+ "Ninth rib": {
+  "lay": "Ninth rib",
+  "plain": "Rib number 9 of 12 on each side, counted from the top. It is a 'false rib', joined to the breastbone only through the cartilage of the rib above."
+ },
+ "Tenth rib": {
+  "lay": "Tenth rib",
+  "plain": "Rib number 10 of 12 on each side, counted from the top. It is a 'false rib', joined to the breastbone only through the cartilage of the rib above."
+ },
+ "Eleventh rib": {
+  "lay": "Eleventh rib",
+  "plain": "Rib number 11 of 12 on each side, counted from the top. It is a 'floating rib', not joined to the breastbone at all."
+ },
+ "Twelfth rib": {
+  "lay": "Twelfth rib",
+  "plain": "Rib number 12 of 12 on each side, counted from the top. It is a 'floating rib', not joined to the breastbone at all."
+ },
+ "Costal cartilage of first rib": {
+  "lay": "Rib cartilage (first rib)",
+  "plain": "The bendy cartilage that joins rib 1 toward the breastbone. Rib cartilage lets your chest expand when you breathe."
+ },
+ "Costal cartilage of second rib": {
+  "lay": "Rib cartilage (second rib)",
+  "plain": "The bendy cartilage that joins rib 2 toward the breastbone. Rib cartilage lets your chest expand when you breathe."
+ },
+ "Costal cartilage of third rib": {
+  "lay": "Rib cartilage (third rib)",
+  "plain": "The bendy cartilage that joins rib 3 toward the breastbone. Rib cartilage lets your chest expand when you breathe."
+ },
+ "Costal cartilage of fourth rib": {
+  "lay": "Rib cartilage (fourth rib)",
+  "plain": "The bendy cartilage that joins rib 4 toward the breastbone. Rib cartilage lets your chest expand when you breathe."
+ },
+ "Costal cartilage of fifth rib": {
+  "lay": "Rib cartilage (fifth rib)",
+  "plain": "The bendy cartilage that joins rib 5 toward the breastbone. Rib cartilage lets your chest expand when you breathe."
+ },
+ "Costal cartilage of sixth rib": {
+  "lay": "Rib cartilage (sixth rib)",
+  "plain": "The bendy cartilage that joins rib 6 toward the breastbone. Rib cartilage lets your chest expand when you breathe."
+ },
+ "Costal cartilage of seventh rib": {
+  "lay": "Rib cartilage (seventh rib)",
+  "plain": "The bendy cartilage that joins rib 7 toward the breastbone. Rib cartilage lets your chest expand when you breathe."
+ },
+ "Costal cartilage of eighth rib": {
+  "lay": "Rib cartilage (eighth rib)",
+  "plain": "The bendy cartilage that joins rib 8 toward the breastbone. Rib cartilage lets your chest expand when you breathe."
+ },
+ "Costal cartilage of ninth rib": {
+  "lay": "Rib cartilage (ninth rib)",
+  "plain": "The bendy cartilage that joins rib 9 toward the breastbone. Rib cartilage lets your chest expand when you breathe."
+ },
+ "Costal cartilage of tenth rib": {
+  "lay": "Rib cartilage (tenth rib)",
+  "plain": "The bendy cartilage that joins rib 10 toward the breastbone. Rib cartilage lets your chest expand when you breathe."
+ },
+ "Scaphoid bone": {
+  "lay": "Wrist bone (scaphoid)",
+  "plain": "A small boat-shaped wrist bone at the base of the thumb. It is the most commonly broken wrist bone, usually from falling on an outstretched hand."
+ },
+ "Lunate bone": {
+  "lay": "Wrist bone (lunate)",
+  "plain": "A small half-moon-shaped bone in the middle of the wrist, next to the scaphoid. It is one of eight small wrist bones."
+ },
+ "Triquetrum bone": {
+  "lay": "Wrist bone (triquetrum)",
+  "plain": "A small three-sided wrist bone on the little-finger side. It is one of eight small wrist bones."
+ },
+ "Pisiform bone": {
+  "lay": "Wrist bone (pisiform)",
+  "plain": "A pea-sized wrist bone on the palm side, below the little finger. You can feel it as a small bump at the base of your palm."
+ },
+ "Trapezium bone": {
+  "lay": "Wrist bone at thumb base",
+  "plain": "A wrist bone at the base of the thumb. Its joint with the thumb lets the thumb move so freely, and it is a common place for arthritis."
+ },
+ "Trapezoid bone": {
+  "lay": "Wrist bone (trapezoid)",
+  "plain": "A small wedge-shaped wrist bone at the base of the index finger. It is one of eight small wrist bones."
+ },
+ "Capitate bone": {
+  "lay": "Wrist bone (capitate)",
+  "plain": "The largest of the eight small wrist bones, sitting in the centre of the wrist below the middle finger."
+ },
+ "Hamate bone": {
+  "lay": "Wrist bone (hamate)",
+  "plain": "A wrist bone on the little-finger side with a small hook. The hook can break in golf, baseball or racket sports."
+ },
+ "First metacarpal bone": {
+  "lay": "Palm bone (thumb)",
+  "plain": "The long bone inside your palm that leads to your thumb. The five palm bones form the flat part of your hand."
+ },
+ "Second metacarpal bone": {
+  "lay": "Palm bone (index finger)",
+  "plain": "The long bone inside your palm that leads to your index finger. The five palm bones form the flat part of your hand."
+ },
+ "Third metacarpal bone": {
+  "lay": "Palm bone (middle finger)",
+  "plain": "The long bone inside your palm that leads to your middle finger. The five palm bones form the flat part of your hand."
+ },
+ "Fourth metacarpal bone": {
+  "lay": "Palm bone (ring finger)",
+  "plain": "The long bone inside your palm that leads to your ring finger. The five palm bones form the flat part of your hand."
+ },
+ "Fifth metacarpal bone": {
+  "lay": "Palm bone (little finger)",
+  "plain": "The long bone inside your palm that leads to your little finger. A break near its knuckle end is called a 'boxer's fracture'."
+ },
+ "First metatarsal bone": {
+  "lay": "Long foot bone (big toe)",
+  "plain": "The long bone in the middle of your foot that leads to your big toe. It carries a lot of your weight when you push off to walk."
+ },
+ "Second metatarsal bone": {
+  "lay": "Long foot bone (second toe)",
+  "plain": "The long bone in the middle of your foot that leads to your second toe. The five long foot bones form the arch and front of your foot."
+ },
+ "Third metatarsal bone": {
+  "lay": "Long foot bone (third toe)",
+  "plain": "The long bone in the middle of your foot that leads to your third toe. The five long foot bones form the arch and front of your foot."
+ },
+ "Fourth metatarsal bone": {
+  "lay": "Long foot bone (fourth toe)",
+  "plain": "The long bone in the middle of your foot that leads to your fourth toe. The five long foot bones form the arch and front of your foot."
+ },
+ "Fifth metatarsal bone": {
+  "lay": "Long foot bone (little toe)",
+  "plain": "The long bone in the middle of your foot that leads to your little toe. It is often broken when you roll your ankle inward."
+ },
+ "Proximal phalanx of first finger of hand": {
+  "lay": "Thumb base bone",
+  "plain": "The base bone of your thumb. The thumb has only two bones, while each other finger has three."
+ },
+ "Proximal phalanx of first finger of foot": {
+  "lay": "Big toe base bone",
+  "plain": "The base bone of your big toe. The big toe has only two bones, while each other toe has three."
+ },
+ "Distal phalanx of first finger of hand": {
+  "lay": "Thumb tip bone",
+  "plain": "The tip bone of your thumb. The thumb has only two bones, while each other finger has three."
+ },
+ "Distal phalanx of first finger of foot": {
+  "lay": "Big toe tip bone",
+  "plain": "The tip bone of your big toe. The big toe has only two bones, while each other toe has three."
+ },
+ "Proximal phalanx of second finger of hand": {
+  "lay": "Index finger base bone",
+  "plain": "The base bone of your index finger, one of three small bones in each finger."
+ },
+ "Proximal phalanx of second finger of foot": {
+  "lay": "Second toe base bone",
+  "plain": "The base bone of your second toe, one of three small bones in each smaller toe."
+ },
+ "Middle phalanx of second finger of hand": {
+  "lay": "Index finger middle bone",
+  "plain": "The middle bone of your index finger, one of three small bones in each finger."
+ },
+ "Middle phalanx of second finger of foot": {
+  "lay": "Second toe middle bone",
+  "plain": "The middle bone of your second toe, one of three small bones in each smaller toe."
+ },
+ "Distal phalanx of second finger of hand": {
+  "lay": "Index finger tip bone",
+  "plain": "The tip bone of your index finger, one of three small bones in each finger."
+ },
+ "Distal phalanx of second finger of foot": {
+  "lay": "Second toe tip bone",
+  "plain": "The tip bone of your second toe, one of three small bones in each smaller toe."
+ },
+ "Proximal phalanx of third finger of hand": {
+  "lay": "Middle finger base bone",
+  "plain": "The base bone of your middle finger, one of three small bones in each finger."
+ },
+ "Proximal phalanx of third finger of foot": {
+  "lay": "Third toe base bone",
+  "plain": "The base bone of your third toe, one of three small bones in each smaller toe."
+ },
+ "Middle phalanx of third finger of hand": {
+  "lay": "Middle finger middle bone",
+  "plain": "The middle bone of your middle finger, one of three small bones in each finger."
+ },
+ "Middle phalanx of third finger of foot": {
+  "lay": "Third toe middle bone",
+  "plain": "The middle bone of your third toe, one of three small bones in each smaller toe."
+ },
+ "Distal phalanx of third finger of hand": {
+  "lay": "Middle finger tip bone",
+  "plain": "The tip bone of your middle finger, one of three small bones in each finger."
+ },
+ "Distal phalanx of third finger of foot": {
+  "lay": "Third toe tip bone",
+  "plain": "The tip bone of your third toe, one of three small bones in each smaller toe."
+ },
+ "Proximal phalanx of fourth finger of hand": {
+  "lay": "Ring finger base bone",
+  "plain": "The base bone of your ring finger, one of three small bones in each finger."
+ },
+ "Proximal phalanx of fourth finger of foot": {
+  "lay": "Fourth toe base bone",
+  "plain": "The base bone of your fourth toe, one of three small bones in each smaller toe."
+ },
+ "Middle phalanx of fourth finger of hand": {
+  "lay": "Ring finger middle bone",
+  "plain": "The middle bone of your ring finger, one of three small bones in each finger."
+ },
+ "Middle phalanx of fourth finger of foot": {
+  "lay": "Fourth toe middle bone",
+  "plain": "The middle bone of your fourth toe, one of three small bones in each smaller toe."
+ },
+ "Distal phalanx of fourth finger of hand": {
+  "lay": "Ring finger tip bone",
+  "plain": "The tip bone of your ring finger, one of three small bones in each finger."
+ },
+ "Distal phalanx of fourth finger of foot": {
+  "lay": "Fourth toe tip bone",
+  "plain": "The tip bone of your fourth toe, one of three small bones in each smaller toe."
+ },
+ "Proximal phalanx of fifth finger of hand": {
+  "lay": "Little finger base bone",
+  "plain": "The base bone of your little finger, one of three small bones in each finger."
+ },
+ "Proximal phalanx of fifth finger of foot": {
+  "lay": "Little toe base bone",
+  "plain": "The base bone of your little toe, one of three small bones in each smaller toe."
+ },
+ "Middle phalanx of fifth finger of hand": {
+  "lay": "Little finger middle bone",
+  "plain": "The middle bone of your little finger, one of three small bones in each finger."
+ },
+ "Middle phalanx of fifth finger of foot": {
+  "lay": "Little toe middle bone",
+  "plain": "The middle bone of your little toe, one of three small bones in each smaller toe."
+ },
+ "Distal phalanx of fifth finger of hand": {
+  "lay": "Little finger tip bone",
+  "plain": "The tip bone of your little finger, one of three small bones in each finger."
+ },
+ "Distal phalanx of fifth finger of foot": {
+  "lay": "Little toe tip bone",
+  "plain": "The tip bone of your little toe, one of three small bones in each smaller toe."
+ },
+ "Calcaneus": {
+  "lay": "Heel bone",
+  "plain": "The biggest bone in your foot, forming the heel. Your Achilles tendon attaches to the back of it."
+ },
+ "Talus": {
+  "lay": "Ankle bone",
+  "plain": "The bone at the top of the foot that links the leg bones to the foot. It forms the main ankle joint."
+ },
+ "Navicular bone": {
+  "lay": "Foot bone (navicular)",
+  "plain": "A boat-shaped bone on the inner side of the foot, in front of the ankle bone. It helps form the arch of the foot."
+ },
+ "Cuboid bone": {
+  "lay": "Foot bone (cuboid)",
+  "plain": "A cube-shaped bone on the outer side of the foot, in front of the heel bone."
+ },
+ "Medial cuneiform bone": {
+  "lay": "Foot bone (inner wedge)",
+  "plain": "The largest of three wedge-shaped bones in the middle of the foot, behind the big toe's long bone. Together they help hold up the arch."
+ },
+ "Intermediate cuneiform bone": {
+  "lay": "Foot bone (middle wedge)",
+  "plain": "The smallest of three wedge-shaped bones in the middle of the foot, behind the second toe's long bone."
+ },
+ "Lateral cuneiform bone": {
+  "lay": "Foot bone (outer wedge)",
+  "plain": "One of three wedge-shaped bones in the middle of the foot, behind the third toe's long bone."
+ },
+ "Sesamoid bones of foot": {
+  "lay": "Small bones under the big toe",
+  "plain": "Two tiny pea-like bones under the ball of the foot, below the big toe joint. They act like pulleys and can get sore in dancers and runners."
+ },
+ "Upper medial incisor": {
+  "lay": "Upper front tooth",
+  "plain": "One of the two flat, sharp teeth at the very front of your upper jaw. Incisors cut and bite into food."
+ },
+ "Upper lateral incisor": {
+  "lay": "Upper side front tooth",
+  "plain": "The flat cutting tooth just beside the front tooth in your upper jaw. It helps bite into food."
+ },
+ "Upper canine": {
+  "lay": "Upper canine (eye tooth)",
+  "plain": "The pointed tooth at the corner of your upper front teeth. Upper canines have the longest roots of all teeth and help tear food."
+ },
+ "Upper first premolar": {
+  "lay": "Upper first premolar",
+  "plain": "A tooth with two points, behind the canine in your upper jaw. Premolars help crush and tear food."
+ },
+ "Upper second premolar": {
+  "lay": "Upper second premolar",
+  "plain": "The second tooth behind the canine in your upper jaw. It helps crush food before the molars grind it."
+ },
+ "Upper first molar tooth": {
+  "lay": "Upper first molar",
+  "plain": "A large, wide back tooth in your upper jaw used for grinding food. It usually comes in around age 6."
+ },
+ "Upper second molar tooth": {
+  "lay": "Upper second molar",
+  "plain": "A large back tooth in your upper jaw, behind the first molar. It usually comes in around age 12."
+ },
+ "Lower medial incisor": {
+  "lay": "Lower front tooth",
+  "plain": "One of the two flat, sharp teeth at the very front of your lower jaw. Incisors cut and bite into food."
+ },
+ "Lower lateral incisor": {
+  "lay": "Lower side front tooth",
+  "plain": "The flat cutting tooth just beside the front tooth in your lower jaw. It helps bite into food."
+ },
+ "Lower canine": {
+  "lay": "Lower canine (pointed tooth)",
+  "plain": "The pointed tooth at the corner of your lower front teeth. Canines have very long roots and help tear food."
+ },
+ "Lower first premolar": {
+  "lay": "Lower first premolar",
+  "plain": "A tooth with two points, behind the canine in your lower jaw. Premolars help crush and tear food."
+ },
+ "Lower second premolar": {
+  "lay": "Lower second premolar",
+  "plain": "The second tooth behind the canine in your lower jaw. It helps crush food before the molars grind it."
+ },
+ "Lower first molar tooth": {
+  "lay": "Lower first molar",
+  "plain": "A large, wide back tooth in your lower jaw used for grinding food. It usually comes in around age 6."
+ },
+ "Lower second molar tooth": {
+  "lay": "Lower second molar",
+  "plain": "A large back tooth in your lower jaw, behind the first molar. It usually comes in around age 12."
+ },
+ "Right atrium": {
+  "lay": "Heart: right upper chamber",
+  "plain": "The upper right chamber of the heart. It collects used blood coming back from the body and holds the heart's natural pacemaker, which starts each heartbeat."
+ },
+ "Right ventricle": {
+  "lay": "Heart: right lower chamber",
+  "plain": "The lower right chamber of the heart. It pumps used blood to the lungs to pick up fresh oxygen."
+ },
+ "Left atrium": {
+  "lay": "Heart: left upper chamber",
+  "plain": "The upper left chamber of the heart. It collects oxygen-rich blood coming back from the lungs."
+ },
+ "Left ventricle": {
+  "lay": "Heart: left lower chamber",
+  "plain": "The lower left chamber and strongest part of the heart. Its thick wall pumps oxygen-rich blood out to the whole body."
+ },
+ "Septal leaflet of right atrioventricular valve": {
+  "lay": "Tricuspid valve flap (inner)",
+  "plain": "One of the three flaps of the tricuspid valve, between the right upper and lower heart chambers. The valve stops blood flowing backward."
+ },
+ "Inferior leaflet of right atrioventricular valve": {
+  "lay": "Tricuspid valve flap (lower)",
+  "plain": "One of the three flaps of the tricuspid valve, between the right upper and lower heart chambers. The valve stops blood flowing backward."
+ },
+ "Posterior leaflet of left atrioventricular valve": {
+  "lay": "Mitral valve flap (back)",
+  "plain": "One of the two flaps of the mitral valve, between the left upper and lower heart chambers. It closes to stop blood going back into the upper chamber."
+ },
+ "Anterior semilunar leaflet of pulmonary valve": {
+  "lay": "Lung valve flap (front)",
+  "plain": "One of three half-moon flaps of the pulmonary valve, the door between the heart and the artery to the lungs."
+ },
+ "Left semilunar leaflet of pulmonary valve": {
+  "lay": "Lung valve flap (left)",
+  "plain": "One of three half-moon flaps of the pulmonary valve, the door between the heart and the artery to the lungs."
+ },
+ "Right semilunar leaflet of pulmonary valve": {
+  "lay": "Lung valve flap (right)",
+  "plain": "One of three half-moon flaps of the pulmonary valve, the door between the heart and the artery to the lungs."
+ },
+ "Anterior papillary muscle of right ventricle": {
+  "lay": "Heart valve anchor muscle",
+  "plain": "A small muscle inside the heart that pulls on thin cords tied to a valve. This stops the valve flaps flipping backward when the heart squeezes."
+ },
+ "Inferior papillary muscle of left ventricle": {
+  "lay": "Heart valve anchor muscle",
+  "plain": "A small muscle inside the left lower chamber that holds the mitral valve's cords tight, so the valve does not flip backward when the heart squeezes."
+ },
+ "Circumflex artery of heart": {
+  "lay": "Heart artery (circumflex)",
+  "plain": "A branch of the left heart artery that wraps around the left side of the heart. It feeds the heart muscle; a blockage can cause a heart attack."
+ },
+ "Superior lobe of right lung": {
+  "lay": "Right lung: upper lobe",
+  "plain": "The top section of the right lung. The right lung has three sections, called lobes."
+ },
+ "Middle lobe of right lung": {
+  "lay": "Right lung: middle lobe",
+  "plain": "The middle section of the right lung. Only the right lung has a middle lobe; the left lung has two lobes to make room for the heart."
+ },
+ "Inferior lobe of right lung": {
+  "lay": "Right lung: lower lobe",
+  "plain": "The bottom and largest section of the right lung, resting on the diaphragm (the main breathing muscle)."
+ },
+ "Superior lobe of left lung": {
+  "lay": "Left lung: upper lobe",
+  "plain": "The top section of the left lung. The left lung has two lobes and is a bit smaller than the right, to make room for the heart."
+ },
+ "Inferior lobe of left lung": {
+  "lay": "Left lung: lower lobe",
+  "plain": "The bottom section of the left lung, resting on the diaphragm (the main breathing muscle)."
+ },
+ "Pleura": {
+  "lay": "Lung lining",
+  "plain": "A thin, slippery two-layer covering around each lung that lets the lungs glide as you breathe. When it is inflamed (pleurisy), breathing in can hurt."
+ },
+ "Trachea": {
+  "lay": "Windpipe",
+  "plain": "The tube that carries air from your throat down to your lungs. Rings of cartilage keep it open, and you can feel them at the front of your neck."
+ },
+ "Right main bronchus": {
+  "lay": "Right main airway",
+  "plain": "The airway branching from the windpipe into the right lung. It is wider and steeper than the left, so small objects breathed in by accident more often end up here."
+ },
+ "Left main bronchus": {
+  "lay": "Left main airway",
+  "plain": "The airway branching from the windpipe into the left lung. It is longer and narrower than the right one, as it passes under the aorta."
+ },
+ "Epiglottis": {
+  "lay": "Windpipe lid",
+  "plain": "A leaf-shaped flap at the back of the tongue. It folds down over the voice box when you swallow, so food goes into the food pipe and not your lungs."
+ },
+ "Nasopharynx": {
+  "lay": "Upper throat (behind the nose)",
+  "plain": "The top part of the throat, behind your nose. The tubes from your middle ears open here."
+ },
+ "Oropharynx": {
+  "lay": "Throat (behind the mouth)",
+  "plain": "The middle part of the throat, behind your mouth. Your tonsils sit at its sides, and both food and air pass through it."
+ },
+ "Laryngopharynx": {
+  "lay": "Lower throat",
+  "plain": "The bottom part of the throat, where the path splits: air goes forward into the voice box and food goes back into the food pipe."
+ },
+ "Mucosa of nasal cavity": {
+  "lay": "Lining of the nose",
+  "plain": "The moist lining inside your nose. It warms and cleans the air you breathe, and its mucus traps dust and germs."
+ },
+ "Tongue": {
+  "lay": "Tongue",
+  "plain": "A strong, flexible organ in your mouth, made mostly of muscles. It helps you taste, chew, swallow and speak."
+ },
+ "Soft palate": {
+  "lay": "Soft roof of the mouth",
+  "plain": "The soft back part of the roof of your mouth. It lifts when you swallow to stop food going up into your nose."
+ },
+ "Uvula of palate": {
+  "lay": "Uvula",
+  "plain": "The small fleshy piece that hangs down at the back of your mouth. It helps close off the nose when you swallow and can play a part in snoring."
+ },
+ "Gingiva": {
+  "lay": "Gums",
+  "plain": "The pink tissue around your teeth. Healthy gums are firm; bleeding when brushing can be a sign of gum disease."
+ },
+ "Parotid gland": {
+  "lay": "Main cheek salivary gland",
+  "plain": "The largest salivary gland, sitting in front of and below each ear. It is the gland that swells up in mumps."
+ },
+ "Parotid duct": {
+  "lay": "Cheek saliva tube",
+  "plain": "The tube that carries saliva from the large cheek gland into your mouth. It opens inside your cheek near your upper back teeth."
+ },
+ "Submandibular gland": {
+  "lay": "Under-jaw salivary gland",
+  "plain": "A salivary gland under the jaw on each side. It makes much of the saliva in your mouth when you are not eating."
+ },
+ "Submandibular duct": {
+  "lay": "Under-jaw saliva tube",
+  "plain": "The tube that carries saliva from the under-jaw gland into your mouth, opening under the tongue. Small stones can sometimes block it."
+ },
+ "Sublingual gland": {
+  "lay": "Under-tongue salivary gland",
+  "plain": "The smallest of the three main salivary glands, lying under your tongue."
+ },
+ "Oesophagus": {
+  "lay": "Food pipe (gullet)",
+  "plain": "The muscular tube that carries food and drink from your throat down to your stomach. Heartburn happens when stomach acid comes back up into it."
+ },
+ "Stomach": {
+  "lay": "Stomach",
+  "plain": "A stretchy muscular bag in your upper belly. It mixes food with acid and juices to start breaking it down."
+ },
+ "Mucosa of stomach": {
+  "lay": "Stomach lining",
+  "plain": "The inner lining of the stomach. It makes acid and digestive juices, plus a layer of mucus that protects the stomach from its own acid."
+ },
+ "Duodenum": {
+  "lay": "First part of small intestine",
+  "plain": "The short first part of the small intestine, just after the stomach. Bile and digestive juices from the liver and pancreas enter here. Ulcers can form here."
+ },
+ "Jejunum": {
+  "lay": "Middle small intestine",
+  "plain": "The middle part of the small intestine. Most of the nutrients from your food are absorbed into the blood here."
+ },
+ "Ascending colon": {
+  "lay": "Large intestine (right side)",
+  "plain": "The part of the large intestine that goes up the right side of your belly. The large intestine soaks up water and turns leftovers into stool."
+ },
+ "Transverse colon": {
+  "lay": "Large intestine (across)",
+  "plain": "The part of the large intestine that crosses your upper belly from right to left."
+ },
+ "Descending colon": {
+  "lay": "Large intestine (left side)",
+  "plain": "The part of the large intestine that runs down the left side of your belly, carrying stool toward the rectum."
+ },
+ "Sigmoid colon": {
+  "lay": "S-shaped colon",
+  "plain": "The S-shaped last part of the colon, low on the left side, leading to the rectum. Small pouches (diverticula) often form here with age."
+ },
+ "Vermiform appendix": {
+  "lay": "Appendix",
+  "plain": "A small finger-shaped tube attached to the large intestine, low on the right side of your belly. When it becomes inflamed, it is called appendicitis."
+ },
+ "Greater omentum": {
+  "lay": "Belly fat apron",
+  "plain": "A fatty sheet that hangs like an apron over your intestines. It stores fat and can help wall off infections in the belly."
+ },
+ "Liver": {
+  "lay": "Liver",
+  "plain": "The largest organ inside your body, under the right ribs. It cleans the blood, makes bile to digest fat, stores energy, and can regrow after some damage."
+ },
+ "Gallbladder": {
+  "lay": "Gallbladder",
+  "plain": "A small pouch under the liver that stores bile, a liquid that helps digest fat. Gallstones can form in it and cause pain after fatty meals."
+ },
+ "Bile duct": {
+  "lay": "Bile tube",
+  "plain": "The tube that carries bile from the liver and gallbladder into the small intestine. A gallstone stuck here can cause yellow skin (jaundice)."
+ },
+ "Pancreas": {
+  "lay": "Pancreas",
+  "plain": "A long gland behind the stomach. It makes digestive juices and the hormone insulin, which controls blood sugar."
+ },
+ "Pancreatic duct": {
+  "lay": "Pancreas tube",
+  "plain": "The main tube inside the pancreas. It carries digestive juices into the small intestine."
+ },
+ "Kidney": {
+  "lay": "Kidney",
+  "plain": "One of two bean-shaped organs near the middle of your back. They filter waste and extra water out of your blood to make urine."
+ },
+ "Renal pelvis": {
+  "lay": "Kidney funnel",
+  "plain": "A funnel inside each kidney that collects urine and passes it into the tube to the bladder."
+ },
+ "Ureter": {
+  "lay": "Kidney-to-bladder tube",
+  "plain": "The thin tube that carries urine from each kidney down to the bladder. A kidney stone stuck here can cause very strong pain."
+ },
+ "Urinary bladder": {
+  "lay": "Bladder",
+  "plain": "A stretchy bag low in your belly that stores urine until you go to the toilet."
+ },
+ "Urethra": {
+  "lay": "Urine tube",
+  "plain": "The tube that carries urine out of the bladder and out of the body. In men it also carries semen."
+ },
+ "Suprarenal gland": {
+  "lay": "Adrenal gland",
+  "plain": "A small gland sitting on top of each kidney. It makes hormones such as adrenaline (for sudden stress) and cortisol."
+ },
+ "Thyroid gland": {
+  "lay": "Thyroid gland",
+  "plain": "A butterfly-shaped gland at the front of your neck. Its hormones control how fast your body uses energy."
+ },
+ "Superior parathyroid gland": {
+  "lay": "Parathyroid gland (upper)",
+  "plain": "A tiny gland behind the thyroid; most people have four. They control the level of calcium in your blood and bones."
+ },
+ "Inferior parathyroid gland": {
+  "lay": "Parathyroid gland (lower)",
+  "plain": "A tiny gland behind the lower thyroid; most people have four. They control the level of calcium in your blood and bones."
+ },
+ "Adenohypophysis": {
+  "lay": "Pituitary gland (front part)",
+  "plain": "The front part of the pituitary, a pea-sized gland under the brain. It makes hormones for growth, the thyroid, stress and reproduction."
+ },
+ "Neurohypophysis": {
+  "lay": "Pituitary gland (back part)",
+  "plain": "The back part of the pituitary gland under the brain. It releases hormones that control how much water the kidneys keep and help with childbirth."
+ },
+ "Pineal gland": {
+  "lay": "Pineal gland",
+  "plain": "A tiny pine-cone-shaped gland deep in the brain. It makes melatonin, a hormone that helps control your sleep cycle."
+ },
+ "Prostate": {
+  "lay": "Prostate gland",
+  "plain": "A walnut-sized gland below the bladder in men. It makes part of the fluid in semen and often gets bigger with age, which can slow urine flow."
+ },
+ "Testis": {
+  "lay": "Testicle",
+  "plain": "One of two oval glands in the scrotum. They make sperm and the hormone testosterone."
+ },
+ "Epididymis": {
+  "lay": "Sperm storage tube",
+  "plain": "A coiled tube on the back of each testicle where sperm mature and are stored."
+ },
+ "Ductus deferens": {
+  "lay": "Sperm duct (vas deferens)",
+  "plain": "The tube that carries sperm from the testicle up toward the urethra. It is the tube cut or blocked in a vasectomy."
+ },
+ "Seminal gland": {
+  "lay": "Seminal vesicle",
+  "plain": "A small gland behind the bladder in men. It makes most of the fluid in semen."
+ },
+ "Glans penis": {
+  "lay": "Head of the penis",
+  "plain": "The rounded tip of the penis. It has many nerve endings and the opening of the urethra."
+ },
+ "Corpus cavernosum of penis": {
+  "lay": "Erectile tissue of penis",
+  "plain": "One of two spongy columns along the penis. They fill with blood to cause an erection."
+ },
+ "Medulla oblongata": {
+  "lay": "Brainstem (lowest part)",
+  "plain": "The lowest part of the brainstem, joining the brain to the spinal cord. It controls breathing, heart rate and blood pressure automatically."
+ },
+ "Pons": {
+  "lay": "Brainstem bridge (pons)",
+  "plain": "The middle part of the brainstem. It links different brain areas and helps control breathing, sleep and face feeling and movement."
+ },
+ "Midbrain": {
+  "lay": "Midbrain",
+  "plain": "The top part of the brainstem. It helps control eye movement, reflexes to sound and light, and holds cells lost in Parkinson's disease."
+ },
+ "Thalamus": {
+  "lay": "Thalamus (brain relay station)",
+  "plain": "A pair of egg-shaped areas deep in the brain. Almost all sense information, except smell, passes through here on its way to the outer brain."
+ },
+ "Hypothalamus": {
+  "lay": "Hypothalamus (body control centre)",
+  "plain": "A small area at the base of the brain. It controls body temperature, hunger, thirst and sleep, and tells the pituitary gland which hormones to release."
+ },
+ "Hippocampus": {
+  "lay": "Memory centre",
+  "plain": "A seahorse-shaped area deep in each side of the brain. It helps form new memories and is one of the first areas affected in Alzheimer's disease."
+ },
+ "Amygdaloid body": {
+  "lay": "Amygdala (fear and emotion)",
+  "plain": "An almond-shaped group of brain cells deep in each side of the brain. It helps you feel and react to fear and other strong emotions."
+ },
+ "Corpus callosum": {
+  "lay": "Bridge between brain halves",
+  "plain": "A thick band of nerve fibres joining the left and right halves of the brain so they can share information."
+ },
+ "Fornix": {
+  "lay": "Memory pathway",
+  "plain": "A curved band of nerve fibres that carries signals out of the hippocampus (memory centre) to other brain areas."
+ },
+ "Mamillary body": {
+  "lay": "Mamillary body (memory)",
+  "plain": "A pair of small round bumps on the underside of the brain that help with memory. They can be damaged by severe lack of vitamin B1, often linked to heavy drinking."
+ },
+ "Lateral ventricle": {
+  "lay": "Brain fluid chamber",
+  "plain": "One of two large fluid-filled spaces inside the brain. They make and hold the clear fluid that cushions the brain and spinal cord."
+ },
+ "Third ventricle": {
+  "lay": "Brain fluid chamber (middle)",
+  "plain": "A narrow fluid-filled space in the middle of the brain, between the two halves of the thalamus."
+ },
+ "Fourth ventricle": {
+  "lay": "Brain fluid chamber (lower)",
+  "plain": "A fluid-filled space between the brainstem and the cerebellum (the back part of the brain). Fluid flows from here around the brain and spinal cord."
+ },
+ "Aqueduct of midbrain": {
+  "lay": "Brain fluid channel",
+  "plain": "A narrow channel that lets brain fluid flow from the third to the fourth fluid space. If it gets blocked, fluid can build up in the brain."
+ },
+ "Choroid plexus": {
+  "lay": "Brain fluid factory",
+  "plain": "Tufts of tiny blood vessels inside the brain's fluid spaces. They make the clear fluid that cushions the brain and spinal cord."
+ },
+ "Caudate nucleus": {
+  "lay": "Caudate nucleus (movement and habits)",
+  "plain": "A C-shaped group of nerve cells deep in the brain. It helps plan movement and is involved in learning habits."
+ },
+ "Putamen": {
+  "lay": "Putamen (movement control)",
+  "plain": "A rounded group of nerve cells deep in the brain that helps control smooth movement. It is part of the system affected in Parkinson's disease."
+ },
+ "Globus pallidus": {
+  "lay": "Globus pallidus (movement control)",
+  "plain": "A group of nerve cells deep in the brain that helps keep movements smooth and stops unwanted ones."
+ },
+ "Precentral gyrus": {
+  "lay": "Movement strip of the brain",
+  "plain": "A strip of the brain's surface running from top to side. It sends the commands that move your muscles; the left side controls the right body, and vice versa."
+ },
+ "Postcentral gyrus": {
+  "lay": "Touch strip of the brain",
+  "plain": "A strip of the brain's surface just behind the movement strip. It receives feelings of touch, pain, heat and position from the body."
+ },
+ "Central sulcus": {
+  "lay": "Main groove of the brain",
+  "plain": "A deep groove on the brain's surface that separates the movement area in front from the touch area behind."
+ },
+ "Superior frontal gyrus": {
+  "lay": "Upper frontal brain fold",
+  "plain": "A large fold at the top of the front of the brain. It helps with planning, self-control and complex thinking."
+ },
+ "Triangular part of inferior frontal gyrus": {
+  "lay": "Speech area (Broca's area)",
+  "plain": "Part of the lower front brain, usually on the left side, that helps you form spoken words. Damage here can make speaking slow and difficult."
+ },
+ "Opercular part of inferior frontal gyrus": {
+  "lay": "Speech area (Broca's area)",
+  "plain": "Part of the lower front brain, usually on the left side, that helps you form spoken words and sentences."
+ },
+ "Superior temporal gyrus (Lateral part)": {
+  "lay": "Hearing and language area",
+  "plain": "A fold on the side of the brain above the ear. It helps process sounds, and on the left side helps you understand speech."
+ },
+ "Transverse temporal gyri": {
+  "lay": "Main hearing centre",
+  "plain": "Small folds inside the side of the brain where sound signals from the ears first arrive and are processed."
+ },
+ "Insula (Subcentral gyrus and ant. and post. sulci*)": {
+  "lay": "Insula (hidden brain lobe)",
+  "plain": "A part of the brain folded deep inside, under the side surface. It helps with taste, feelings from inside the body and emotions."
+ },
+ "Calcarine sulcus": {
+  "lay": "Main vision area groove",
+  "plain": "A groove at the back of the brain lined by the main vision area, where signals from the eyes are turned into what you see."
+ },
+ "Occipital pole": {
+  "lay": "Back tip of the brain",
+  "plain": "The very back tip of the brain, part of the vision area."
+ },
+ "Angular gyrus": {
+  "lay": "Reading and language area",
+  "plain": "A fold on the side and back of the brain that helps with reading, writing, numbers and understanding language."
+ },
+ "Optic chiasm": {
+  "lay": "Crossing of the eye nerves",
+  "plain": "The X-shaped spot under the brain where the two optic nerves meet and partly cross. A pituitary tumour pressing here can cause loss of side vision."
+ },
+ "Optic tract": {
+  "lay": "Vision pathway",
+  "plain": "A band of nerve fibres carrying vision signals from the optic nerve crossing toward the thalamus and the back of the brain."
+ },
+ "Lateral geniculate body": {
+  "lay": "Vision relay station",
+  "plain": "A small area of the thalamus that passes vision signals from the eyes on to the vision area at the back of the brain."
+ },
+ "Medial geniculate body": {
+  "lay": "Hearing relay station",
+  "plain": "A small area of the thalamus that passes hearing signals on to the hearing area of the brain."
+ },
+ "Superior colliculus": {
+  "lay": "Eye-reflex centre",
+  "plain": "A small bump on the back of the midbrain that helps turn your eyes and head toward sudden things you see."
+ },
+ "Inferior colliculus": {
+  "lay": "Hearing reflex centre",
+  "plain": "A small bump on the back of the midbrain that processes sound and helps you turn toward a noise."
+ },
+ "Red nucleus": {
+  "lay": "Red nucleus (movement)",
+  "plain": "A small reddish group of nerve cells in the midbrain that helps coordinate movement, especially of the arms."
+ },
+ "Falx cerebri": {
+  "lay": "Brain divider sheet",
+  "plain": "A tough sheet of the brain's outer covering that dips down between the left and right halves of the brain."
+ },
+ "Tentorium cerebelli": {
+  "lay": "Brain tent",
+  "plain": "A tough tent-like sheet of the brain's covering that separates the main brain from the cerebellum (the back part of the brain) below it."
+ },
+ "Tonsil of cerebellum": {
+  "lay": "Cerebellum tonsil",
+  "plain": "A rounded lobe at the bottom of the cerebellum, near the hole in the base of the skull. It has nothing to do with the throat tonsils."
+ },
+ "White matter of telencephalon": {
+  "lay": "Brain white matter",
+  "plain": "The deeper, pale part of the brain made of nerve fibres. It works like wiring, carrying signals between different brain areas."
+ },
+ "Cornea": {
+  "lay": "Cornea (clear front of eye)",
+  "plain": "The clear dome at the front of the eye. It lets light in and does most of the eye's focusing."
+ },
+ "Iris": {
+  "lay": "Iris (coloured part of eye)",
+  "plain": "The coloured ring of the eye. It makes the pupil (the black hole in the middle) bigger or smaller to control how much light gets in."
+ },
+ "Lens": {
+  "lay": "Lens of the eye",
+  "plain": "A clear, flexible disc behind the iris that fine-tunes focus. When it becomes cloudy, usually with age, it is called a cataract."
+ },
+ "Retina": {
+  "lay": "Retina (light-sensing layer)",
+  "plain": "The thin layer at the back of the eye that senses light and sends pictures to the brain through the optic nerve."
+ },
+ "Sclera": {
+  "lay": "White of the eye",
+  "plain": "The tough white outer layer that protects the eyeball and gives it its shape."
+ },
+ "Vitreous body": {
+  "lay": "Eye jelly",
+  "plain": "The clear jelly filling the inside of the eyeball. Small clumps in it cause the 'floaters' some people see drifting across their vision."
+ },
+ "Anterior chamber of eyeball": {
+  "lay": "Front fluid space of the eye",
+  "plain": "The space between the cornea and the iris, filled with a clear watery fluid. If this fluid drains poorly, pressure in the eye can rise (glaucoma)."
+ },
+ "Zonular fibres": {
+  "lay": "Lens-holding fibres",
+  "plain": "Tiny threads that hold the lens of the eye in place and pull on it to change its shape when you focus."
+ },
+ "Lacrimal gland": {
+  "lay": "Tear gland",
+  "plain": "A small gland above the outer corner of each eye. It makes tears to keep the eye wet and clean."
+ },
+ "Lacrimal sac": {
+  "lay": "Tear sac",
+  "plain": "A small pouch at the inner corner of the eye that collects tears before they drain into the nose."
+ },
+ "Nasolacrimal duct": {
+  "lay": "Tear drain to the nose",
+  "plain": "A small tube carrying tears from the eye into the nose. That is why your nose runs when you cry."
+ },
+ "Tympanic membrane": {
+  "lay": "Eardrum",
+  "plain": "A thin skin-like sheet at the end of the ear canal. It vibrates when sound hits it and passes the sound to the tiny ear bones."
+ },
+ "Cochlea": {
+  "lay": "Cochlea (hearing snail)",
+  "plain": "A snail-shaped, fluid-filled tube in the inner ear. Tiny hair cells inside turn sound vibrations into nerve signals."
+ },
+ "Vestibule": {
+  "lay": "Inner-ear balance chamber",
+  "plain": "A chamber in the inner ear that senses head position and movement, helping you keep your balance."
+ },
+ "Auditory tube": {
+  "lay": "Eustachian tube",
+  "plain": "A small tube linking the middle ear to the back of the nose. It evens out air pressure, which is why your ears 'pop' on a plane."
+ },
+ "Spinal dura": {
+  "lay": "Spinal cord covering",
+  "plain": "The tough outer covering around the spinal cord. An epidural injection is given into the space just outside this layer."
+ },
+ "White matter of spinal cord": {
+  "lay": "Spinal cord wiring (white matter)",
+  "plain": "The spinal cord carries messages between the brain and the body. This outer part is made of nerve fibres running up and down."
+ },
+ "Anterior horn of spinal cord": {
+  "lay": "Spinal cord movement cells",
+  "plain": "The front part of the spinal cord's grey core. It holds the nerve cells that send movement signals to your muscles."
+ },
+ "Posterior horn of spinal cord": {
+  "lay": "Spinal cord feeling cells",
+  "plain": "The back part of the spinal cord's grey core. It receives touch, pain and temperature signals coming in from the body."
+ },
+ "Spinal ganglion": {
+  "lay": "Spinal nerve root ganglion",
+  "plain": "A small swelling on each spinal nerve root that holds the cell bodies of the nerves that carry feeling from the body."
+ },
+ "Lateral corticospinal tract": {
+  "lay": "Main movement pathway",
+  "plain": "A bundle of nerve fibres in the spinal cord carrying movement commands from the brain to the muscles."
+ },
+ "Central canal": {
+  "lay": "Spinal cord fluid channel",
+  "plain": "A tiny channel running down the centre of the spinal cord, containing the same clear fluid that surrounds the brain."
+ },
+ "Ganglia of sympathetic trunk": {
+  "lay": "Stress-nerve chain knots",
+  "plain": "Small knots of nerve cells in a chain beside the spine. They are part of the 'fight or flight' system that speeds up the heart when you are stressed."
+ },
+ "Eyebrow": {
+  "lay": "Eyebrow",
+  "plain": "The strip of hair above each eye. It helps keep sweat and rain out of your eyes and shows emotions."
+ },
+ "Hairs of eyebrow": {
+  "lay": "Eyebrow hairs",
+  "plain": "The short hairs that make up the eyebrows. They help steer sweat and water away from the eyes."
+ },
+ "Eyelashes": {
+  "lay": "Eyelashes",
+  "plain": "The short curved hairs along the edges of your eyelids. They help keep dust and small bits out of your eyes."
+ },
+ "Hairs of head": {
+  "lay": "Scalp hair",
+  "plain": "The hair growing on your head. It helps protect the scalp from sun and keeps the head warm."
+ },
+ "Pubic hairs": {
+  "lay": "Pubic hair",
+  "plain": "Coarse hair that grows over the lower belly and groin from puberty."
+ },
+ "Nail plate": {
+  "lay": "Fingernail",
+  "plain": "The hard, see-through plate on the top of your fingertip, made of keratin, the same protein as hair. It protects the fingertip and helps you pick things up."
+ },
+ "Nail plate (foot)": {
+  "lay": "Toenail",
+  "plain": "The hard plate covering the top of each toe tip. Toenails grow more slowly than fingernails."
+ },
+ "Palm": {
+  "lay": "Palm",
+  "plain": "The inside of your hand. Its skin is thick, hairless and has many sweat glands and creases."
+ },
+ "Sole": {
+  "lay": "Sole of the foot",
+  "plain": "The bottom of your foot. Its skin is thick to handle your body weight as you stand and walk."
+ },
+ "Dorsum of hand": {
+  "lay": "Back of the hand",
+  "plain": "The back of your hand. You can often see veins here, which is why drips are often put in this area."
+ },
+ "Dorsum of foot": {
+  "lay": "Top of the foot",
+  "plain": "The upper surface of your foot. A pulse can often be felt here."
+ },
+ "Heel region": {
+  "lay": "Heel",
+  "plain": "The back of the foot that touches the ground first when you walk. Heel pain is often caused by strain on the tissue under the foot."
+ },
+ "Umbilicus": {
+  "lay": "Belly button",
+  "plain": "The small scar in the middle of your belly where the umbilical cord was attached before birth."
+ },
+ "Philtrum": {
+  "lay": "Groove above upper lip",
+  "plain": "The small groove that runs from the bottom of the nose to the middle of the upper lip."
+ },
+ "Lobule of auricle": {
+  "lay": "Earlobe",
+  "plain": "The soft, fleshy bottom part of the outer ear. It has no cartilage, which is why it is easy to pierce."
+ },
+ "Helix": {
+  "lay": "Outer rim of the ear",
+  "plain": "The curled outer edge of the ear. It is made of cartilage covered with skin."
+ },
+ "Tragus": {
+  "lay": "Tragus (ear flap)",
+  "plain": "The small flap of cartilage in front of the ear hole. Pressing it can close the ear opening."
+ },
+ "Concha of auricle": {
+  "lay": "Bowl of the ear",
+  "plain": "The deep bowl-shaped part of the outer ear that leads into the ear canal."
+ },
+ "Popliteal fossa": {
+  "lay": "Back of the knee",
+  "plain": "The soft hollow at the back of your knee. A pulse can be felt deep here, and a fluid-filled lump (Baker's cyst) sometimes forms here."
+ },
+ "Cubital fossa": {
+  "lay": "Inside of the elbow",
+  "plain": "The soft front of your elbow. It is the most common place for blood to be taken from a vein."
+ },
+ "Medial malleolus": {
+  "lay": "Inner ankle bump",
+  "plain": "The bony bump on the inside of your ankle. It is the lower end of the shin bone."
+ },
+ "Lateral malleolus": {
+  "lay": "Outer ankle bump",
+  "plain": "The bony bump on the outside of your ankle. It is the lower end of the thin calf bone and is often hurt in ankle sprains or breaks."
+ },
+ "Gluteal region": {
+  "lay": "Buttock",
+  "plain": "The rounded area of your bottom, mostly made of the large buttock muscles. It is a common place for injections."
+ },
+ "Gluteal fold": {
+  "lay": "Buttock crease",
+  "plain": "The skin crease where the bottom of the buttock meets the back of the thigh."
+ },
+ "Lumbar region": {
+  "lay": "Lower back",
+  "plain": "The lower part of your back, between the ribs and the hips. It is the most common place for back pain."
+ },
+ "Epigastric region": {
+  "lay": "Upper middle belly",
+  "plain": "The area of the belly just below the breastbone. Heartburn and indigestion are often felt here."
+ },
+ "Umbilical region": {
+  "lay": "Middle belly (around navel)",
+  "plain": "The central area of the belly around the belly button. Pain from early appendicitis often starts here before moving to the lower right."
+ },
+ "Hypogastric region": {
+  "lay": "Lower middle belly",
+  "plain": "The lower central belly, just above the pubic bone. The bladder lies here."
+ },
+ "Hypochondriac region": {
+  "lay": "Upper side of belly",
+  "plain": "The upper side area of the belly, under the lower ribs. The liver is under the right side and the spleen under the left."
+ },
+ "Inguinal region": {
+  "lay": "Groin",
+  "plain": "The crease between the lower belly and the thigh. It is a common place for hernias, where tissue bulges through a weak spot."
+ },
+ "Mammary region": {
+  "lay": "Breast area",
+  "plain": "The area of the chest over the breast."
+ },
+ "Temporal region": {
+  "lay": "Temple",
+  "plain": "The flat area on each side of the head between the eye and the ear. You can feel a pulse and a chewing muscle here."
+ },
+ "Frontal region": {
+  "lay": "Forehead",
+  "plain": "The area of the face above the eyebrows."
+ },
+ "Nasal region": {
+  "lay": "Nose",
+  "plain": "The area of the face covering your nose."
+ },
+ "Oral region": {
+  "lay": "Mouth area",
+  "plain": "The area around the mouth, including the lips."
+ },
+ "Mental region": {
+  "lay": "Chin",
+  "plain": "The area of the face over the chin."
+ },
+ "Buccal region": {
+  "lay": "Cheek",
+  "plain": "The soft side part of the face between the mouth and the ear."
+ },
+ "Angle of mouth": {
+  "lay": "Corner of the mouth",
+  "plain": "The point where the upper and lower lips meet at each side."
+ },
+ "Nasolabial sulcus": {
+  "lay": "Smile line",
+  "plain": "The crease running from the side of the nose to the corner of the mouth. It gets deeper when you smile and with age."
+ },
+ "Mentolabial sulcus": {
+  "lay": "Chin crease",
+  "plain": "The crease between your lower lip and your chin."
+ },
+ "Palmar surfaces of digits of hand": {
+  "lay": "Fingertip pads",
+  "plain": "The palm-side skin of your fingers. It has fingerprints and many nerve endings for touch."
+ },
+ "Plantar surfaces of digits of foot": {
+  "lay": "Underside of the toes",
+  "plain": "The bottom skin of your toes, which grips the ground as you walk."
+ },
+ "Medial part of longitudinal arch of foot": {
+  "lay": "Arch of the foot",
+  "plain": "The raised curve on the inner side of the sole. It acts like a spring when you walk; people with a low arch are said to have flat feet."
+ },
+ "Femoral triangle": {
+  "lay": "Upper inner thigh",
+  "plain": "A triangle-shaped area at the top of the inner thigh, just below the groin crease. A strong pulse can be felt here from the main leg artery."
+ },
+ "Pectoral region": {
+  "lay": "Chest",
+  "plain": "The front of the upper chest, over the chest muscles."
+ },
+ "Scapular region": {
+  "lay": "Shoulder blade area",
+  "plain": "The area of the upper back over each shoulder blade."
+ },
+ "Sacral region": {
+  "lay": "Low back above the buttocks",
+  "plain": "The flat area at the base of the spine, between the buttocks. It is a common place for pressure sores in people who lie in bed a long time."
+ },
+ "Posterior region of neck": {
+  "lay": "Back of the neck",
+  "plain": "The area at the back of your neck."
+ },
+ "Deltoid region": {
+  "lay": "Shoulder",
+  "plain": "The rounded outer part of the shoulder, over the deltoid muscle. Many vaccines are injected here."
+ },
+ "Ascending aorta": {
+  "lay": "Aorta (rising part)",
+  "plain": "The first part of the aorta, the body's main artery, rising from the heart. The heart's own arteries branch from its base."
+ },
+ "Aortic arch": {
+  "lay": "Aortic arch",
+  "plain": "The curved part of the aorta above the heart. The arteries to the head and arms branch from it."
+ },
+ "Thoracic aorta": {
+  "lay": "Aorta in the chest",
+  "plain": "The part of the aorta running down through the chest, beside the spine. It gives branches to the ribs and food pipe."
+ },
+ "Abdominal aorta": {
+  "lay": "Aorta in the belly",
+  "plain": "The part of the aorta in the belly. It feeds the gut, kidneys and legs; a weak bulging spot here is called an aneurysm."
+ },
+ "Left coronary leaflet": {
+  "lay": "Aortic valve flap (left)",
+  "plain": "One of three flaps of the aortic valve, the door from the heart into the aorta. The opening of the left heart artery is just above it."
+ },
+ "Right coronary leaflet": {
+  "lay": "Aortic valve flap (right)",
+  "plain": "One of three flaps of the aortic valve, the door from the heart into the aorta. The opening of the right heart artery is just above it."
+ },
+ "Non-coronary leaflet": {
+  "lay": "Aortic valve flap (back)",
+  "plain": "One of three flaps of the aortic valve, the door from the heart into the aorta. No heart artery opens above this one."
+ },
+ "Brachiocephalic trunk": {
+  "lay": "Right head-and-arm artery",
+  "plain": "A short, wide artery from the aortic arch. It splits into the arteries for the right arm and the right side of the head."
+ },
+ "Left common carotid artery": {
+  "lay": "Left neck artery (carotid)",
+  "plain": "The main artery running up the left side of your neck to the head. You can feel its pulse beside your windpipe."
+ },
+ "Right common carotid artery": {
+  "lay": "Right neck artery (carotid)",
+  "plain": "The main artery running up the right side of your neck to the head. You can feel its pulse beside your windpipe."
+ },
+ "Internal carotid artery": {
+  "lay": "Brain artery (carotid)",
+  "plain": "The branch of the neck artery that goes into the skull to supply the brain and eyes. Narrowing here can cause a stroke."
+ },
+ "External carotid artery": {
+  "lay": "Face and scalp artery",
+  "plain": "The branch of the neck artery that supplies the face, scalp, jaw, throat and tongue."
+ },
+ "Left subclavian artery": {
+  "lay": "Left arm artery (start)",
+  "plain": "The artery that carries blood from the aortic arch toward the left arm. It also gives off an artery to the brain."
+ },
+ "Right subclavian artery": {
+  "lay": "Right arm artery (start)",
+  "plain": "The artery that carries blood toward the right arm, running under the collarbone. It also gives off an artery to the brain."
+ },
+ "Vertebral artery": {
+  "lay": "Spine-neck brain artery",
+  "plain": "An artery that runs up through holes in the neck bones to the back of the brain. The two sides join to form the basilar artery."
+ },
+ "Basilar artery": {
+  "lay": "Basilar artery (back of brain)",
+  "plain": "An artery on the front of the brainstem, made when the two vertebral arteries join. It supplies the brainstem and the back of the brain."
+ },
+ "Anterior cerebral artery": {
+  "lay": "Front brain artery",
+  "plain": "An artery supplying the inner front parts of the brain, including the area that moves the legs."
+ },
+ "Middle cerebral artery (M1-segment)": {
+  "lay": "Middle brain artery",
+  "plain": "The biggest branch of the brain artery (internal carotid), supplying the side of the brain. It is the artery most often blocked in a stroke."
+ },
+ "Posterior cerebral artery": {
+  "lay": "Back brain artery",
+  "plain": "An artery supplying the back and lower parts of the brain, including the vision area."
+ },
+ "Anterior communicating artery": {
+  "lay": "Front brain link artery",
+  "plain": "A short artery joining the two front brain arteries, part of a ring of arteries under the brain. It is a common spot for brain aneurysms."
+ },
+ "Posterior communicating artery": {
+  "lay": "Side brain link artery",
+  "plain": "A short artery linking the front and back blood supplies of the brain, part of a ring of arteries under the brain."
+ },
+ "Ophthalmic artery": {
+  "lay": "Eye artery",
+  "plain": "The artery that supplies the eye and eye socket. It branches from the brain artery inside the skull."
+ },
+ "Central retinal artery": {
+  "lay": "Retina artery",
+  "plain": "A tiny artery that enters the eye with the optic nerve to feed the retina. A blockage causes sudden painless vision loss and is an emergency."
+ },
+ "Middle meningeal artery": {
+  "lay": "Skull lining artery",
+  "plain": "An artery running inside the side of the skull. A hard hit to the side of the head can tear it and cause dangerous bleeding."
+ },
+ "Facial artery": {
+  "lay": "Face artery",
+  "plain": "An artery that winds over the jaw to supply the face. You can feel its pulse where it crosses the lower edge of the jaw."
+ },
+ "Superficial temporal artery": {
+  "lay": "Temple artery",
+  "plain": "An artery running up in front of the ear to the scalp. You can feel its pulse at the temple."
+ },
+ "Maxillary artery": {
+  "lay": "Deep face artery",
+  "plain": "A deep end branch of the face and scalp artery (external carotid). It supplies the jaws, teeth, nose and chewing muscles."
+ },
+ "Occipital artery": {
+  "lay": "Back-of-head artery",
+  "plain": "An artery supplying the scalp at the back of the head."
+ },
+ "Left coronary artery": {
+  "lay": "Left heart artery",
+  "plain": "The artery feeding most of the left side of the heart muscle. It soon splits into two big branches. A blockage can cause a heart attack."
+ },
+ "Right coronary artery": {
+  "lay": "Right heart artery",
+  "plain": "The artery feeding the right side of the heart muscle, and usually the heart's natural pacemaker. A blockage can cause a heart attack."
+ },
+ "Anterior interventricular artery": {
+  "lay": "Front heart artery (LAD)",
+  "plain": "A main heart artery running down the front of the heart. A blockage here can cause a serious heart attack, so it is nicknamed the 'widowmaker'."
+ },
+ "Pulmonary trunk": {
+  "lay": "Main lung artery",
+  "plain": "The large artery leaving the right side of the heart, carrying used blood to the lungs to pick up oxygen."
+ },
+ "Left pulmonary artery": {
+  "lay": "Left lung artery",
+  "plain": "The artery carrying used blood from the heart to the left lung to pick up oxygen."
+ },
+ "Right pulmonary artery": {
+  "lay": "Right lung artery",
+  "plain": "The artery carrying used blood from the heart to the right lung to pick up oxygen."
+ },
+ "Internal thoracic artery": {
+  "lay": "Inner chest wall artery",
+  "plain": "An artery running down inside the front of the chest beside the breastbone. Surgeons often use it in heart bypass operations."
+ },
+ "Posterior intercostal arteries": {
+  "lay": "Rib arteries",
+  "plain": "Small arteries running along the underside of each rib to feed the chest wall."
+ },
+ "Axillary artery": {
+  "lay": "Armpit artery",
+  "plain": "The main artery passing through the armpit on its way to the arm."
+ },
+ "Brachial artery": {
+  "lay": "Upper arm artery",
+  "plain": "The main artery of the upper arm. A blood pressure cuff squeezes it, and the nurse listens to it at the inside of the elbow."
+ },
+ "Deep brachial artery": {
+  "lay": "Deep upper arm artery",
+  "plain": "A branch of the upper arm artery that runs around the back of the arm bone to feed the triceps."
+ },
+ "Radial artery": {
+  "lay": "Wrist pulse artery",
+  "plain": "An artery in the forearm on the thumb side. It is where you feel your pulse at the wrist, and doctors often use it for heart procedures."
+ },
+ "Ulnar artery": {
+  "lay": "Forearm artery (little-finger side)",
+  "plain": "An artery in the forearm on the little-finger side. It joins with the radial artery in the palm to feed the hand."
+ },
+ "Superficial palmar arch": {
+  "lay": "Palm artery loop",
+  "plain": "A loop of artery in the palm that gives off branches to the fingers."
+ },
+ "Deep palmar arch": {
+  "lay": "Deep palm artery loop",
+  "plain": "A deeper loop of artery in the palm, mainly from the wrist pulse artery, feeding the palm and fingers."
+ },
+ "Coeliac trunk": {
+  "lay": "Upper gut artery trunk",
+  "plain": "A short artery from the aorta that feeds the stomach, liver, spleen and part of the pancreas."
+ },
+ "Splenic artery": {
+  "lay": "Spleen artery",
+  "plain": "A twisting artery that carries blood to the spleen and also feeds parts of the stomach and pancreas."
+ },
+ "Common hepatic artery": {
+  "lay": "Liver artery",
+  "plain": "The artery that carries oxygen-rich blood toward the liver, gallbladder and parts of the stomach and pancreas."
+ },
+ "Left gastric artery": {
+  "lay": "Stomach artery",
+  "plain": "An artery feeding the stomach. It can be the source of bleeding from stomach ulcers."
+ },
+ "Superior mesenteric artery": {
+  "lay": "Main gut artery",
+  "plain": "A large artery from the aorta that feeds most of the small intestine and the first half of the large intestine."
+ },
+ "Inferior mesenteric artery": {
+  "lay": "Lower gut artery",
+  "plain": "An artery from the aorta that feeds the last part of the large intestine and the rectum."
+ },
+ "Appendicular artery": {
+  "lay": "Appendix artery",
+  "plain": "A small artery feeding the appendix."
+ },
+ "Left renal artery": {
+  "lay": "Left kidney artery",
+  "plain": "The artery carrying blood from the aorta into the left kidney for cleaning."
+ },
+ "Right renal artery": {
+  "lay": "Right kidney artery",
+  "plain": "The artery carrying blood from the aorta into the right kidney for cleaning."
+ },
+ "Left testicular artery": {
+  "lay": "Left testicle artery",
+  "plain": "A long thin artery from the aorta down to the left testicle."
+ },
+ "Right testicular artery": {
+  "lay": "Right testicle artery",
+  "plain": "A long thin artery from the aorta down to the right testicle."
+ },
+ "Common iliac artery": {
+  "lay": "Pelvic artery (common iliac)",
+  "plain": "One of the two big arteries the aorta splits into at about belly-button level. Each one feeds the pelvis and one leg."
+ },
+ "External iliac artery": {
+  "lay": "Leg artery (start)",
+  "plain": "The artery that carries blood from the pelvis toward the leg. It becomes the thigh artery at the groin."
+ },
+ "Internal iliac artery": {
+  "lay": "Pelvic organ artery",
+  "plain": "The artery that feeds the organs inside the pelvis, the buttocks and the genitals."
+ },
+ "Femoral artery": {
+  "lay": "Thigh artery",
+  "plain": "The main artery of the thigh. You can feel its strong pulse in the groin; doctors often use it to reach the heart with thin tubes."
+ },
+ "Deep femoral artery": {
+  "lay": "Deep thigh artery",
+  "plain": "The main branch of the thigh artery, feeding the muscles of the thigh."
+ },
+ "Popliteal artery": {
+  "lay": "Back-of-knee artery",
+  "plain": "The main artery behind the knee, continuing from the thigh artery and splitting into the lower-leg arteries."
+ },
+ "Anterior tibial artery": {
+  "lay": "Front shin artery",
+  "plain": "An artery running down the front of the lower leg. It continues as the artery on the top of the foot."
+ },
+ "Posterior tibial artery": {
+  "lay": "Back calf artery",
+  "plain": "An artery running down the back of the lower leg. You can feel its pulse just behind the inner ankle bump."
+ },
+ "Fibular artery": {
+  "lay": "Outer calf artery",
+  "plain": "An artery running down the outer back part of the lower leg, feeding muscles at the back and outer side of the leg."
+ },
+ "Dorsalis pedis artery": {
+  "lay": "Top-of-foot artery",
+  "plain": "The artery on the top of the foot. Doctors feel its pulse there to check blood flow to the feet."
+ },
+ "Superior gluteal artery": {
+  "lay": "Buttock artery",
+  "plain": "The largest branch of the pelvic organ artery, feeding the buttock muscles."
+ },
+ "Inferior epigastric artery": {
+  "lay": "Lower belly wall artery",
+  "plain": "An artery running up inside the lower front belly wall, behind the six-pack muscle."
+ },
+ "Superior vena cava": {
+  "lay": "Upper main vein",
+  "plain": "The large vein carrying used blood from the head, neck, arms and chest into the heart."
+ },
+ "Inferior vena cava (abdominal part)": {
+  "lay": "Lower main vein (belly)",
+  "plain": "The body's biggest vein, running up the belly beside the aorta. It brings used blood from the legs and belly toward the heart."
+ },
+ "Inferior vena cava (thoracic part)": {
+  "lay": "Lower main vein (chest)",
+  "plain": "The short last part of the body's biggest vein, passing through the diaphragm into the heart's right upper chamber."
+ },
+ "Internal jugular vein": {
+  "lay": "Deep neck vein",
+  "plain": "The large vein deep in the side of the neck that drains blood from the brain. Doctors sometimes put long drips (central lines) into it."
+ },
+ "External jugular vein": {
+  "lay": "Visible neck vein",
+  "plain": "A vein on the side of the neck that you can often see bulging when someone shouts, strains or lies flat."
+ },
+ "Anterior jugular vein": {
+  "lay": "Front neck vein",
+  "plain": "A small vein running down the front of the neck near the middle."
+ },
+ "Left subclavian vein": {
+  "lay": "Left collarbone vein",
+  "plain": "The vein under the left collarbone carrying blood from the left arm toward the heart. Doctors sometimes place long drips (central lines) in the subclavian veins."
+ },
+ "Right subclavian vein": {
+  "lay": "Right collarbone vein",
+  "plain": "The vein under the right collarbone carrying blood from the right arm toward the heart."
+ },
+ "Left brachiocephalic vein": {
+  "lay": "Left head-and-arm vein",
+  "plain": "A large vein that collects blood from the left side of the head and the left arm and carries it into the upper main vein."
+ },
+ "Right brachiocephalic vein": {
+  "lay": "Right head-and-arm vein",
+  "plain": "A short vein that collects blood from the right side of the head and the right arm and carries it into the upper main vein."
+ },
+ "Axillary vein": {
+  "lay": "Armpit vein",
+  "plain": "The main vein passing through the armpit, carrying blood from the arm back toward the heart."
+ },
+ "Cephalic vein": {
+  "lay": "Arm vein (thumb side)",
+  "plain": "A vein just under the skin running up the thumb side of the arm. It is often used for drips."
+ },
+ "Basilic vein": {
+  "lay": "Arm vein (little-finger side)",
+  "plain": "A vein just under the skin running up the little-finger side of the forearm and inner arm."
+ },
+ "Median cubital vein": {
+  "lay": "Elbow vein (blood draw)",
+  "plain": "The vein crossing the inside of the elbow. It is the most common vein used to take blood samples."
+ },
+ "Dorsal venous network of hand": {
+  "lay": "Back-of-hand veins",
+  "plain": "The web of veins on the back of your hand. Drips are often placed here."
+ },
+ "Great saphenous vein": {
+  "lay": "Long leg vein",
+  "plain": "The longest vein in the body, running up the inside of the leg under the skin. It can become varicose, and is often used in heart bypass surgery."
+ },
+ "Small saphenous vein": {
+  "lay": "Back of calf vein",
+  "plain": "A vein under the skin running up the back of the calf to the back of the knee. It can become varicose."
+ },
+ "Femoral vein": {
+  "lay": "Thigh vein",
+  "plain": "The large deep vein of the thigh, beside the thigh artery. It is a common place for dangerous blood clots (deep vein thrombosis)."
+ },
+ "Popliteal vein": {
+  "lay": "Back-of-knee vein",
+  "plain": "The deep vein behind the knee. Blood clots (deep vein thrombosis) can form here."
+ },
+ "Common iliac vein": {
+  "lay": "Pelvic vein (common iliac)",
+  "plain": "One of the two large veins that join to form the body's biggest vein, carrying blood from the legs and pelvis."
+ },
+ "External iliac vein": {
+  "lay": "Leg vein (pelvic part)",
+  "plain": "The vein that carries blood from the leg up into the pelvis."
+ },
+ "Hepatic portal vein": {
+  "lay": "Gut-to-liver vein",
+  "plain": "A vein carrying blood full of digested nutrients from the gut to the liver, which processes them before they reach the rest of the body."
+ },
+ "Hepatic veins": {
+  "lay": "Liver veins",
+  "plain": "Veins that carry cleaned blood out of the liver into the body's biggest vein, just below the heart."
+ },
+ "Splenic vein": {
+  "lay": "Spleen vein",
+  "plain": "The vein draining blood from the spleen. It joins the gut veins to form the vein that goes to the liver."
+ },
+ "Superior mesenteric vein": {
+  "lay": "Main gut vein",
+  "plain": "The large vein draining the small intestine and the first half of the large intestine toward the liver."
+ },
+ "Left renal vein": {
+  "lay": "Left kidney vein",
+  "plain": "The vein carrying cleaned blood out of the left kidney. It is longer than the right one and crosses in front of the aorta."
+ },
+ "Right renal vein": {
+  "lay": "Right kidney vein",
+  "plain": "The short vein carrying cleaned blood out of the right kidney."
+ },
+ "Left testicular vein": {
+  "lay": "Left testicle vein",
+  "plain": "The vein draining the left testicle. Swollen veins around the testicle (varicocele) are more common on the left side."
+ },
+ "Left superior pulmonary vein": {
+  "lay": "Left upper lung vein",
+  "plain": "A vein carrying fresh, oxygen-rich blood from the left lung back to the heart. Unlike most veins, it carries oxygen-rich blood."
+ },
+ "Left inferior pulmonary vein": {
+  "lay": "Left lower lung vein",
+  "plain": "A vein carrying fresh, oxygen-rich blood from the lower left lung back to the heart."
+ },
+ "Right superior pulmonary vein": {
+  "lay": "Right upper lung vein",
+  "plain": "A vein carrying fresh, oxygen-rich blood from the right lung back to the heart. Unlike most veins, it carries oxygen-rich blood."
+ },
+ "Right inferior pulmonary vein": {
+  "lay": "Right lower lung vein",
+  "plain": "A vein carrying fresh, oxygen-rich blood from the lower right lung back to the heart."
+ },
+ "Coronary sinus": {
+  "lay": "Main heart vein",
+  "plain": "A wide vein on the back of the heart that collects most of the used blood from the heart muscle and empties it into the right upper chamber."
+ },
+ "Great cardiac vein": {
+  "lay": "Front heart vein",
+  "plain": "A vein running up the front of the heart beside the main front heart artery, draining the heart muscle."
+ },
+ "Azygos vein": {
+  "lay": "Back chest wall vein",
+  "plain": "A vein running up the right side of the spine in the chest. It drains the back and chest wall into the upper main vein."
+ },
+ "Superior sagittal sinus": {
+  "lay": "Top brain vein channel",
+  "plain": "A large vein channel running along the top middle of the brain inside the skull. It drains blood and also brain fluid."
+ },
+ "Transverse sinus": {
+  "lay": "Back brain vein channel",
+  "plain": "A vein channel running sideways inside the back of the skull, carrying blood from the brain toward the neck veins."
+ },
+ "Sigmoid sinus": {
+  "lay": "S-shaped brain vein channel",
+  "plain": "An S-shaped vein channel behind the ear that drains blood from the brain into the deep neck vein."
+ },
+ "Cavernous sinus": {
+  "lay": "Cavernous sinus (vein space)",
+  "plain": "A vein space on each side of the pituitary gland. Nerves that move the eye pass through it."
+ },
+ "Facial vein": {
+  "lay": "Face vein",
+  "plain": "The main vein draining the face, running from the inner corner of the eye down to the jaw."
+ },
+ "Olfactory nerve (I)": {
+  "lay": "Smell nerve",
+  "plain": "Cranial nerve 1. It carries smell signals from the top of the nose to the brain. A loss of smell can follow a cold or a head injury."
+ },
+ "Optic nerve (II)": {
+  "lay": "Eye nerve (sight)",
+  "plain": "Cranial nerve 2. It carries what you see from the retina at the back of the eye to the brain."
+ },
+ "Oculomotor nerve (III)": {
+  "lay": "Main eye movement nerve",
+  "plain": "Cranial nerve 3. It moves most of the eye muscles, lifts the upper eyelid and makes the pupil smaller."
+ },
+ "Trochlear nerve (IV)": {
+  "lay": "Eye nerve (downward look)",
+  "plain": "Cranial nerve 4, the thinnest cranial nerve. It controls one eye muscle that rolls the eye and helps you look down, like when reading or going down stairs."
+ },
+ "Trigeminal nerve (V)": {
+  "lay": "Face feeling nerve",
+  "plain": "Cranial nerve 5. It carries feeling from your face, teeth and mouth, and works your chewing muscles. It causes the sharp face pain of trigeminal neuralgia."
+ },
+ "Ophthalmic nerve": {
+  "lay": "Forehead and eye feeling nerve",
+  "plain": "The top branch of the face feeling nerve. It carries feeling from the forehead, scalp, upper eyelid, eye and nose."
+ },
+ "Maxillary nerve": {
+  "lay": "Cheek and upper teeth nerve",
+  "plain": "The middle branch of the face feeling nerve. It carries feeling from the cheek, upper lip, upper teeth and inside the nose."
+ },
+ "Inferior alveolar nerve": {
+  "lay": "Lower teeth nerve",
+  "plain": "The nerve running inside the lower jaw to the lower teeth. Dentists numb it to work on lower teeth, which also numbs the lip."
+ },
+ "Lingual nerve": {
+  "lay": "Tongue feeling nerve",
+  "plain": "A nerve carrying touch feeling from the front of the tongue and floor of the mouth. It also carries taste fibres."
+ },
+ "Mental nerve": {
+  "lay": "Chin and lip nerve",
+  "plain": "A small nerve leaving the lower jaw below the premolar teeth. It gives feeling to the chin and lower lip."
+ },
+ "Chorda tympani": {
+  "lay": "Taste nerve (front tongue)",
+  "plain": "A thin branch of the face nerve that crosses the middle ear and carries taste from the front two-thirds of the tongue."
+ },
+ "Abducens nerve (VI)": {
+  "lay": "Eye-outward nerve",
+  "plain": "Cranial nerve 6. It controls the muscle that turns the eye outward. When it is weak, the eye drifts inward and you may see double."
+ },
+ "Facial nerve (VII)": {
+  "lay": "Face movement nerve",
+  "plain": "Cranial nerve 7. It moves the muscles of facial expression and helps with taste and tears. If it stops working on one side, that side of the face droops, as in Bell's palsy."
+ },
+ "Vestibulocochlear nerve (VIII)": {
+  "lay": "Hearing and balance nerve",
+  "plain": "Cranial nerve 8. It carries hearing and balance signals from the inner ear to the brain."
+ },
+ "Cochlear nerve": {
+  "lay": "Hearing nerve",
+  "plain": "The part of the hearing and balance nerve that carries sound signals from the cochlea to the brain."
+ },
+ "Vestibular nerve": {
+  "lay": "Balance nerve",
+  "plain": "The part of the hearing and balance nerve that carries balance and head-movement signals from the inner ear. Inflammation here can cause sudden dizziness."
+ },
+ "Glossopharyngeal nerve (IX)": {
+  "lay": "Throat and tongue nerve",
+  "plain": "Cranial nerve 9. It carries taste and feeling from the back of the tongue and throat and helps you swallow. It senses the touch that triggers gagging."
+ },
+ "Vagus nerve (X)": {
+  "lay": "Vagus nerve",
+  "plain": "Cranial nerve 10, a long nerve that wanders from the brain to the chest and belly. It slows the heart, helps digestion and controls the voice box."
+ },
+ "Accessory nerve (XI)": {
+  "lay": "Shoulder-shrug nerve",
+  "plain": "Cranial nerve 11. It controls the big neck muscle that turns your head and the upper back muscle that shrugs your shoulders."
+ },
+ "Hypoglossal nerve (XII)": {
+  "lay": "Tongue movement nerve",
+  "plain": "Cranial nerve 12. It moves the tongue. If it is damaged on one side, the tongue points toward that side when stuck out."
+ },
+ "Sympathetic trunk": {
+  "lay": "Stress-nerve chain",
+  "plain": "A chain of nerves running beside the spine. It is part of the 'fight or flight' system that speeds the heart, widens the pupils and makes you sweat."
+ },
+ "Cauda equina": {
+  "lay": "Nerve roots at base of spine",
+  "plain": "A bundle of nerve roots in the lower spine, below where the spinal cord ends. It looks like a horse's tail. Pressure on it is a medical emergency."
+ },
+ "Anterior root of spinal nerve": {
+  "lay": "Spinal nerve root (movement)",
+  "plain": "The front root of a spinal nerve. It carries movement signals out from the spinal cord to the muscles."
+ },
+ "Posterior root of spinal nerve": {
+  "lay": "Spinal nerve root (feeling)",
+  "plain": "The back root of a spinal nerve. It carries feeling signals from the body into the spinal cord."
+ },
+ "Roots of brachial plexus": {
+  "lay": "Arm nerve network roots",
+  "plain": "The neck nerve roots that join into a network (the brachial plexus) which supplies the whole arm. A hard pull on the arm or neck can stretch them."
+ },
+ "Intercostal nerves": {
+  "lay": "Rib nerves",
+  "plain": "Nerves that run along the underside of each rib, supplying the chest wall muscles and skin. Shingles often follows the path of one of these nerves."
+ },
+ "Long thoracic nerve": {
+  "lay": "Shoulder blade nerve (serratus)",
+  "plain": "A nerve running down the side of the chest to a muscle that holds the shoulder blade flat. If it is damaged, the shoulder blade sticks out like a wing."
+ },
+ "Axillary nerve": {
+  "lay": "Shoulder nerve",
+  "plain": "A nerve wrapping around the top of the arm bone to the shoulder muscle. It can be hurt when the shoulder dislocates."
+ },
+ "Musculocutaneous nerve": {
+  "lay": "Biceps nerve",
+  "plain": "A nerve in the upper arm that moves the biceps and other front arm muscles, and gives feeling to the outer forearm."
+ },
+ "Median nerve": {
+  "lay": "Median nerve (carpal tunnel)",
+  "plain": "A main nerve running down the middle of the arm into the hand. When it is squeezed at the wrist (carpal tunnel syndrome), the thumb and fingers tingle."
+ },
+ "Ulnar nerve": {
+  "lay": "Funny-bone nerve",
+  "plain": "A main arm nerve passing behind the inner elbow. Bumping it gives the tingly 'funny bone' feeling in the ring and little fingers."
+ },
+ "Radial nerve": {
+  "lay": "Radial nerve (wrist lifter)",
+  "plain": "A main arm nerve that wraps behind the upper arm bone. It straightens the elbow, wrist and fingers; injury can cause 'wrist drop'."
+ },
+ "Superficial branch of radial nerve": {
+  "lay": "Back-of-thumb feeling nerve",
+  "plain": "A branch of the radial nerve that gives feeling to the back of the thumb side of the hand. Tight watch straps can irritate it."
+ },
+ "Femoral nerve": {
+  "lay": "Front thigh nerve",
+  "plain": "A large nerve from the lower back to the front of the thigh. It powers the muscles that straighten the knee."
+ },
+ "Obturator nerve": {
+  "lay": "Inner thigh nerve",
+  "plain": "A nerve that powers the inner thigh muscles that pull the legs together."
+ },
+ "Lateral femoral cutaneous nerve": {
+  "lay": "Outer thigh skin nerve",
+  "plain": "A nerve giving feeling to the skin of the outer thigh. Pressure from tight clothing or belts can cause numbness and burning there."
+ },
+ "Sciatic nerve": {
+  "lay": "Sciatic nerve",
+  "plain": "The thickest and longest nerve in the body, running from the lower back down the back of the leg. Irritation of it or its roots causes 'sciatica', pain shooting down the leg."
+ },
+ "Tibial nerve": {
+  "lay": "Calf and sole nerve",
+  "plain": "The larger branch of the sciatic nerve. It powers the calf muscles and gives feeling to the sole of the foot."
+ },
+ "Common fibular nerve": {
+  "lay": "Outer knee nerve",
+  "plain": "A branch of the sciatic nerve that wraps around the outer knee just under the skin. If it is hurt, you may be unable to lift your foot (foot drop)."
+ },
+ "Deep fibular nerve": {
+  "lay": "Front shin nerve",
+  "plain": "A nerve powering the shin muscles that lift your foot and toes. It gives feeling to the skin between the big and second toes."
+ },
+ "Superficial fibular nerve": {
+  "lay": "Outer leg nerve",
+  "plain": "A nerve that powers the outer leg muscles that turn the foot outward and gives feeling to most of the top of the foot."
+ },
+ "Saphenous nerve": {
+  "lay": "Inner leg skin nerve",
+  "plain": "A long nerve giving feeling to the skin of the inner lower leg and inner foot."
+ },
+ "Sural nerve": {
+  "lay": "Outer foot skin nerve",
+  "plain": "A thin nerve giving feeling to the outer side of the ankle and foot. Surgeons sometimes take a piece of it to repair other nerves."
+ },
+ "Pudendal nerve": {
+  "lay": "Pelvic floor nerve",
+  "plain": "A nerve giving feeling to the genitals and the area around the anus, and helping control the muscles that hold in urine and stool."
+ },
+ "Superior gluteal nerve": {
+  "lay": "Buttock muscle nerve",
+  "plain": "A nerve powering the side buttock muscles that keep your hips level when you walk."
+ },
+ "Clavicular part of deltoid muscle": {
+  "lay": "Front shoulder muscle",
+  "plain": "The front part of the deltoid, the rounded shoulder muscle. It lifts your arm forward."
+ },
+ "Acromial part of deltoid muscle": {
+  "lay": "Side shoulder muscle",
+  "plain": "The middle part of the deltoid, the rounded shoulder muscle. It lifts your arm out to the side."
+ },
+ "Scapular spinal part of deltoid muscle": {
+  "lay": "Rear shoulder muscle",
+  "plain": "The back part of the deltoid, the rounded shoulder muscle. It pulls your arm backward."
+ },
+ "Clavicular head of pectoralis major muscle": {
+  "lay": "Upper chest muscle",
+  "plain": "The upper part of the main chest muscle, attached to the collarbone. It helps lift the arm forward and up."
+ },
+ "Sternocostal head of pectoralis major muscle": {
+  "lay": "Chest muscle (pecs)",
+  "plain": "The large lower part of the main chest muscle. It pulls the arm across the body, as in a push-up or a hug."
+ },
+ "Pectoralis minor muscle": {
+  "lay": "Small chest muscle",
+  "plain": "A thin muscle under the main chest muscle. It pulls the shoulder blade forward and down."
+ },
+ "Long head of biceps brachii": {
+  "lay": "Biceps (outer head)",
+  "plain": "One of the two parts of the biceps, the muscle at the front of the upper arm. It bends the elbow and turns the palm up. Its tendon can tear at the shoulder."
+ },
+ "Short head of biceps brachii": {
+  "lay": "Biceps (inner head)",
+  "plain": "One of the two parts of the biceps, the muscle at the front of the upper arm. It bends the elbow and turns the palm up."
+ },
+ "Long head of triceps brachii": {
+  "lay": "Triceps (long head)",
+  "plain": "The longest of the three parts of the triceps, the muscle at the back of the upper arm. It straightens the elbow."
+ },
+ "Lateral head of triceps brachii": {
+  "lay": "Triceps (outer head)",
+  "plain": "The outer of the three parts of the triceps, the muscle at the back of the upper arm. It straightens the elbow."
+ },
+ "Medial head of triceps brachii": {
+  "lay": "Triceps (inner head)",
+  "plain": "The deepest of the three parts of the triceps, the muscle at the back of the upper arm. It straightens the elbow."
+ },
+ "Brachialis muscle": {
+  "lay": "Brachialis (elbow bender)",
+  "plain": "A muscle under the biceps that is the main muscle for bending the elbow."
+ },
+ "Brachioradialis muscle": {
+  "lay": "Forearm muscle (brachioradialis)",
+  "plain": "A forearm muscle on the thumb side. It bends the elbow, especially with the thumb pointing up, like holding a glass."
+ },
+ "Coracobrachialis muscle": {
+  "lay": "Inner upper arm muscle",
+  "plain": "A small muscle on the inner upper arm that helps pull the arm forward and toward the body."
+ },
+ "Flexor carpi radialis": {
+  "lay": "Wrist bender (thumb side)",
+  "plain": "A forearm muscle that bends the wrist toward the palm. Its tendon is easy to see at the front of the wrist."
+ },
+ "Palmaris longus muscle": {
+  "lay": "Palmaris longus",
+  "plain": "A thin forearm muscle with a long tendon at the front of the wrist. Roughly 1 in 6 people lack it in one or both arms, though this varies a lot around the world."
+ },
+ "Flexor digitorum profundus": {
+  "lay": "Deep finger bender",
+  "plain": "A deep forearm muscle that bends the tips of the four fingers, letting you make a tight fist."
+ },
+ "Flexor pollicis longus": {
+  "lay": "Thumb tip bender",
+  "plain": "A forearm muscle that bends the tip of the thumb."
+ },
+ "Extensor digitorum": {
+  "lay": "Finger straightener",
+  "plain": "A forearm muscle on the back of the arm that straightens your four fingers."
+ },
+ "Extensor carpi radialis brevis": {
+  "lay": "Wrist lifter (tennis elbow)",
+  "plain": "A forearm muscle that lifts the wrist backward. Overuse of its tendon at the elbow is the usual cause of tennis elbow."
+ },
+ "Extensor carpi radialis longus": {
+  "lay": "Wrist lifter (long)",
+  "plain": "A forearm muscle on the thumb side that lifts the wrist backward and helps grip."
+ },
+ "Supinator": {
+  "lay": "Palm-up turner",
+  "plain": "A forearm muscle that turns the palm upward, like turning a key or doorknob."
+ },
+ "Pronator quadratus": {
+  "lay": "Palm-down turner",
+  "plain": "A small square muscle near the wrist that turns the palm downward."
+ },
+ "Superficial head of pronator teres": {
+  "lay": "Palm-down turner (forearm)",
+  "plain": "Part of a forearm muscle that turns the palm downward and helps bend the elbow."
+ },
+ "Abductor pollicis brevis": {
+  "lay": "Thumb muscle (ball of thumb)",
+  "plain": "A muscle in the fleshy ball of the thumb that lifts the thumb away from the palm. It weakens in severe carpal tunnel syndrome."
+ },
+ "Opponens pollicis muscle": {
+  "lay": "Thumb-to-finger muscle",
+  "plain": "A muscle in the ball of the thumb that lets you touch your thumb to your fingertips, a key human grip."
+ },
+ "Lumbrical muscles of hand": {
+  "lay": "Small hand muscles (lumbricals)",
+  "plain": "Four small worm-like muscles in the palm that bend the knuckles while keeping the fingers straight, as in holding a plate."
+ },
+ "Dorsal interossei muscles of hand": {
+  "lay": "Finger-spreading muscles",
+  "plain": "Small muscles between the hand bones that spread your fingers apart."
+ },
+ "Palmar interossei muscles": {
+  "lay": "Finger-closing muscles",
+  "plain": "Small muscles between the hand bones that bring your fingers together."
+ },
+ "Descending part of trapezius muscle": {
+  "lay": "Upper trapezius (shrug muscle)",
+  "plain": "The upper part of the trapezius, the big diamond-shaped muscle of the upper back and neck. It shrugs the shoulders and is a common spot for neck tension."
+ },
+ "Transverse part of trapezius muscle": {
+  "lay": "Middle trapezius",
+  "plain": "The middle part of the trapezius, the big upper back muscle. It squeezes the shoulder blades together."
+ },
+ "Ascending part of trapezius muscle": {
+  "lay": "Lower trapezius",
+  "plain": "The lower part of the trapezius, the big upper back muscle. It pulls the shoulder blades down and helps lift the arm overhead."
+ },
+ "Latissimus dorsi muscle": {
+  "lay": "Lats (broad back muscle)",
+  "plain": "The widest muscle of the back. It pulls your arm down and back, as in pull-ups and swimming."
+ },
+ "Rhomboid major muscle": {
+  "lay": "Rhomboid (between shoulder blades)",
+  "plain": "A muscle between the spine and the shoulder blade that pulls the shoulder blade toward the spine."
+ },
+ "Rhomboid minor muscle": {
+  "lay": "Rhomboid (small)",
+  "plain": "A small muscle above the larger rhomboid that pulls the shoulder blade toward the spine."
+ },
+ "Levator scapulae": {
+  "lay": "Shoulder blade lifter",
+  "plain": "A neck muscle that lifts the shoulder blade. It often gets stiff and sore, causing a 'crick' in the neck."
+ },
+ "Serratus anterior muscle": {
+  "lay": "Boxer's muscle (serratus)",
+  "plain": "A saw-toothed muscle on the side of the ribs. It holds the shoulder blade against the chest and pushes the arm forward, as in a punch."
+ },
+ "Supraspinatus muscle": {
+  "lay": "Rotator cuff (top)",
+  "plain": "A rotator cuff muscle above the shoulder blade. It helps lift the arm and keep the shoulder stable, and is the cuff muscle most often torn."
+ },
+ "Infraspinatus muscle": {
+  "lay": "Rotator cuff (back)",
+  "plain": "A rotator cuff muscle on the back of the shoulder blade. It turns the arm outward and keeps the shoulder joint steady."
+ },
+ "Teres minor muscle": {
+  "lay": "Rotator cuff (small)",
+  "plain": "A small rotator cuff muscle below the infraspinatus. It turns the arm outward and steadies the shoulder."
+ },
+ "Subscapularis muscle": {
+  "lay": "Rotator cuff (front)",
+  "plain": "The largest rotator cuff muscle, on the front of the shoulder blade facing the ribs. It turns the arm inward."
+ },
+ "Teres major muscle": {
+  "lay": "Teres major",
+  "plain": "A thick muscle from the shoulder blade to the upper arm that helps pull the arm down and back."
+ },
+ "Rectus abdominis muscle": {
+  "lay": "Six-pack muscle",
+  "plain": "The long flat muscle down the front of the belly. It bends your trunk forward, as in a sit-up; its sections can show as a 'six-pack'."
+ },
+ "External abdominal oblique muscle": {
+  "lay": "Outer side abs (obliques)",
+  "plain": "The largest, outermost muscle on the side of the belly. It twists and bends the trunk and helps hold in the organs."
+ },
+ "Internal abdominal oblique muscle": {
+  "lay": "Inner side abs (obliques)",
+  "plain": "A side belly muscle under the outer oblique. It helps twist and bend the trunk."
+ },
+ "Transversus abdominis muscle": {
+  "lay": "Deep core muscle",
+  "plain": "The deepest belly muscle, wrapping around like a corset. It supports the spine and squeezes the belly, as when you cough."
+ },
+ "Linea alba": {
+  "lay": "Middle line of the belly",
+  "plain": "A strip of tough tissue running down the middle of the belly, between the six-pack muscles. It can widen during pregnancy."
+ },
+ "Inguinal ligament": {
+  "lay": "Groin ligament",
+  "plain": "A tough band running from the hip bone to the pubic bone, along the groin crease. Many hernias bulge out just above it."
+ },
+ "Diaphragm": {
+  "lay": "Diaphragm (breathing muscle)",
+  "plain": "A dome-shaped muscle under the lungs and the main muscle for breathing. Hiccups are sudden spasms of this muscle."
+ },
+ "External intercostal muscles": {
+  "lay": "Rib muscles (outer)",
+  "plain": "Thin muscles between the ribs that lift the ribs to help you breathe in."
+ },
+ "Internal intercostal muscles": {
+  "lay": "Rib muscles (inner)",
+  "plain": "Thin muscles between the ribs that help pull the ribs down when you breathe out hard."
+ },
+ "Iliocostalis lumborum muscle": {
+  "lay": "Lower back muscle (erector)",
+  "plain": "Part of the long back muscles beside the spine that keep you upright and straighten the back."
+ },
+ "Longissimus thoracis muscle": {
+  "lay": "Long back muscle",
+  "plain": "The longest of the back muscles running beside the spine. It keeps the back straight and helps you bend backward."
+ },
+ "Spinalis thoracis muscle": {
+  "lay": "Spine-hugging back muscle",
+  "plain": "A narrow muscle right next to the spine in the mid back that helps straighten it."
+ },
+ "Multifidus lumborum muscle": {
+  "lay": "Deep lower back stabiliser",
+  "plain": "Small deep muscles in the lower back that steady each spine bone. Scans often show they are smaller in people with long-lasting back pain."
+ },
+ "Quadratus lumborum muscle": {
+  "lay": "Deep side back muscle (QL)",
+  "plain": "A deep muscle at the back of the belly wall, between the lowest rib and the hip. It bends the trunk sideways and is often involved in low back pain."
+ },
+ "Psoas major": {
+  "lay": "Psoas (hip flexor)",
+  "plain": "A long muscle from the lower spine to the top of the thigh bone. It is the main muscle that lifts your thigh toward your chest."
+ },
+ "Iliacus muscle": {
+  "lay": "Iliacus (hip flexor)",
+  "plain": "A fan-shaped muscle lining the inside of the hip bone. Together with the psoas it lifts the thigh."
+ },
+ "Gluteus maximus muscle": {
+  "lay": "Buttock muscle (glutes)",
+  "plain": "The largest single muscle in the body, forming most of the buttock. It straightens the hip when you climb stairs, run or stand up."
+ },
+ "Gluteus medius muscle": {
+  "lay": "Side buttock muscle",
+  "plain": "A buttock muscle on the side of the hip. It keeps your pelvis level when you stand on one leg and walk."
+ },
+ "Gluteus minimus muscle": {
+  "lay": "Small buttock muscle",
+  "plain": "The smallest and deepest buttock muscle, under the gluteus medius. It helps keep the pelvis level when walking."
+ },
+ "Piriformis muscle": {
+  "lay": "Piriformis (deep buttock)",
+  "plain": "A small deep buttock muscle that turns the leg outward. The sciatic nerve runs close to it, so a tight piriformis can cause buttock and leg pain."
+ },
+ "Iliotibial tract": {
+  "lay": "IT band",
+  "plain": "A thick band of tough tissue running down the outside of the thigh to the knee. Overuse can cause pain at the outer knee in runners."
+ },
+ "Rectus femoris muscle": {
+  "lay": "Quadriceps (middle front)",
+  "plain": "The middle front part of the quadriceps, the big muscle at the front of the thigh. It straightens the knee and lifts the thigh."
+ },
+ "Vastus lateralis muscle": {
+  "lay": "Quadriceps (outer)",
+  "plain": "The largest part of the quadriceps, on the outer front of the thigh. It straightens the knee. It is a common site for injections in babies."
+ },
+ "Vastus medialis muscle": {
+  "lay": "Quadriceps (inner, teardrop)",
+  "plain": "The inner part of the quadriceps, forming a teardrop shape above the knee. It straightens the knee and helps keep the kneecap on track."
+ },
+ "Vastus intermedius muscle": {
+  "lay": "Quadriceps (deep)",
+  "plain": "The deep part of the quadriceps, lying under the rectus femoris. It straightens the knee."
+ },
+ "Sartorius muscle": {
+  "lay": "Sartorius (tailor's muscle)",
+  "plain": "The longest muscle in the body, running in a strap across the front of the thigh. It helps you sit cross-legged."
+ },
+ "Long head of biceps femoris": {
+  "lay": "Outer hamstring (long head)",
+  "plain": "Part of the outer hamstring at the back of the thigh. It bends the knee and straightens the hip, and is the hamstring most often strained."
+ },
+ "Short head of biceps femoris": {
+  "lay": "Outer hamstring (short head)",
+  "plain": "The short part of the outer hamstring at the back of the thigh. It helps bend the knee."
+ },
+ "Semitendinosus muscle": {
+  "lay": "Inner hamstring (semitendinosus)",
+  "plain": "An inner hamstring at the back of the thigh. It bends the knee; surgeons often use its tendon to rebuild a torn knee ligament."
+ },
+ "Semimembranosus muscle": {
+  "lay": "Inner hamstring (semimembranosus)",
+  "plain": "The deepest inner hamstring at the back of the thigh. It bends the knee and straightens the hip."
+ },
+ "Adductor longus": {
+  "lay": "Groin muscle (adductor)",
+  "plain": "An inner thigh muscle that pulls the leg toward the middle. It is the muscle most often strained in a 'groin pull'."
+ },
+ "Adductor brevis": {
+  "lay": "Inner thigh muscle (short)",
+  "plain": "A short inner thigh muscle that pulls the leg toward the middle."
+ },
+ "Adductor magnus": {
+  "lay": "Inner thigh muscle (large)",
+  "plain": "The largest inner thigh muscle. It pulls the leg toward the middle and helps straighten the hip."
+ },
+ "Gracilis muscle": {
+  "lay": "Gracilis (thin inner thigh)",
+  "plain": "A long thin muscle on the inner thigh. It pulls the legs together and helps bend the knee."
+ },
+ "Pectineus muscle": {
+  "lay": "Pectineus (upper groin)",
+  "plain": "A small flat muscle at the top of the inner thigh. It helps lift the thigh and pull it inward."
+ },
+ "Medial head of gastrocnemius": {
+  "lay": "Calf muscle (inner)",
+  "plain": "The inner part of the main calf muscle. It points the foot and helps you push off when walking. Tears here are sometimes called 'tennis leg'."
+ },
+ "Lateral head of gastrocnemius": {
+  "lay": "Calf muscle (outer)",
+  "plain": "The outer part of the main calf muscle. It points the foot and helps bend the knee."
+ },
+ "Soleus muscle": {
+  "lay": "Soleus (deep calf)",
+  "plain": "A flat calf muscle under the main calf muscle. It points the foot and helps pump blood back up from the legs when you walk."
+ },
+ "Plantaris muscle": {
+  "lay": "Plantaris (small calf)",
+  "plain": "A small calf muscle with a very long thin tendon. Some people do not have it at all."
+ },
+ "Calcaneal tendon": {
+  "lay": "Achilles tendon",
+  "plain": "The thick tendon at the back of the ankle that joins the calf muscles to the heel bone. It is the strongest tendon in the body and can tear during sports."
+ },
+ "Tibialis anterior muscle": {
+  "lay": "Shin muscle",
+  "plain": "The muscle along the front of the shin that lifts the foot up. It can get sore from overuse, for example after a lot of running or downhill walking."
+ },
+ "Tibialis posterior muscle": {
+  "lay": "Arch-support muscle",
+  "plain": "A deep calf muscle whose tendon runs behind the inner ankle to support the arch. If it weakens, the foot can slowly become flat."
+ },
+ "Fibularis longus muscle": {
+  "lay": "Outer calf muscle (long)",
+  "plain": "A muscle on the outer lower leg that turns the sole outward and supports the arch. It helps protect against rolling the ankle."
+ },
+ "Fibularis brevis muscle": {
+  "lay": "Outer calf muscle (short)",
+  "plain": "A short muscle on the outer lower leg that turns the sole outward. It attaches to the base of the little toe's long foot bone."
+ },
+ "Extensor hallucis longus": {
+  "lay": "Big toe lifter",
+  "plain": "A muscle at the front of the shin that lifts the big toe."
+ },
+ "Flexor hallucis longus": {
+  "lay": "Big toe bender",
+  "plain": "A deep calf muscle that bends the big toe, helping you push off when walking."
+ },
+ "Extensor digitorum longus": {
+  "lay": "Toe lifter",
+  "plain": "A muscle at the front of the shin that lifts the four smaller toes."
+ },
+ "Abductor hallucis": {
+  "lay": "Big toe muscle (arch)",
+  "plain": "A muscle along the inner sole that moves the big toe and helps support the arch."
+ },
+ "Flexor digitorum brevis": {
+  "lay": "Sole muscle (toe bender)",
+  "plain": "A muscle in the middle of the sole that bends the four smaller toes."
+ },
+ "Popliteus muscle": {
+  "lay": "Knee unlocker",
+  "plain": "A small muscle at the back of the knee that 'unlocks' a straight knee so it can start bending."
+ },
+ "Sternocleidomastoid muscle": {
+  "lay": "Side neck muscle (SCM)",
+  "plain": "The strong band down each side of the neck. It turns and bends the head; when it is tight or short, the head tilts (wry neck)."
+ },
+ "Scalenus anterior muscle": {
+  "lay": "Neck muscle (front scalene)",
+  "plain": "A neck muscle running from the neck bones to the first rib. It bends the neck and lifts the first rib when you breathe hard."
+ },
+ "Scalenus medius muscle": {
+  "lay": "Neck muscle (middle scalene)",
+  "plain": "The largest scalene muscle, at the side of the neck. It bends the neck sideways and helps lift the ribs."
+ },
+ "Scalenus posterior muscle": {
+  "lay": "Neck muscle (back scalene)",
+  "plain": "The smallest scalene muscle, at the side of the neck. It helps bend the neck and lift the second rib."
+ },
+ "Platysma": {
+  "lay": "Platysma (thin neck muscle)",
+  "plain": "A thin sheet of muscle just under the skin of the front of the neck. It tightens the neck skin and pulls the mouth down, as in a grimace."
+ },
+ "Splenius capitis muscle": {
+  "lay": "Back-of-neck muscle",
+  "plain": "A strap-like muscle at the back of the neck that tilts the head back and turns it."
+ },
+ "Omohyoid muscle": {
+  "lay": "Omohyoid (throat strap)",
+  "plain": "A thin two-part strap muscle in the neck that pulls down the throat bone when you swallow or speak."
+ },
+ "Sternohyoid muscle": {
+  "lay": "Throat strap muscle",
+  "plain": "A thin strap muscle at the front of the neck that pulls the throat bone down after you swallow."
+ },
+ "Frontalis muscle": {
+  "lay": "Forehead muscle",
+  "plain": "The muscle of the forehead. It raises your eyebrows and makes forehead wrinkles."
+ },
+ "Occipitalis muscle": {
+  "lay": "Back-of-head muscle",
+  "plain": "A thin muscle at the back of the head that pulls the scalp backward."
+ },
+ "Orbital part of orbicularis oculi": {
+  "lay": "Eye-closing muscle (outer)",
+  "plain": "The outer ring of the muscle around the eye. It squeezes the eye shut tightly and makes crow's feet wrinkles."
+ },
+ "Palpebral part of orbicularis oculi": {
+  "lay": "Eyelid muscle (blinking)",
+  "plain": "The part of the ring muscle inside the eyelids. It closes the eyelids gently, as when blinking or sleeping."
+ },
+ "Levator palpebrae superioris": {
+  "lay": "Eyelid lifter",
+  "plain": "The muscle that lifts the upper eyelid to open the eye. If it weakens, the eyelid droops."
+ },
+ "Corrugator supercilii": {
+  "lay": "Frown muscle",
+  "plain": "A small muscle at the inner end of the eyebrow. It pulls the brows together into a frown."
+ },
+ "Procerus muscle": {
+  "lay": "Nose-bridge frown muscle",
+  "plain": "A small muscle over the bridge of the nose. It makes horizontal wrinkles between the eyebrows."
+ },
+ "Nasalis muscle": {
+  "lay": "Nose muscle",
+  "plain": "A muscle over the nose that widens or narrows the nostrils."
+ },
+ "Orbicularis oris muscle": {
+  "lay": "Lip muscle (kissing muscle)",
+  "plain": "The ring of muscle around the mouth. It closes and purses the lips, for kissing, whistling and speaking."
+ },
+ "Zygomaticus major muscle": {
+  "lay": "Smiling muscle",
+  "plain": "A face muscle running from the cheekbone to the corner of the mouth. It pulls the mouth up and out into a smile."
+ },
+ "Zygomaticus minor muscle": {
+  "lay": "Upper lip lifter (smile)",
+  "plain": "A small cheek muscle that lifts the upper lip, helping to show the upper teeth in a smile."
+ },
+ "Risorius muscle": {
+  "lay": "Grin muscle",
+  "plain": "A thin face muscle that pulls the corners of the mouth sideways, as in a grin."
+ },
+ "Levator labii superioris": {
+  "lay": "Upper lip lifter",
+  "plain": "A face muscle that lifts the upper lip."
+ },
+ "Depressor anguli oris": {
+  "lay": "Frowning mouth muscle",
+  "plain": "A face muscle that pulls the corners of the mouth down, as in a sad face."
+ },
+ "Mentalis muscle": {
+  "lay": "Chin muscle",
+  "plain": "A small muscle in the chin that pushes up the lower lip, as when pouting or doubting."
+ },
+ "Bucinator": {
+  "lay": "Cheek muscle",
+  "plain": "The muscle in the wall of the cheek. It keeps food between the teeth when chewing and helps you blow out air, like playing a trumpet."
+ },
+ "Superficial part of masseter": {
+  "lay": "Main chewing muscle",
+  "plain": "The outer part of the masseter, the thick jaw muscle you can feel at the back of the cheek when you clench. It is often called the strongest muscle for its size."
+ },
+ "Deep part of masseter": {
+  "lay": "Main chewing muscle (deep)",
+  "plain": "The inner part of the masseter, the thick jaw muscle that closes the mouth when you chew."
+ },
+ "Temporalis muscle": {
+  "lay": "Temple chewing muscle",
+  "plain": "A fan-shaped muscle on the side of the head. It closes the jaw; you can feel it move at your temple when you chew."
+ },
+ "Medial pterygoid muscle": {
+  "lay": "Inner jaw muscle",
+  "plain": "A deep jaw muscle inside the lower jaw that helps close the mouth and grind food."
+ },
+ "Inferior head of lateral pterygoid muscle": {
+  "lay": "Jaw-opening muscle",
+  "plain": "A deep jaw muscle that pulls the jaw forward and helps open the mouth. It is often tight in jaw joint problems."
+ },
+ "Superior rectus muscle": {
+  "lay": "Eye muscle (looks up)",
+  "plain": "One of the six muscles that move the eye. It turns the eye upward."
+ },
+ "Inferior rectus muscle": {
+  "lay": "Eye muscle (looks down)",
+  "plain": "One of the six muscles that move the eye. It turns the eye downward."
+ },
+ "Medial rectus muscle": {
+  "lay": "Eye muscle (looks in)",
+  "plain": "One of the six muscles that move the eye. It turns the eye inward toward the nose."
+ },
+ "Lateral rectus muscle": {
+  "lay": "Eye muscle (looks out)",
+  "plain": "One of the six muscles that move the eye. It turns the eye outward, away from the nose."
+ },
+ "Superior oblique muscle": {
+  "lay": "Eye muscle (upper slanted)",
+  "plain": "An eye muscle that runs through a tiny pulley. It rolls the top of the eye toward the nose and helps you look down, as when reading or going down stairs."
+ },
+ "Inferior oblique muscle": {
+  "lay": "Eye muscle (lower slanted)",
+  "plain": "An eye muscle under the eyeball. It rolls the top of the eye away from the nose and helps you look up."
+ },
+ "Genioglossus muscle": {
+  "lay": "Main tongue muscle",
+  "plain": "The main muscle of the tongue. It pushes the tongue forward and stops it falling back to block the airway during sleep."
+ },
+ "Mylohyoid muscle": {
+  "lay": "Mouth floor muscle",
+  "plain": "A thin sheet of muscle that forms the floor of the mouth and lifts the tongue when you swallow."
+ },
+ "Anterior belly of digastric muscle": {
+  "lay": "Under-chin muscle",
+  "plain": "A small muscle under the chin that helps open the mouth and lift the throat bone."
+ },
+ "Posterior crico-arytenoid muscle": {
+  "lay": "Vocal cord opener",
+  "plain": "The only muscle that opens the vocal cords, letting you breathe in. It sits at the back of the voice box."
+ },
+ "Straight part of cricothyroid muscle": {
+  "lay": "Vocal cord tightener (pitch)",
+  "plain": "A voice box muscle that stretches the vocal cords to raise the pitch of your voice, as when singing high notes."
+ },
+ "Pubococcygeus muscle": {
+  "lay": "Pelvic floor muscle",
+  "plain": "A main part of the pelvic floor, the sling of muscle under the pelvis. It supports the bladder and bowel and helps you hold in urine; Kegel exercises train it."
+ },
+ "Iliococcygeus muscle": {
+  "lay": "Pelvic floor muscle (back)",
+  "plain": "A thin part of the pelvic floor muscle sling that supports the organs inside the pelvis."
+ },
+ "External anal sphincter": {
+  "lay": "Anus muscle ring",
+  "plain": "A ring of muscle around the anus that you control on purpose, letting you hold in stool until you reach a toilet."
+ },
+ "Superior pharyngeal constrictor": {
+  "lay": "Upper throat muscle",
+  "plain": "A curved muscle in the throat wall that squeezes food down when you swallow."
+ },
+ "Inferior pharyngeal constrictor": {
+  "lay": "Lower throat muscle",
+  "plain": "The thickest throat wall muscle. It squeezes food down into the food pipe when you swallow."
+ }
+}

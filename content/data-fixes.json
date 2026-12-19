@@ -1,0 +1,343 @@
+{
+  "_note": "Corrections to the Z-Anatomy export, applied at build time (dist/data/body.json). Keys are the exported names. name: rename; region: body region; nerves: replace the nerve-supply list ([] = none shown).",
+  "Superior tarsus": {
+    "region": "head_neck",
+    "nerves": [],
+    "why": "tarsal plate of the eyelid (connective tissue), not supplied by CN III; region regex matched 'tarsus' to the foot | Tarsal plate (dense connective tissue), not a muscle. The tarsal (Mueller) muscle attached to it is sympathetic, not CN III (Gray's)."
+  },
+  "Inferior tarsus": {
+    "region": "head_neck",
+    "nerves": [],
+    "why": "as above | Tarsal plate (dense connective tissue), not a muscle. The tarsal (Mueller) muscle attached to it is sympathetic, not CN III (Gray's)."
+  },
+  "Superior subscapular nerve": {
+    "name": "Branch of lumbar plexus",
+    "why": "curve lies beside the femoral nerve inside the lumbar plexus group; the real upper subscapular nerve is a brachial plexus branch",
+    "def": null
+  },
+  "Iliococcygeus muscle": {
+    "region": "abdomen_pelvis"
+  },
+  "Pubococcygeus muscle": {
+    "region": "abdomen_pelvis"
+  },
+  "Pubo-analis muscle": {
+    "region": "abdomen_pelvis"
+  },
+  "Tendinous arch of levator ani": {
+    "region": "abdomen_pelvis"
+  },
+  "Sternocleidomastoid muscle": {
+    "region": "head_neck"
+  },
+  "Sternohyoid muscle": {
+    "region": "head_neck"
+  },
+  "Sternothyroid muscle": {
+    "region": "head_neck"
+  },
+  "Sternocleidomastoid region": {
+    "region": "head_neck"
+  },
+  "Lesser supraclavicular fossa": {
+    "region": "head_neck"
+  },
+  "Orbital part of  inferior frontal gyrus": {
+    "name": "Orbital part of inferior frontal gyrus"
+  },
+  "Meso-appendix": {
+    "name": "Mesoappendix"
+  },
+  "Ciliary body-curve": {
+    "name": "Ciliary body outline"
+  },
+  "Abductor digiti minimi of foot": {
+    "nerves": [
+      "Lateral plantar nerve"
+    ],
+    "why": "Lateral plantar nerve (Gray's; BD Chaurasia). Parent trunks (sciatic/tibial/common fibular) removed: true only as ancestors, misleading as a quiz answer."
+  },
+  "Flexor digiti minimi of foot": {
+    "nerves": [
+      "Lateral plantar nerve"
+    ],
+    "why": "Lateral plantar nerve (Gray's; BD Chaurasia). Parent trunks (sciatic/tibial/common fibular) removed: true only as ancestors, misleading as a quiz answer."
+  },
+  "Quadratus plantae muscle": {
+    "nerves": [
+      "Lateral plantar nerve"
+    ],
+    "why": "Lateral plantar nerve (Gray's; BD Chaurasia). Parent trunks (sciatic/tibial/common fibular) removed: true only as ancestors, misleading as a quiz answer."
+  },
+  "Dorsal interossei muscles of foot": {
+    "nerves": [
+      "Lateral plantar nerve"
+    ],
+    "why": "Lateral plantar nerve (deep branch; 4th space by superficial branch) (Gray's). Parent trunks (sciatic/tibial/common fibular) removed: true only as ancestors, misleading as a quiz answer."
+  },
+  "Plantar interossei muscles": {
+    "nerves": [
+      "Lateral plantar nerve"
+    ],
+    "why": "Lateral plantar nerve (deep branch; 4th space by superficial branch) (Gray's). Parent trunks (sciatic/tibial/common fibular) removed: true only as ancestors, misleading as a quiz answer."
+  },
+  "Abductor hallucis": {
+    "nerves": [
+      "Medial plantar nerve"
+    ],
+    "why": "Medial plantar nerve (Gray's; Snell). Parent trunks (sciatic/tibial/common fibular) removed: true only as ancestors, misleading as a quiz answer."
+  },
+  "Lateral head of flexor hallucis brevis": {
+    "nerves": [
+      "Medial plantar nerve"
+    ],
+    "why": "Flexor hallucis brevis: medial plantar nerve (Gray's; TeachMeAnatomy). Parent trunks (sciatic/tibial/common fibular) removed: true only as ancestors, misleading as a quiz answer."
+  },
+  "Medial head of flexor hallucis brevis": {
+    "nerves": [
+      "Medial plantar nerve"
+    ],
+    "why": "Flexor hallucis brevis: medial plantar nerve (Gray's; TeachMeAnatomy). Parent trunks (sciatic/tibial/common fibular) removed: true only as ancestors, misleading as a quiz answer."
+  },
+  "Flexor digitorum brevis": {
+    "nerves": [
+      "Medial plantar nerve"
+    ],
+    "why": "Medial plantar nerve; the app listed only 'Sciatic nerve', which is wrong as the answer (Gray's; Snell)."
+  },
+  "Lumbrical muscles of foot": {
+    "nerves": [
+      "Lateral plantar nerve",
+      "Medial plantar nerve"
+    ],
+    "why": "1st lumbrical: medial plantar; 2nd-4th: lateral plantar (deep branch) (Gray's; BD Chaurasia). Parent trunks (sciatic/tibial/common fibular) removed: true only as ancestors, misleading as a quiz answer."
+  },
+  "Oblique head of adductor hallucis": {
+    "nerves": [
+      "Lateral plantar nerve"
+    ],
+    "why": "Adductor hallucis: deep branch of lateral plantar nerve. 'Ulnar nerve' is an error (hand nerve, probably confused with adductor pollicis) (Gray's)."
+  },
+  "Transverse head of adductor hallucis": {
+    "nerves": [
+      "Lateral plantar nerve"
+    ],
+    "why": "Adductor hallucis: deep branch of lateral plantar nerve. 'Ulnar nerve' is an error (hand nerve, probably confused with adductor pollicis) (Gray's)."
+  },
+  "Extensor digitorum brevis": {
+    "nerves": [
+      "Deep fibular nerve"
+    ],
+    "why": "Deep fibular (peroneal) nerve (Gray's; Snell). Parent trunks (sciatic/tibial/common fibular) removed: true only as ancestors, misleading as a quiz answer."
+  },
+  "Extensor digitorum longus": {
+    "nerves": [
+      "Deep fibular nerve"
+    ],
+    "why": "Deep fibular (peroneal) nerve (Gray's; Snell). Parent trunks (sciatic/tibial/common fibular) removed: true only as ancestors, misleading as a quiz answer."
+  },
+  "Extensor hallucis brevis": {
+    "nerves": [
+      "Deep fibular nerve"
+    ],
+    "why": "Deep fibular (peroneal) nerve (Gray's; Snell). Parent trunks (sciatic/tibial/common fibular) removed: true only as ancestors, misleading as a quiz answer."
+  },
+  "Extensor hallucis longus": {
+    "nerves": [
+      "Deep fibular nerve"
+    ],
+    "why": "Deep fibular (peroneal) nerve (Gray's; Snell). Parent trunks (sciatic/tibial/common fibular) removed: true only as ancestors, misleading as a quiz answer."
+  },
+  "Fibularis tertius muscle": {
+    "nerves": [
+      "Deep fibular nerve"
+    ],
+    "why": "Deep fibular (peroneal) nerve (Gray's; Snell). Parent trunks (sciatic/tibial/common fibular) removed: true only as ancestors, misleading as a quiz answer."
+  },
+  "Tibialis anterior muscle": {
+    "nerves": [
+      "Deep fibular nerve"
+    ],
+    "why": "Deep fibular (peroneal) nerve (Gray's; Snell). Parent trunks (sciatic/tibial/common fibular) removed: true only as ancestors, misleading as a quiz answer."
+  },
+  "Fibularis brevis muscle": {
+    "nerves": [
+      "Superficial fibular nerve"
+    ],
+    "why": "Superficial fibular (peroneal) nerve (Gray's; Snell). Parent trunks (sciatic/tibial/common fibular) removed: true only as ancestors, misleading as a quiz answer."
+  },
+  "Fibularis longus muscle": {
+    "nerves": [
+      "Superficial fibular nerve"
+    ],
+    "why": "Superficial fibular (peroneal) nerve (Gray's; Snell). Parent trunks (sciatic/tibial/common fibular) removed: true only as ancestors, misleading as a quiz answer."
+  },
+  "Flexor digitorum longus": {
+    "nerves": [
+      "Tibial nerve"
+    ],
+    "why": "Tibial nerve (Gray's; Snell). 'Sciatic nerve' removed: parent trunk, misleading as a quiz answer."
+  },
+  "Flexor hallucis longus": {
+    "nerves": [
+      "Tibial nerve"
+    ],
+    "why": "Tibial nerve (Gray's; Snell). 'Sciatic nerve' removed: parent trunk, misleading as a quiz answer."
+  },
+  "Lateral head of gastrocnemius": {
+    "nerves": [
+      "Tibial nerve"
+    ],
+    "why": "Tibial nerve (Gray's; Snell). 'Sciatic nerve' removed: parent trunk, misleading as a quiz answer."
+  },
+  "Medial head of gastrocnemius": {
+    "nerves": [
+      "Tibial nerve"
+    ],
+    "why": "Tibial nerve (Gray's; Snell). 'Sciatic nerve' removed: parent trunk, misleading as a quiz answer."
+  },
+  "Plantaris muscle": {
+    "nerves": [
+      "Tibial nerve"
+    ],
+    "why": "Tibial nerve (Gray's; Snell). 'Sciatic nerve' removed: parent trunk, misleading as a quiz answer."
+  },
+  "Soleus muscle": {
+    "nerves": [
+      "Tibial nerve"
+    ],
+    "why": "Tibial nerve (Gray's; Snell). 'Sciatic nerve' removed: parent trunk, misleading as a quiz answer."
+  },
+  "Tibialis posterior muscle": {
+    "nerves": [
+      "Tibial nerve"
+    ],
+    "why": "Tibial nerve (Gray's; Snell). 'Sciatic nerve' removed: parent trunk, misleading as a quiz answer."
+  },
+  "Popliteus muscle": {
+    "nerves": [
+      "Tibial nerve"
+    ],
+    "why": "Tibial nerve (nerve to popliteus); the app listed only 'Sciatic nerve' (Gray's; Snell)."
+  },
+  "Long head of biceps femoris": {
+    "nerves": [
+      "Sciatic nerve",
+      "Tibial nerve"
+    ],
+    "why": "Tibial part of sciatic nerve. 'Common fibular nerve' is wrong for the long head (it supplies the short head) (Gray's; BD Chaurasia)."
+  },
+  "Short head of biceps femoris": {
+    "nerves": [
+      "Sciatic nerve",
+      "Common fibular nerve"
+    ],
+    "why": "Common fibular part of sciatic nerve. 'Tibial nerve' is wrong for the short head (Gray's; BD Chaurasia)."
+  },
+  "Brachialis muscle": {
+    "nerves": [
+      "Musculocutaneous nerve",
+      "Radial nerve"
+    ],
+    "why": "Dual supply: musculocutaneous (main) + radial nerve to the lateral part (Gray's; BD Chaurasia)."
+  },
+  "Pectineus muscle": {
+    "nerves": [
+      "Femoral nerve",
+      "Obturator nerve"
+    ],
+    "why": "Femoral nerve; often also obturator (or accessory obturator) nerve - taught as a hybrid muscle (Gray's; BD Chaurasia)."
+  },
+  "Sternocostal head of pectoralis major muscle": {
+    "nerves": [
+      "Medial pectoral nerve",
+      "Lateral pectoral nerve"
+    ],
+    "why": "Sternocostal head receives medial and lateral pectoral nerves; only the clavicular head is lateral pectoral alone (Gray's; TeachMeAnatomy)."
+  },
+  "Anterior belly of digastric muscle": {
+    "nerves": [
+      "Nerve to mylohyoid muscle",
+      "Trigeminal nerve (V)"
+    ],
+    "why": "Nerve to mylohyoid (branch of inferior alveolar nerve, V3) is the expected viva answer and exists in the model (Gray's; Snell)."
+  },
+  "Mylohyoid muscle": {
+    "nerves": [
+      "Nerve to mylohyoid muscle",
+      "Trigeminal nerve (V)"
+    ],
+    "why": "Nerve to mylohyoid (branch of inferior alveolar nerve, V3) is the expected viva answer and exists in the model (Gray's; Snell)."
+  },
+  "Deep head of flexor pollicis brevis": {
+    "nerves": [
+      "Ulnar nerve",
+      "Deep branch of ulnar nerve"
+    ],
+    "why": "Deep head of FPB: deep branch of ulnar nerve; only the superficial head is median (recurrent branch) (Gray's; BD Chaurasia)."
+  },
+  "Oblique head of adductor pollicis": {
+    "nerves": [
+      "Ulnar nerve",
+      "Deep branch of ulnar nerve"
+    ],
+    "why": "Adductor pollicis: deep branch of ulnar nerve, not median (basis of Froment's sign) (Gray's; Snell)."
+  },
+  "Transverse head of adductor pollicis": {
+    "nerves": [
+      "Ulnar nerve",
+      "Deep branch of ulnar nerve"
+    ],
+    "why": "Adductor pollicis: deep branch of ulnar nerve, not median (basis of Froment's sign) (Gray's; Snell)."
+  },
+  "Flexor pollicis longus": {
+    "nerves": [
+      "Anterior interosseous nerve of forearm",
+      "Median nerve"
+    ],
+    "why": "Anterior interosseous branch of median nerve - the expected viva answer; exists in the model (Gray's; Snell)."
+  },
+  "Pronator quadratus": {
+    "nerves": [
+      "Anterior interosseous nerve of forearm",
+      "Median nerve"
+    ],
+    "why": "Anterior interosseous branch of median nerve - the expected viva answer; exists in the model (Gray's; Snell)."
+  },
+  "Flexor digitorum profundus": {
+    "nerves": [
+      "Anterior interosseous nerve of forearm",
+      "Ulnar nerve",
+      "Median nerve"
+    ],
+    "why": "Lateral half: anterior interosseous nerve (median); medial half: ulnar nerve (Gray's; Snell)."
+  },
+  "Obturator internus": {
+    "nerves": [],
+    "why": "Supplied by the nerve to obturator internus (L5,S1,S2, sacral plexus), NOT the obturator nerve (that supplies obturator externus). Correct nerve is not in the model (Gray's; Snell)."
+  },
+  "Calcaneal tendon": {
+    "nerves": [],
+    "why": "Not a muscle (tendon/fibrous ring): has no motor nerve supply; a 'which nerve supplies' question is invalid."
+  },
+  "Tendon of extensor digitorum longus": {
+    "nerves": [],
+    "why": "Not a muscle (tendon/fibrous ring): has no motor nerve supply; a 'which nerve supplies' question is invalid."
+  },
+  "Common tendinous ring": {
+    "nerves": [],
+    "why": "Not a muscle (tendon/fibrous ring): has no motor nerve supply; a 'which nerve supplies' question is invalid."
+  },
+  "Cochlear nerve": {
+    "nerves": [],
+    "why": "This is itself a nerve, not a structure supplied by a nerve; self-referential entry."
+  },
+  "Motor root of trigeminal nerve": {
+    "nerves": [],
+    "why": "This is itself a nerve, not a structure supplied by a nerve; self-referential entry."
+  },
+  "Sensory root of trigeminal nerve": {
+    "nerves": [],
+    "why": "This is itself a nerve, not a structure supplied by a nerve; self-referential entry."
+  }
+}

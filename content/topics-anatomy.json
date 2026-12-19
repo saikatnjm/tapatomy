@@ -1,0 +1,3569 @@
+[
+ {
+  "slug": "brachial-plexus",
+  "kind": "region",
+  "title": "Brachial plexus in 3D: roots, trunks, cords and branches",
+  "h1": "Brachial plexus",
+  "description": "Brachial plexus anatomy in 3D: roots C5-T1, trunks, divisions, cords and terminal branches, with mnemonics and Erb and Klumpke palsy explained.",
+  "region": "upper_limb",
+  "highlight": [
+   "Roots of brachial plexus",
+   "Superior trunk of brachial plexus",
+   "Middle trunk of brachial plexus",
+   "Inferior trunk of brachial plexus",
+   "Anterior division of superior trunk of brachial plexus",
+   "Anterior division of middle trunk of brachial plexus",
+   "Anterior division of inferior trunk of brachial plexus",
+   "Posterior division of superior trunk of brachial plexus",
+   "Posterior division of middle trunk of brachial plexus",
+   "Posterior division of inferior trunk of brachial plexus",
+   "Posterior cord of brachial plexus",
+   "Musculocutaneous nerve",
+   "Median nerve",
+   "Ulnar nerve",
+   "Radial nerve",
+   "Axillary nerve"
+  ],
+  "affected": [],
+  "context": [
+   "Clavicle",
+   "First rib",
+   "Scalenus anterior muscle",
+   "Scalenus medius muscle",
+   "Axillary artery",
+   "Pectoralis minor muscle",
+   "Humerus",
+   "Long thoracic nerve",
+   "Suprascapular nerve",
+   "Dorsal scapular nerve",
+   "Thoracodorsal nerve",
+   "Lateral pectoral nerve",
+   "Medial pectoral nerve"
+  ],
+  "summary": "The brachial plexus is formed by the anterior (ventral) rami of C5 to T1 and supplies the upper limb. It is organised as roots, trunks, divisions, cords and terminal branches, running from the neck between scalenus anterior and medius, behind the clavicle, into the axilla. Its five terminal branches are the musculocutaneous, axillary, radial, median and ulnar nerves.",
+  "sections": [
+   {
+    "h": "Organisation",
+    "items": [
+     "Roots: anterior rami of C5, C6, C7, C8 and T1, emerging between scalenus anterior and scalenus medius.",
+     "Trunks (posterior triangle of neck): upper (C5-C6), middle (C7), lower (C8-T1).",
+     "Divisions (behind the clavicle): each trunk splits into an anterior (flexor) and posterior (extensor) division.",
+     "Cords (axilla): named by their relation to the second part of the axillary artery, behind pectoralis minor.",
+     "Lateral cord: anterior divisions of upper and middle trunks (C5-C7).",
+     "Medial cord: anterior division of lower trunk (C8-T1).",
+     "Posterior cord: all three posterior divisions (C5-T1)."
+    ]
+   },
+   {
+    "h": "Branches",
+    "items": [
+     "From roots: dorsal scapular nerve (C5) to rhomboids and levator scapulae; long thoracic nerve (C5-C7) to serratus anterior.",
+     "From upper trunk: suprascapular nerve (C5-C6) to supraspinatus and infraspinatus; nerve to subclavius.",
+     "Lateral cord: lateral pectoral nerve, musculocutaneous nerve, lateral root of median nerve.",
+     "Medial cord: medial pectoral nerve, medial cutaneous nerve of arm, medial cutaneous nerve of forearm, ulnar nerve, medial root of median nerve.",
+     "Posterior cord: upper subscapular, thoracodorsal and lower subscapular nerves, axillary nerve, radial nerve.",
+     "Median nerve forms from lateral and medial roots, which lie on either side of the axillary artery."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Erb (Erb-Duchenne) palsy: upper trunk C5-C6 injury from excessive neck-shoulder separation; arm adducted, medially rotated, elbow extended, forearm pronated (waiter's tip).",
+     "Klumpke palsy: lower trunk C8-T1 injury from forced arm abduction; claw hand from loss of intrinsic hand muscles, sometimes with Horner syndrome if T1 sympathetic fibres are involved.",
+     "Long thoracic nerve injury (e.g. axillary surgery) causes winging of the scapula.",
+     "Cervical rib or thoracic outlet syndrome can compress the lower trunk, giving C8-T1 symptoms in the hand.",
+     "Regional anaesthesia: interscalene, supraclavicular, infraclavicular and axillary blocks target different levels of the plexus."
+    ]
+   }
+  ],
+  "mnemonic": "Randy Travis Drinks Cold Beer: Roots, Trunks, Divisions, Cords, Branches. Posterior cord branches: STAR (Subscapular nerves, Thoracodorsal, Axillary, Radial).",
+  "faq": [
+   {
+    "q": "What are the roots of the brachial plexus?",
+    "a": "The anterior rami of spinal nerves C5, C6, C7, C8 and T1. Small contributions from C4 (prefixed) or T2 (postfixed) can occur."
+   },
+   {
+    "q": "Where are the cords of the brachial plexus?",
+    "a": "In the axilla, around the second part of the axillary artery behind pectoralis minor. They are named lateral, medial and posterior according to their position relative to this artery."
+   },
+   {
+    "q": "What are the five terminal branches of the brachial plexus?",
+    "a": "Musculocutaneous, axillary, radial, median and ulnar nerves."
+   },
+   {
+    "q": "What is the difference between Erb and Klumpke palsy?",
+    "a": "Erb palsy involves the upper trunk (C5-C6) and gives the waiter's tip posture. Klumpke palsy involves the lower trunk (C8-T1) and mainly affects the small muscles of the hand, causing a claw hand."
+   },
+   {
+    "q": "Which part of the brachial plexus lies behind the clavicle?",
+    "a": "The divisions. The roots and trunks are in the neck (posterior triangle) and the cords and branches are in the axilla."
+   }
+  ],
+  "related": [
+   "axilla",
+   "erbs-palsy",
+   "klumpke-palsy",
+   "winged-scapula",
+   "wrist-drop",
+   "claw-hand",
+   "dermatomes-myotomes-upper-limb",
+   "triangles-of-the-neck"
+  ],
+  "bn": {
+   "h1": "Brachial plexus (ব্রেকিয়াল প্লেক্সাস)",
+   "summary": "Brachial plexus তৈরি হয় C5 থেকে T1 এর anterior rami দিয়ে, আর পুরো upper limb কে nerve supply দেয়। গলা থেকে clavicle এর পেছন দিয়ে axilla তে যায়, ক্রমানুসারে roots, trunks, divisions, cords আর branches। শেষ পাঁচটা branch হলো musculocutaneous, axillary, radial, median আর ulnar nerve।"
+  }
+ },
+ {
+  "slug": "cranial-nerves",
+  "kind": "region",
+  "title": "12 cranial nerves in 3D: names, functions and foramina",
+  "h1": "Cranial nerves",
+  "description": "All 12 cranial nerves in 3D with function (sensory, motor, both), skull foramen of exit, brainstem origin and the classic mnemonics for exams.",
+  "region": "head_neck",
+  "highlight": [
+   "Olfactory nerve (I)",
+   "Optic nerve (II)",
+   "Oculomotor nerve (III)",
+   "Trochlear nerve (IV)",
+   "Trigeminal nerve (V)",
+   "Abducens nerve (VI)",
+   "Facial nerve (VII)",
+   "Vestibulocochlear nerve (VIII)",
+   "Glossopharyngeal nerve (IX)",
+   "Vagus nerve (X)",
+   "Accessory nerve (XI)",
+   "Hypoglossal nerve (XII)"
+  ],
+  "affected": [],
+  "context": [
+   "Midbrain",
+   "Pons",
+   "Medulla oblongata",
+   "Optic chiasm",
+   "Ophthalmic nerve",
+   "Maxillary nerve",
+   "Anterior division of mandibular nerve",
+   "Sphenoid bone",
+   "Temporal bone",
+   "Occipital bone",
+   "Ethmoid bone"
+  ],
+  "summary": "There are 12 pairs of cranial nerves, numbered I to XII from front to back of the brain. Some are purely sensory (I, II, VIII), some mainly motor (III, IV, VI, XI, XII) and some mixed (V, VII, IX, X). III, VII, IX and X also carry parasympathetic fibres.",
+  "sections": [
+   {
+    "h": "The 12 cranial nerves",
+    "items": [
+     "I Olfactory: smell (sensory); cribriform plate of ethmoid.",
+     "II Optic: vision (sensory); optic canal.",
+     "III Oculomotor: most extraocular muscles, levator palpebrae superioris, pupil constriction and accommodation (parasympathetic); superior orbital fissure.",
+     "IV Trochlear: superior oblique (motor); superior orbital fissure.",
+     "V Trigeminal: facial sensation, muscles of mastication; V1 superior orbital fissure, V2 foramen rotundum, V3 foramen ovale.",
+     "VI Abducens: lateral rectus (motor); superior orbital fissure.",
+     "VII Facial: muscles of facial expression, taste anterior two-thirds of tongue, lacrimal, submandibular and sublingual glands; internal acoustic meatus, leaves skull via stylomastoid foramen.",
+     "VIII Vestibulocochlear: hearing and balance (sensory); internal acoustic meatus.",
+     "IX Glossopharyngeal: taste and sensation posterior one-third of tongue, stylopharyngeus, parotid gland, carotid sinus and body; jugular foramen.",
+     "X Vagus: pharynx, larynx, thoracic and most abdominal viscera; jugular foramen.",
+     "XI Accessory: sternocleidomastoid and trapezius; jugular foramen.",
+     "XII Hypoglossal: muscles of the tongue (except palatoglossus); hypoglossal canal."
+    ]
+   },
+   {
+    "h": "Brainstem origins",
+    "items": [
+     "I and II attach to the forebrain, not the brainstem: I ends in the olfactory bulb, and II is really a tract of the brain (an outgrowth of the diencephalon) joining at the optic chiasm.",
+     "III and IV arise from the midbrain; IV is the only nerve to exit from the dorsal surface of the brainstem.",
+     "V attaches to the lateral pons; VI, VII and VIII emerge at the pontomedullary junction.",
+     "IX, X and XI (cranial part) emerge from the medulla lateral to the olive; XII emerges between the pyramid and the olive."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "III palsy: eye down and out, ptosis, dilated pupil; a compressive cause such as a posterior communicating artery aneurysm typically affects the pupil early.",
+     "IV palsy: vertical diplopia worse looking down, e.g. going downstairs; head tilt away from the affected side.",
+     "VI palsy: failure of abduction, horizontal diplopia; its long course over the petrous apex means it can be stretched in raised intracranial pressure (a false localising sign).",
+     "VII lower motor neuron lesion (Bell palsy) paralyses the whole half of the face; upper motor neuron lesion (stroke) spares the forehead.",
+     "X lesion: uvula deviates away from the side of the lesion; recurrent laryngeal branch injury causes hoarseness.",
+     "XII lesion: tongue deviates towards the side of the lesion on protrusion."
+    ]
+   }
+  ],
+  "mnemonic": "Names: Oh Oh Oh To Touch And Feel Very Good Velvet AH. Type: Some Say Marry Money But My Brother Says Big Brains Matter More (S = sensory, M = motor, B = both).",
+  "faq": [
+   {
+    "q": "Which cranial nerves carry parasympathetic fibres?",
+    "a": "III, VII, IX and X (remember 1973)."
+   },
+   {
+    "q": "Which cranial nerve has the longest intracranial course?",
+    "a": "The trochlear nerve (IV): it is the thinnest cranial nerve and the only one that exits the back of the brainstem. The abducens nerve (VI) also has a long course and is the one typically stretched by raised intracranial pressure."
+   },
+   {
+    "q": "Which nerves pass through the jugular foramen?",
+    "a": "The glossopharyngeal (IX), vagus (X) and accessory (XI) nerves, along with the inferior petrosal sinus and the sigmoid sinus, which continues as the internal jugular vein."
+   },
+   {
+    "q": "How do you test the 12 cranial nerves?",
+    "a": "Smell for I; acuity, fields and pupils for II and III; eye movements for III, IV and VI; facial sensation, corneal reflex and jaw for V; facial movement for VII; hearing for VIII; gag, palate and voice for IX and X; shoulder shrug and head turn for XI; tongue protrusion for XII."
+   },
+   {
+    "q": "Which cranial nerve supplies the muscles of mastication?",
+    "a": "The mandibular division (V3) of the trigeminal nerve."
+   }
+  ],
+  "related": [
+   "bells-palsy-facial-nerve",
+   "trigeminal-neuralgia",
+   "recurrent-laryngeal-nerve-injury",
+   "cavernous-sinus",
+   "circle-of-willis",
+   "bones-of-the-skull",
+   "muscles-of-mastication",
+   "muscles-of-facial-expression"
+  ],
+  "bn": {
+   "h1": "১২টি Cranial nerve",
+   "summary": "মস্তিষ্ক থেকে ১২ জোড়া cranial nerve বের হয়, সামনে থেকে পেছনে I থেকে XII নম্বর। কিছু শুধু sensory (I, II, VIII), কিছু মূলত motor (III, IV, VI, XI, XII), আর কিছু mixed (V, VII, IX, X)। III, VII, IX আর X parasympathetic fibre ও বহন করে।"
+  }
+ },
+ {
+  "slug": "circle-of-willis",
+  "kind": "region",
+  "title": "Circle of Willis in 3D: arteries, branches and aneurysms",
+  "h1": "Circle of Willis",
+  "description": "Circle of Willis in 3D: the arterial ring at the base of the brain formed by carotid and vertebrobasilar systems, its components and berry aneurysm sites.",
+  "region": "head_neck",
+  "highlight": [
+   "Anterior communicating artery",
+   "Anterior cerebral artery",
+   "Internal carotid artery",
+   "Posterior communicating artery",
+   "Posterior cerebral artery",
+   "Basilar artery"
+  ],
+  "affected": [],
+  "context": [
+   "Middle cerebral artery (M1-segment)",
+   "Vertebral artery",
+   "Superior cerebellar artery",
+   "Anterior inferior cerebellar artery",
+   "Posterior inferior cerebellar artery",
+   "Optic chiasm",
+   "Oculomotor nerve (III)",
+   "Pons",
+   "Adenohypophysis"
+  ],
+  "summary": "The circle of Willis (cerebral arterial circle) is an arterial ring at the base of the brain that links the two internal carotid arteries with the vertebrobasilar system. It surrounds the optic chiasm and pituitary stalk in the interpeduncular region and can provide collateral flow if one feeding vessel is narrowed. It is the commonest site of berry aneurysms.",
+  "sections": [
+   {
+    "h": "Components",
+    "items": [
+     "Anterior communicating artery: joins the two anterior cerebral arteries.",
+     "Anterior cerebral arteries (A1 segments): from the internal carotid arteries.",
+     "Internal carotid arteries: terminal parts, dividing into anterior and middle cerebral arteries.",
+     "Posterior communicating arteries: join each internal carotid to the posterior cerebral artery.",
+     "Posterior cerebral arteries (P1 segments): terminal branches of the basilar artery.",
+     "Basilar artery: formed by the two vertebral arteries at the pontomedullary junction (supplies the circle, but sits behind it).",
+     "The middle cerebral artery arises from the internal carotid but is not part of the ring itself."
+    ]
+   },
+   {
+    "h": "Territories",
+    "items": [
+     "Anterior cerebral artery: medial surface of frontal and parietal lobes, including the leg and foot area of motor and sensory cortex.",
+     "Middle cerebral artery: most of the lateral hemisphere, including face and arm areas and, on the dominant side, speech areas.",
+     "Posterior cerebral artery: occipital lobe (visual cortex) and inferior temporal lobe.",
+     "Central (perforating) branches from the circle supply the basal ganglia, internal capsule and thalamus."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Berry (saccular) aneurysms form at branch points, most often at the anterior communicating artery junction; rupture causes subarachnoid haemorrhage.",
+     "Posterior communicating artery aneurysm can compress the oculomotor nerve, causing a painful third nerve palsy with a dilated pupil.",
+     "The textbook complete, symmetrical circle is present in only a minority of people; hypoplastic segments are common.",
+     "ACA stroke: contralateral leg weakness; MCA stroke: contralateral face and arm weakness, aphasia if dominant; PCA stroke: contralateral homonymous hemianopia with macular sparing."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What forms the circle of Willis?",
+    "a": "The anterior communicating artery, both anterior cerebral arteries, both internal carotid arteries, both posterior communicating arteries and both posterior cerebral arteries."
+   },
+   {
+    "q": "Is the middle cerebral artery part of the circle of Willis?",
+    "a": "No. It is the largest terminal branch of the internal carotid artery but does not form part of the ring."
+   },
+   {
+    "q": "Where is the most common site of a berry aneurysm?",
+    "a": "At the junction of the anterior communicating artery with the anterior cerebral artery, followed by the posterior communicating artery origin and the middle cerebral bifurcation."
+   },
+   {
+    "q": "What is the function of the circle of Willis?",
+    "a": "It connects the carotid and vertebrobasilar circulations so that collateral flow is possible if one supply is slowly narrowed, although in many people the communicating arteries are too small to fully compensate."
+   },
+   {
+    "q": "Which structures lie inside the circle of Willis?",
+    "a": "The optic chiasm, the pituitary stalk (infundibulum), the tuber cinereum and the mammillary bodies."
+   }
+  ],
+  "related": [
+   "cranial-nerves",
+   "cavernous-sinus",
+   "branches-of-the-aortic-arch",
+   "branches-of-external-carotid-artery"
+  ],
+  "bn": {
+   "h1": "Circle of Willis (সার্কেল অফ উইলিস)",
+   "summary": "Circle of Willis হলো মস্তিষ্কের নিচে একটা arterial ring, যা দুই internal carotid artery কে vertebrobasilar system এর সাথে জোড়া লাগায়। এটা optic chiasm আর pituitary stalk কে ঘিরে থাকে। Berry aneurysm সবচেয়ে বেশি এখানেই হয়, বিশেষ করে anterior communicating artery তে।"
+  }
+ },
+ {
+  "slug": "rotator-cuff",
+  "kind": "region",
+  "title": "Rotator cuff muscles in 3D: SITS, actions and nerves",
+  "h1": "Rotator cuff",
+  "description": "Rotator cuff anatomy in 3D: supraspinatus, infraspinatus, teres minor and subscapularis with attachments, nerves, actions and common tears.",
+  "region": "upper_limb",
+  "highlight": [
+   "Supraspinatus muscle",
+   "Infraspinatus muscle",
+   "Teres minor muscle",
+   "Subscapularis muscle"
+  ],
+  "affected": [],
+  "context": [
+   "Scapula",
+   "Humerus",
+   "Clavicle",
+   "Acromial part of deltoid muscle",
+   "Suprascapular nerve",
+   "Axillary nerve",
+   "Inferior subscapular nerve",
+   "Teres major muscle"
+  ],
+  "summary": "The rotator cuff is formed by four muscles, supraspinatus, infraspinatus, teres minor and subscapularis (SITS), whose tendons blend with the capsule of the shoulder joint. They hold the humeral head in the shallow glenoid cavity during movement. Supraspinatus is the most commonly injured.",
+  "sections": [
+   {
+    "h": "Muscles",
+    "items": [
+     "Supraspinatus: supraspinous fossa → superior facet of greater tubercle; suprascapular nerve (C5-C6); initiates abduction (about the first 15 degrees), after which deltoid takes over.",
+     "Infraspinatus: infraspinous fossa → middle facet of greater tubercle; suprascapular nerve (C5-C6); lateral rotation.",
+     "Teres minor: upper two-thirds of lateral border of scapula → inferior facet of greater tubercle; axillary nerve (C5-C6); lateral rotation.",
+     "Subscapularis: subscapular fossa → lesser tubercle; upper and lower subscapular nerves (C5-C6); medial rotation.",
+     "Teres major is NOT part of the rotator cuff; it inserts on the medial lip of the intertubercular sulcus."
+    ]
+   },
+   {
+    "h": "Function",
+    "items": [
+     "Compresses the humeral head into the glenoid cavity, acting as a dynamic stabiliser.",
+     "The cuff is deficient inferiorly, so the shoulder usually dislocates anteroinferiorly.",
+     "The subacromial (subdeltoid) bursa separates supraspinatus from the acromion and deltoid."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Supraspinatus tendinopathy and tears are the commonest cuff problem, especially in older adults and overhead workers.",
+     "Painful arc between roughly 60 and 120 degrees of abduction suggests subacromial impingement.",
+     "Tests: empty can (supraspinatus), resisted external rotation (infraspinatus, teres minor), lift-off or belly press (subscapularis), drop arm sign for a full-thickness tear.",
+     "Suprascapular nerve entrapment at the suprascapular notch weakens both supraspinatus and infraspinatus.",
+     "Axillary nerve injury affects teres minor and deltoid."
+    ]
+   }
+  ],
+  "mnemonic": "SITS: Supraspinatus, Infraspinatus, Teres minor (all to greater tubercle), Subscapularis (lesser tubercle).",
+  "faq": [
+   {
+    "q": "What are the 4 rotator cuff muscles?",
+    "a": "Supraspinatus, infraspinatus, teres minor and subscapularis (SITS)."
+   },
+   {
+    "q": "Which rotator cuff muscle is most commonly torn?",
+    "a": "Supraspinatus, because its tendon passes under the acromion and coracoacromial arch where it is prone to impingement and degeneration."
+   },
+   {
+    "q": "Which rotator cuff muscle is a medial rotator?",
+    "a": "Subscapularis. Infraspinatus and teres minor are lateral rotators, and supraspinatus initiates abduction."
+   },
+   {
+    "q": "What nerves supply the rotator cuff?",
+    "a": "Suprascapular nerve for supraspinatus and infraspinatus, axillary nerve for teres minor, and upper and lower subscapular nerves for subscapularis. All are mainly C5-C6."
+   },
+   {
+    "q": "Is teres major a rotator cuff muscle?",
+    "a": "No. Teres major inserts on the medial lip of the intertubercular sulcus and does not blend with the joint capsule."
+   }
+  ],
+  "related": [
+   "axillary-nerve-injury",
+   "quadrangular-space",
+   "axilla",
+   "brachial-plexus",
+   "muscles-of-the-arm",
+   "im-injection-sites"
+  ],
+  "bn": {
+   "h1": "Rotator cuff (রোটেটর কাফ)",
+   "summary": "Rotator cuff হলো চারটা muscle এর tendon: supraspinatus, infraspinatus, teres minor আর subscapularis (SITS)। এরা shoulder joint এর capsule এর সাথে মিশে humerus এর মাথাকে glenoid cavity তে ধরে রাখে। সবচেয়ে বেশি injury হয় supraspinatus এ।"
+  }
+ },
+ {
+  "slug": "inguinal-canal",
+  "kind": "region",
+  "title": "Inguinal canal in 3D: walls, rings, contents and hernias",
+  "h1": "Inguinal canal",
+  "description": "Inguinal canal anatomy in 3D: deep and superficial rings, walls (MALT), spermatic cord contents and direct vs indirect inguinal hernia.",
+  "region": "abdomen_pelvis",
+  "highlight": [
+   "Inguinal ligament",
+   "External abdominal oblique muscle",
+   "Internal abdominal oblique muscle",
+   "Transversus abdominis muscle",
+   "Ductus deferens",
+   "Ilio-inguinal nerve",
+   "Genital branch of genitofemoral nerve",
+   "Right testicular artery"
+  ],
+  "affected": [],
+  "context": [
+   "Inferior epigastric artery",
+   "Inferior epigastric vein",
+   "Rectus abdominis muscle",
+   "Hip bone",
+   "Testis",
+   "Epididymis",
+   "Right testicular vein",
+   "Inguinal region",
+   "Femoral artery",
+   "Femoral vein"
+  ],
+  "summary": "The inguinal canal is an oblique passage about 4 cm long through the lower anterior abdominal wall, just above the medial half of the inguinal ligament. It runs from the deep ring to the superficial ring and carries the spermatic cord in males and the round ligament of the uterus in females, plus the ilio-inguinal nerve. It is the site of inguinal hernias.",
+  "sections": [
+   {
+    "h": "Rings",
+    "items": [
+     "Deep (internal) ring: opening in the transversalis fascia, just above the midpoint of the inguinal ligament and lateral to the inferior epigastric vessels.",
+     "Superficial (external) ring: triangular gap in the external oblique aponeurosis, above and lateral to the pubic tubercle."
+    ]
+   },
+   {
+    "h": "Walls",
+    "items": [
+     "Anterior wall: external oblique aponeurosis throughout, reinforced laterally by internal oblique.",
+     "Posterior wall: transversalis fascia throughout, reinforced medially by the conjoint tendon.",
+     "Roof: arching fibres of internal oblique and transversus abdominis.",
+     "Floor: inguinal ligament, with the lacunar ligament medially."
+    ]
+   },
+   {
+    "h": "Contents",
+    "items": [
+     "Male: spermatic cord. Female: round ligament of the uterus.",
+     "Ilio-inguinal nerve: enters the canal from the side and exits through the superficial ring (it does not pass through the deep ring).",
+     "Spermatic cord contents: ductus deferens, testicular artery, pampiniform venous plexus, artery to ductus deferens, cremasteric artery, genital branch of genitofemoral nerve, sympathetic fibres, lymphatics and the processus vaginalis remnant.",
+     "Coverings of the cord: external spermatic fascia (external oblique), cremasteric muscle and fascia (internal oblique), internal spermatic fascia (transversalis fascia)."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Indirect inguinal hernia: enters the deep ring lateral to the inferior epigastric vessels, often due to a patent processus vaginalis; may reach the scrotum. Commonest hernia in both sexes.",
+     "Direct inguinal hernia: pushes through the posterior wall in Hesselbach (inguinal) triangle, medial to the inferior epigastric vessels; usually in older men.",
+     "Hesselbach triangle: inferior epigastric vessels laterally, lateral border of rectus abdominis medially, inguinal ligament inferiorly.",
+     "Inguinal hernia neck is above and medial to the pubic tubercle; femoral hernia is below and lateral.",
+     "Ilio-inguinal nerve can be injured in hernia repair, causing numbness of the anterior scrotum or labium majus and upper medial thigh."
+    ]
+   }
+  ],
+  "mnemonic": "MALT, two of each, in the order roof, anterior wall, floor, posterior wall: Muscles (roof: IO, TA), Aponeuroses (anterior: EO, IO), Ligaments (floor: inguinal, lacunar), Transversalis fascia and conjoint Tendon (posterior).",
+  "faq": [
+   {
+    "q": "How long is the inguinal canal?",
+    "a": "About 4 cm in adults, running obliquely downward and medially from the deep to the superficial ring."
+   },
+   {
+    "q": "What is the difference between direct and indirect inguinal hernia?",
+    "a": "An indirect hernia enters the deep ring lateral to the inferior epigastric vessels and follows the canal. A direct hernia bulges through the weak posterior wall (Hesselbach triangle) medial to those vessels."
+   },
+   {
+    "q": "What passes through the inguinal canal in females?",
+    "a": "The round ligament of the uterus, the ilio-inguinal nerve and the genital branch of the genitofemoral nerve."
+   },
+   {
+    "q": "Does the ilio-inguinal nerve pass through the deep ring?",
+    "a": "No. It enters the canal by piercing the internal oblique and leaves through the superficial ring, lying outside the spermatic cord."
+   },
+   {
+    "q": "What forms the floor of the inguinal canal?",
+    "a": "The inguinal ligament, with the lacunar ligament at its medial end."
+   }
+  ],
+  "related": [
+   "femoral-triangle",
+   "branches-of-abdominal-aorta",
+   "portal-vein-portocaval-anastomosis"
+  ],
+  "bn": {
+   "h1": "Inguinal canal (ইনগুইনাল ক্যানাল)",
+   "summary": "Inguinal canal হলো তলপেটের দেয়ালে প্রায় ৪ সেমি লম্বা একটা তির্যক পথ, inguinal ligament এর ঠিক উপরে। Deep ring থেকে superficial ring পর্যন্ত যায়, ছেলেদের spermatic cord আর মেয়েদের round ligament বহন করে। Inguinal hernia এখানেই হয়।"
+  }
+ },
+ {
+  "slug": "femoral-triangle",
+  "kind": "region",
+  "title": "Femoral triangle in 3D: boundaries, contents and NAVEL",
+  "h1": "Femoral triangle",
+  "description": "Femoral triangle in 3D: boundaries, floor, roof and contents (femoral nerve, artery, vein, canal) with NAVEL mnemonic and femoral hernia.",
+  "region": "lower_limb",
+  "highlight": [
+   "Femoral triangle",
+   "Femoral nerve",
+   "Femoral artery",
+   "Femoral vein",
+   "Great saphenous vein",
+   "Inguinal ligament",
+   "Sartorius muscle",
+   "Adductor longus"
+  ],
+  "affected": [],
+  "context": [
+   "Iliacus muscle",
+   "Psoas major",
+   "Pectineus muscle",
+   "Deep femoral artery",
+   "Lateral circumflex femoral artery",
+   "Medial circumflex femoral artery",
+   "Lateral femoral cutaneous nerve",
+   "Femoral branch of genitofemoral nerve",
+   "Superficial epigastric artery",
+   "Superficial external pudendal artery",
+   "Hip bone",
+   "Femur"
+  ],
+  "summary": "The femoral triangle is a triangular depression in the upper anterior thigh, bounded by the inguinal ligament, sartorius and adductor longus. From lateral to medial it contains the femoral nerve, femoral artery, femoral vein and femoral canal with lymphatics (NAVEL). It is a key site for femoral pulse, venous and arterial access and femoral hernia.",
+  "sections": [
+   {
+    "h": "Boundaries",
+    "items": [
+     "Superior (base): inguinal ligament.",
+     "Lateral: medial border of sartorius.",
+     "Medial: medial border of adductor longus.",
+     "Apex: where sartorius crosses adductor longus; continues as the adductor (subsartorial) canal.",
+     "Floor (lateral to medial): iliacus, psoas major, pectineus, adductor longus.",
+     "Roof: skin, superficial fascia and fascia lata, with the saphenous opening covered by the cribriform fascia."
+    ]
+   },
+   {
+    "h": "Contents",
+    "items": [
+     "Femoral nerve (lateral, outside the femoral sheath).",
+     "Femoral artery, entering at the mid-inguinal point; gives the deep femoral (profunda femoris) artery.",
+     "Femoral vein, medial to the artery, receiving the great saphenous vein through the saphenous opening.",
+     "Femoral canal (medial compartment of the sheath) containing lymphatics and the deep inguinal (Cloquet) node.",
+     "Femoral sheath encloses artery, vein and canal but not the nerve.",
+     "Also: femoral branch of genitofemoral nerve, lateral femoral cutaneous nerve near the lateral corner."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Femoral pulse is felt at the mid-inguinal point, halfway between the anterior superior iliac spine and pubic symphysis.",
+     "Femoral vein cannulation is done just medial to the pulse; arterial access for angiography uses the femoral artery.",
+     "Femoral hernia passes through the femoral ring into the femoral canal; it lies below and lateral to the pubic tubercle, is more common in women and has a high strangulation risk.",
+     "Femoral nerve block is given lateral to the artery for hip fracture analgesia."
+    ]
+   }
+  ],
+  "mnemonic": "NAVEL (lateral to medial): Nerve, Artery, Vein, Empty space, Lymphatics.",
+  "faq": [
+   {
+    "q": "What are the boundaries of the femoral triangle?",
+    "a": "Inguinal ligament superiorly, medial border of sartorius laterally and medial border of adductor longus medially."
+   },
+   {
+    "q": "What is in the femoral canal?",
+    "a": "Lymphatic vessels, loose fat and usually a deep inguinal lymph node (Cloquet node). The space allows the femoral vein to expand."
+   },
+   {
+    "q": "Is the femoral nerve inside the femoral sheath?",
+    "a": "No. The femoral sheath contains the femoral artery, vein and canal; the nerve lies lateral to it."
+   },
+   {
+    "q": "Where is the femoral pulse felt?",
+    "a": "At the mid-inguinal point, midway between the anterior superior iliac spine and the pubic symphysis, just below the inguinal ligament."
+   },
+   {
+    "q": "Why are femoral hernias more common in women?",
+    "a": "The wider female pelvis gives a wider femoral ring. Femoral hernias are still less common overall than inguinal hernias in women."
+   }
+  ],
+  "related": [
+   "inguinal-canal",
+   "muscles-of-the-thigh",
+   "im-injection-sites",
+   "branches-of-abdominal-aorta"
+  ],
+  "bn": {
+   "h1": "Femoral triangle (ফিমোরাল ট্রায়াঙ্গেল)",
+   "summary": "Femoral triangle হলো উরুর উপরের সামনের দিকে একটা ত্রিভুজ জায়গা, যার সীমানা inguinal ligament, sartorius আর adductor longus। Lateral থেকে medial এ থাকে femoral nerve, artery, vein আর femoral canal (NAVEL)। Femoral pulse, cannulation আর femoral hernia এর জন্য খুব গুরুত্বপূর্ণ।"
+  }
+ },
+ {
+  "slug": "cubital-fossa",
+  "kind": "region",
+  "title": "Cubital fossa in 3D: boundaries, contents and venepuncture",
+  "h1": "Cubital fossa",
+  "description": "Cubital fossa in 3D: boundaries, floor, roof and contents (biceps tendon, brachial artery, median nerve), with venepuncture and BP anatomy.",
+  "region": "upper_limb",
+  "highlight": [
+   "Cubital fossa",
+   "Brachial artery",
+   "Median nerve",
+   "Radial nerve",
+   "Median cubital vein",
+   "Brachioradialis muscle",
+   "Superficial head of pronator teres"
+  ],
+  "affected": [],
+  "context": [
+   "Brachialis muscle",
+   "Supinator",
+   "Long head of biceps brachii",
+   "Short head of biceps brachii",
+   "Cephalic vein",
+   "Basilic vein",
+   "Radial artery",
+   "Ulnar artery",
+   "Lateral antebrachial cutaneous nerve",
+   "Medial antebrachial cutaneous nerve",
+   "Humerus",
+   "Radius",
+   "Ulna"
+  ],
+  "summary": "The cubital fossa is a triangular hollow in front of the elbow. It is bounded by a line between the humeral epicondyles, brachioradialis and pronator teres, and contains (lateral to medial) the biceps tendon, brachial artery and median nerve, with the radial nerve tucked laterally. The median cubital vein in its roof is the commonest venepuncture site.",
+  "sections": [
+   {
+    "h": "Boundaries",
+    "items": [
+     "Superior: imaginary line joining the medial and lateral epicondyles of the humerus.",
+     "Lateral: medial border of brachioradialis.",
+     "Medial: lateral border of pronator teres.",
+     "Floor: brachialis (upper) and supinator (lower).",
+     "Roof: skin, superficial fascia with median cubital vein and cutaneous nerves, deep fascia reinforced by the bicipital aponeurosis."
+    ]
+   },
+   {
+    "h": "Contents",
+    "items": [
+     "Biceps brachii tendon, running to the radial tuberosity.",
+     "Brachial artery, medial to the tendon, dividing at the neck of the radius into radial and ulnar arteries.",
+     "Median nerve, medial to the artery; leaves between the two heads of pronator teres.",
+     "Radial nerve, deep between brachioradialis and brachialis, dividing into superficial and deep branches."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Venepuncture and cannulation: median cubital vein in the roof, separated from the brachial artery and median nerve by the bicipital aponeurosis.",
+     "Blood pressure: stethoscope is placed over the brachial artery medial to the biceps tendon.",
+     "Supracondylar fracture of the humerus in children can injure the brachial artery (risk of Volkmann ischaemic contracture) and median or anterior interosseous nerve.",
+     "Accidental intra-arterial injection is possible if a superficial ulnar artery variant is present."
+    ]
+   }
+  ],
+  "mnemonic": "TAN (lateral to medial): Tendon of biceps, brachial Artery, median Nerve. Or MBBR medial to lateral: Median nerve, Brachial artery, Biceps tendon, Radial nerve.",
+  "faq": [
+   {
+    "q": "What are the contents of the cubital fossa?",
+    "a": "From lateral to medial: radial nerve (deep), biceps tendon, brachial artery and median nerve."
+   },
+   {
+    "q": "Which vein is used for venepuncture at the elbow?",
+    "a": "The median cubital vein, which links the cephalic and basilic veins in the roof of the cubital fossa."
+   },
+   {
+    "q": "What protects the brachial artery during venepuncture?",
+    "a": "The bicipital aponeurosis, which lies between the median cubital vein and the brachial artery and median nerve."
+   },
+   {
+    "q": "What forms the floor of the cubital fossa?",
+    "a": "Brachialis above and supinator below."
+   },
+   {
+    "q": "Where does the brachial artery divide?",
+    "a": "Usually in the cubital fossa at the level of the neck of the radius, into the radial and ulnar arteries."
+   }
+  ],
+  "related": [
+   "venepuncture-cubital-fossa",
+   "muscles-of-the-arm",
+   "muscles-of-the-forearm",
+   "carpal-tunnel",
+   "branches-of-axillary-artery"
+  ],
+  "bn": {
+   "h1": "Cubital fossa (কিউবিটাল ফসা)",
+   "summary": "Cubital fossa হলো কনুইয়ের সামনের ত্রিভুজ গর্ত, যার সীমানা দুই epicondyle এর মাঝের রেখা, brachioradialis আর pronator teres। ভেতরে lateral থেকে medial এ থাকে biceps tendon, brachial artery আর median nerve। Roof এ থাকা median cubital vein থেকেই সাধারণত রক্ত নেওয়া হয়।"
+  }
+ },
+ {
+  "slug": "carpal-tunnel",
+  "kind": "region",
+  "title": "Carpal tunnel in 3D: boundaries, contents and median nerve",
+  "h1": "Carpal tunnel",
+  "description": "Carpal tunnel anatomy in 3D: carpal bones, flexor retinaculum, the 9 tendons and median nerve inside, and what passes outside the tunnel.",
+  "region": "upper_limb",
+  "highlight": [
+   "Median nerve",
+   "Flexor digitorum profundus",
+   "Humero-ulnar head of flexor digitorum superficialis",
+   "Radial head of flexor digitorum superficialis",
+   "Flexor pollicis longus"
+  ],
+  "affected": [],
+  "context": [
+   "Scaphoid bone",
+   "Trapezium bone",
+   "Pisiform bone",
+   "Hamate bone",
+   "Lunate bone",
+   "Capitate bone",
+   "Triquetrum bone",
+   "Trapezoid bone",
+   "Flexor carpi radialis",
+   "Palmaris longus muscle",
+   "Palmar branch of median nerve",
+   "Ulnar nerve",
+   "Ulnar artery",
+   "Abductor pollicis brevis",
+   "Opponens pollicis muscle",
+   "Superficial head of flexor pollicis brevis",
+   "Anterior region of wrist"
+  ],
+  "summary": "The carpal tunnel is an osteofibrous canal on the front of the wrist, formed by the concave arch of carpal bones and roofed by the flexor retinaculum. It transmits the median nerve and nine flexor tendons (four FDS, four FDP and FPL). Compression of the median nerve here causes carpal tunnel syndrome.",
+  "sections": [
+   {
+    "h": "Boundaries",
+    "items": [
+     "Floor and sides: carpal bones forming a gutter, concave anteriorly.",
+     "Roof: flexor retinaculum (transverse carpal ligament).",
+     "Lateral attachments of retinaculum: tubercle of scaphoid and crest of trapezium.",
+     "Medial attachments of retinaculum: pisiform and hook of hamate."
+    ]
+   },
+   {
+    "h": "Contents",
+    "items": [
+     "Median nerve, the most superficial structure in the tunnel.",
+     "Four tendons of flexor digitorum superficialis.",
+     "Four tendons of flexor digitorum profundus.",
+     "Tendon of flexor pollicis longus.",
+     "Flexor carpi radialis runs in a separate split of the retinaculum, not in the main tunnel."
+    ]
+   },
+   {
+    "h": "Outside the tunnel (superficial to retinaculum)",
+    "items": [
+     "Ulnar nerve and ulnar artery (in Guyon canal).",
+     "Palmar cutaneous branch of median nerve, so sensation over the central palm is spared in carpal tunnel syndrome.",
+     "Palmaris longus tendon and palmar cutaneous branch of ulnar nerve."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Carpal tunnel syndrome: tingling and numbness of thumb, index, middle and lateral half of ring finger, often worse at night.",
+     "Tinel sign (tapping over the retinaculum) and Phalen test (sustained wrist flexion) reproduce symptoms.",
+     "Late cases show thenar wasting from damage to the recurrent motor branch, which supplies the LOAF muscles.",
+     "Risk factors include pregnancy, hypothyroidism, diabetes, rheumatoid arthritis and acromegaly.",
+     "Surgical release divides the flexor retinaculum; the recurrent branch is at risk if the incision is placed too laterally."
+    ]
+   }
+  ],
+  "mnemonic": "LOAF (median nerve in hand): Lateral two Lumbricals, Opponens pollicis, Abductor pollicis brevis, Flexor pollicis brevis.",
+  "faq": [
+   {
+    "q": "What passes through the carpal tunnel?",
+    "a": "The median nerve and nine tendons: four of flexor digitorum superficialis, four of flexor digitorum profundus and one of flexor pollicis longus."
+   },
+   {
+    "q": "Does the ulnar nerve pass through the carpal tunnel?",
+    "a": "No. The ulnar nerve and artery pass superficial to the flexor retinaculum through Guyon canal."
+   },
+   {
+    "q": "Why is palm sensation spared in carpal tunnel syndrome?",
+    "a": "The palmar cutaneous branch of the median nerve arises above the wrist and passes superficial to the flexor retinaculum."
+   },
+   {
+    "q": "What forms the roof of the carpal tunnel?",
+    "a": "The flexor retinaculum, attached to the scaphoid tubercle and trapezium crest laterally and to the pisiform and hook of hamate medially."
+   },
+   {
+    "q": "Which muscles waste in carpal tunnel syndrome?",
+    "a": "The thenar muscles supplied by the recurrent branch of the median nerve: abductor pollicis brevis, opponens pollicis and the superficial head of flexor pollicis brevis."
+   }
+  ],
+  "related": [
+   "carpal-tunnel-syndrome",
+   "carpal-bones",
+   "muscles-of-the-hand",
+   "muscles-of-the-forearm",
+   "claw-hand",
+   "anatomical-snuffbox"
+  ],
+  "bn": {
+   "h1": "Carpal tunnel (কার্পাল টানেল)",
+   "summary": "Carpal tunnel হলো কব্জির সামনের দিকে carpal bones আর flexor retinaculum দিয়ে তৈরি একটা সুড়ঙ্গ। এর ভেতর দিয়ে median nerve আর নয়টা flexor tendon যায়। এখানে median nerve চাপা পড়লে carpal tunnel syndrome হয়।"
+  }
+ },
+ {
+  "slug": "popliteal-fossa",
+  "kind": "region",
+  "title": "Popliteal fossa in 3D: boundaries, contents and relations",
+  "h1": "Popliteal fossa",
+  "description": "Popliteal fossa in 3D: diamond-shaped boundaries, floor and roof, and contents (tibial nerve, popliteal vein and artery, common fibular nerve).",
+  "region": "lower_limb",
+  "highlight": [
+   "Popliteal fossa",
+   "Popliteal artery",
+   "Popliteal vein",
+   "Tibial nerve",
+   "Common fibular nerve",
+   "Small saphenous vein"
+  ],
+  "affected": [],
+  "context": [
+   "Semimembranosus muscle",
+   "Semitendinosus muscle",
+   "Long head of biceps femoris",
+   "Short head of biceps femoris",
+   "Medial head of gastrocnemius",
+   "Lateral head of gastrocnemius",
+   "Plantaris muscle",
+   "Popliteus muscle",
+   "Femur",
+   "Tibia",
+   "Fibula",
+   "Superior medial genicular artery",
+   "Superior lateral genicular artery",
+   "Medial sural cutaneous nerve",
+   "Sural communicating branch of common fibular nerve",
+   "Posterior femoral cutaneous nerve"
+  ],
+  "summary": "The popliteal fossa is a diamond-shaped space behind the knee. It is bounded by the hamstrings above and the two heads of gastrocnemius below, and contains (superficial to deep) the tibial nerve, popliteal vein and popliteal artery, with the common fibular nerve along its upper lateral border.",
+  "sections": [
+   {
+    "h": "Boundaries",
+    "items": [
+     "Superomedial: semimembranosus and semitendinosus.",
+     "Superolateral: biceps femoris.",
+     "Inferomedial: medial head of gastrocnemius.",
+     "Inferolateral: lateral head of gastrocnemius and plantaris.",
+     "Floor: popliteal surface of femur, capsule of knee joint with oblique popliteal ligament, and fascia over popliteus.",
+     "Roof: skin, superficial fascia with the small saphenous vein, and popliteal fascia."
+    ]
+   },
+   {
+    "h": "Contents",
+    "items": [
+     "Tibial nerve: most superficial of the central structures, running vertically down the middle.",
+     "Popliteal vein: deep to the nerve, receiving the small saphenous vein.",
+     "Popliteal artery: deepest, lying on the floor; gives genicular branches and ends at the lower border of popliteus.",
+     "Common fibular nerve: follows the medial border of biceps femoris to the neck of the fibula.",
+     "Popliteal lymph nodes, fat and cutaneous nerves (sural contributions, posterior femoral cutaneous nerve)."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Popliteal pulse is hard to feel; palpate deeply with the knee slightly flexed to relax the roof.",
+     "Popliteal artery aneurysm is the commonest peripheral aneurysm and may present as a pulsatile swelling.",
+     "Baker (popliteal) cyst: distended semimembranosus-gastrocnemius bursa communicating with the knee joint.",
+     "Common fibular nerve is vulnerable at the neck of the fibula (fracture, tight plaster), causing foot drop.",
+     "Supracondylar femoral fractures may damage the popliteal artery because it lies directly on the bone."
+    ]
+   }
+  ],
+  "mnemonic": "Contents from superficial to deep: NVA (Nerve, Vein, Artery), the artery being deepest on the floor.",
+  "faq": [
+   {
+    "q": "What is the deepest structure in the popliteal fossa?",
+    "a": "The popliteal artery, which lies directly on the floor of the fossa."
+   },
+   {
+    "q": "What are the boundaries of the popliteal fossa?",
+    "a": "Semimembranosus and semitendinosus superomedially, biceps femoris superolaterally, and the medial and lateral heads of gastrocnemius (with plantaris) inferiorly."
+   },
+   {
+    "q": "Which nerve runs along the lateral border of the popliteal fossa?",
+    "a": "The common fibular (peroneal) nerve, following the medial border of biceps femoris."
+   },
+   {
+    "q": "What is a Baker cyst?",
+    "a": "A fluid-filled swelling in the popliteal fossa, usually from the semimembranosus-gastrocnemius bursa communicating with the knee joint, often linked to arthritis."
+   },
+   {
+    "q": "How do you feel the popliteal pulse?",
+    "a": "With the patient supine and knee slightly flexed, press fingers of both hands deeply into the centre of the fossa against the back of the femur or tibia."
+   }
+  ],
+  "related": [
+   "foot-drop",
+   "sciatica-sciatic-nerve",
+   "muscles-of-the-thigh",
+   "muscles-of-the-leg",
+   "femoral-triangle"
+  ],
+  "bn": {
+   "h1": "Popliteal fossa (পপলিটিয়াল ফসা)",
+   "summary": "Popliteal fossa হলো হাঁটুর পেছনে diamond আকৃতির জায়গা। উপরে hamstring muscle আর নিচে gastrocnemius এর দুই head দিয়ে ঘেরা। ভেতরে superficial থেকে deep এর দিকে থাকে tibial nerve, popliteal vein আর popliteal artery (artery সবচেয়ে গভীরে), আর lateral পাশে common fibular nerve।"
+  }
+ },
+ {
+  "slug": "axilla",
+  "kind": "region",
+  "title": "Axilla in 3D: walls, apex, contents and lymph nodes",
+  "h1": "Axilla",
+  "description": "Axilla anatomy in 3D: apex, base and four walls, axillary artery and vein, brachial plexus cords and the five groups of axillary lymph nodes.",
+  "region": "upper_limb",
+  "highlight": [
+   "Axillary artery",
+   "Axillary vein",
+   "Posterior cord of brachial plexus",
+   "Pectoralis minor muscle",
+   "Clavicular head of pectoralis major muscle",
+   "Sternocostal head of pectoralis major muscle",
+   "Serratus anterior muscle",
+   "Subscapularis muscle",
+   "Latissimus dorsi muscle",
+   "Teres major muscle"
+  ],
+  "affected": [],
+  "context": [
+   "Clavicle",
+   "First rib",
+   "Scapula",
+   "Humerus",
+   "Subclavius muscle",
+   "Coracobrachialis muscle",
+   "Short head of biceps brachii",
+   "Long thoracic nerve",
+   "Thoracodorsal nerve",
+   "Medial pectoral nerve",
+   "Lateral pectoral nerve",
+   "Musculocutaneous nerve",
+   "Median nerve",
+   "Ulnar nerve",
+   "Radial nerve",
+   "Axillary nerve",
+   "Lateral thoracic artery",
+   "Subscapular artery",
+   "Thoraco-acromial artery",
+   "Cephalic vein",
+   "Intercostal nerves"
+  ],
+  "summary": "The axilla is a pyramid-shaped space between the upper arm and the side of the chest. It acts as a passageway for the axillary vessels and brachial plexus between the neck and the upper limb, and contains the axillary lymph nodes that drain the upper limb and most of the breast.",
+  "sections": [
+   {
+    "h": "Boundaries",
+    "items": [
+     "Apex (cervico-axillary canal): bounded by the clavicle, outer border of the first rib and superior border of the scapula.",
+     "Base: skin and axillary fascia of the armpit.",
+     "Anterior wall: pectoralis major, pectoralis minor, subclavius and clavipectoral fascia.",
+     "Posterior wall: subscapularis, teres major and latissimus dorsi.",
+     "Medial wall: serratus anterior over the upper ribs and intercostal spaces.",
+     "Lateral wall: intertubercular sulcus of humerus, with coracobrachialis and short head of biceps."
+    ]
+   },
+   {
+    "h": "Contents",
+    "items": [
+     "Axillary artery: from outer border of first rib to lower border of teres major; divided into three parts by pectoralis minor.",
+     "Axillary vein: medial to the artery, continuing as the subclavian vein at the first rib.",
+     "Cords and branches of the brachial plexus around the axillary artery.",
+     "Long thoracic nerve on the medial wall (on serratus anterior); intercostobrachial nerve crossing the space.",
+     "Axillary lymph nodes and fat."
+    ]
+   },
+   {
+    "h": "Axillary lymph nodes",
+    "items": [
+     "Anterior (pectoral): along lateral thoracic vessels; drain most of the breast.",
+     "Posterior (subscapular): along subscapular vessels.",
+     "Lateral (humeral): along axillary vein; drain the upper limb.",
+     "Central: in the fat of the axilla; receive from the above three.",
+     "Apical: at the apex; receive from all groups and drain to the subclavian trunk.",
+     "Surgical levels: I lateral to, II behind, III medial to pectoralis minor."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Axillary node clearance in breast cancer risks the long thoracic nerve (winged scapula) and thoracodorsal nerve (latissimus dorsi weakness).",
+     "Anterior shoulder dislocation can damage the axillary nerve.",
+     "Crutch palsy: pressure in the axilla compresses the radial nerve, causing wrist drop.",
+     "Scapular anastomosis allows collateral flow if the subclavian or axillary artery is blocked between the thyrocervical trunk and the subscapular artery."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What are the walls of the axilla?",
+    "a": "Anterior: pectoralis major and minor. Posterior: subscapularis, teres major and latissimus dorsi. Medial: serratus anterior. Lateral: intertubercular sulcus of humerus."
+   },
+   {
+    "q": "How many groups of axillary lymph nodes are there?",
+    "a": "Five: anterior (pectoral), posterior (subscapular), lateral (humeral), central and apical."
+   },
+   {
+    "q": "Which nerve runs on the medial wall of the axilla?",
+    "a": "The long thoracic nerve, on the surface of serratus anterior. Injury causes winging of the scapula."
+   },
+   {
+    "q": "Where does the axillary artery begin and end?",
+    "a": "It begins at the outer border of the first rib as a continuation of the subclavian artery and becomes the brachial artery at the lower border of teres major."
+   },
+   {
+    "q": "What forms the apex of the axilla?",
+    "a": "The clavicle in front, the outer border of the first rib medially and the superior border of the scapula behind."
+   }
+  ],
+  "related": [
+   "brachial-plexus",
+   "branches-of-axillary-artery",
+   "winged-scapula",
+   "quadrangular-space",
+   "rotator-cuff",
+   "axillary-nerve-injury",
+   "wrist-drop"
+  ],
+  "bn": {
+   "h1": "Axilla (বগল)",
+   "summary": "Axilla হলো বাহু আর বুকের পাশের মাঝে পিরামিড আকৃতির জায়গা। গলা থেকে হাতে যাওয়ার পথে axillary artery, vein আর brachial plexus এর cord গুলো এখান দিয়ে যায়। এখানে axillary lymph node থাকে, যেখানে হাত আর breast এর lymph যায়।"
+  }
+ },
+ {
+  "slug": "triangles-of-the-neck",
+  "kind": "region",
+  "title": "Triangles of the neck in 3D: anterior and posterior",
+  "h1": "Triangles of the neck",
+  "description": "Triangles of the neck in 3D: anterior (submental, submandibular, carotid, muscular) and posterior (occipital, subclavian) with boundaries and contents.",
+  "region": "head_neck",
+  "highlight": [
+   "Sternocleidomastoid muscle",
+   "Carotid triangle",
+   "Muscular triangle",
+   "Submandibular triangle",
+   "Submental triangle",
+   "Lateral region of neck",
+   "Anterior belly of digastric muscle",
+   "Posterior belly of digastric muscle",
+   "Omohyoid muscle",
+   "Descending part of trapezius muscle"
+  ],
+  "affected": [],
+  "context": [
+   "Mandible",
+   "Clavicle",
+   "Hyoid bone",
+   "Mylohyoid muscle",
+   "Internal jugular vein",
+   "Right common carotid artery",
+   "External carotid artery",
+   "Internal carotid artery",
+   "Vagus nerve (X)",
+   "Hypoglossal nerve (XII)",
+   "Accessory nerve (XI)",
+   "Submandibular gland",
+   "Facial artery",
+   "External jugular vein",
+   "Thyroid gland",
+   "Sternohyoid muscle",
+   "Sternothyroid muscle",
+   "Thyrohyoid muscle",
+   "Scalenus anterior muscle",
+   "Scalenus medius muscle",
+   "Levator scapulae",
+   "Splenius capitis muscle",
+   "Roots of brachial plexus",
+   "Greater supraclavicular fossa"
+  ],
+  "summary": "Sternocleidomastoid divides each side of the neck into an anterior and a posterior triangle. The anterior triangle is subdivided by the digastric and omohyoid muscles into submental, submandibular, carotid and muscular triangles; the posterior triangle is divided by the inferior belly of omohyoid into occipital and subclavian (supraclavicular) triangles.",
+  "sections": [
+   {
+    "h": "Anterior triangle",
+    "items": [
+     "Boundaries: midline of the neck, anterior border of sternocleidomastoid, lower border of the mandible.",
+     "Submental triangle (single, midline): both anterior bellies of digastric and the hyoid; floor mylohyoid; contains submental lymph nodes.",
+     "Submandibular (digastric) triangle: anterior and posterior bellies of digastric and the mandible; contains submandibular gland, facial artery and vein, hypoglossal nerve and nerve to mylohyoid.",
+     "Carotid triangle: sternocleidomastoid, superior belly of omohyoid and posterior belly of digastric; contains carotid bifurcation, internal jugular vein, vagus, hypoglossal nerve and ansa cervicalis.",
+     "Muscular triangle: midline, sternocleidomastoid and superior belly of omohyoid; contains infrahyoid muscles, thyroid and parathyroid glands."
+    ]
+   },
+   {
+    "h": "Posterior triangle",
+    "items": [
+     "Boundaries: posterior border of sternocleidomastoid, anterior border of trapezius, middle third of clavicle.",
+     "Roof: investing layer of deep cervical fascia (platysma superficial to it). Floor: prevertebral fascia over splenius capitis, levator scapulae and scalene muscles.",
+     "Occipital triangle (above omohyoid): accessory nerve, cervical plexus cutaneous branches, occipital artery at apex.",
+     "Subclavian (supraclavicular) triangle (below omohyoid): third part of subclavian artery, trunks of brachial plexus, external jugular vein, transverse cervical and suprascapular arteries.",
+     "Cutaneous branches of the cervical plexus emerge at the midpoint of the posterior border of sternocleidomastoid (nerve point of the neck)."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Accessory nerve is superficial in the posterior triangle and can be cut in lymph node biopsy, causing trapezius weakness and shoulder drooping.",
+     "Carotid pulse is felt in the carotid triangle at the anterior border of sternocleidomastoid at the level of the upper border of thyroid cartilage.",
+     "Carotid sinus massage at the bifurcation can slow the heart.",
+     "Internal jugular vein cannulation uses the triangle between the two heads of sternocleidomastoid.",
+     "Supraclavicular brachial plexus block and subclavian artery compression are done in the subclavian triangle."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What divides the neck into anterior and posterior triangles?",
+    "a": "The sternocleidomastoid muscle."
+   },
+   {
+    "q": "What are the subdivisions of the anterior triangle?",
+    "a": "Submental, submandibular (digastric), carotid and muscular triangles."
+   },
+   {
+    "q": "What is the most important nerve in the posterior triangle?",
+    "a": "The accessory nerve (XI), which crosses the triangle superficially on levator scapulae and is easily injured."
+   },
+   {
+    "q": "What are the contents of the carotid triangle?",
+    "a": "Common carotid bifurcation with internal and external carotid arteries, internal jugular vein, vagus nerve, hypoglossal nerve, ansa cervicalis and deep cervical lymph nodes."
+   },
+   {
+    "q": "Which triangle of the neck is unpaired?",
+    "a": "The submental triangle, which lies in the midline between the two anterior bellies of digastric."
+   }
+  ],
+  "related": [
+   "cranial-nerves",
+   "branches-of-external-carotid-artery",
+   "branches-of-the-aortic-arch",
+   "brachial-plexus",
+   "recurrent-laryngeal-nerve-injury"
+  ],
+  "bn": {
+   "h1": "গলার triangles (Triangles of the neck)",
+   "summary": "Sternocleidomastoid muscle গলার প্রতিটা পাশকে anterior আর posterior triangle এ ভাগ করে। Anterior triangle আবার submental, submandibular, carotid আর muscular এ ভাগ হয়। Posterior triangle কে omohyoid ভাগ করে occipital আর subclavian triangle এ, আর এখানে accessory nerve খুব superficial থাকে।"
+  }
+ },
+ {
+  "slug": "anatomical-snuffbox",
+  "kind": "region",
+  "title": "Anatomical snuffbox in 3D: boundaries, floor and contents",
+  "h1": "Anatomical snuffbox",
+  "description": "Anatomical snuffbox in 3D: tendon boundaries (APL, EPB, EPL), scaphoid floor, radial artery contents and why snuffbox tenderness means scaphoid fracture.",
+  "region": "upper_limb",
+  "highlight": [
+   "Radial foveola",
+   "Abductor pollicis longus",
+   "Extensor pollicis brevis",
+   "Extensor pollicis longus",
+   "Radial artery",
+   "Scaphoid bone"
+  ],
+  "affected": [],
+  "context": [
+   "Trapezium bone",
+   "Radius",
+   "First metacarpal bone",
+   "Superficial branch of radial nerve",
+   "Cephalic vein",
+   "Dorsal venous network of hand",
+   "Extensor carpi radialis longus",
+   "Extensor carpi radialis brevis"
+  ],
+  "summary": "The anatomical snuffbox is a triangular hollow on the radial side of the wrist, seen when the thumb is extended. It lies between the tendons of abductor pollicis longus and extensor pollicis brevis laterally and extensor pollicis longus medially. Its floor is the scaphoid and trapezium, and the radial artery crosses it.",
+  "sections": [
+   {
+    "h": "Boundaries",
+    "items": [
+     "Lateral (radial, anterior) border: tendons of abductor pollicis longus and extensor pollicis brevis.",
+     "Medial (ulnar, posterior) border: tendon of extensor pollicis longus.",
+     "Proximal: styloid process of the radius.",
+     "Floor: scaphoid and trapezium (base of first metacarpal distally).",
+     "Roof: skin and superficial fascia."
+    ]
+   },
+   {
+    "h": "Contents",
+    "items": [
+     "Radial artery, crossing the floor deep to the tendons on its way to the dorsum and first web space.",
+     "In the roof: origin of the cephalic vein from the dorsal venous network.",
+     "In the roof: superficial branch of the radial nerve, which can be felt rolling over the EPL tendon."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Tenderness in the snuffbox after a fall on an outstretched hand suggests scaphoid fracture, even if the first X-ray is normal.",
+     "The scaphoid blood supply enters distally, so waist fractures can cause avascular necrosis of the proximal pole.",
+     "Radial artery pulse can be felt in the snuffbox.",
+     "The cephalic vein here is a common cannulation site; the superficial radial nerve can be injured by needles or tight bands (Wartenberg syndrome)."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What are the boundaries of the anatomical snuffbox?",
+    "a": "Laterally the tendons of abductor pollicis longus and extensor pollicis brevis, medially the tendon of extensor pollicis longus, and proximally the radial styloid."
+   },
+   {
+    "q": "What bone forms the floor of the anatomical snuffbox?",
+    "a": "Mainly the scaphoid, with the trapezium distally."
+   },
+   {
+    "q": "What artery passes through the anatomical snuffbox?",
+    "a": "The radial artery, on its way from the front of the wrist to the dorsum of the hand."
+   },
+   {
+    "q": "Why does snuffbox tenderness matter?",
+    "a": "It is the classic sign of a scaphoid fracture, which can be missed on early X-rays and can lead to avascular necrosis or non-union."
+   }
+  ],
+  "related": [
+   "carpal-bones",
+   "muscles-of-the-forearm",
+   "carpal-tunnel",
+   "wrist-drop"
+  ],
+  "bn": {
+   "h1": "Anatomical snuffbox (অ্যানাটমিক্যাল স্নাফবক্স)",
+   "summary": "বুড়ো আঙুল টানটান করলে কব্জির radial দিকে যে ত্রিভুজ গর্ত দেখা যায়, সেটাই anatomical snuffbox। এর একদিকে APL আর EPB tendon, অন্যদিকে EPL tendon। Floor এ scaphoid আর trapezium, আর ভেতর দিয়ে radial artery যায়। এখানে ব্যথা মানে scaphoid fracture সন্দেহ।"
+  }
+ },
+ {
+  "slug": "coronary-arteries",
+  "kind": "region",
+  "title": "Coronary arteries in 3D: RCA, LAD, circumflex and veins",
+  "h1": "Coronary arteries",
+  "description": "Coronary arteries in 3D: right and left coronary artery, LAD, circumflex, dominance, territories and cardiac veins draining to the coronary sinus.",
+  "region": "thorax",
+  "highlight": [
+   "Right coronary artery",
+   "Left coronary artery",
+   "Anterior interventricular artery",
+   "Circumflex artery of heart",
+   "Right inferolateral branch of right coronary artery",
+   "Septal branches of anterior interventricular artery"
+  ],
+  "affected": [],
+  "context": [
+   "Ascending aorta",
+   "Right coronary leaflet",
+   "Left coronary leaflet",
+   "Non-coronary leaflet",
+   "Right atrium",
+   "Right ventricle",
+   "Left atrium",
+   "Left ventricle",
+   "Coronary sinus",
+   "Great cardiac vein",
+   "Middle cardiac vein",
+   "Pulmonary trunk"
+  ],
+  "summary": "The heart is supplied by the right and left coronary arteries, which arise from the right and left aortic sinuses just above the aortic valve. The left coronary artery divides into the left anterior descending (anterior interventricular) and circumflex arteries. Most cardiac venous blood returns through the coronary sinus into the right atrium.",
+  "sections": [
+   {
+    "h": "Right coronary artery (RCA)",
+    "items": [
+     "Arises from the right aortic sinus and runs in the right atrioventricular (coronary) groove.",
+     "Sinoatrial nodal branch in most people.",
+     "Right marginal branch along the inferior border of the heart.",
+     "Atrioventricular nodal branch in most people (right dominant).",
+     "Posterior interventricular (posterior descending) artery in right-dominant hearts.",
+     "Supplies right atrium, most of right ventricle, inferior part of left ventricle and posterior septum."
+    ]
+   },
+   {
+    "h": "Left coronary artery (LCA)",
+    "items": [
+     "Arises from the left aortic sinus; short left main stem passes between pulmonary trunk and left auricle.",
+     "Left anterior descending (anterior interventricular) artery: runs in the anterior interventricular groove; gives diagonal branches to the left ventricle and septal branches to the anterior two-thirds of the septum.",
+     "Circumflex artery: runs in the left atrioventricular groove; gives obtuse marginal branches to the lateral left ventricle.",
+     "Supplies left atrium, most of left ventricle and anterior septum including the bundle branches."
+    ]
+   },
+   {
+    "h": "Dominance and veins",
+    "items": [
+     "Dominance is defined by which artery gives the posterior interventricular artery: right dominant in most people, with smaller left-dominant and co-dominant groups.",
+     "Great cardiac vein runs with the LAD then the circumflex; middle cardiac vein runs with the posterior interventricular artery; small cardiac vein runs in the right atrioventricular groove with the right coronary artery.",
+     "These drain into the coronary sinus in the posterior atrioventricular groove, which opens into the right atrium.",
+     "Anterior cardiac veins and the smallest (Thebesian) veins drain directly into the chambers."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "LAD is the most commonly occluded coronary artery; it causes anterior myocardial infarction (ECG leads V1-V4).",
+     "RCA occlusion causes inferior infarction (II, III, aVF) and may cause bradycardia or heart block from nodal ischaemia.",
+     "Circumflex occlusion causes lateral infarction (I, aVL, V5-V6).",
+     "Coronary flow to the left ventricle occurs mainly during diastole.",
+     "Bypass grafts commonly use the left internal thoracic artery and great saphenous vein."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What are the main branches of the left coronary artery?",
+    "a": "The left anterior descending (anterior interventricular) artery and the circumflex artery. A third branch, the ramus intermedius, is present in some people."
+   },
+   {
+    "q": "What is coronary dominance?",
+    "a": "It describes which coronary artery gives off the posterior interventricular artery. Most people are right dominant."
+   },
+   {
+    "q": "Which artery supplies the SA node?",
+    "a": "Usually the right coronary artery, through the sinoatrial nodal branch; in a minority it comes from the circumflex artery."
+   },
+   {
+    "q": "Why is the LAD called the widow maker?",
+    "a": "It supplies a large part of the left ventricle and septum, so proximal occlusion causes a large anterior infarction with high mortality."
+   },
+   {
+    "q": "Where does the coronary sinus drain?",
+    "a": "Into the right atrium, between the opening of the inferior vena cava and the tricuspid orifice."
+   }
+  ],
+  "related": [
+   "heart-chambers-and-valves",
+   "branches-of-the-aortic-arch",
+   "lobes-and-segments-of-the-lungs"
+  ],
+  "bn": {
+   "h1": "Coronary arteries (হার্টের ধমনী)",
+   "summary": "হার্টকে রক্ত দেয় right আর left coronary artery, যেগুলো aortic valve এর ঠিক উপরে aortic sinus থেকে বের হয়। Left coronary ভাগ হয়ে LAD (anterior interventricular) আর circumflex হয়। হার্টের বেশিরভাগ venous blood coronary sinus দিয়ে right atrium এ ফেরে।"
+  }
+ },
+ {
+  "slug": "portal-vein-portocaval-anastomosis",
+  "kind": "region",
+  "title": "Portal vein and portocaval anastomoses in 3D",
+  "h1": "Portal vein and portocaval anastomoses",
+  "description": "Hepatic portal vein in 3D: formation, tributaries and the portocaval anastomosis sites behind oesophageal varices, caput medusae and rectal varices.",
+  "region": "abdomen_pelvis",
+  "highlight": [
+   "Hepatic portal vein",
+   "Splenic vein",
+   "Superior mesenteric vein",
+   "Inferior mesenteric vein",
+   "Oesophagus",
+   "Azygos vein",
+   "Hemi-azygos vein",
+   "Umbilicus",
+   "Superficial epigastric vein",
+   "Inferior epigastric vein"
+  ],
+  "affected": [],
+  "context": [
+   "Liver",
+   "Pancreas",
+   "Stomach",
+   "Duodenum",
+   "Right gastro-omental vein",
+   "Left gastro-omental vein",
+   "Middle colic vein",
+   "Right colic vein",
+   "Sigmoid veins",
+   "Inferior vena cava (abdominal part)",
+   "Internal iliac vein",
+   "Anal region",
+   "Hepatic veins",
+   "Left renal vein"
+  ],
+  "summary": "The hepatic portal vein carries blood from the gut, spleen, pancreas and gallbladder to the liver. It forms behind the neck of the pancreas by union of the superior mesenteric and splenic veins. Where portal and systemic veins meet (portocaval anastomoses), raised portal pressure opens collaterals, causing oesophageal varices, caput medusae and anorectal varices.",
+  "sections": [
+   {
+    "h": "Formation and course",
+    "items": [
+     "Formed behind the neck of the pancreas at about L2 by union of the superior mesenteric and splenic veins.",
+     "The inferior mesenteric vein usually drains into the splenic vein.",
+     "Runs upward behind the first part of the duodenum, then in the free edge of the lesser omentum (hepatoduodenal ligament), posterior to the bile duct and hepatic artery.",
+     "Divides at the porta hepatis into right and left branches; it is about 8 cm long and has no valves.",
+     "Direct tributaries include left and right gastric veins, cystic veins and paraumbilical veins.",
+     "It carries about 75% of the blood reaching the liver (the hepatic artery the rest) but only roughly half of its oxygen; blood leaves via hepatic veins into the IVC."
+    ]
+   },
+   {
+    "h": "Sites of portocaval anastomosis",
+    "items": [
+     "Lower oesophagus: left gastric vein (portal) with oesophageal veins draining to azygos (systemic); gives oesophageal varices.",
+     "Anorectal junction: superior rectal vein (portal) with middle and inferior rectal veins (systemic); gives anorectal varices.",
+     "Umbilicus: paraumbilical veins (portal) with superficial and inferior epigastric veins (systemic); gives caput medusae.",
+     "Retroperitoneum: colic and splenic veins with renal, lumbar and other posterior abdominal wall veins.",
+     "Bare area of liver: portal tributaries in the liver with phrenic (diaphragmatic) veins."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Portal hypertension is most often caused by liver cirrhosis; schistosomiasis is an important cause in some regions.",
+     "Rupture of oesophageal varices causes massive haematemesis and is a medical emergency.",
+     "Splenomegaly and ascites accompany portal hypertension.",
+     "Anorectal varices are different from haemorrhoids, which are vascular cushions.",
+     "A TIPS shunt connects portal and hepatic veins through the liver to reduce portal pressure."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How is the portal vein formed?",
+    "a": "By union of the superior mesenteric vein and splenic vein behind the neck of the pancreas, at about the level of L2."
+   },
+   {
+    "q": "What are the main sites of portocaval anastomosis?",
+    "a": "Lower oesophagus, anorectal junction, umbilicus (paraumbilical veins), retroperitoneum and the bare area of the liver."
+   },
+   {
+    "q": "What is caput medusae?",
+    "a": "Dilated veins radiating from the umbilicus, formed when portal blood flows through the paraumbilical veins into the systemic veins of the anterior abdominal wall."
+   },
+   {
+    "q": "Which veins form oesophageal varices?",
+    "a": "Oesophageal tributaries of the left gastric vein (portal) anastomosing with oesophageal veins that drain to the azygos system (systemic)."
+   },
+   {
+    "q": "Does the portal vein have valves?",
+    "a": "No. The portal venous system is valveless, which allows blood to reverse flow into systemic veins when portal pressure rises."
+   }
+  ],
+  "related": [
+   "branches-of-abdominal-aorta",
+   "inguinal-canal",
+   "coronary-arteries"
+  ],
+  "bn": {
+   "h1": "Portal vein আর portocaval anastomosis",
+   "summary": "Hepatic portal vein পাকস্থলী, অন্ত্র, spleen আর pancreas থেকে রক্ত liver এ নিয়ে যায়। Pancreas এর neck এর পেছনে superior mesenteric আর splenic vein মিলে এটা তৈরি হয়। Portal pressure বাড়লে portal আর systemic vein এর সংযোগস্থলে oesophageal varices, caput medusae আর anorectal varices হয়।"
+  }
+ },
+ {
+  "slug": "quadrangular-space",
+  "kind": "region",
+  "title": "Quadrangular space in 3D: boundaries and axillary nerve",
+  "h1": "Quadrangular space",
+  "description": "Quadrangular space in 3D: boundaries (teres minor, teres major, long head of triceps, humerus), axillary nerve and posterior circumflex humeral vessels.",
+  "region": "upper_limb",
+  "highlight": [
+   "Axillary nerve",
+   "Posterior circumflex humeral artery",
+   "Posterior circumflex humeral vein",
+   "Teres minor muscle",
+   "Teres major muscle",
+   "Long head of triceps brachii",
+   "Humerus"
+  ],
+  "affected": [],
+  "context": [
+   "Scapula",
+   "Subscapularis muscle",
+   "Scapular spinal part of deltoid muscle",
+   "Acromial part of deltoid muscle",
+   "Lateral head of triceps brachii",
+   "Circumflex scapular artery",
+   "Deep brachial artery",
+   "Radial nerve",
+   "Anterior circumflex humeral artery"
+  ],
+  "summary": "The quadrangular space is an intermuscular gap behind the shoulder through which the axillary nerve and posterior circumflex humeral vessels pass from the axilla to the back of the shoulder. It is bounded by teres minor above, teres major below, the long head of triceps medially and the surgical neck of the humerus laterally.",
+  "sections": [
+   {
+    "h": "Boundaries",
+    "items": [
+     "Superior: teres minor (seen from behind); subscapularis when viewed from the front.",
+     "Inferior: teres major.",
+     "Medial: long head of triceps brachii.",
+     "Lateral: surgical neck of the humerus."
+    ]
+   },
+   {
+    "h": "Contents",
+    "items": [
+     "Axillary nerve (C5-C6) from the posterior cord.",
+     "Posterior circumflex humeral artery and vein.",
+     "After passing through, the axillary nerve supplies deltoid and teres minor and gives the superior lateral cutaneous nerve of the arm."
+    ]
+   },
+   {
+    "h": "Neighbouring spaces",
+    "items": [
+     "Upper triangular space: teres minor, teres major and long head of triceps; transmits the circumflex scapular artery.",
+     "Lower triangular space (triangular interval): teres major, long head of triceps and lateral head of triceps or humerus; transmits the radial nerve and profunda brachii artery."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Fracture of the surgical neck of the humerus or anterior shoulder dislocation can injure the axillary nerve.",
+     "Axillary nerve injury: weak abduction beyond the first 15 degrees, flattened shoulder contour and numbness over the regimental badge area.",
+     "Quadrilateral space syndrome: compression of the axillary nerve and vessels by fibrous bands or hypertrophied muscles, typically in overhead athletes."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What passes through the quadrangular space?",
+    "a": "The axillary nerve and the posterior circumflex humeral artery and vein."
+   },
+   {
+    "q": "What are the boundaries of the quadrangular space?",
+    "a": "Teres minor above, teres major below, long head of triceps medially and the surgical neck of the humerus laterally."
+   },
+   {
+    "q": "What passes through the triangular interval?",
+    "a": "The radial nerve and the profunda brachii (deep brachial) artery."
+   },
+   {
+    "q": "How is the axillary nerve tested?",
+    "a": "Check sensation over the regimental badge area on the lateral upper arm and test deltoid power in abduction."
+   }
+  ],
+  "related": [
+   "axillary-nerve-injury",
+   "rotator-cuff",
+   "axilla",
+   "brachial-plexus",
+   "im-injection-sites"
+  ],
+  "bn": {
+   "h1": "Quadrangular space (কোয়াড্রাঙ্গুলার স্পেস)",
+   "summary": "Quadrangular space হলো কাঁধের পেছনে তিনটা muscle আর humerus এর মাঝের একটা চারকোনা ফাঁক। উপরে teres minor, নিচে teres major, medial এ triceps এর long head আর lateral এ humerus এর surgical neck। এর ভেতর দিয়ে axillary nerve আর posterior circumflex humeral vessel যায়।"
+  }
+ },
+ {
+  "slug": "cavernous-sinus",
+  "kind": "region",
+  "title": "Cavernous sinus in 3D: contents, relations and thrombosis",
+  "h1": "Cavernous sinus",
+  "description": "Cavernous sinus in 3D: lateral wall nerves (III, IV, V1, V2), internal carotid and abducens inside, connections and cavernous sinus thrombosis.",
+  "region": "head_neck",
+  "highlight": [
+   "Cavernous sinus",
+   "Internal carotid artery",
+   "Oculomotor nerve (III)",
+   "Trochlear nerve (IV)",
+   "Ophthalmic nerve",
+   "Maxillary nerve",
+   "Abducens nerve (VI)"
+  ],
+  "affected": [],
+  "context": [
+   "Sphenoid bone",
+   "Sinus of sphenoid bone",
+   "Adenohypophysis",
+   "Neurohypophysis",
+   "Optic chiasm",
+   "Superior ophthalmic vein",
+   "Inferior ophthalmic vein",
+   "Anterior intercavernous sinus",
+   "Posterior intercavernous sinus",
+   "Superior petrosal sinus",
+   "Inferior petrosal sinus",
+   "Facial vein",
+   "Angular vein"
+  ],
+  "summary": "The cavernous sinuses are paired dural venous sinuses on either side of the body of the sphenoid and the pituitary gland. The internal carotid artery and abducens nerve run through the sinus, while the oculomotor, trochlear, ophthalmic and maxillary nerves lie in its lateral wall.",
+  "sections": [
+   {
+    "h": "Contents",
+    "items": [
+     "Lateral wall, from above down: oculomotor (III), trochlear (IV), ophthalmic (V1) and maxillary (V2) nerves.",
+     "Within the sinus: internal carotid artery with its sympathetic plexus, and the abducens nerve (VI) lateral to the artery.",
+     "Medial: pituitary gland and sphenoid sinus. The two sinuses are joined by intercavernous sinuses."
+    ]
+   },
+   {
+    "h": "Connections",
+    "items": [
+     "Receives: superior and inferior ophthalmic veins, sphenoparietal sinus and superficial middle cerebral vein.",
+     "Drains: superior petrosal sinus to the transverse/sigmoid sinus and inferior petrosal sinus to the internal jugular vein.",
+     "Communicates with the facial vein through the ophthalmic veins and with the pterygoid plexus through emissary veins."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Infection from the danger area of the face (around the nose and upper lip) can spread via facial and ophthalmic veins, causing cavernous sinus thrombosis.",
+     "Thrombosis gives proptosis, chemosis, ophthalmoplegia (abducens often first), and sensory loss in V1 and V2.",
+     "Carotid-cavernous fistula causes pulsatile exophthalmos, a bruit and chemosis.",
+     "Pituitary tumours can extend laterally into the sinus and affect the cranial nerves."
+    ]
+   }
+  ],
+  "mnemonic": "O TOM CAT: the lateral wall holds O-T-O-M (Oculomotor, Trochlear, Ophthalmic, Maxillary); inside lie C-A (internal Carotid, Abducens). The final T just completes the word.",
+  "faq": [
+   {
+    "q": "What passes through the cavernous sinus?",
+    "a": "The internal carotid artery and abducens nerve pass through it; the oculomotor, trochlear, ophthalmic and maxillary nerves lie in its lateral wall."
+   },
+   {
+    "q": "Which nerve is first affected in cavernous sinus thrombosis?",
+    "a": "Often the abducens nerve, because it lies free within the sinus beside the internal carotid artery."
+   },
+   {
+    "q": "Why is the area around the nose called the danger triangle?",
+    "a": "Its veins connect to the cavernous sinus through the valveless facial and ophthalmic veins, so infection can spread inward."
+   },
+   {
+    "q": "Is the mandibular nerve in the cavernous sinus?",
+    "a": "No. V3 leaves through the foramen ovale and does not run in the cavernous sinus wall."
+   }
+  ],
+  "related": [
+   "cranial-nerves",
+   "circle-of-willis",
+   "trigeminal-neuralgia",
+   "bones-of-the-skull"
+  ],
+  "bn": {
+   "h1": "Cavernous sinus (ক্যাভার্নাস সাইনাস)",
+   "summary": "Cavernous sinus হলো sphenoid bone আর pituitary gland এর দুই পাশে একজোড়া dural venous sinus। ভেতর দিয়ে internal carotid artery আর abducens nerve যায়, আর lateral wall এ থাকে III, IV, V1 আর V2। মুখের danger area থেকে infection এখানে গেলে cavernous sinus thrombosis হয়।"
+  }
+ },
+ {
+  "slug": "muscles-of-the-arm",
+  "kind": "list",
+  "title": "Muscles of the arm in 3D: origin, insertion, nerve, action",
+  "h1": "Muscles of the arm",
+  "description": "All muscles of the upper arm in 3D: biceps, brachialis, coracobrachialis, triceps and anconeus with origin, insertion, nerve supply and action.",
+  "region": "upper_limb",
+  "highlight": [
+   "Long head of biceps brachii",
+   "Short head of biceps brachii",
+   "Brachialis muscle",
+   "Coracobrachialis muscle",
+   "Long head of triceps brachii",
+   "Lateral head of triceps brachii",
+   "Medial head of triceps brachii",
+   "Anconeus muscle"
+  ],
+  "affected": [],
+  "context": [
+   "Humerus",
+   "Scapula",
+   "Radius",
+   "Ulna",
+   "Musculocutaneous nerve",
+   "Radial nerve",
+   "Brachial artery",
+   "Deep brachial artery"
+  ],
+  "summary": "The arm has an anterior (flexor) compartment of biceps brachii, brachialis and coracobrachialis, supplied by the musculocutaneous nerve, and a posterior (extensor) compartment of triceps brachii, supplied by the radial nerve. Anconeus, at the back of the elbow, helps triceps.",
+  "sections": [
+   {
+    "h": "Complete list",
+    "items": [
+     "Coracobrachialis: tip of coracoid process → middle of medial humeral shaft; musculocutaneous nerve (C5-C7); flexes and adducts arm.",
+     "Biceps brachii: short head from coracoid tip, long head from supraglenoid tubercle → radial tuberosity and bicipital aponeurosis; musculocutaneous (C5-C6); supinates forearm, flexes elbow and shoulder.",
+     "Brachialis: distal half of anterior humerus → coronoid process and ulnar tuberosity; musculocutaneous (small lateral part from radial nerve); main flexor of elbow.",
+     "Triceps brachii: long head from infraglenoid tubercle, lateral head from posterior humerus above radial groove, medial head below radial groove → olecranon; radial nerve (C6-C8); extends elbow, long head also extends arm.",
+     "Anconeus: lateral epicondyle → lateral olecranon and upper posterior ulna; radial nerve; assists elbow extension and stabilises the joint."
+    ]
+   },
+   {
+    "h": "Compartments and nerves",
+    "items": [
+     "Anterior compartment: musculocutaneous nerve pierces coracobrachialis, runs between biceps and brachialis, then becomes the lateral cutaneous nerve of the forearm.",
+     "Posterior compartment: radial nerve runs in the radial (spiral) groove with the profunda brachii artery, between the lateral and medial heads of triceps.",
+     "The long head of biceps tendon runs inside the shoulder joint capsule over the humeral head, then leaves in the intertubercular sulcus."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Rupture of the long head of biceps tendon gives a Popeye bulge in the arm.",
+     "Biceps reflex tests C5-C6; triceps reflex tests mainly C7 (C7-C8).",
+     "Midshaft humerus fracture can injure the radial nerve in the spiral groove, causing wrist drop while triceps is often spared.",
+     "Biceps is the strongest supinator when the elbow is flexed."
+    ]
+   }
+  ],
+  "mnemonic": "BBC for anterior arm: Biceps, Brachialis, Coracobrachialis, all musculocutaneous.",
+  "faq": [
+   {
+    "q": "What are the muscles of the anterior compartment of the arm?",
+    "a": "Biceps brachii, brachialis and coracobrachialis, all supplied by the musculocutaneous nerve."
+   },
+   {
+    "q": "Which is the main flexor of the elbow?",
+    "a": "Brachialis, which flexes the elbow in all positions of the forearm. Biceps adds power mainly when the forearm is supinated."
+   },
+   {
+    "q": "What nerve supplies triceps?",
+    "a": "The radial nerve (C6-C8), with branches arising both in the axilla and in the spiral groove."
+   },
+   {
+    "q": "Where does biceps brachii insert?",
+    "a": "On the radial tuberosity, with the bicipital aponeurosis passing medially into the deep fascia of the forearm."
+   }
+  ],
+  "related": [
+   "muscles-of-the-forearm",
+   "cubital-fossa",
+   "brachial-plexus",
+   "wrist-drop",
+   "rotator-cuff",
+   "dermatomes-myotomes-upper-limb"
+  ],
+  "bn": {
+   "h1": "বাহুর muscle সমূহ (Muscles of the arm)",
+   "summary": "বাহুর সামনের compartment এ থাকে biceps brachii, brachialis আর coracobrachialis, যাদের nerve হলো musculocutaneous। পেছনের compartment এ থাকে triceps brachii, যার nerve radial nerve। কনুইয়ের পেছনে anconeus triceps কে সাহায্য করে।"
+  }
+ },
+ {
+  "slug": "muscles-of-the-forearm",
+  "kind": "list",
+  "title": "Muscles of the forearm in 3D: flexors and extensors list",
+  "h1": "Muscles of the forearm",
+  "description": "All forearm muscles in 3D: superficial and deep flexors and extensors with origin, insertion, nerve supply (median, ulnar, radial) and action.",
+  "region": "upper_limb",
+  "highlight": [
+   "Superficial head of pronator teres",
+   "Deep head of pronator teres",
+   "Flexor carpi radialis",
+   "Palmaris longus muscle",
+   "Humeral head of flexor carpi ulnaris",
+   "Ulnar head of flexor carpi ulnaris",
+   "Humero-ulnar head of flexor digitorum superficialis",
+   "Radial head of flexor digitorum superficialis",
+   "Flexor digitorum profundus",
+   "Flexor pollicis longus",
+   "Pronator quadratus",
+   "Brachioradialis muscle",
+   "Extensor carpi radialis longus",
+   "Extensor carpi radialis brevis",
+   "Extensor digitorum",
+   "Extensor digiti minimi",
+   "Humeral head of extensor carpi ulnaris",
+   "Ulnar head of extensor carpi ulnaris",
+   "Supinator",
+   "Abductor pollicis longus",
+   "Extensor pollicis brevis",
+   "Extensor pollicis longus",
+   "Extensor indicis"
+  ],
+  "affected": [],
+  "context": [
+   "Humerus",
+   "Radius",
+   "Ulna",
+   "Anconeus muscle",
+   "Median nerve",
+   "Ulnar nerve",
+   "Radial nerve",
+   "Anterior interosseous nerve of forearm",
+   "Posterior interosseous nerve of forearm",
+   "Deep branch of radial nerve",
+   "Radial artery",
+   "Ulnar artery"
+  ],
+  "summary": "The forearm has an anterior flexor-pronator compartment, mostly arising from the medial epicondyle and supplied by the median nerve (except FCU and the medial half of FDP, supplied by the ulnar nerve), and a posterior extensor-supinator compartment, mostly arising from the lateral epicondyle and supplied by the radial nerve and its posterior interosseous branch.",
+  "sections": [
+   {
+    "h": "Anterior compartment (flexors)",
+    "items": [
+     "Pronator teres: medial epicondyle and coronoid process → middle of lateral radius; median nerve; pronates, flexes elbow.",
+     "Flexor carpi radialis: medial epicondyle → bases of 2nd and 3rd metacarpals; median; flexes and abducts wrist.",
+     "Palmaris longus: medial epicondyle → flexor retinaculum and palmar aponeurosis; median; weak wrist flexor, absent in a minority.",
+     "Flexor carpi ulnaris: medial epicondyle and olecranon/posterior ulna → pisiform, hook of hamate, 5th metacarpal; ulnar nerve; flexes and adducts wrist.",
+     "Flexor digitorum superficialis: medial epicondyle, coronoid and anterior radius → middle phalanges of fingers 2-5; median; flexes PIP joints.",
+     "Flexor digitorum profundus: anterior and medial ulna and interosseous membrane → distal phalanges 2-5; lateral half anterior interosseous (median), medial half ulnar; flexes DIP joints.",
+     "Flexor pollicis longus: anterior radius and interosseous membrane → distal phalanx of thumb; anterior interosseous nerve; flexes thumb IP joint.",
+     "Pronator quadratus: distal anterior ulna → distal anterior radius; anterior interosseous nerve; main pronator."
+    ]
+   },
+   {
+    "h": "Posterior compartment (extensors)",
+    "items": [
+     "Brachioradialis: lateral supracondylar ridge → base of radial styloid; radial nerve; flexes elbow in mid-prone position.",
+     "Extensor carpi radialis longus: lateral supracondylar ridge → base of 2nd metacarpal; radial nerve; extends and abducts wrist.",
+     "Extensor carpi radialis brevis: lateral epicondyle → base of 3rd metacarpal; deep branch of radial nerve; extends and abducts wrist.",
+     "Extensor digitorum: lateral epicondyle → extensor expansions of fingers 2-5; posterior interosseous nerve; extends fingers and wrist.",
+     "Extensor digiti minimi: lateral epicondyle → extensor expansion of little finger; posterior interosseous nerve.",
+     "Extensor carpi ulnaris: lateral epicondyle and posterior ulna → base of 5th metacarpal; posterior interosseous; extends and adducts wrist.",
+     "Supinator: lateral epicondyle, ligaments and supinator crest of ulna → proximal lateral radius; deep branch of radial nerve; supinates.",
+     "Abductor pollicis longus: posterior ulna, radius, interosseous membrane → base of 1st metacarpal; posterior interosseous; abducts thumb.",
+     "Extensor pollicis brevis: posterior radius → base of proximal phalanx of thumb; posterior interosseous; extends thumb MCP.",
+     "Extensor pollicis longus: posterior ulna → base of distal phalanx of thumb, hooking around the dorsal (Lister) tubercle; posterior interosseous; extends thumb IP.",
+     "Extensor indicis: posterior ulna → extensor expansion of index finger; posterior interosseous."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Lateral epicondylitis (tennis elbow): tendinopathy of the common extensor origin, especially ECRB.",
+     "Medial epicondylitis (golfer's elbow): common flexor origin.",
+     "Anterior interosseous nerve palsy: cannot make the OK sign (FPL and lateral FDP weak), no sensory loss.",
+     "Posterior interosseous nerve palsy: finger and thumb drop without true wrist drop (ECRL spared), no sensory loss.",
+     "De Quervain tenosynovitis affects APL and EPB tendons in the first extensor compartment; Finkelstein test is positive."
+    ]
+   }
+  ],
+  "mnemonic": "Place the thenar eminence of your opposite hand on the medial epicondyle: thumb, index, middle and ring fingers point along pronator teres, flexor carpi radialis, palmaris longus and flexor carpi ulnaris.",
+  "faq": [
+   {
+    "q": "Which forearm flexors are supplied by the ulnar nerve?",
+    "a": "Flexor carpi ulnaris and the medial half of flexor digitorum profundus. All other anterior forearm muscles are supplied by the median nerve or its anterior interosseous branch."
+   },
+   {
+    "q": "What are the deep muscles of the posterior forearm?",
+    "a": "Supinator, abductor pollicis longus, extensor pollicis brevis, extensor pollicis longus and extensor indicis."
+   },
+   {
+    "q": "Which muscle is involved in tennis elbow?",
+    "a": "Mainly extensor carpi radialis brevis at the common extensor origin on the lateral epicondyle."
+   },
+   {
+    "q": "What are the main pronators and supinators?",
+    "a": "Pronators: pronator teres and pronator quadratus. Supinators: supinator and biceps brachii."
+   },
+   {
+    "q": "How many muscles are in the forearm?",
+    "a": "Usually 20: 8 in the anterior compartment and 12 in the posterior compartment if anconeus is included."
+   }
+  ],
+  "related": [
+   "muscles-of-the-hand",
+   "muscles-of-the-arm",
+   "carpal-tunnel",
+   "anatomical-snuffbox",
+   "wrist-drop",
+   "claw-hand",
+   "cubital-fossa"
+  ],
+  "bn": {
+   "h1": "Forearm এর muscle সমূহ",
+   "summary": "Forearm এর সামনের compartment এ flexor আর pronator muscle থাকে, বেশিরভাগ medial epicondyle থেকে শুরু হয় আর median nerve supply দেয় (FCU আর FDP এর medial অর্ধেক বাদে, ওগুলো ulnar)। পেছনের compartment এ extensor আর supinator থাকে, lateral epicondyle থেকে শুরু, আর radial nerve ও posterior interosseous nerve supply দেয়।"
+  }
+ },
+ {
+  "slug": "muscles-of-the-hand",
+  "kind": "list",
+  "title": "Muscles of the hand in 3D: thenar, hypothenar, interossei",
+  "h1": "Muscles of the hand",
+  "description": "Intrinsic hand muscles in 3D: thenar, hypothenar, adductor pollicis, lumbricals and interossei with attachments, nerve supply and actions.",
+  "region": "upper_limb",
+  "highlight": [
+   "Abductor pollicis brevis",
+   "Superficial head of flexor pollicis brevis",
+   "Deep head of flexor pollicis brevis",
+   "Opponens pollicis muscle",
+   "Oblique head of adductor pollicis",
+   "Transverse head of adductor pollicis",
+   "Abductor digiti minimi of hand",
+   "Flexor digiti minimi of hand",
+   "Opponens digiti minimi muscle of hand",
+   "Lumbrical muscles of hand",
+   "Palmar interossei muscles",
+   "Dorsal interossei muscles of hand"
+  ],
+  "affected": [],
+  "context": [
+   "Scaphoid bone",
+   "Trapezium bone",
+   "Pisiform bone",
+   "Hamate bone",
+   "Capitate bone",
+   "First metacarpal bone",
+   "Fifth metacarpal bone",
+   "Median nerve",
+   "Ulnar nerve",
+   "Deep branch of ulnar nerve",
+   "Superficial palmar arch",
+   "Deep palmar arch",
+   "Palm"
+  ],
+  "summary": "The intrinsic muscles of the hand are the thenar group, adductor pollicis, the hypothenar group, the lumbricals and the interossei. The median nerve supplies the LOAF muscles (lateral two lumbricals, opponens pollicis, abductor pollicis brevis, flexor pollicis brevis); the ulnar nerve supplies all the rest.",
+  "sections": [
+   {
+    "h": "Complete list",
+    "items": [
+     "Abductor pollicis brevis: flexor retinaculum, scaphoid, trapezium → lateral base of proximal phalanx of thumb; recurrent branch of median; abducts thumb.",
+     "Flexor pollicis brevis: flexor retinaculum, trapezium (superficial head), trapezoid and capitate (deep head) → base of proximal phalanx of thumb; median (deep head often ulnar); flexes thumb MCP.",
+     "Opponens pollicis: flexor retinaculum, trapezium → lateral border of 1st metacarpal; median; opposes thumb.",
+     "Adductor pollicis: oblique head from capitate and bases of 2nd-3rd metacarpals, transverse head from 3rd metacarpal shaft → medial base of proximal phalanx of thumb; deep branch of ulnar; adducts thumb.",
+     "Abductor digiti minimi: pisiform → medial base of proximal phalanx of little finger; deep branch of ulnar; abducts little finger.",
+     "Flexor digiti minimi brevis: hook of hamate, flexor retinaculum → base of proximal phalanx of little finger; deep branch of ulnar; flexes little finger MCP.",
+     "Opponens digiti minimi: hook of hamate, flexor retinaculum → medial border of 5th metacarpal; deep branch of ulnar; draws 5th metacarpal forward.",
+     "Palmaris brevis: palmar aponeurosis → skin of medial palm; superficial branch of ulnar; wrinkles hypothenar skin.",
+     "Lumbricals (4): tendons of FDP → lateral side of extensor expansions of fingers 2-5; 1st and 2nd median, 3rd and 4th ulnar; flex MCP and extend IP joints.",
+     "Palmar interossei (3 or 4): sides of metacarpals → extensor expansions and proximal phalanges; deep branch of ulnar; adduct fingers towards the middle finger (PAD).",
+     "Dorsal interossei (4): adjacent sides of metacarpals (two heads) → proximal phalanges and extensor expansions; deep branch of ulnar; abduct fingers away from the middle finger (DAB)."
+    ]
+   },
+   {
+    "h": "Nerve supply summary",
+    "items": [
+     "Median nerve (LOAF): lateral two lumbricals, opponens pollicis, abductor pollicis brevis, flexor pollicis brevis.",
+     "Ulnar nerve: hypothenar muscles, adductor pollicis, all interossei, medial two lumbricals, palmaris brevis, usually deep head of FPB.",
+     "Myotome: intrinsic hand muscles are T1 (with C8)."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Ulnar nerve lesion: claw hand of ring and little fingers, interosseous wasting, positive Froment sign (adductor pollicis weakness).",
+     "Ulnar paradox: a lesion at the elbow gives less clawing than one at the wrist because FDP to the ring and little fingers is also paralysed.",
+     "Median nerve lesion at the wrist: thenar wasting and loss of opposition (ape hand).",
+     "Card test (PAD) and spreading the fingers against resistance (DAB) test the interossei."
+    ]
+   }
+  ],
+  "mnemonic": "LOAF for median nerve in the hand. PAD and DAB: Palmar ADduct, Dorsal ABduct.",
+  "faq": [
+   {
+    "q": "Which hand muscles are supplied by the median nerve?",
+    "a": "The LOAF muscles: lateral two lumbricals, opponens pollicis, abductor pollicis brevis and flexor pollicis brevis (superficial head)."
+   },
+   {
+    "q": "What do the lumbricals do?",
+    "a": "They flex the metacarpophalangeal joints and extend the interphalangeal joints, as in the writing or tabletop position."
+   },
+   {
+    "q": "What is Froment sign?",
+    "a": "When gripping paper between thumb and index finger, the patient flexes the thumb IP joint using FPL because adductor pollicis (ulnar nerve) is weak."
+   },
+   {
+    "q": "How many interossei are there in the hand?",
+    "a": "Four dorsal interossei and three palmar interossei in most textbooks; some describe a fourth palmar interosseous to the thumb."
+   },
+   {
+    "q": "Which nerve supplies adductor pollicis?",
+    "a": "The deep branch of the ulnar nerve."
+   }
+  ],
+  "related": [
+   "muscles-of-the-forearm",
+   "carpal-tunnel",
+   "carpal-bones",
+   "claw-hand",
+   "carpal-tunnel-syndrome",
+   "klumpke-palsy"
+  ],
+  "bn": {
+   "h1": "হাতের muscle সমূহ (Muscles of the hand)",
+   "summary": "হাতের ভেতরের muscle গুলো হলো thenar group, adductor pollicis, hypothenar group, lumbricals আর interossei। Median nerve শুধু LOAF muscle গুলো supply দেয় (lateral দুই lumbrical, opponens pollicis, abductor pollicis brevis, flexor pollicis brevis), বাকি সব ulnar nerve।"
+  }
+ },
+ {
+  "slug": "muscles-of-the-thigh",
+  "kind": "list",
+  "title": "Muscles of the thigh in 3D: quadriceps, adductors, hamstrings",
+  "h1": "Muscles of the thigh",
+  "description": "All thigh muscles in 3D: anterior (quadriceps, sartorius), medial (adductors, gracilis) and posterior (hamstrings) with nerves and actions.",
+  "region": "lower_limb",
+  "highlight": [
+   "Sartorius muscle",
+   "Rectus femoris muscle",
+   "Vastus lateralis muscle",
+   "Vastus medialis muscle",
+   "Vastus intermedius muscle",
+   "Iliacus muscle",
+   "Psoas major",
+   "Pectineus muscle",
+   "Adductor longus",
+   "Adductor brevis",
+   "Adductor magnus",
+   "Gracilis muscle",
+   "Obturator externus",
+   "Semitendinosus muscle",
+   "Semimembranosus muscle",
+   "Long head of biceps femoris",
+   "Short head of biceps femoris"
+  ],
+  "affected": [],
+  "context": [
+   "Femur",
+   "Hip bone",
+   "Patella",
+   "Tibia",
+   "Fibula",
+   "Femoral nerve",
+   "Obturator nerve",
+   "Sciatic nerve",
+   "Femoral artery",
+   "Iliotibial tract"
+  ],
+  "summary": "The thigh has three compartments: anterior (quadriceps femoris, sartorius and the lower iliopsoas) supplied mainly by the femoral nerve, medial (adductors, gracilis, pectineus, obturator externus) supplied mainly by the obturator nerve, and posterior (hamstrings) supplied by the sciatic nerve.",
+  "sections": [
+   {
+    "h": "Anterior compartment (femoral nerve)",
+    "items": [
+     "Sartorius: anterior superior iliac spine → upper medial tibia (pes anserinus); femoral; flexes, abducts and laterally rotates hip, flexes knee.",
+     "Rectus femoris: anterior inferior iliac spine and area above acetabulum → quadriceps tendon, patella, tibial tuberosity; femoral; extends knee, flexes hip.",
+     "Vastus lateralis: greater trochanter and lateral lip of linea aspera → quadriceps tendon; femoral; extends knee.",
+     "Vastus medialis: intertrochanteric line and medial lip of linea aspera → quadriceps tendon and medial patella; femoral; extends knee, stabilises patella.",
+     "Vastus intermedius: anterior and lateral femoral shaft → quadriceps tendon; femoral; extends knee.",
+     "Iliopsoas: iliacus from iliac fossa, psoas major from T12-L5 vertebrae → lesser trochanter; femoral nerve (iliacus), anterior rami L1-L3 (psoas); main hip flexor."
+    ]
+   },
+   {
+    "h": "Medial compartment (obturator nerve)",
+    "items": [
+     "Pectineus: pectineal line of pubis → pectineal line of femur; femoral nerve (sometimes obturator); adducts and flexes hip.",
+     "Adductor longus: body of pubis → middle third of linea aspera; obturator; adducts hip.",
+     "Adductor brevis: body and inferior ramus of pubis → upper linea aspera; obturator; adducts hip.",
+     "Adductor magnus: adductor part from ischiopubic ramus → linea aspera (obturator); hamstring part from ischial tuberosity → adductor tubercle (tibial part of sciatic); adducts and extends hip.",
+     "Gracilis: body and inferior ramus of pubis → upper medial tibia (pes anserinus); obturator; adducts hip, flexes knee.",
+     "Obturator externus: external surface of obturator membrane → trochanteric fossa; obturator; laterally rotates hip."
+    ]
+   },
+   {
+    "h": "Posterior compartment (sciatic nerve)",
+    "items": [
+     "Semitendinosus: ischial tuberosity → upper medial tibia (pes anserinus); tibial part of sciatic; extends hip, flexes knee.",
+     "Semimembranosus: ischial tuberosity → posterior medial tibial condyle; tibial part of sciatic; extends hip, flexes knee.",
+     "Biceps femoris long head: ischial tuberosity; tibial part of sciatic. Short head: linea aspera; common fibular part. Both → head of fibula; flex knee, long head extends hip."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Knee jerk tests L3-L4 through the femoral nerve and quadriceps.",
+     "Hamstring strains are common in sprinting; the short head of biceps is the only hamstring muscle with common fibular supply.",
+     "Femoral nerve injury causes weak knee extension and loss of the knee jerk.",
+     "Vastus lateralis (anterolateral thigh) is a safe intramuscular injection site, especially in infants."
+    ]
+   }
+  ],
+  "mnemonic": "Pes anserinus insertion: Say Grace before Tea (Sartorius, Gracilis, semiTendinosus), from anterior to posterior.",
+  "faq": [
+   {
+    "q": "What are the four quadriceps muscles?",
+    "a": "Rectus femoris, vastus lateralis, vastus medialis and vastus intermedius, all supplied by the femoral nerve."
+   },
+   {
+    "q": "Which nerve supplies the hamstrings?",
+    "a": "The sciatic nerve: tibial part for semitendinosus, semimembranosus, long head of biceps femoris and the hamstring part of adductor magnus; common fibular part for the short head of biceps femoris."
+   },
+   {
+    "q": "Which muscle has a dual nerve supply in the thigh?",
+    "a": "Adductor magnus (obturator and tibial nerves). Pectineus may also have femoral and obturator supply, and biceps femoris has tibial and common fibular parts."
+   },
+   {
+    "q": "What is the longest muscle in the body?",
+    "a": "Sartorius, running from the anterior superior iliac spine to the medial tibia."
+   },
+   {
+    "q": "What are the muscles of the medial thigh?",
+    "a": "Adductor longus, adductor brevis, adductor magnus, gracilis, pectineus and obturator externus."
+   }
+  ],
+  "related": [
+   "muscles-of-the-leg",
+   "femoral-triangle",
+   "popliteal-fossa",
+   "sciatica-sciatic-nerve",
+   "im-injection-sites"
+  ],
+  "bn": {
+   "h1": "উরুর muscle সমূহ (Muscles of the thigh)",
+   "summary": "উরুতে তিনটা compartment। সামনে quadriceps, sartorius আর iliopsoas এর নিচের অংশ, nerve মূলত femoral। Medial এ adductor group আর gracilis, nerve মূলত obturator। পেছনে hamstring, nerve হলো sciatic।"
+  }
+ },
+ {
+  "slug": "muscles-of-the-leg",
+  "kind": "list",
+  "title": "Muscles of the leg in 3D: anterior, lateral, posterior",
+  "h1": "Muscles of the leg",
+  "description": "All lower leg muscles in 3D: anterior, lateral and posterior compartments with origin, insertion, nerve (fibular, tibial) and action.",
+  "region": "lower_limb",
+  "highlight": [
+   "Tibialis anterior muscle",
+   "Extensor hallucis longus",
+   "Extensor digitorum longus",
+   "Fibularis tertius muscle",
+   "Fibularis longus muscle",
+   "Fibularis brevis muscle",
+   "Medial head of gastrocnemius",
+   "Lateral head of gastrocnemius",
+   "Soleus muscle",
+   "Plantaris muscle",
+   "Popliteus muscle",
+   "Flexor digitorum longus",
+   "Flexor hallucis longus",
+   "Tibialis posterior muscle"
+  ],
+  "affected": [],
+  "context": [
+   "Tibia",
+   "Fibula",
+   "Femur",
+   "Calcaneus",
+   "Calcaneal tendon",
+   "Deep fibular nerve",
+   "Superficial fibular nerve",
+   "Tibial nerve",
+   "Common fibular nerve",
+   "Anterior tibial artery",
+   "Posterior tibial artery",
+   "Fibular artery"
+  ],
+  "summary": "The leg has three compartments. The anterior compartment (dorsiflexors) is supplied by the deep fibular nerve, the lateral compartment (evertors) by the superficial fibular nerve, and the posterior compartment (plantarflexors, in superficial and deep layers) by the tibial nerve.",
+  "sections": [
+   {
+    "h": "Anterior compartment (deep fibular nerve)",
+    "items": [
+     "Tibialis anterior: lateral tibia and interosseous membrane → medial cuneiform and base of 1st metatarsal; dorsiflexes and inverts foot.",
+     "Extensor hallucis longus: middle anterior fibula and interosseous membrane → base of distal phalanx of great toe; extends great toe, dorsiflexes.",
+     "Extensor digitorum longus: lateral tibial condyle, anterior fibula → middle and distal phalanges of toes 2-5; extends toes, dorsiflexes.",
+     "Fibularis tertius: distal anterior fibula → dorsum of base of 5th metatarsal; dorsiflexes and everts."
+    ]
+   },
+   {
+    "h": "Lateral compartment (superficial fibular nerve)",
+    "items": [
+     "Fibularis longus: head and upper lateral fibula → medial cuneiform and base of 1st metatarsal, crossing the sole in the groove of the cuboid; everts and plantarflexes, supports arches.",
+     "Fibularis brevis: lower lateral fibula → tuberosity of 5th metatarsal; everts foot."
+    ]
+   },
+   {
+    "h": "Posterior compartment (tibial nerve)",
+    "items": [
+     "Gastrocnemius: medial and lateral femoral condyles → calcaneus via calcaneal (Achilles) tendon; plantarflexes ankle, flexes knee.",
+     "Soleus: soleal line of tibia and upper posterior fibula → calcaneus via calcaneal tendon; plantarflexes; venous muscle pump.",
+     "Plantaris: lateral supracondylar line of femur → calcaneus; weak plantarflexor, tendon used for grafts.",
+     "Popliteus: lateral femoral condyle → posterior tibia above soleal line; unlocks the knee by laterally rotating femur on tibia.",
+     "Flexor digitorum longus: posterior tibia → distal phalanges of toes 2-5; flexes toes.",
+     "Flexor hallucis longus: posterior fibula → distal phalanx of great toe; flexes great toe, push-off in walking.",
+     "Tibialis posterior: interosseous membrane, tibia and fibula → navicular tuberosity and other tarsals and metatarsals; inverts and plantarflexes, supports medial arch."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Common fibular nerve injury at the fibular neck causes foot drop (anterior and lateral compartments) with a high-stepping gait.",
+     "Ankle jerk tests S1 through the tibial nerve and triceps surae.",
+     "Achilles tendon rupture: positive Simmonds (calf squeeze) test.",
+     "Anterior compartment syndrome after tibial fracture threatens the deep fibular nerve and anterior tibial artery.",
+     "Tibialis posterior dysfunction causes adult acquired flatfoot."
+    ]
+   }
+  ],
+  "mnemonic": "Behind the medial malleolus, anterior to posterior: Tom, Dick ANd Harry (Tibialis posterior, flexor Digitorum longus, Artery, Nerve, flexor Hallucis longus).",
+  "faq": [
+   {
+    "q": "What muscles are in the anterior compartment of the leg?",
+    "a": "Tibialis anterior, extensor hallucis longus, extensor digitorum longus and fibularis tertius, all supplied by the deep fibular nerve."
+   },
+   {
+    "q": "What muscles make up the triceps surae?",
+    "a": "The two heads of gastrocnemius and soleus, which insert together through the calcaneal tendon."
+   },
+   {
+    "q": "Which muscle unlocks the knee?",
+    "a": "Popliteus, which laterally rotates the femur on the fixed tibia at the start of knee flexion."
+   },
+   {
+    "q": "Which muscles evert the foot?",
+    "a": "Fibularis longus and brevis mainly, with fibularis tertius helping."
+   },
+   {
+    "q": "What causes foot drop?",
+    "a": "Most commonly common fibular nerve injury at the neck of the fibula, which paralyses the dorsiflexors and evertors. L5 radiculopathy is another cause."
+   }
+  ],
+  "related": [
+   "muscles-of-the-thigh",
+   "bones-of-the-foot",
+   "popliteal-fossa",
+   "foot-drop",
+   "sciatica-sciatic-nerve"
+  ],
+  "bn": {
+   "h1": "পায়ের নিচের অংশের muscle সমূহ (Muscles of the leg)",
+   "summary": "Leg এ তিনটা compartment। সামনের compartment পায়ের পাতা উপরে তোলে (dorsiflexion), nerve deep fibular। Lateral compartment পায়ের পাতা বাইরের দিকে ঘোরায় (eversion), nerve superficial fibular। পেছনের compartment plantarflexion করে, nerve tibial।"
+  }
+ },
+ {
+  "slug": "muscles-of-mastication",
+  "kind": "list",
+  "title": "Muscles of mastication in 3D: masseter, temporalis, pterygoids",
+  "h1": "Muscles of mastication",
+  "description": "The four muscles of mastication in 3D: masseter, temporalis, medial and lateral pterygoid with origin, insertion, mandibular nerve supply and actions.",
+  "region": "head_neck",
+  "highlight": [
+   "Temporalis muscle",
+   "Superficial part of masseter",
+   "Deep part of masseter",
+   "Medial pterygoid muscle",
+   "Superior head of lateral pterygoid muscle",
+   "Inferior head of lateral pterygoid muscle"
+  ],
+  "affected": [],
+  "context": [
+   "Mandible",
+   "Zygomatic bone",
+   "Temporal bone",
+   "Sphenoid bone",
+   "Maxilla",
+   "Anterior division of mandibular nerve",
+   "Trigeminal nerve (V)",
+   "Maxillary artery",
+   "Parotid gland"
+  ],
+  "summary": "The four muscles of mastication are the masseter, temporalis, medial pterygoid and lateral pterygoid. They develop from the first pharyngeal arch and are all supplied by the mandibular division of the trigeminal nerve (V3). The lateral pterygoid is the main muscle that opens the mouth; the others close it.",
+  "sections": [
+   {
+    "h": "Complete list",
+    "items": [
+     "Masseter: zygomatic arch and maxillary process of zygomatic bone → lateral surface of ramus and angle of mandible; masseteric nerve (V3); elevates mandible.",
+     "Temporalis: floor of temporal fossa and temporal fascia → coronoid process and anterior border of ramus; deep temporal nerves (V3); elevates mandible, posterior fibres retract it.",
+     "Medial pterygoid: deep head from medial surface of lateral pterygoid plate, superficial head from maxillary tuberosity → medial surface of ramus and angle; nerve to medial pterygoid (V3); elevates, protrudes, side-to-side grinding.",
+     "Lateral pterygoid: upper head from infratemporal surface of greater wing of sphenoid, lower head from lateral surface of lateral pterygoid plate → pterygoid fovea on neck of mandible and TMJ disc and capsule; nerve to lateral pterygoid (V3); protrudes and depresses mandible, side-to-side movement."
+    ]
+   },
+   {
+    "h": "Movements of the jaw",
+    "items": [
+     "Elevation (closing): masseter, temporalis, medial pterygoid.",
+     "Depression (opening): lateral pterygoid, helped by gravity and suprahyoid muscles (digastric, mylohyoid, geniohyoid).",
+     "Protrusion: lateral and medial pterygoids.",
+     "Retraction: posterior fibres of temporalis.",
+     "Side-to-side grinding: alternate action of medial and lateral pterygoids of each side."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Jaw jerk tests the mandibular nerve; it is brisk in upper motor neuron lesions above the pons.",
+     "V3 lesion: jaw deviates towards the paralysed side on opening because the opposite lateral pterygoid pushes unopposed.",
+     "Trismus (lockjaw) from masseter spasm is seen in tetanus and infections near the muscles.",
+     "Anterior TMJ dislocation can occur with wide yawning; the condyle slips in front of the articular eminence."
+    ]
+   }
+  ],
+  "mnemonic": "M, T, and 2 Ps: Masseter, Temporalis, medial and lateral Pterygoids; Lateral Lowers (opens), the others raise.",
+  "faq": [
+   {
+    "q": "What are the 4 muscles of mastication?",
+    "a": "Masseter, temporalis, medial pterygoid and lateral pterygoid."
+   },
+   {
+    "q": "Which nerve supplies the muscles of mastication?",
+    "a": "The mandibular division of the trigeminal nerve (V3)."
+   },
+   {
+    "q": "Which muscle of mastication opens the mouth?",
+    "a": "The lateral pterygoid. The other three close the mouth."
+   },
+   {
+    "q": "Is buccinator a muscle of mastication?",
+    "a": "No. Buccinator helps keep food between the teeth but is a muscle of facial expression supplied by the facial nerve."
+   },
+   {
+    "q": "Which way does the jaw deviate in a trigeminal (V3) lesion?",
+    "a": "Towards the side of the lesion, because the healthy lateral pterygoid pushes the mandible across."
+   }
+  ],
+  "related": [
+   "muscles-of-facial-expression",
+   "cranial-nerves",
+   "trigeminal-neuralgia",
+   "bones-of-the-skull",
+   "branches-of-external-carotid-artery"
+  ],
+  "bn": {
+   "h1": "চিবানোর muscle (Muscles of mastication)",
+   "summary": "চিবানোর চারটা muscle হলো masseter, temporalis, medial pterygoid আর lateral pterygoid। সবগুলো first pharyngeal arch থেকে আসে আর trigeminal nerve এর mandibular division (V3) supply দেয়। Lateral pterygoid মুখ খোলে, বাকিরা মুখ বন্ধ করে।"
+  }
+ },
+ {
+  "slug": "muscles-of-facial-expression",
+  "kind": "list",
+  "title": "Muscles of facial expression in 3D: full list and nerve",
+  "h1": "Muscles of facial expression",
+  "description": "Muscles of facial expression in 3D: scalp, eye, nose and mouth groups, buccinator and platysma, all supplied by the facial nerve, with Bell palsy notes.",
+  "region": "head_neck",
+  "highlight": [
+   "Frontalis muscle",
+   "Occipitalis muscle",
+   "Orbital part of orbicularis oculi",
+   "Palpebral part of orbicularis oculi",
+   "Corrugator supercilii",
+   "Procerus muscle",
+   "Nasalis muscle",
+   "Depressor septi nasi",
+   "Levator nasolabialis",
+   "Levator labii superioris",
+   "Zygomaticus major muscle",
+   "Zygomaticus minor muscle",
+   "Levator anguli oris",
+   "Risorius muscle",
+   "Orbicularis oris muscle",
+   "Depressor anguli oris",
+   "Depressor labii inferioris",
+   "Mentalis muscle",
+   "Bucinator",
+   "Platysma",
+   "Temporoparietalis muscle"
+  ],
+  "affected": [],
+  "context": [
+   "Facial nerve (VII)",
+   "Parotid gland",
+   "Parotid duct",
+   "Facial artery",
+   "Mandible",
+   "Maxilla",
+   "Frontal bone",
+   "Zygomatic bone"
+  ],
+  "summary": "The muscles of facial expression lie in the superficial fascia, attach to the skin and move it to show emotion. They develop from the second pharyngeal arch and are all supplied by the facial nerve (VII) through its temporal, zygomatic, buccal, marginal mandibular and cervical branches.",
+  "sections": [
+   {
+    "h": "Complete list",
+    "items": [
+     "Occipitofrontalis: frontal belly (frontalis) raises eyebrows and wrinkles forehead; occipital belly pulls scalp back; joined by the epicranial aponeurosis.",
+     "Temporoparietalis and auricular muscles: small muscles around the ear and scalp.",
+     "Orbicularis oculi: orbital part closes eye tightly, palpebral part closes eyelids gently (blinking), lacrimal part helps tear drainage.",
+     "Corrugator supercilii: draws eyebrows medially and down (frowning).",
+     "Procerus: pulls skin of nasal bridge down, transverse wrinkles.",
+     "Nasalis: compresses and flares the nostrils. Depressor septi nasi: pulls nasal septum down.",
+     "Levator labii superioris alaeque nasi: elevates upper lip and flares nostril.",
+     "Levator labii superioris: elevates upper lip.",
+     "Zygomaticus major: draws angle of mouth up and back (smiling). Zygomaticus minor: elevates upper lip.",
+     "Levator anguli oris: elevates angle of mouth. Risorius: retracts angle of mouth.",
+     "Orbicularis oris: closes and purses the lips.",
+     "Depressor anguli oris: pulls angle of mouth down (sadness). Depressor labii inferioris: pulls lower lip down.",
+     "Mentalis: raises and protrudes lower lip, wrinkles chin.",
+     "Buccinator: pterygomandibular raphe and alveolar processes → angle of mouth; compresses cheek against teeth; pierced by the parotid duct opposite the upper second molar.",
+     "Platysma: superficial fascia of upper chest → mandible and lower face; tenses neck skin, depresses mandible and angle of mouth."
+    ]
+   },
+   {
+    "h": "Facial nerve branches",
+    "items": [
+     "Temporal: frontalis, upper orbicularis oculi, corrugator.",
+     "Zygomatic: orbicularis oculi.",
+     "Buccal: buccinator, upper lip and nose muscles.",
+     "Marginal mandibular: lower lip and chin muscles.",
+     "Cervical: platysma.",
+     "Posterior auricular branch: occipitalis and auricular muscles."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Bell palsy (lower motor neuron): whole half of the face is weak, including the forehead; incomplete eye closure risks corneal damage.",
+     "Upper motor neuron lesion (stroke): lower face weak but forehead spared because the upper face has bilateral cortical supply.",
+     "Parotid surgery or tumours risk the facial nerve branches within the gland.",
+     "Marginal mandibular branch can be injured in submandibular incisions, causing an asymmetrical smile."
+    ]
+   }
+  ],
+  "mnemonic": "Facial nerve branches: To Zanzibar By Motor Car (Temporal, Zygomatic, Buccal, Marginal mandibular, Cervical).",
+  "faq": [
+   {
+    "q": "Which nerve supplies the muscles of facial expression?",
+    "a": "The facial nerve (VII), through its five terminal branches in the parotid gland and its posterior auricular branch."
+   },
+   {
+    "q": "Which muscle closes the eye?",
+    "a": "Orbicularis oculi. Levator palpebrae superioris (oculomotor nerve) opens the eye."
+   },
+   {
+    "q": "Which muscle is used in smiling?",
+    "a": "Mainly zygomaticus major, with risorius and levator anguli oris helping; orbicularis oculi produces the crow's feet of a genuine smile."
+   },
+   {
+    "q": "Why is the forehead spared in a stroke but not in Bell palsy?",
+    "a": "The part of the facial motor nucleus for the forehead receives input from both cerebral hemispheres, so one-sided upper motor neuron damage spares it. A lower motor neuron lesion cuts all fibres."
+   },
+   {
+    "q": "What is the nerve supply of buccinator?",
+    "a": "Motor supply from the buccal branch of the facial nerve. The buccal branch of the mandibular nerve is only sensory to the cheek."
+   }
+  ],
+  "related": [
+   "bells-palsy-facial-nerve",
+   "cranial-nerves",
+   "muscles-of-mastication",
+   "layers-of-the-scalp",
+   "branches-of-external-carotid-artery"
+  ],
+  "bn": {
+   "h1": "মুখভঙ্গির muscle (Muscles of facial expression)",
+   "summary": "মুখের অভিব্যক্তির muscle গুলো চামড়ার ঠিক নিচে থাকে আর চামড়া নাড়িয়ে হাসি, কান্না, রাগ প্রকাশ করে। এরা second pharyngeal arch থেকে আসে আর সবগুলো facial nerve (VII) supply দেয়। Bell's palsy তে এই muscle গুলো এক পাশে অবশ হয়ে যায়।"
+  }
+ },
+ {
+  "slug": "carpal-bones",
+  "kind": "list",
+  "title": "Carpal bones in 3D: names, order, mnemonic and fractures",
+  "h1": "Carpal bones",
+  "description": "The 8 carpal bones in 3D: proximal and distal rows, order with mnemonic, articulations, ossification and scaphoid and lunate injuries.",
+  "region": "upper_limb",
+  "highlight": [
+   "Scaphoid bone",
+   "Lunate bone",
+   "Triquetrum bone",
+   "Pisiform bone",
+   "Trapezium bone",
+   "Trapezoid bone",
+   "Capitate bone",
+   "Hamate bone"
+  ],
+  "affected": [],
+  "context": [
+   "Radius",
+   "Ulna",
+   "First metacarpal bone",
+   "Second metacarpal bone",
+   "Third metacarpal bone",
+   "Fourth metacarpal bone",
+   "Fifth metacarpal bone",
+   "Median nerve",
+   "Ulnar nerve",
+   "Radial artery"
+  ],
+  "summary": "There are eight carpal bones in two rows of four. The proximal row, lateral to medial, is scaphoid, lunate, triquetrum and pisiform; the distal row is trapezium, trapezoid, capitate and hamate. The scaphoid is the most commonly fractured and the lunate the most commonly dislocated.",
+  "sections": [
+   {
+    "h": "Complete list",
+    "items": [
+     "Scaphoid (proximal row, lateral): boat shaped; tubercle for flexor retinaculum; floor of anatomical snuffbox; articulates with radius.",
+     "Lunate (proximal row): crescent shaped; articulates with radius.",
+     "Triquetrum (proximal row): pyramidal; articulates with pisiform and articular disc of the wrist.",
+     "Pisiform (proximal row, medial): pea-shaped sesamoid bone in the tendon of flexor carpi ulnaris.",
+     "Trapezium (distal row, lateral): saddle joint with 1st metacarpal; crest for flexor retinaculum.",
+     "Trapezoid (distal row): articulates with 2nd metacarpal.",
+     "Capitate (distal row): largest carpal bone, central; articulates mainly with 3rd metacarpal.",
+     "Hamate (distal row, medial): hook of hamate for flexor retinaculum; boundary of Guyon canal."
+    ]
+   },
+   {
+    "h": "Joints and relations",
+    "items": [
+     "Wrist (radiocarpal) joint: radius and articular disc with scaphoid, lunate and triquetrum; the ulna does not articulate directly with the carpus.",
+     "Midcarpal joint between the two rows; carpometacarpal joints distally, the thumb CMC being a saddle joint.",
+     "The carpal bones form a concave arch whose front is closed by the flexor retinaculum to make the carpal tunnel.",
+     "Capitate ossifies first (around the first year) and pisiform last (around late childhood), which is used in bone age assessment."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Scaphoid fracture after a fall on an outstretched hand: snuffbox tenderness; risk of avascular necrosis of the proximal pole because blood enters distally.",
+     "Lunate dislocation (usually anterior) can compress the median nerve in the carpal tunnel.",
+     "Kienbock disease is avascular necrosis of the lunate.",
+     "Fracture of the hook of hamate (golf, racquet sports) can injure the ulnar nerve."
+    ]
+   }
+  ],
+  "mnemonic": "Some Lovers Try Positions That They Can't Handle: Scaphoid, Lunate, Triquetrum, Pisiform, Trapezium, Trapezoid, Capitate, Hamate (lateral to medial, proximal row then distal row).",
+  "faq": [
+   {
+    "q": "How many carpal bones are there?",
+    "a": "Eight, arranged in a proximal row and a distal row of four bones each."
+   },
+   {
+    "q": "Which carpal bone is most commonly fractured?",
+    "a": "The scaphoid, usually after a fall on an outstretched hand."
+   },
+   {
+    "q": "Which carpal bone is most commonly dislocated?",
+    "a": "The lunate, usually anteriorly into the carpal tunnel."
+   },
+   {
+    "q": "Which is the largest carpal bone?",
+    "a": "The capitate. It is also the first carpal bone to ossify."
+   },
+   {
+    "q": "Which carpal bones form the wrist joint?",
+    "a": "The scaphoid, lunate and triquetrum articulate with the radius and articular disc at the radiocarpal joint."
+   }
+  ],
+  "related": [
+   "anatomical-snuffbox",
+   "carpal-tunnel",
+   "muscles-of-the-hand",
+   "carpal-tunnel-syndrome"
+  ],
+  "bn": {
+   "h1": "কব্জির হাড় (Carpal bones)",
+   "summary": "কব্জিতে আটটা carpal bone দুই সারিতে থাকে। Proximal row তে lateral থেকে medial এ scaphoid, lunate, triquetrum, pisiform; distal row তে trapezium, trapezoid, capitate, hamate। সবচেয়ে বেশি ভাঙে scaphoid আর সবচেয়ে বেশি সরে যায় lunate।"
+  }
+ },
+ {
+  "slug": "bones-of-the-skull",
+  "kind": "list",
+  "title": "Bones of the skull in 3D: 8 cranial and 14 facial bones",
+  "h1": "Bones of the skull",
+  "description": "All 22 skull bones in 3D: 8 cranial and 14 facial bones, ear ossicles and hyoid, with sutures, pterion and key exam facts.",
+  "region": "head_neck",
+  "highlight": [
+   "Frontal bone",
+   "Parietal bone",
+   "Occipital bone",
+   "Temporal bone",
+   "Sphenoid bone",
+   "Ethmoid bone",
+   "Nasal bone",
+   "Lacrimal bone",
+   "Zygomatic bone",
+   "Maxilla",
+   "Palatine bone",
+   "Inferior nasal concha bone",
+   "Vomer",
+   "Mandible"
+  ],
+  "affected": [],
+  "context": [
+   "Malleus",
+   "Incus",
+   "Stapes",
+   "Hyoid bone",
+   "Atlas (C1)",
+   "Sinus of frontal bone",
+   "Sinus of sphenoid bone",
+   "Middle meningeal artery"
+  ],
+  "summary": "The adult skull has 22 bones: 8 cranial bones that enclose the brain and 14 facial bones. The six ear ossicles are usually counted separately, and the hyoid is not part of the skull. All skull bones except the mandible are joined by immovable sutures.",
+  "sections": [
+   {
+    "h": "Cranial bones (8)",
+    "items": [
+     "Frontal (1): forehead and roof of orbits; contains frontal sinuses.",
+     "Parietal (2): sides and roof of the cranium.",
+     "Occipital (1): back and base; foramen magnum and occipital condyles.",
+     "Temporal (2): sides and base; houses middle and inner ear; mastoid and styloid processes, zygomatic process.",
+     "Sphenoid (1): bat-shaped central base bone; sella turcica for the pituitary; greater and lesser wings, pterygoid plates.",
+     "Ethmoid (1): between the orbits; cribriform plate, perpendicular plate, ethmoidal air cells, superior and middle conchae."
+    ]
+   },
+   {
+    "h": "Facial bones (14)",
+    "items": [
+     "Nasal (2): bridge of the nose.",
+     "Lacrimal (2): smallest facial bones, medial orbital wall; lacrimal fossa.",
+     "Zygomatic (2): cheek bones, lateral orbit.",
+     "Maxilla (2): upper jaw, hard palate front, maxillary sinus, upper teeth.",
+     "Palatine (2): posterior hard palate, part of nasal and orbital walls.",
+     "Inferior nasal concha (2): separate bones on the lateral nasal wall.",
+     "Vomer (1): lower posterior nasal septum.",
+     "Mandible (1): lower jaw; the only movable skull bone (temporomandibular joint)."
+    ]
+   },
+   {
+    "h": "Ossicles, sutures and landmarks",
+    "items": [
+     "Ear ossicles (3 each side): malleus, incus, stapes; the stapes is the smallest bone in the body.",
+     "Main sutures: coronal (frontal-parietal), sagittal (between parietals), lambdoid (parietal-occipital), squamous (temporal-parietal).",
+     "Pterion: H-shaped junction of frontal, parietal, temporal and greater wing of sphenoid; thinnest part of the lateral skull.",
+     "Fontanelles: anterior fontanelle closes by about 18 months, posterior by about 2-3 months."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Pterion fracture can tear the anterior branch of the middle meningeal artery, causing an extradural haematoma with a lucid interval.",
+     "Base of skull fracture: Battle sign (mastoid bruising), raccoon eyes, CSF rhinorrhoea or otorrhoea.",
+     "Le Fort fractures classify midface (maxillary) fractures.",
+     "Mandible commonly fractures in two places, often the angle and the opposite canine region or condyle."
+    ]
+   }
+  ],
+  "mnemonic": "Cranial bones: PEST OF 6 (Parietal, Ethmoid, Sphenoid, Temporal, Occipital, Frontal). Facial bones: Virgil Can Not Make My Pet Zebra Laugh (Vomer, Conchae, Nasal, Maxilla, Mandible, Palatine, Zygomatic, Lacrimal).",
+  "faq": [
+   {
+    "q": "How many bones are in the skull?",
+    "a": "22: 8 cranial and 14 facial bones. Including the six ear ossicles gives 28; the hyoid is usually counted separately."
+   },
+   {
+    "q": "Which is the only movable bone of the skull?",
+    "a": "The mandible, which moves at the temporomandibular joints."
+   },
+   {
+    "q": "Which bones form the pterion?",
+    "a": "The frontal, parietal, squamous temporal and greater wing of the sphenoid."
+   },
+   {
+    "q": "What is the smallest bone of the skull and body?",
+    "a": "The stapes in the middle ear. The lacrimal is the smallest facial bone."
+   },
+   {
+    "q": "Which skull bones are unpaired?",
+    "a": "Frontal, occipital, sphenoid, ethmoid, vomer and mandible."
+   }
+  ],
+  "related": [
+   "cranial-nerves",
+   "muscles-of-mastication",
+   "layers-of-the-scalp",
+   "cavernous-sinus",
+   "circle-of-willis"
+  ],
+  "bn": {
+   "h1": "মাথার খুলির হাড় (Bones of the skull)",
+   "summary": "প্রাপ্তবয়স্কের skull এ ২২টা হাড়: ৮টা cranial bone যা brain কে ঘিরে রাখে আর ১৪টা facial bone। কানের ছয়টা ossicle আলাদা গোনা হয়, hyoid skull এর অংশ না। Mandible ছাড়া সব হাড় suture দিয়ে শক্ত করে জোড়া।"
+  }
+ },
+ {
+  "slug": "bones-of-the-foot",
+  "kind": "list",
+  "title": "Bones of the foot in 3D: tarsals, metatarsals, phalanges",
+  "h1": "Bones of the foot",
+  "description": "All 26 foot bones in 3D: 7 tarsals, 5 metatarsals and 14 phalanges, with arches, key attachments and common foot fractures.",
+  "region": "lower_limb",
+  "highlight": [
+   "Talus",
+   "Calcaneus",
+   "Navicular bone",
+   "Cuboid bone",
+   "Medial cuneiform bone",
+   "Intermediate cuneiform bone",
+   "Lateral cuneiform bone",
+   "First metatarsal bone",
+   "Second metatarsal bone",
+   "Third metatarsal bone",
+   "Fourth metatarsal bone",
+   "Fifth metatarsal bone",
+   "Proximal phalanx of first finger of foot",
+   "Distal phalanx of first finger of foot",
+   "Sesamoid bones of foot"
+  ],
+  "affected": [],
+  "context": [
+   "Tibia",
+   "Fibula",
+   "Proximal phalanx of second finger of foot",
+   "Middle phalanx of second finger of foot",
+   "Distal phalanx of second finger of foot",
+   "Calcaneal tendon",
+   "Fibularis brevis muscle",
+   "Tibialis posterior muscle",
+   "Medial part of longitudinal arch of foot",
+   "Lateral part of longitudinal arch of foot"
+  ],
+  "summary": "Each foot has 26 bones: 7 tarsals, 5 metatarsals and 14 phalanges, plus sesamoid bones under the first metatarsal head. The tarsals are the talus, calcaneus, navicular, cuboid and three cuneiforms. Together they form the medial and lateral longitudinal arches and the transverse arch.",
+  "sections": [
+   {
+    "h": "Complete list",
+    "items": [
+     "Talus: articulates with tibia and fibula at the ankle; has no muscle attachments; head is the keystone of the medial arch.",
+     "Calcaneus: largest tarsal bone, the heel; sustentaculum tali supports the talus; calcaneal tendon inserts on its posterior surface.",
+     "Navicular: between talus and cuneiforms; tuberosity receives tibialis posterior.",
+     "Cuboid: lateral; groove for fibularis longus tendon.",
+     "Medial, intermediate and lateral cuneiforms: articulate with the navicular and the first three metatarsals; medial cuneiform receives tibialis anterior and fibularis longus.",
+     "Metatarsals 1-5: the first is short and thick; the fifth has a tuberosity for fibularis brevis.",
+     "Phalanges (14): two in the great toe (proximal, distal), three in each other toe.",
+     "Sesamoid bones: two in the tendons of flexor hallucis brevis under the first metatarsal head."
+    ]
+   },
+   {
+    "h": "Arches",
+    "items": [
+     "Medial longitudinal arch: calcaneus, talus, navicular, cuneiforms, first three metatarsals; supported by spring ligament, tibialis posterior, flexor hallucis longus and plantar aponeurosis.",
+     "Lateral longitudinal arch: calcaneus, cuboid, fourth and fifth metatarsals; lower and flatter.",
+     "Transverse arch: cuneiforms, cuboid and metatarsal bases; supported by fibularis longus and tibialis posterior."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Avulsion fracture of the base of the fifth metatarsal (fibularis brevis pull) after an inversion injury; Jones fracture is at the metaphyseal-diaphyseal junction and heals poorly.",
+     "Talar neck fracture risks avascular necrosis of the body because blood supply enters distally.",
+     "Calcaneal fracture after a fall from height is often associated with lumbar vertebral fracture.",
+     "March (stress) fracture usually affects the second metatarsal shaft.",
+     "Pes planus (flat foot) and pes cavus (high arch) reflect changes in the medial arch."
+    ]
+   }
+  ],
+  "mnemonic": "Tarsals: Tiger Cubs Need MILC (Talus, Calcaneus, Navicular, Medial, Intermediate and Lateral cuneiforms, Cuboid).",
+  "faq": [
+   {
+    "q": "How many bones are in the foot?",
+    "a": "26 in each foot: 7 tarsals, 5 metatarsals and 14 phalanges, not counting sesamoid bones."
+   },
+   {
+    "q": "Which tarsal bone has no muscle attachments?",
+    "a": "The talus. It transmits body weight from the tibia to the rest of the foot."
+   },
+   {
+    "q": "What is the largest bone of the foot?",
+    "a": "The calcaneus (heel bone)."
+   },
+   {
+    "q": "What is a Jones fracture?",
+    "a": "A fracture of the fifth metatarsal at the junction of the metaphysis and diaphysis, a watershed area with poor healing."
+   },
+   {
+    "q": "What is the keystone of the medial longitudinal arch?",
+    "a": "The head of the talus."
+   }
+  ],
+  "related": [
+   "muscles-of-the-leg",
+   "foot-drop",
+   "popliteal-fossa",
+   "carpal-bones"
+  ],
+  "bn": {
+   "h1": "পায়ের পাতার হাড় (Bones of the foot)",
+   "summary": "প্রতিটা পায়ের পাতায় ২৬টা হাড়: ৭টা tarsal, ৫টা metatarsal আর ১৪টা phalanx। Tarsal হলো talus, calcaneus, navicular, cuboid আর তিনটা cuneiform। এরা মিলে পায়ের medial, lateral আর transverse arch তৈরি করে।"
+  }
+ },
+ {
+  "slug": "branches-of-external-carotid-artery",
+  "kind": "list",
+  "title": "Branches of the external carotid artery in 3D with mnemonic",
+  "h1": "Branches of the external carotid artery",
+  "description": "The 8 branches of the external carotid artery in 3D: superior thyroid, lingual, facial, ascending pharyngeal, occipital, posterior auricular and terminals.",
+  "region": "head_neck",
+  "highlight": [
+   "External carotid artery",
+   "Ascending pharyngeal artery",
+   "Facial artery",
+   "Occipital artery",
+   "Maxillary artery",
+   "Superficial temporal artery",
+   "Transverse facial artery",
+   "Middle meningeal artery"
+  ],
+  "affected": [],
+  "context": [
+   "Right common carotid artery",
+   "Internal carotid artery",
+   "Internal jugular vein",
+   "Parotid gland",
+   "Mandible",
+   "Hyoid bone",
+   "Thyroid cartilage",
+   "Sternocleidomastoid muscle",
+   "Posterior belly of digastric muscle",
+   "Carotid triangle"
+  ],
+  "summary": "The external carotid artery begins at the upper border of the thyroid cartilage (about C4) and ends in the parotid gland behind the neck of the mandible by dividing into the maxillary and superficial temporal arteries. It has eight branches that supply the face, scalp, neck, mouth and dura.",
+  "sections": [
+   {
+    "h": "Complete list",
+    "items": [
+     "Superior thyroid artery (anterior): runs down to the upper pole of the thyroid; gives the superior laryngeal artery.",
+     "Ascending pharyngeal artery (medial): smallest branch; runs up to the pharynx and skull base.",
+     "Lingual artery (anterior): loops above the greater horn of the hyoid, passes deep to hyoglossus to the tongue.",
+     "Facial artery (anterior): grooves the submandibular gland, crosses the mandible at the anterior border of masseter, runs tortuously to the medial angle of the eye.",
+     "Occipital artery (posterior): runs back along the lower border of the posterior belly of digastric to the back of the scalp.",
+     "Posterior auricular artery (posterior): above the posterior belly of digastric to the scalp behind the ear.",
+     "Maxillary artery (terminal): passes deep to the neck of the mandible into the infratemporal fossa; gives the middle meningeal artery among many branches.",
+     "Superficial temporal artery (terminal): crosses the zygomatic arch in front of the ear; gives the transverse facial artery and frontal and parietal branches."
+    ]
+   },
+   {
+    "h": "Course and relations",
+    "items": [
+     "Lies first anteromedial to the internal carotid artery, then becomes lateral as it ascends.",
+     "The internal carotid has no branches in the neck, a key way to tell them apart in surgery.",
+     "Crossed by the hypoglossal nerve and posterior belly of digastric; enters the parotid gland, where it lies deep to the retromandibular vein and facial nerve."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Facial pulse is felt where the facial artery crosses the mandible at the front of masseter.",
+     "Superficial temporal pulse is felt in front of the tragus; tenderness here suggests giant cell (temporal) arteritis.",
+     "Middle meningeal artery injury at the pterion causes extradural haematoma.",
+     "Posterior epistaxis often arises from the sphenopalatine branch of the maxillary artery; anterior bleeding is usually from Kiesselbach (Little) area, which receives facial artery branches."
+    ]
+   }
+  ],
+  "mnemonic": "Some Anatomists Like Freaking Out Poor Medical Students: Superior thyroid, Ascending pharyngeal, Lingual, Facial, Occipital, Posterior auricular, Maxillary, Superficial temporal.",
+  "faq": [
+   {
+    "q": "What are the terminal branches of the external carotid artery?",
+    "a": "The maxillary artery and the superficial temporal artery, formed inside the parotid gland behind the neck of the mandible."
+   },
+   {
+    "q": "How many branches does the external carotid artery have?",
+    "a": "Eight: superior thyroid, ascending pharyngeal, lingual, facial, occipital, posterior auricular, maxillary and superficial temporal."
+   },
+   {
+    "q": "What is the first branch of the external carotid artery?",
+    "a": "Usually the superior thyroid artery, though the ascending pharyngeal sometimes arises first."
+   },
+   {
+    "q": "How can you tell the external from the internal carotid in the neck?",
+    "a": "The external carotid gives branches in the neck; the internal carotid has none before entering the skull."
+   },
+   {
+    "q": "Which branch of the external carotid supplies the dura?",
+    "a": "The middle meningeal artery, a branch of the maxillary artery, entering through the foramen spinosum."
+   }
+  ],
+  "related": [
+   "triangles-of-the-neck",
+   "branches-of-the-aortic-arch",
+   "circle-of-willis",
+   "layers-of-the-scalp",
+   "muscles-of-facial-expression"
+  ],
+  "bn": {
+   "h1": "External carotid artery এর শাখা",
+   "summary": "External carotid artery thyroid cartilage এর উপরের সীমানা (C4) থেকে শুরু হয়ে parotid gland এর ভেতরে maxillary আর superficial temporal artery তে ভাগ হয়ে শেষ হয়। এর আটটা শাখা মুখ, মাথার চামড়া, গলা, মুখগহ্বর আর dura কে রক্ত দেয়।"
+  }
+ },
+ {
+  "slug": "branches-of-abdominal-aorta",
+  "kind": "list",
+  "title": "Branches of the abdominal aorta in 3D with vertebral levels",
+  "h1": "Branches of the abdominal aorta",
+  "description": "Branches of the abdominal aorta in 3D: coeliac, superior and inferior mesenteric, renal, gonadal, phrenic, lumbar and median sacral with vertebral levels.",
+  "region": "abdomen_pelvis",
+  "highlight": [
+   "Abdominal aorta",
+   "Coeliac trunk",
+   "Superior mesenteric artery",
+   "Inferior mesenteric artery",
+   "Inferior phrenic artery",
+   "Right renal artery",
+   "Left renal artery",
+   "Right testicular artery",
+   "Left testicular artery",
+   "Lumbar arteries",
+   "Median sacral artery",
+   "Common iliac artery"
+  ],
+  "affected": [],
+  "context": [
+   "Left gastric artery",
+   "Splenic artery",
+   "Common hepatic artery",
+   "Inferior suprarenal artery",
+   "Kidney",
+   "Suprarenal gland",
+   "Diaphragm",
+   "Vertebra L1",
+   "Vertebra L3",
+   "Vertebra L4",
+   "Left renal vein",
+   "Inferior vena cava (abdominal part)",
+   "Pancreas"
+  ],
+  "summary": "The abdominal aorta enters through the aortic hiatus at T12 and divides into the common iliac arteries at L4. Its branches are three unpaired anterior (gut) arteries, paired lateral arteries to the diaphragm, suprarenals, kidneys and gonads, paired lumbar arteries posteriorly and the median sacral artery.",
+  "sections": [
+   {
+    "h": "Complete list",
+    "items": [
+     "Inferior phrenic arteries (paired, T12): to the diaphragm; give superior suprarenal arteries.",
+     "Coeliac trunk (unpaired, T12): foregut; divides into left gastric, splenic and common hepatic arteries.",
+     "Middle suprarenal arteries (paired, L1): to the suprarenal glands.",
+     "Superior mesenteric artery (unpaired, L1): midgut, from second part of duodenum to two-thirds along the transverse colon.",
+     "Renal arteries (paired, L1-L2): right is longer and passes behind the IVC; give inferior suprarenal arteries.",
+     "Gonadal (testicular or ovarian) arteries (paired, L2).",
+     "Inferior mesenteric artery (unpaired, L3): hindgut, from distal transverse colon to upper anal canal.",
+     "Lumbar arteries (four pairs, L1-L4): posterior abdominal wall and spinal cord.",
+     "Median sacral artery (unpaired): from the back of the bifurcation down the sacrum.",
+     "Common iliac arteries (terminal, L4): divide at the sacroiliac joint into external and internal iliac arteries."
+    ]
+   },
+   {
+    "h": "Groups",
+    "items": [
+     "Anterior visceral (unpaired): coeliac, superior mesenteric, inferior mesenteric.",
+     "Lateral visceral (paired): middle suprarenal, renal, gonadal.",
+     "Parietal (paired): inferior phrenic (to the diaphragm) and lumbar (posterolateral).",
+     "Terminal: common iliacs and median sacral."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Abdominal aortic aneurysm is usually infrarenal; a pulsatile, expansile mass felt around the umbilicus.",
+     "Nutcracker syndrome: left renal vein compressed between the SMA and aorta.",
+     "Superior mesenteric artery syndrome: third part of duodenum compressed between SMA and aorta after rapid weight loss.",
+     "Acute mesenteric ischaemia most often involves the SMA (embolus); pain is out of proportion to signs.",
+     "The aortic bifurcation at L4 lies at about the level of the umbilicus and the supracristal plane."
+    ]
+   }
+  ],
+  "mnemonic": "Levels: Coeliac at T12, SMA at L1, IMA at L3, bifurcation at L4. Paired branches: Phrenic, Suprarenal, Renal, Gonadal, Lumbar (Please Stop Rubbing Grandma's Legs).",
+  "faq": [
+   {
+    "q": "What are the three unpaired visceral branches of the abdominal aorta?",
+    "a": "The coeliac trunk (T12), superior mesenteric artery (L1) and inferior mesenteric artery (L3)."
+   },
+   {
+    "q": "At what level does the abdominal aorta bifurcate?",
+    "a": "At the level of the L4 vertebra, slightly left of the midline, into the right and left common iliac arteries."
+   },
+   {
+    "q": "What are the branches of the coeliac trunk?",
+    "a": "The left gastric, splenic and common hepatic arteries."
+   },
+   {
+    "q": "Which renal artery is longer?",
+    "a": "The right renal artery, because the aorta lies left of the midline; it passes behind the inferior vena cava."
+   },
+   {
+    "q": "Where do the gonadal arteries arise?",
+    "a": "From the front of the abdominal aorta at about L2, just below the renal arteries."
+   }
+  ],
+  "related": [
+   "portal-vein-portocaval-anastomosis",
+   "inguinal-canal",
+   "branches-of-the-aortic-arch",
+   "femoral-triangle"
+  ],
+  "bn": {
+   "h1": "Abdominal aorta এর শাখা",
+   "summary": "Abdominal aorta T12 লেভেলে aortic hiatus দিয়ে ঢোকে আর L4 লেভেলে দুই common iliac artery তে ভাগ হয়। সামনে তিনটা unpaired শাখা (coeliac, SMA, IMA) পরিপাকতন্ত্রে যায়, পাশে জোড়া শাখা diaphragm, suprarenal, kidney আর gonad এ যায়, আর পেছনে lumbar artery থাকে।"
+  }
+ },
+ {
+  "slug": "branches-of-axillary-artery",
+  "kind": "list",
+  "title": "Branches of the axillary artery in 3D: three parts, six branches",
+  "h1": "Branches of the axillary artery",
+  "description": "Axillary artery in 3D: its three parts around pectoralis minor and six branches with the classic mnemonic and the scapular anastomosis.",
+  "region": "upper_limb",
+  "highlight": [
+   "Axillary artery",
+   "Thoraco-acromial artery",
+   "Lateral thoracic artery",
+   "Subscapular artery",
+   "Anterior circumflex humeral artery",
+   "Posterior circumflex humeral artery",
+   "Circumflex scapular artery",
+   "Thoracodorsal artery",
+   "Pectoral branches of thoraco-acromial artery"
+  ],
+  "affected": [],
+  "context": [
+   "Pectoralis minor muscle",
+   "First rib",
+   "Teres major muscle",
+   "Clavicle",
+   "Humerus",
+   "Scapula",
+   "Axillary vein",
+   "Brachial artery",
+   "Posterior cord of brachial plexus",
+   "Axillary nerve",
+   "Suprascapular artery",
+   "Transverse cervical artery"
+  ],
+  "summary": "The axillary artery runs from the outer border of the first rib to the lower border of teres major, where it becomes the brachial artery. Pectoralis minor crosses it and divides it into three parts, which give one, two and three branches respectively.",
+  "sections": [
+   {
+    "h": "Complete list",
+    "items": [
+     "First part (above pectoralis minor), one branch: superior thoracic artery to the first two intercostal spaces.",
+     "Second part (behind pectoralis minor), two branches: thoraco-acromial artery (pectoral, deltoid, acromial and clavicular branches) and lateral thoracic artery (serratus anterior, lateral breast).",
+     "Third part (below pectoralis minor), three branches: subscapular artery (largest; gives circumflex scapular and thoracodorsal arteries), anterior circumflex humeral artery and posterior circumflex humeral artery."
+    ]
+   },
+   {
+    "h": "Relations",
+    "items": [
+     "Cords of the brachial plexus are named by their position around the second part.",
+     "Axillary vein lies medial to the artery throughout.",
+     "Posterior circumflex humeral artery passes through the quadrangular space with the axillary nerve.",
+     "Circumflex scapular artery passes through the upper triangular space to the infraspinous fossa."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Scapular anastomosis: suprascapular and dorsal scapular arteries (from subclavian branches) link with the circumflex scapular artery, so the axillary artery can be ligated between the first rib and the subscapular artery origin.",
+     "Lateral thoracic artery is an important supply of the lateral breast and is met in axillary surgery.",
+     "Anterior shoulder dislocation and proximal humerus fractures can damage the axillary artery or its circumflex branches.",
+     "The thoracodorsal pedicle is used for latissimus dorsi flaps in breast reconstruction."
+    ]
+   }
+  ],
+  "mnemonic": "Screw The Lawyer, Save A Patient: Superior thoracic, Thoraco-acromial, Lateral thoracic, Subscapular, Anterior and Posterior circumflex humeral (1, 2, 3 branches by part).",
+  "faq": [
+   {
+    "q": "What are the branches of the axillary artery?",
+    "a": "Superior thoracic, thoraco-acromial, lateral thoracic, subscapular, anterior circumflex humeral and posterior circumflex humeral arteries."
+   },
+   {
+    "q": "Which muscle divides the axillary artery into three parts?",
+    "a": "Pectoralis minor."
+   },
+   {
+    "q": "What is the largest branch of the axillary artery?",
+    "a": "The subscapular artery, from the third part."
+   },
+   {
+    "q": "Where does the axillary artery become the brachial artery?",
+    "a": "At the lower border of teres major."
+   },
+   {
+    "q": "Which branch passes through the quadrangular space?",
+    "a": "The posterior circumflex humeral artery, with the axillary nerve."
+   }
+  ],
+  "related": [
+   "axilla",
+   "quadrangular-space",
+   "brachial-plexus",
+   "branches-of-the-aortic-arch",
+   "cubital-fossa"
+  ],
+  "bn": {
+   "h1": "Axillary artery এর শাখা",
+   "summary": "Axillary artery প্রথম rib এর বাইরের সীমানা থেকে teres major এর নিচের সীমানা পর্যন্ত যায়, তারপর brachial artery হয়। Pectoralis minor একে তিন ভাগে ভাগ করে, যেখান থেকে যথাক্রমে ১, ২ আর ৩টা শাখা বের হয়।"
+  }
+ },
+ {
+  "slug": "branches-of-the-aortic-arch",
+  "kind": "list",
+  "title": "Branches of the aortic arch in 3D: course and relations",
+  "h1": "Branches of the aortic arch",
+  "description": "Aortic arch in 3D: its three branches (brachiocephalic trunk, left common carotid, left subclavian), course, relations, variants and clinical notes.",
+  "region": "thorax",
+  "highlight": [
+   "Aortic arch",
+   "Brachiocephalic trunk",
+   "Left common carotid artery",
+   "Left subclavian artery"
+  ],
+  "affected": [],
+  "context": [
+   "Ascending aorta",
+   "Thoracic aorta",
+   "Right common carotid artery",
+   "Right subclavian artery",
+   "Pulmonary trunk",
+   "Left pulmonary artery",
+   "Trachea",
+   "Oesophagus",
+   "Vagus nerve (X)",
+   "Superior vena cava",
+   "Left brachiocephalic vein",
+   "Right brachiocephalic vein",
+   "Manubrium of sternum",
+   "Vertebral artery",
+   "Internal thoracic artery"
+  ],
+  "summary": "The aortic arch continues from the ascending aorta at the level of the sternal angle and arches backward and to the left over the left main bronchus, ending at the level of T4 as the descending thoracic aorta. From right to left it gives three branches: the brachiocephalic trunk, left common carotid artery and left subclavian artery.",
+  "sections": [
+   {
+    "h": "Complete list",
+    "items": [
+     "Brachiocephalic trunk: first and largest branch; divides behind the right sternoclavicular joint into the right subclavian and right common carotid arteries.",
+     "Left common carotid artery: second branch; ascends to divide at the upper border of the thyroid cartilage into internal and external carotids.",
+     "Left subclavian artery: third branch; arches over the pleura and first rib to become the axillary artery.",
+     "Occasional variants: common origin of brachiocephalic trunk and left common carotid (bovine arch), separate left vertebral artery from the arch, thyroidea ima artery."
+    ]
+   },
+   {
+    "h": "Relations",
+    "items": [
+     "Lies in the superior mediastinum, behind the manubrium.",
+     "Left side: left vagus and phrenic nerves cross the arch; left recurrent laryngeal nerve hooks under it beside the ligamentum arteriosum.",
+     "Right side and behind: trachea, oesophagus, thoracic duct and left recurrent laryngeal nerve.",
+     "Below: pulmonary trunk bifurcation, ligamentum arteriosum, left main bronchus.",
+     "Above: the three branches, crossed in front by the left brachiocephalic vein."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Aortic arch aneurysm or enlarged nodes can stretch the left recurrent laryngeal nerve, causing hoarseness.",
+     "Coarctation of the aorta usually occurs near the ligamentum arteriosum; it causes upper limb hypertension, radiofemoral delay and rib notching.",
+     "Aortic dissection involving the arch can occlude its branches, causing stroke or unequal arm pulses.",
+     "Subclavian steal syndrome: proximal left subclavian stenosis causes reversed flow in the vertebral artery during arm exercise."
+    ]
+   }
+  ],
+  "mnemonic": "ABC'S: Aortic arch gives Brachiocephalic, left Common carotid, left Subclavian.",
+  "faq": [
+   {
+    "q": "What are the three branches of the aortic arch?",
+    "a": "The brachiocephalic trunk, left common carotid artery and left subclavian artery, from right to left."
+   },
+   {
+    "q": "At what level does the aortic arch begin and end?",
+    "a": "Both at the level of the sternal angle (T4-T5 disc): it begins behind the right half of the sternal angle and ends on the left side of T4."
+   },
+   {
+    "q": "Which nerve hooks under the aortic arch?",
+    "a": "The left recurrent laryngeal nerve, a branch of the left vagus, which loops under the arch beside the ligamentum arteriosum."
+   },
+   {
+    "q": "What is a bovine aortic arch?",
+    "a": "The commonest arch variant, in which the brachiocephalic trunk and left common carotid artery share a common origin."
+   },
+   {
+    "q": "Why does the right subclavian artery not arise from the arch?",
+    "a": "On the right side it arises from the brachiocephalic trunk. Rarely, an aberrant right subclavian arises last from the arch and passes behind the oesophagus."
+   }
+  ],
+  "related": [
+   "coronary-arteries",
+   "branches-of-external-carotid-artery",
+   "branches-of-axillary-artery",
+   "recurrent-laryngeal-nerve-injury",
+   "circle-of-willis",
+   "heart-chambers-and-valves"
+  ],
+  "bn": {
+   "h1": "Aortic arch এর শাখা",
+   "summary": "Aortic arch sternal angle লেভেলে ascending aorta থেকে শুরু হয়ে বাঁ দিকে পেছনে বেঁকে T4 লেভেলে descending aorta হয়। ডান থেকে বামে এর তিনটা শাখা: brachiocephalic trunk, left common carotid আর left subclavian artery।"
+  }
+ },
+ {
+  "slug": "dermatomes-myotomes-upper-limb",
+  "kind": "list",
+  "title": "Upper limb dermatomes and myotomes in 3D: C5 to T1 guide",
+  "h1": "Dermatomes and myotomes of the upper limb",
+  "description": "Upper limb dermatomes (C4-T2) and myotomes (C5-T1) with reflex roots, simple bedside tests and cervical radiculopathy patterns.",
+  "region": "upper_limb",
+  "highlight": [
+   "Roots of brachial plexus",
+   "Anterior root of spinal nerve",
+   "Posterior root of spinal nerve",
+   "Spinal ganglion",
+   "Superior trunk of brachial plexus",
+   "Middle trunk of brachial plexus",
+   "Inferior trunk of brachial plexus"
+  ],
+  "affected": [],
+  "context": [
+   "Vertebra C5",
+   "Vertebra C6",
+   "Vertebra C7",
+   "Vertebra T1",
+   "Clavicle",
+   "Humerus",
+   "Radius",
+   "Ulna",
+   "Deltoid region",
+   "Lateral border of forearm",
+   "Medial border of forearm",
+   "Palm"
+  ],
+  "summary": "A dermatome is the skin area supplied by one spinal nerve; a myotome is the group of muscles mainly supplied by one spinal nerve. In the upper limb, dermatomes run from C4 at the shoulder tip down the lateral side to C6 at the thumb, C7 at the middle finger and back up the medial side through C8 and T1 to T2 in the axilla.",
+  "sections": [
+   {
+    "h": "Dermatomes",
+    "items": [
+     "C4: tip of the shoulder and area over the clavicle.",
+     "C5: lateral upper arm over the deltoid (regimental badge area).",
+     "C6: lateral forearm, thumb and lateral side of the index finger.",
+     "C7: middle finger (and central back of the hand).",
+     "C8: little finger, medial hand and distal medial forearm.",
+     "T1: medial forearm.",
+     "T2: medial upper arm and axilla."
+    ]
+   },
+   {
+    "h": "Myotomes",
+    "items": [
+     "C5: shoulder abduction (deltoid), elbow flexion.",
+     "C6: elbow flexion, wrist extension.",
+     "C7: elbow extension (triceps), wrist flexion, finger extension.",
+     "C8: finger flexion (grip).",
+     "T1: finger abduction and adduction (interossei, small hand muscles)."
+    ]
+   },
+   {
+    "h": "Reflexes",
+    "items": [
+     "Biceps reflex: C5-C6.",
+     "Brachioradialis (supinator) reflex: C5-C6.",
+     "Triceps reflex: mainly C7 (C7-C8; some texts give C6-C7)."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Cervical disc prolapse usually compresses the root that exits at that level, numbered after the lower vertebra: C5-C6 disc affects C6, C6-C7 disc affects C7.",
+     "C6 radiculopathy: pain and numbness to the thumb, weak elbow flexion and wrist extension, reduced biceps or brachioradialis reflex.",
+     "C7 radiculopathy: numb middle finger, weak triceps, reduced triceps reflex.",
+     "Dermatome testing localises root lesions, while peripheral nerve maps differ (for example, median nerve covers the lateral palm and three and a half fingers).",
+     "Herpes zoster erupts along a single dermatome."
+    ]
+   }
+  ],
+  "mnemonic": "Hand dermatomes: C6 thumb (make a 6 with thumb and index), C7 middle finger, C8 little finger. Myotomes: C5 abduct, C6 bend elbow and cock wrist, C7 straighten elbow, C8 grip, T1 spread fingers.",
+  "faq": [
+   {
+    "q": "What is the difference between a dermatome and a myotome?",
+    "a": "A dermatome is the area of skin supplied by one spinal nerve root; a myotome is the group of muscles supplied mainly by one spinal nerve root."
+   },
+   {
+    "q": "Which dermatome supplies the thumb?",
+    "a": "C6."
+   },
+   {
+    "q": "Which dermatome supplies the middle finger?",
+    "a": "C7."
+   },
+   {
+    "q": "Which root supplies the small muscles of the hand?",
+    "a": "T1 (with C8), tested by finger abduction against resistance."
+   },
+   {
+    "q": "What nerve root is tested by the triceps reflex?",
+    "a": "Mainly C7. Most texts give C7-C8; some give C6-C7."
+   }
+  ],
+  "related": [
+   "brachial-plexus",
+   "erbs-palsy",
+   "klumpke-palsy",
+   "muscles-of-the-arm",
+   "muscles-of-the-hand",
+   "carpal-tunnel-syndrome"
+  ],
+  "bn": {
+   "h1": "হাতের dermatome আর myotome",
+   "summary": "একটা spinal nerve চামড়ার যে অংশে অনুভূতি দেয় সেটা dermatome, আর যে muscle গ্রুপ চালায় সেটা myotome। হাতে C4 কাঁধে, C5 বাহুর বাইরে, C6 বুড়ো আঙুলে, C7 মধ্যমায়, C8 কড়ে আঙুলে, T1 forearm এর ভেতরে আর T2 বগলে।"
+  }
+ },
+ {
+  "slug": "layers-of-the-scalp",
+  "kind": "list",
+  "title": "Layers of the scalp in 3D: SCALP, blood supply and nerves",
+  "h1": "Layers of the scalp",
+  "description": "The five layers of the scalp (SCALP) in 3D with occipitofrontalis, blood and nerve supply, the danger area and why scalp wounds bleed so much.",
+  "region": "head_neck",
+  "highlight": [
+   "Hairs of head",
+   "Frontalis muscle",
+   "Occipitalis muscle",
+   "Temporoparietalis muscle",
+   "Frontal region",
+   "Parietal region",
+   "Occipital region"
+  ],
+  "affected": [],
+  "context": [
+   "Frontal bone",
+   "Parietal bone",
+   "Occipital bone",
+   "Temporal bone",
+   "Supra-orbital artery",
+   "Supratrochlear artery",
+   "Superficial temporal artery",
+   "Occipital artery",
+   "Superior sagittal sinus",
+   "Temporal region"
+  ],
+  "summary": "The scalp has five layers, remembered as SCALP: Skin, dense Connective tissue, epicranial Aponeurosis (galea), Loose areolar tissue and Pericranium. The first three are firmly bound and move together as the scalp proper. The loose areolar layer is the danger area because infection can spread through emissary veins into the skull.",
+  "sections": [
+   {
+    "h": "The five layers",
+    "items": [
+     "Skin: thick, hair-bearing, rich in sebaceous glands (common site of sebaceous cysts).",
+     "Connective tissue (dense): fibrous septa bind skin to the aponeurosis; contains the vessels and nerves.",
+     "Aponeurosis (galea aponeurotica): tough sheet joining the frontal and occipital bellies of occipitofrontalis.",
+     "Loose areolar tissue: allows the scalp to slide; contains emissary veins; the danger area.",
+     "Pericranium: periosteum of the skull bones, firmly attached at the sutures."
+    ]
+   },
+   {
+    "h": "Blood supply",
+    "items": [
+     "From the internal carotid (via ophthalmic artery): supratrochlear and supra-orbital arteries, in front.",
+     "From the external carotid: superficial temporal artery (side), posterior auricular artery (behind ear) and occipital artery (back).",
+     "Rich anastomoses between both sides and both carotid systems; veins follow the arteries and connect to dural sinuses through emissary veins."
+    ]
+   },
+   {
+    "h": "Nerve supply",
+    "items": [
+     "In front of the ear: supratrochlear and supra-orbital (V1), zygomaticotemporal (V2), auriculotemporal (V3).",
+     "Behind the ear: great auricular (C2-C3), lesser occipital (C2), greater occipital (C2 dorsal ramus) and third occipital (C3).",
+     "Motor: facial nerve to occipitofrontalis (temporal and posterior auricular branches)."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Scalp wounds bleed heavily because the dense connective tissue holds cut vessels open and prevents them from retracting.",
+     "A wound through the aponeurosis gapes, especially when cut transversely, because of the pull of occipitofrontalis.",
+     "Infection in the loose areolar layer can spread via emissary veins to the dural venous sinuses.",
+     "Blood in the loose layer can track forward into the eyelids (black eyes) because frontalis has no bony attachment.",
+     "Subgaleal haematoma spreads widely; cephalhaematoma in newborns lies under the pericranium and is limited by the sutures."
+    ]
+   }
+  ],
+  "mnemonic": "SCALP: Skin, Connective tissue, Aponeurosis, Loose areolar tissue, Pericranium.",
+  "faq": [
+   {
+    "q": "What are the 5 layers of the scalp?",
+    "a": "Skin, dense connective tissue, epicranial aponeurosis (galea), loose areolar tissue and pericranium."
+   },
+   {
+    "q": "Which layer of the scalp is called the danger area?",
+    "a": "The loose areolar tissue (fourth layer), because infection there can spread through emissary veins into the cranial cavity."
+   },
+   {
+    "q": "Why do scalp wounds bleed so much?",
+    "a": "The vessels lie in dense connective tissue that keeps them open when cut, and the scalp has a rich anastomotic blood supply."
+   },
+   {
+    "q": "Which muscle is attached to the galea aponeurotica?",
+    "a": "Occipitofrontalis, with the frontal belly in front and the occipital belly behind."
+   },
+   {
+    "q": "What is the difference between subgaleal haematoma and cephalhaematoma?",
+    "a": "Subgaleal haematoma lies in the loose areolar layer and crosses suture lines. Cephalhaematoma lies under the pericranium and stops at the sutures."
+   }
+  ],
+  "related": [
+   "bones-of-the-skull",
+   "muscles-of-facial-expression",
+   "branches-of-external-carotid-artery",
+   "cavernous-sinus"
+  ],
+  "bn": {
+   "h1": "মাথার চামড়ার স্তর (Layers of the scalp)",
+   "summary": "Scalp এর পাঁচটা স্তর, মনে রাখার উপায় SCALP: Skin, dense Connective tissue, Aponeurosis (galea), Loose areolar tissue আর Pericranium। প্রথম তিনটা একসাথে নড়ে। চতুর্থ স্তর loose areolar tissue কে danger area বলে, কারণ এখান থেকে emissary vein দিয়ে infection মাথার ভেতরে যেতে পারে।"
+  }
+ },
+ {
+  "slug": "heart-chambers-and-valves",
+  "kind": "list",
+  "title": "Heart chambers and valves in 3D: atria, ventricles, cusps",
+  "h1": "Heart chambers and valves",
+  "description": "Heart anatomy in 3D: four chambers, internal features, tricuspid, pulmonary, mitral and aortic valves, papillary muscles and auscultation points.",
+  "region": "thorax",
+  "highlight": [
+   "Right atrium",
+   "Right ventricle",
+   "Left atrium",
+   "Left ventricle",
+   "Septal leaflet of right atrioventricular valve",
+   "Inferior leaflet of right atrioventricular valve",
+   "Anterior semilunar leaflet of pulmonary valve",
+   "Right semilunar leaflet of pulmonary valve",
+   "Left semilunar leaflet of pulmonary valve",
+   "Posterior leaflet of left atrioventricular valve",
+   "Right coronary leaflet",
+   "Left coronary leaflet",
+   "Non-coronary leaflet"
+  ],
+  "affected": [],
+  "context": [
+   "Anterior papillary muscle of right ventricle",
+   "Inferior papillary muscle of right ventricle",
+   "Septal papillary muscle of right ventricle",
+   "Inferior papillary muscle of left ventricle",
+   "Superior vena cava",
+   "Inferior vena cava (thoracic part)",
+   "Coronary sinus",
+   "Pulmonary trunk",
+   "Ascending aorta",
+   "Right superior pulmonary vein",
+   "Left superior pulmonary vein",
+   "Right inferior pulmonary vein",
+   "Left inferior pulmonary vein",
+   "Oesophagus"
+  ],
+  "summary": "The heart has four chambers: right and left atria receive blood, right and left ventricles pump it out. Four valves keep flow one-way: tricuspid and mitral (atrioventricular) valves between atria and ventricles, and pulmonary and aortic (semilunar) valves at the ventricular outlets.",
+  "sections": [
+   {
+    "h": "Chambers",
+    "items": [
+     "Right atrium: receives SVC, IVC and coronary sinus; smooth sinus venarum and rough pectinate muscles separated by the crista terminalis; fossa ovalis on the septum; SA node near the SVC opening.",
+     "Right ventricle: trabeculae carneae, septomarginal trabecula (moderator band) carrying the right bundle branch, three papillary muscles; smooth outflow infundibulum (conus arteriosus) to the pulmonary trunk.",
+     "Left atrium: receives four pulmonary veins; forms most of the base (posterior surface) of the heart; lies directly in front of the oesophagus.",
+     "Left ventricle: thickest wall; two papillary muscles (anterior and posterior); forms the apex; smooth aortic vestibule leads to the aortic valve."
+    ]
+   },
+   {
+    "h": "Valves",
+    "items": [
+     "Tricuspid (right atrioventricular): anterior, posterior (inferior) and septal leaflets, held by chordae tendineae to three papillary muscles.",
+     "Pulmonary: three semilunar cusps, anterior, right and left.",
+     "Mitral (left atrioventricular, bicuspid): anterior and posterior leaflets, held by chordae to two papillary muscles.",
+     "Aortic: three semilunar cusps, right coronary, left coronary and non-coronary (posterior); the coronary arteries arise from the sinuses above the first two."
+    ]
+   },
+   {
+    "h": "Borders and auscultation",
+    "items": [
+     "Right border: right atrium. Left border: mainly left ventricle (with left auricle). Inferior border: mainly right ventricle. Anterior surface: mainly right ventricle.",
+     "Aortic area: right 2nd intercostal space at the sternal edge.",
+     "Pulmonary area: left 2nd intercostal space at the sternal edge.",
+     "Tricuspid area: left lower sternal edge (4th-5th space).",
+     "Mitral area: apex, left 5th intercostal space in the midclavicular line."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Mitral stenosis, often rheumatic, enlarges the left atrium, which can compress the oesophagus (dysphagia) and predispose to atrial fibrillation.",
+     "Aortic stenosis gives an ejection systolic murmur radiating to the carotids.",
+     "Atrial septal defect at the fossa ovalis (ostium secundum type) is the commonest ASD.",
+     "Papillary muscle rupture after myocardial infarction causes acute mitral regurgitation."
+    ]
+   }
+  ],
+  "mnemonic": "Auscultation order: All Physicians Take Money (Aortic, Pulmonary, Tricuspid, Mitral). Valve order of flow: Try Pulling My Aorta.",
+  "faq": [
+   {
+    "q": "What are the four valves of the heart?",
+    "a": "Tricuspid, pulmonary, mitral and aortic. The tricuspid and mitral are atrioventricular valves; the pulmonary and aortic are semilunar valves."
+   },
+   {
+    "q": "Which chamber forms the apex of the heart?",
+    "a": "The left ventricle."
+   },
+   {
+    "q": "Which chamber has the thickest wall?",
+    "a": "The left ventricle, because it pumps blood into the high-pressure systemic circulation."
+   },
+   {
+    "q": "Which chamber forms most of the anterior surface of the heart?",
+    "a": "The right ventricle."
+   },
+   {
+    "q": "Where is the mitral valve heard best?",
+    "a": "At the apex, in the left 5th intercostal space in the midclavicular line."
+   },
+   {
+    "q": "What is the moderator band?",
+    "a": "The septomarginal trabecula of the right ventricle, which carries the right bundle branch to the anterior papillary muscle."
+   }
+  ],
+  "related": [
+   "coronary-arteries",
+   "branches-of-the-aortic-arch",
+   "lobes-and-segments-of-the-lungs",
+   "chest-drain-triangle-of-safety"
+  ],
+  "bn": {
+   "h1": "হার্টের chamber আর valve",
+   "summary": "হার্টে চারটা chamber: দুই atrium রক্ত গ্রহণ করে আর দুই ventricle রক্ত পাম্প করে বের করে। চারটা valve রক্তকে এক দিকে চলতে দেয়: atrium আর ventricle এর মাঝে tricuspid আর mitral, আর ventricle এর বের হওয়ার মুখে pulmonary আর aortic valve।"
+  }
+ },
+ {
+  "slug": "lobes-and-segments-of-the-lungs",
+  "kind": "list",
+  "title": "Lung lobes and bronchopulmonary segments in 3D",
+  "h1": "Lobes and segments of the lungs",
+  "description": "Lung lobes, fissures and the bronchopulmonary segments of right and left lungs in 3D, with surface markings and aspiration sites.",
+  "region": "thorax",
+  "highlight": [
+   "Superior lobe of right lung",
+   "Middle lobe of right lung",
+   "Inferior lobe of right lung",
+   "Superior lobe of left lung",
+   "Inferior lobe of left lung",
+   "Apical segmental bronchus of right lung (BI)",
+   "Posterior segmental bronchus of right lung (BII)",
+   "Anterior segmental bronchus of right lung (BIII)",
+   "Lateral segmental bronchus of right lung (BIV)",
+   "Medial segmental bronchus of right lung (BV)",
+   "Superior segmental bronchus of right lung (BVI)",
+   "Medial basal segmental bronchus of right lung (BVII)",
+   "Anterior basal segmental bronchus of right lung (BVIII)",
+   "Lateral basal segmental bronchus of right lung (BIX)",
+   "Posterior basal segmental bronchus of right lung (BX)",
+   "Apicoposterior segmental bronchus of left lung (BI+BII)",
+   "Anterior segmental bronchus of left lung (BIII)",
+   "Superior lingular segmental bronchus of left lung (BIV)",
+   "Inferior lingular segmental bronchus of left lung (BV)",
+   "Superior segmental bronchus of left lung (BVI)",
+   "Medial basal segmental bronchus of left lung (BVII)",
+   "Anterior basal segmental bronchus of left lung (BVIII)",
+   "Lateral basal segmental bronchus of left lung (BIX)",
+   "Posterior basal segmental bronchus of left lung (BX)"
+  ],
+  "affected": [],
+  "context": [
+   "Trachea",
+   "Right main bronchus",
+   "Left main bronchus",
+   "Right superior lobar bronchus",
+   "Intermediate bronchus",
+   "Middle lobar bronchus",
+   "Right inferior lobar bronchus",
+   "Left superior lobar bronchus",
+   "Left inferior lobar bronchus",
+   "Pleura",
+   "Pulmonary trunk",
+   "Diaphragm"
+  ],
+  "summary": "The right lung has three lobes (superior, middle, inferior) separated by the oblique and horizontal fissures, and ten bronchopulmonary segments. The left lung has two lobes separated by the oblique fissure, with the lingula as part of the upper lobe, and usually eight to ten segments because some are fused.",
+  "sections": [
+   {
+    "h": "Right lung segments (10)",
+    "items": [
+     "Upper lobe: apical (1), posterior (2), anterior (3).",
+     "Middle lobe: lateral (4), medial (5).",
+     "Lower lobe: superior (6), medial basal (7), anterior basal (8), lateral basal (9), posterior basal (10)."
+    ]
+   },
+   {
+    "h": "Left lung segments",
+    "items": [
+     "Upper lobe: apicoposterior (1+2), anterior (3), superior lingular (4), inferior lingular (5).",
+     "Lower lobe: superior (6), anteromedial basal (7+8), lateral basal (9), posterior basal (10).",
+     "Fusion of segments explains why the left lung is often said to have 8 or 9 segments."
+    ]
+   },
+   {
+    "h": "Fissures and surface markings",
+    "items": [
+     "Oblique fissure: from about the T2-T3 spinous process level behind, around to the 6th costal cartilage in front, roughly following the 6th rib.",
+     "Horizontal fissure (right only): along the 4th costal cartilage from the sternum to meet the oblique fissure in the midaxillary line.",
+     "Lower border of lung: 6th rib midclavicular line, 8th rib midaxillary line, 10th rib posteriorly; pleura extends two ribs lower.",
+     "The left lung has a cardiac notch and the lingula, the equivalent of the right middle lobe."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Bronchopulmonary segment: the functional and surgical unit, with its own segmental bronchus and artery; segmental veins run between segments.",
+     "Right main bronchus is wider, shorter and more vertical, so inhaled foreign bodies usually enter the right lung.",
+     "Aspiration lying supine: superior segment of right lower lobe (and posterior segment of upper lobe). Upright: posterior basal segment of right lower lobe.",
+     "Middle lobe pneumonia blurs the right heart border on chest X-ray; lower lobe pneumonia blurs the diaphragm."
+    ]
+   }
+  ],
+  "mnemonic": "Right lung segments: A PALM Seed Makes Another Little Palm (Apical, Posterior, Anterior, Lateral, Medial, Superior, Medial basal, Anterior basal, Lateral basal, Posterior basal).",
+  "faq": [
+   {
+    "q": "How many lobes does each lung have?",
+    "a": "The right lung has three lobes (superior, middle, inferior); the left lung has two (superior and inferior)."
+   },
+   {
+    "q": "How many bronchopulmonary segments are there?",
+    "a": "Ten in the right lung and usually eight to ten in the left lung, depending on whether apicoposterior and anteromedial basal segments are counted as fused."
+   },
+   {
+    "q": "What is the lingula?",
+    "a": "A tongue-like projection of the left upper lobe below the cardiac notch, supplied by the lingular bronchi; it corresponds to the right middle lobe."
+   },
+   {
+    "q": "Why do foreign bodies usually go to the right lung?",
+    "a": "The right main bronchus is wider, shorter and more vertical than the left."
+   },
+   {
+    "q": "Which lung segment is most commonly affected by aspiration?",
+    "a": "In a supine patient, the superior segment of the right lower lobe; in an upright patient, the posterior basal segment of the right lower lobe."
+   }
+  ],
+  "related": [
+   "heart-chambers-and-valves",
+   "coronary-arteries",
+   "chest-drain-triangle-of-safety",
+   "branches-of-the-aortic-arch"
+  ],
+  "bn": {
+   "h1": "ফুসফুসের lobe আর segment",
+   "summary": "ডান ফুসফুসে তিনটা lobe (superior, middle, inferior), oblique আর horizontal fissure দিয়ে ভাগ, আর ১০টা bronchopulmonary segment। বাম ফুসফুসে দুইটা lobe, শুধু oblique fissure, upper lobe এ lingula থাকে, আর segment সাধারণত ৮ থেকে ১০টা কারণ কিছু segment জোড়া লাগানো।"
+  }
+ }
+]

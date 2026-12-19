@@ -1,0 +1,64 @@
+# Tapatomy
+
+Free, very light, interactive 3D anatomy of the **whole human body** in the browser. Peel it layer by layer (skin, muscles, organs, brain & senses, arteries, veins, nerves, bones), pick a region, tap any structure to see its name, nerve supply and a short definition. **Topics** show clinical and exam anatomy on the 3D body: nerve injuries (the injured nerve in teal, the paralysed muscles in red), regions and their contents, exam lists, and procedure anatomy. Test yourself with **Show me**, a viva-style quiz with a daily challenge and hard mode. English and Bangla UI.
+
+## How light it is
+
+Loading is staged so a phone shows the body quickly and downloads only what it needs:
+
+| Step | What | Size (gzip) |
+|---|---|---|
+| App | code, Three.js, decoder | ~166 KB |
+| 1 | manifest + skeleton | ~50 KB + 250 KB |
+| 2 | muscles, then all nerves and vessels | 280 KB + 65 KB |
+| on demand | organs 160 KB, brain & senses 250 KB, skin 75 KB, definitions 100 KB | only when used |
+
+Everything renders with one batched draw per layer, and frames are drawn only when something changes (good for battery).
+
+## Run
+
+```bash
+npm install
+npm run dev      # http://localhost:5178, rebuilds on change
+npm run build    # production build in dist/
+```
+
+## How the 3D data is made
+
+1. `tools/export_body.py` runs inside Blender 4.5 (headless) on the Z-Anatomy `Startup.blend`. It takes the right side and the midline of every system (the browser mirrors the right side to make the left) and writes meshes (quantized, decimated), nerve/vessel centre-lines with radius, the innervation of each muscle, and short definitions.
+2. `tools/pack_body.mjs` fixes regions with real bounding boxes, simplifies and compresses meshes with meshoptimizer into one file per layer, thins the centre-lines, checks every definition is about its own structure (drops it otherwise), and stamps a data version used in file URLs.
+
+```bash
+blender -b Startup.blend --python tools/export_body.py -- out
+node tools/pack_body.mjs out public/data content/defs-fixes.json
+```
+
+## Content
+
+- `content/topics-*.json` (except `topics-plain.json`): 81 topic pages (written for this project and fact-checked against StatPearls/NCBI, TeachMeAnatomy, Kenhub and Radiopaedia). Structure names must match the 3D model; the build warns about any that don't.
+
+- `content/data-fixes.json`: corrections to the exported 3D data, applied by `build.mjs` to `dist/data/body.json`: wrong body regions, nerve supply (all 139 muscles checked against Gray's, Snell and BD Chaurasia; 50 corrected), misleading names, and definitions to drop (`"def": null`).
+- Quiz: "Find it" (tap), "Name it" (spotter, 4 choices) and "Exam" (20 stations, 60 s each, marks only at the end). Wrong choices never include a parent or branch of the right nerve.
+
+## Simple and Doctor levels, languages
+
+- **Simple** (for everyone) shows everyday names and a plain sentence from `content/lay-names.json` (built to `data/lay.json`, loaded only when Simple mode or search is used). Topic pages show a plain summary from `content/topics-plain.json` first, with the medical details one tap away. **Doctor** shows the full medical text.
+- UI languages: English and Bangla are inside `app.js`; Spanish, Portuguese, French, Russian and Turkish live in `src/lang/*.js` and are built to `dist/lang/` (about 2 KB gzipped each), fetched only when picked. Missing strings fall back to English. Structure names stay in English/Latin, as in exams.
+- Every medical text file (topics, plain summaries, everyday names, definition fixes) has had an independent fact-check against StatPearls, Radiopaedia, Kenhub, TeachMeAnatomy and NHS pages. Keep doing that for any new content.
+
+## Pages, offline and updates
+
+- `/<topic>/` (e.g. `/wrist-drop/`): one page per topic, with FAQ structured data. `/topics/` lists them.
+- `/a/<slug>/` (e.g. `/a/median-nerve/`): one indexable page per structure, generated at build time with its title, description, nerve supply, definition and related links already in the HTML. The 3D app then takes over on the same page. `/a/` lists all structures; `sitemap.xml` and `robots.txt` are generated too.
+- `/#daily` starts today's challenge (the same questions for everyone on the same UTC day).
+- **Offline**: a service worker caches the app and first-screen data on the first visit; other layers are cached the first time they are used.
+- **Updates are the user's choice**: a new version waits until the user taps **Update now** in the prompt, which shows the notes from `public/changelog.json`. "Check for updates" in the footer looks on demand. Nothing updates by itself. Add a changelog entry and bump `package.json` for each release.
+- `npm run build -- --preview` serves the production build on :5178 to test this.
+
+## Licences
+
+- **3D data** (`public/data/`): derived from [Z-Anatomy](https://github.com/Z-Anatomy/Models-of-human-anatomy) (CC BY-SA 4.0), which is based on [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/) © The Database Center for Life Science (CC BY 4.0). The derived data in this repo is shared under **CC BY-SA 4.0**.
+- **Definitions** (`defs.json.gz`): from Wikipedia via Z-Anatomy (CC BY-SA 3.0), each linked to its source article.
+- **Code**: MIT.
+
+For learning only. Not for diagnosis.

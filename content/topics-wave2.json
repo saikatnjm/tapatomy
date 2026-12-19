@@ -1,0 +1,2195 @@
+[
+ {
+  "slug": "liver-segments-couinaud",
+  "kind": "region",
+  "title": "Liver segments in 3D: Couinaud classification I to VIII",
+  "h1": "Liver segments (Couinaud classification)",
+  "description": "Couinaud liver segments I-VIII in 3D: Cantlie line, hepatic veins, portal planes, caudate lobe and segment-based liver resection explained simply.",
+  "region": "abdomen_pelvis",
+  "highlight": [
+   "Posterior segment of liver (I)",
+   "Left posterior lateral segment of liver (II)",
+   "Left anterior lateral segment of liver (III)",
+   "Left medial segment of liver (IV)",
+   "Anterior medial segment of liver (V)",
+   "Anterior lateral segment of liver (VI)",
+   "Posterior lateral segment of liver (VII)",
+   "Posterior medial segment of liver (VIII)"
+  ],
+  "context": [
+   "Liver",
+   "Hepatic veins",
+   "Hepatic portal vein",
+   "Proper hepatic artery",
+   "Inferior vena cava (abdominal part)",
+   "Gallbladder",
+   "Bile duct"
+  ],
+  "summary": "The Couinaud classification divides the liver into eight functionally independent segments, each with its own branch of the portal vein, hepatic artery and bile duct, and drained by hepatic veins running between segments. The middle hepatic vein in Cantlie line separates the functional right liver (V-VIII) from the left liver (II-IV), with the caudate lobe as segment I. Because each segment is self-contained, surgeons can remove individual segments safely.",
+  "sections": [
+   {
+    "h": "Principle of segmental anatomy",
+    "items": [
+     "Each segment receives a branch of the portal vein, hepatic artery and bile duct running together (portal triad) at its centre.",
+     "Hepatic veins run between segments (intersegmental) and drain into the inferior vena cava.",
+     "Three hepatic veins (right, middle, left) divide the liver vertically into four sectors.",
+     "The transverse plane of the portal vein bifurcation divides sectors into superior and inferior segments.",
+     "Segments are numbered I to VIII clockwise when the liver is viewed from the front, starting with the caudate lobe."
+    ]
+   },
+   {
+    "h": "The eight segments",
+    "items": [
+     "Segment I: caudate lobe, posterior, wraps the IVC; supplied by both right and left portal branches; drains directly into the IVC by small veins.",
+     "Segment II: left lateral, superior (posterior).",
+     "Segment III: left lateral, inferior (anterior).",
+     "Segment IV: left medial, between the falciform ligament/umbilical fissure and Cantlie line; IVa superior, IVb inferior (IVb corresponds to the quadrate lobe).",
+     "Segment V: right anterior, inferior; lies next to the gallbladder bed.",
+     "Segment VI: right posterior, inferior.",
+     "Segment VII: right posterior, superior.",
+     "Segment VIII: right anterior, superior."
+    ]
+   },
+   {
+    "h": "Anatomical vs functional lobes",
+    "items": [
+     "Anatomical right and left lobes are separated by the falciform ligament and fissure for the ligamentum teres.",
+     "Functional (surgical) right and left livers are separated by Cantlie line, a plane from the gallbladder fossa to the IVC containing the middle hepatic vein.",
+     "Segment IV lies between these two planes: it is part of the anatomical right lobe but the functional left liver.",
+     "The quadrate and caudate lobes are anatomical parts of the right lobe, but functionally the quadrate lobe belongs to the left liver and the caudate lobe is independent (segment I).",
+     "The left hepatic vein drains segments II and III; the right hepatic vein separates the right anterior (V, VIII) and right posterior (VI, VII) sectors."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Right hepatectomy removes segments V-VIII; left hepatectomy removes II-IV.",
+     "Left lateral sectionectomy (segments II and III) is used for small grafts in paediatric living donor liver transplant.",
+     "Segmentectomy for tumours preserves more functioning liver because segments have independent inflow and drainage.",
+     "In Budd-Chiari syndrome the caudate lobe is often spared and hypertrophies because it drains directly into the IVC.",
+     "Imaging (CT/MRI) reports describe liver lesions by Couinaud segment number."
+    ]
+   }
+  ],
+  "mnemonic": "Number clockwise from the caudate lobe (I) when looking at the front of the liver: II-III on the left lateral side, IV medial, then V, VI, VII, VIII around the right.",
+  "faq": [
+   {
+    "q": "How many segments does the liver have?",
+    "a": "Eight functional segments in the Couinaud classification, numbered I to VIII. Segment IV is often subdivided into IVa and IVb."
+   },
+   {
+    "q": "What is Cantlie line?",
+    "a": "An imaginary plane from the gallbladder fossa to the IVC that contains the middle hepatic vein. It divides the functional right and left halves of the liver."
+   },
+   {
+    "q": "Why is the caudate lobe spared in Budd-Chiari syndrome?",
+    "a": "The caudate lobe (segment I) drains directly into the IVC through its own small veins, not through the main hepatic veins, so it keeps draining and enlarges."
+   },
+   {
+    "q": "Which segments does a right hepatectomy remove?",
+    "a": "Segments V, VI, VII and VIII. A left hepatectomy removes segments II, III and IV."
+   },
+   {
+    "q": "What is the basis of liver segments?",
+    "a": "Each segment has its own portal triad (portal vein, hepatic artery and bile duct branch) and is bordered by hepatic veins, so it can be removed without damaging neighbouring segments."
+   }
+  ],
+  "related": [
+   "portal-vein-portocaval-anastomosis",
+   "branches-of-abdominal-aorta",
+   "stomach-blood-supply",
+   "kidney-anatomy"
+  ],
+  "bn": {
+   "h1": "লিভারের segment (Couinaud classification)",
+   "summary": "Couinaud classification অনুযায়ী লিভারকে আটটা আলাদা segment-এ ভাগ করা হয়, প্রতিটার নিজস্ব portal vein, hepatic artery আর bile duct-এর branch থাকে। Middle hepatic vein দিয়ে যাওয়া Cantlie line লিভারকে functional right (V-VIII) আর left (II-IV) ভাগে ভাগ করে, আর caudate lobe হল segment I। এজন্য সার্জনরা আলাদা আলাদা segment কেটে বাদ দিতে পারেন।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "stomach-blood-supply",
+  "kind": "list",
+  "title": "Stomach blood supply in 3D: gastric arteries and veins",
+  "h1": "Blood supply of the stomach",
+  "description": "Stomach arteries and veins in 3D: left and right gastric, gastro-omental and short gastric arteries from the coeliac trunk, venous drainage, ulcers.",
+  "region": "abdomen_pelvis",
+  "highlight": [
+   "Coeliac trunk",
+   "Left gastric artery",
+   "Common hepatic artery",
+   "Proper hepatic artery",
+   "Gastroduodenal artery",
+   "Splenic artery",
+   "Stomach"
+  ],
+  "context": [
+   "Abdominal aorta",
+   "Mucosa of stomach",
+   "Hepatic portal vein",
+   "Splenic vein",
+   "Right gastro-omental vein",
+   "Left gastro-omental vein",
+   "Superior mesenteric vein",
+   "Duodenum",
+   "Pancreas",
+   "Liver",
+   "Greater omentum",
+   "Lesser omentum",
+   "Oesophagus"
+  ],
+  "summary": "The stomach is supplied entirely by branches of the coeliac trunk: the left and right gastric arteries along the lesser curvature, the right and left gastro-omental arteries along the greater curvature, and the short gastric arteries to the fundus. Its veins follow the arteries and drain into the portal venous system. The rich anastomoses explain why the stomach rarely infarcts, while ulcers can erode these vessels and bleed heavily.",
+  "sections": [
+   {
+    "h": "Arteries (all from the coeliac trunk)",
+    "items": [
+     "Left gastric artery: direct branch of coeliac trunk; runs along lesser curvature; gives oesophageal branches.",
+     "Right gastric artery: from the proper hepatic (or common hepatic) artery; runs along lesser curvature to anastomose with left gastric.",
+     "Right gastro-omental (gastro-epiploic) artery: from gastroduodenal artery; runs along greater curvature in greater omentum.",
+     "Left gastro-omental artery: from splenic artery; runs along greater curvature to meet the right gastro-omental.",
+     "Short gastric arteries: several small branches of the splenic artery near the splenic hilum; supply the fundus via the gastrosplenic ligament.",
+     "Posterior gastric artery: inconstant branch of the splenic artery to the posterior wall and fundus."
+    ]
+   },
+   {
+    "h": "Venous drainage",
+    "items": [
+     "Left and right gastric veins drain directly into the hepatic portal vein.",
+     "Right gastro-omental vein drains into the superior mesenteric vein.",
+     "Left gastro-omental and short gastric veins drain into the splenic vein.",
+     "Oesophageal tributaries of the left gastric vein anastomose with oesophageal veins draining to the azygos system: a portosystemic anastomosis."
+    ]
+   },
+   {
+    "h": "Lymphatic drainage",
+    "items": [
+     "Lymph follows the arteries to gastric, gastro-omental, pancreaticosplenic and pyloric nodes.",
+     "All ultimately drain to the coeliac nodes around the coeliac trunk.",
+     "Gastric cancer spreading through the thoracic duct can enlarge the left supraclavicular node (Virchow node, Troisier sign)."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Posterior duodenal ulcer may erode the gastroduodenal artery, causing major haematemesis or melaena.",
+     "A gastric ulcer on the lesser curvature may erode the left gastric artery; a posterior wall gastric ulcer may erode the splenic artery.",
+     "Portal hypertension dilates the left gastric (coronary) vein anastomosis, producing oesophageal varices.",
+     "Short gastric veins drain the fundus to the splenic vein; splenic vein thrombosis can cause isolated gastric varices.",
+     "Right gastro-omental artery is preserved when the stomach is used as a conduit after oesophagectomy."
+    ]
+   }
+  ],
+  "mnemonic": "Lesser curvature = gastrics (left and right); greater curvature = gastro-omentals (left and right); fundus = short gastrics.",
+  "faq": [
+   {
+    "q": "Which artery supplies the stomach?",
+    "a": "The coeliac trunk, through its three branches: left gastric, common hepatic and splenic arteries, which give the gastric, gastro-omental and short gastric arteries."
+   },
+   {
+    "q": "Which artery bleeds in a posterior duodenal ulcer?",
+    "a": "The gastroduodenal artery, which runs behind the first part of the duodenum."
+   },
+   {
+    "q": "What supplies the fundus of the stomach?",
+    "a": "Mainly the short gastric arteries from the splenic artery, with help from the posterior gastric artery when present."
+   },
+   {
+    "q": "Where does the venous blood of the stomach go?",
+    "a": "Into the hepatic portal system: gastric veins to the portal vein, left gastro-omental and short gastric veins to the splenic vein, and the right gastro-omental vein to the superior mesenteric vein."
+   },
+   {
+    "q": "Why do oesophageal varices form in portal hypertension?",
+    "a": "The left gastric vein connects with oesophageal veins that drain to the azygos system. Raised portal pressure dilates this portosystemic anastomosis at the lower oesophagus."
+   }
+  ],
+  "related": [
+   "branches-of-abdominal-aorta",
+   "portal-vein-portocaval-anastomosis",
+   "liver-segments-couinaud",
+   "abdominal-wall-muscles"
+  ],
+  "bn": {
+   "h1": "পাকস্থলীর রক্ত সরবরাহ",
+   "summary": "পাকস্থলীর সব artery আসে coeliac trunk থেকে: lesser curvature বরাবর left আর right gastric, greater curvature বরাবর right আর left gastro-omental, আর fundus-এ short gastric artery। Vein গুলো artery-র সাথেই চলে আর portal system-এ গিয়ে মেশে। Posterior duodenal ulcer হলে gastroduodenal artery ছিঁড়ে জোরে রক্তক্ষরণ হতে পারে।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "kidney-anatomy",
+  "kind": "region",
+  "title": "Kidney anatomy in 3D: position, relations and blood supply",
+  "h1": "Kidney anatomy",
+  "description": "Kidney anatomy in 3D: position, coverings, hilum, relations, renal artery segments, renal veins and ureter constrictions for MBBS exams.",
+  "region": "abdomen_pelvis",
+  "highlight": [
+   "Kidney",
+   "Renal pelvis",
+   "Ureter",
+   "Right renal artery",
+   "Left renal artery",
+   "Anterior branch of renal artery",
+   "Posterior branch of renal artery",
+   "Left renal vein",
+   "Right renal vein",
+   "Suprarenal gland"
+  ],
+  "context": [
+   "Abdominal aorta",
+   "Inferior vena cava (abdominal part)",
+   "Intrarenal arteries of left kidney",
+   "Intrarenal veins of left kidney",
+   "Left testicular vein",
+   "Twelfth rib",
+   "Vertebra L1",
+   "Psoas major",
+   "Quadratus lumborum muscle",
+   "Transversus abdominis muscle",
+   "Diaphragm",
+   "Liver",
+   "Duodenum",
+   "Pancreas",
+   "Descending colon",
+   "Superior mesenteric artery",
+   "Urinary bladder",
+   "Subcostal artery",
+   "Iliohypogastric nerve",
+   "Ilio-inguinal nerve"
+  ],
+  "summary": "The kidneys are paired retroperitoneal organs on the posterior abdominal wall, roughly from T12 to L3, with the right kidney slightly lower because of the liver. At the hilum (about L1) the renal vein, renal artery and renal pelvis enter or leave from front to back. Each renal artery divides into segmental end arteries, so the kidney has vascular segments that are important in surgery.",
+  "sections": [
+   {
+    "h": "Position and coverings",
+    "items": [
+     "Retroperitoneal, lying against psoas major and quadratus lumborum, approximately T12 to L3.",
+     "Right kidney lies slightly lower than the left because of the liver.",
+     "Hilum lies near the transpyloric plane (about L1), on the medial border.",
+     "Coverings from inside out: fibrous capsule, perirenal fat, renal (Gerota) fascia, pararenal fat.",
+     "Each adult kidney is about 10-12 cm long; the suprarenal gland sits on its superior pole inside the renal fascia, separated from the kidney by a thin fascial septum."
+    ]
+   },
+   {
+    "h": "Internal structure",
+    "items": [
+     "Outer cortex and inner medulla made of renal pyramids; cortex extends between pyramids as renal columns.",
+     "Apex of each pyramid (renal papilla) opens into a minor calyx.",
+     "Minor calyces join to form 2-3 major calyces, which form the renal pelvis.",
+     "Renal pelvis narrows at the pelviureteric junction to become the ureter."
+    ]
+   },
+   {
+    "h": "Blood supply and hilum",
+    "items": [
+     "Structures at the hilum, anterior to posterior: renal vein, renal artery, renal pelvis (VAP).",
+     "Renal artery arises from the aorta at about L1-L2; the right renal artery is longer and passes behind the IVC.",
+     "Renal artery divides into anterior and posterior divisions and then segmental arteries (apical, superior, middle, inferior, posterior). These are end arteries.",
+     "Left renal vein is longer, crosses in front of the aorta just below the superior mesenteric artery, and receives the left gonadal and left suprarenal veins.",
+     "Right gonadal vein drains directly into the IVC, not the right renal vein."
+    ]
+   },
+   {
+    "h": "Relations",
+    "items": [
+     "Posterior (both): diaphragm, 12th rib (and 11th on the left), psoas major, quadratus lumborum, transversus abdominis; subcostal, iliohypogastric and ilio-inguinal nerves.",
+     "Anterior right kidney: suprarenal gland, liver, second part of duodenum, right colic flexure, small intestine.",
+     "Anterior left kidney: suprarenal gland, stomach, spleen, pancreas tail with splenic vessels, left colic flexure, jejunum."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Ureter has three constrictions where stones lodge: pelviureteric junction, pelvic brim (crossing the iliac vessels) and vesicoureteric junction.",
+     "Left renal vein compression between aorta and SMA causes nutcracker syndrome.",
+     "Left renal tumour invading the renal vein can block the left testicular vein and cause a new left varicocele.",
+     "Horseshoe kidney: fused lower poles trapped below the inferior mesenteric artery during ascent.",
+     "Renal colic pain radiates from loin to groin along T11-L2 dermatomes."
+    ]
+   }
+  ],
+  "mnemonic": "VAP at the hilum from front to back: Vein, Artery, Pelvis.",
+  "faq": [
+   {
+    "q": "At what vertebral level are the kidneys?",
+    "a": "Roughly T12 to L3, with the hilum near L1 (transpyloric plane). The right kidney lies a little lower than the left."
+   },
+   {
+    "q": "What is the order of structures at the renal hilum?",
+    "a": "From anterior to posterior: renal vein, renal artery, renal pelvis."
+   },
+   {
+    "q": "Why is the left renal vein longer?",
+    "a": "The IVC lies to the right of the midline, so the left renal vein must cross in front of the aorta to reach it."
+   },
+   {
+    "q": "Where do kidney stones get stuck in the ureter?",
+    "a": "At three narrow points: the pelviureteric junction, where the ureter crosses the pelvic brim, and the vesicoureteric junction."
+   },
+   {
+    "q": "Are renal segmental arteries end arteries?",
+    "a": "Yes. Blocking a segmental artery causes infarction of that segment because there is no effective collateral supply."
+   }
+  ],
+  "related": [
+   "branches-of-abdominal-aorta",
+   "lumbar-and-sacral-plexus",
+   "abdominal-wall-muscles",
+   "liver-segments-couinaud"
+  ],
+  "bn": {
+   "h1": "কিডনির anatomy",
+   "summary": "কিডনি দুটো retroperitoneal অঙ্গ, পেছনের abdominal wall-এ মোটামুটি T12 থেকে L3 পর্যন্ত থাকে; লিভারের জন্য ডান কিডনি একটু নিচে। Hilum-এ (প্রায় L1) সামনে থেকে পেছনে renal vein, renal artery আর renal pelvis থাকে। Renal artery segmental end artery-তে ভাগ হয়, তাই কিডনির vascular segment সার্জারিতে গুরুত্বপূর্ণ।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "thyroid-gland-anatomy",
+  "kind": "region",
+  "title": "Thyroid gland anatomy in 3D: lobes, blood supply, nerves",
+  "h1": "Thyroid gland anatomy",
+  "description": "Thyroid gland in 3D: lobes, isthmus, relations, superior and inferior thyroid arteries, veins, parathyroids and nerves at risk in thyroidectomy.",
+  "region": "head_neck",
+  "highlight": [
+   "Thyroid gland",
+   "Superior parathyroid gland",
+   "Inferior parathyroid gland",
+   "Inferior thyroid artery",
+   "Thyrocervical trunk",
+   "Superior thyroid vein"
+  ],
+  "context": [
+   "Thyroid cartilage",
+   "Cricoid cartilage",
+   "Trachea",
+   "Oesophagus",
+   "Hyoid bone",
+   "Sternothyroid muscle",
+   "Sternohyoid muscle",
+   "Omohyoid muscle",
+   "Sternocleidomastoid muscle",
+   "Internal jugular vein",
+   "Right common carotid artery",
+   "Left common carotid artery",
+   "External carotid artery",
+   "Vagus nerve (X)",
+   "Straight part of cricothyroid muscle",
+   "Oblique part of cricothyroid muscle"
+  ],
+  "summary": "The thyroid gland is a butterfly-shaped endocrine gland in the lower front of the neck, with two lobes joined by an isthmus over the 2nd to 4th tracheal rings. It is enclosed in pretracheal fascia, so it moves up on swallowing. Its blood supply comes from the superior and inferior thyroid arteries, and the external and recurrent laryngeal nerves lie close to these vessels and are at risk in thyroidectomy.",
+  "sections": [
+   {
+    "h": "Parts and position",
+    "items": [
+     "Two lateral lobes extending from the oblique line of the thyroid cartilage down to about the 5th tracheal ring (range 4th-6th).",
+     "Isthmus crosses in front of tracheal rings 2-4.",
+     "Pyramidal lobe is a common variant (reported in roughly 10-50% of people depending on the study), rising from the isthmus towards the hyoid: a remnant of the thyroglossal duct.",
+     "Enclosed in pretracheal fascia and attached to the cricoid and trachea by the suspensory ligament (of Berry), so it moves with swallowing.",
+     "Covered anteriorly by the infrahyoid (strap) muscles: sternothyroid, sternohyoid and superior belly of omohyoid; sternocleidomastoid overlaps laterally."
+    ]
+   },
+   {
+    "h": "Blood supply and lymph",
+    "items": [
+     "Superior thyroid artery: usually the first anterior branch of the external carotid artery; enters the upper pole with the external laryngeal nerve nearby.",
+     "Inferior thyroid artery: from the thyrocervical trunk of the subclavian artery; reaches the posterior gland where it is closely related to the recurrent laryngeal nerve.",
+     "Thyroidea ima artery: inconstant, from the brachiocephalic trunk or aortic arch, enters the isthmus.",
+     "Superior and middle thyroid veins drain to the internal jugular vein; inferior thyroid veins drain to the brachiocephalic veins.",
+     "Lymph drains to prelaryngeal, pretracheal, paratracheal and deep cervical nodes."
+    ]
+   },
+   {
+    "h": "Parathyroid glands",
+    "items": [
+     "Usually four small glands on the posterior surface of the thyroid lobes.",
+     "Superior parathyroids develop from the 4th pharyngeal pouch and are more constant in position, near the level of the cricoid cartilage.",
+     "Inferior parathyroids develop from the 3rd pouch with the thymus and are more variable, often near the lower pole; they may lie in the mediastinum."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Recurrent laryngeal nerve injury: hoarseness (unilateral) or stridor and airway obstruction (bilateral). Ligate the inferior thyroid artery away from the gland.",
+     "External laryngeal nerve injury: cricothyroid weakness with loss of high-pitched voice and voice fatigue. Ligate the superior thyroid artery close to the gland.",
+     "Accidental parathyroid removal or devascularisation causes hypocalcaemia (perioral tingling, tetany) after thyroidectomy.",
+     "A thyroid swelling moves up with swallowing; a thyroglossal cyst moves up on protruding the tongue.",
+     "Large goitres can extend retrosternally and compress the trachea or oesophagus."
+    ]
+   }
+  ],
+  "mnemonic": "Superior artery: ligate close to the gland (save the external laryngeal nerve). Inferior artery: ligate far from the gland (save the recurrent laryngeal nerve).",
+  "faq": [
+   {
+    "q": "Why does the thyroid move with swallowing?",
+    "a": "It is enclosed in pretracheal fascia and fixed to the larynx and trachea by the suspensory ligament of Berry, so it rises with the larynx during swallowing."
+   },
+   {
+    "q": "Which nerve is at risk when ligating the inferior thyroid artery?",
+    "a": "The recurrent laryngeal nerve, which is closely related to the inferior thyroid artery near the posterior surface of the gland."
+   },
+   {
+    "q": "Where do the thyroid veins drain?",
+    "a": "Superior and middle thyroid veins drain to the internal jugular vein; inferior thyroid veins drain to the brachiocephalic veins."
+   },
+   {
+    "q": "What tracheal rings does the isthmus cover?",
+    "a": "Usually the second to fourth tracheal rings, which is relevant when performing a tracheostomy."
+   },
+   {
+    "q": "Why do patients get tingling after thyroidectomy?",
+    "a": "Damage to or removal of the parathyroid glands lowers blood calcium, causing perioral and finger tingling and sometimes tetany."
+   }
+  ],
+  "related": [
+   "recurrent-laryngeal-nerve-injury",
+   "triangles-of-the-neck",
+   "branches-of-external-carotid-artery",
+   "cranial-nerves",
+   "muscles-of-the-tongue-and-hypoglossal-nerve"
+  ],
+  "bn": {
+   "h1": "থাইরয়েড গ্রন্থির anatomy",
+   "summary": "থাইরয়েড গলার নিচের দিকে প্রজাপতির মতো একটা endocrine গ্রন্থি; দুটো lobe একটা isthmus দিয়ে যুক্ত, যেটা trachea-র ২য় থেকে ৪র্থ ring-এর উপর থাকে। Pretracheal fascia-র ভেতরে থাকায় ঢোক গিললে এটা উপরে ওঠে। Superior আর inferior thyroid artery রক্ত দেয়, আর এদের কাছেই external ও recurrent laryngeal nerve থাকে, যেগুলো thyroidectomy-তে ঝুঁকিতে থাকে।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "cardiac-veins",
+  "kind": "list",
+  "title": "Cardiac veins in 3D: coronary sinus and its tributaries",
+  "h1": "Cardiac veins and coronary sinus",
+  "description": "Venous drainage of the heart in 3D: coronary sinus, great, middle and small cardiac veins, anterior and smallest cardiac veins, with clinical uses.",
+  "region": "thorax",
+  "highlight": [
+   "Coronary sinus",
+   "Great cardiac vein",
+   "Middle cardiac vein",
+   "Inferior vein of left ventricle",
+   "Inferior vein of left ventricle (//Posterior '')"
+  ],
+  "context": [
+   "Right atrium",
+   "Left atrium",
+   "Right ventricle",
+   "Left ventricle",
+   "Anterior interventricular artery",
+   "Circumflex artery of heart",
+   "Right coronary artery",
+   "Left coronary artery",
+   "Superior vena cava",
+   "Inferior vena cava (thoracic part)"
+  ],
+  "summary": "Most venous blood from the heart drains through the coronary sinus, which lies in the posterior atrioventricular groove and opens into the right atrium. Its main tributaries are the great, middle and small cardiac veins and the posterior vein of the left ventricle. A smaller amount drains directly into the chambers through the anterior cardiac veins and the smallest (Thebesian) cardiac veins.",
+  "sections": [
+   {
+    "h": "Coronary sinus",
+    "items": [
+     "Wide venous channel in the posterior part of the coronary (atrioventricular) groove.",
+     "Opens into the right atrium between the opening of the IVC and the right atrioventricular orifice.",
+     "Its opening is guarded by a thin valve of the coronary sinus (Thebesian valve).",
+     "Continues from the great cardiac vein on the posterior left side of the heart."
+    ]
+   },
+   {
+    "h": "Tributaries of the coronary sinus",
+    "items": [
+     "Great cardiac vein: begins at the apex, ascends in the anterior interventricular groove with the anterior interventricular (LAD) artery, then turns left in the coronary groove with the circumflex artery to become the coronary sinus.",
+     "Middle cardiac vein: runs in the posterior interventricular groove with the posterior interventricular artery; joins the coronary sinus near its end.",
+     "Small cardiac vein: runs in the right coronary groove with the right coronary artery and may receive the right marginal vein; joins the right end of the coronary sinus.",
+     "Posterior vein of the left ventricle: on the diaphragmatic surface of the left ventricle; drains into the coronary sinus.",
+     "Oblique vein of the left atrium (of Marshall): small vein on the back of the left atrium; remnant of the embryonic left common cardinal vein (left SVC)."
+    ]
+   },
+   {
+    "h": "Veins draining directly into the chambers",
+    "items": [
+     "Anterior cardiac veins: drain the anterior right ventricle and open directly into the right atrium.",
+     "Smallest cardiac veins (Thebesian veins): tiny veins in the myocardium opening directly into all four chambers, most numerous in the right atrium and right ventricle.",
+     "Overall, most cardiac venous blood returns through the coronary sinus; the rest enters the chambers directly."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Cardiac resynchronisation therapy places the left ventricular pacing lead through the coronary sinus into a lateral or posterolateral tributary.",
+     "Retrograde cardioplegia during cardiac surgery is delivered through the coronary sinus.",
+     "A persistent left SVC usually drains into the coronary sinus, which becomes dilated on echocardiography.",
+     "Electrophysiologists use the coronary sinus as a reference catheter position because it runs alongside the left atrium and mitral annulus."
+    ]
+   }
+  ],
+  "mnemonic": "Veins follow arteries: great with LAD and circumflex, middle with the posterior interventricular artery, small with the right coronary artery.",
+  "faq": [
+   {
+    "q": "Where does the coronary sinus open?",
+    "a": "Into the right atrium, between the opening of the inferior vena cava and the right atrioventricular (tricuspid) orifice."
+   },
+   {
+    "q": "Which cardiac vein runs with the LAD?",
+    "a": "The great cardiac vein, which ascends in the anterior interventricular groove beside the anterior interventricular artery."
+   },
+   {
+    "q": "Which cardiac veins do not drain into the coronary sinus?",
+    "a": "The anterior cardiac veins, which open into the right atrium, and the smallest (Thebesian) cardiac veins, which open directly into the chambers."
+   },
+   {
+    "q": "What is the oblique vein of the left atrium?",
+    "a": "A small vein on the back of the left atrium that joins the coronary sinus. It is the remnant of the embryonic left common cardinal vein."
+   }
+  ],
+  "related": [
+   "coronary-arteries",
+   "heart-chambers-and-valves",
+   "lobes-and-segments-of-the-lungs"
+  ],
+  "bn": {
+   "h1": "হৃৎপিণ্ডের vein আর coronary sinus",
+   "summary": "হার্টের বেশিরভাগ venous রক্ত coronary sinus দিয়ে যায়; এটা পেছনের atrioventricular groove-এ থাকে আর right atrium-এ খোলে। এর প্রধান tributary হল great, middle আর small cardiac vein এবং left ventricle-এর posterior vein। অল্প কিছু রক্ত anterior cardiac vein আর smallest (Thebesian) vein দিয়ে সরাসরি chamber-এ যায়।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "muscles-of-the-back",
+  "kind": "list",
+  "title": "Muscles of the back in 3D: superficial, intermediate, deep",
+  "h1": "Muscles of the back",
+  "description": "Back muscles in 3D: trapezius, latissimus dorsi, rhomboids, serratus posterior, splenius, erector spinae and transversospinalis with nerves and actions.",
+  "region": "thorax",
+  "highlight": [
+   "Descending part of trapezius muscle",
+   "Transverse part of trapezius muscle",
+   "Ascending part of trapezius muscle",
+   "Latissimus dorsi muscle",
+   "Levator scapulae",
+   "Rhomboid major muscle",
+   "Rhomboid minor muscle",
+   "Serratus posterior superior muscle",
+   "Serratus posterior inferior muscle",
+   "Splenius capitis muscle",
+   "Splenius colli muscle",
+   "Iliocostalis lumborum muscle",
+   "Iliocostalis thoracis muscle",
+   "Iliocostalis colli muscle",
+   "Longissimus thoracis muscle",
+   "Longissimus colli muscle",
+   "Longissimus capitis muscle",
+   "Spinalis thoracis muscle",
+   "Spinalis colli muscle",
+   "Spinalis capitis muscle",
+   "Semispinalis thoracis muscle",
+   "Semispinalis colli muscle",
+   "Multifidus lumborum muscle",
+   "Multifidus thoracis muscle",
+   "Multifidus colli muscle",
+   "Rotatores",
+   "Interspinales lumborum muscles",
+   "Interspinales thoracis muscles",
+   "Interspinales colli muscles",
+   "Dorsal parts of lateral intertransversarii lumborum muscles",
+   "Levatores breves costarum",
+   "Levatores longi costarum"
+  ],
+  "context": [
+   "Scapula",
+   "Humerus",
+   "Occipital bone",
+   "Sacrum",
+   "Hip bone",
+   "Twelfth rib",
+   "Accessory nerve (XI)",
+   "Thoracodorsal nerve",
+   "Dorsal scapular nerve",
+   "Rectus posterior major capitis muscle",
+   "Rectus posterior minor capitis muscle",
+   "Obliquus superior capitis muscle",
+   "Obliquus inferior capitis muscle",
+   "Quadratus lumborum muscle"
+  ],
+  "summary": "Back muscles are arranged in three layers. The superficial (trapezius, latissimus dorsi, levator scapulae, rhomboids) and intermediate (serratus posterior) groups are extrinsic muscles supplied by anterior rami or the accessory nerve and move the upper limb or ribs. The deep (intrinsic) muscles, including splenius, erector spinae and transversospinalis, are supplied by posterior rami of spinal nerves and extend and stabilise the vertebral column.",
+  "sections": [
+   {
+    "h": "Superficial group (move the upper limb)",
+    "items": [
+     "Trapezius: occipital bone, ligamentum nuchae, spines C7-T12 → lateral third of clavicle, acromion, spine of scapula; accessory nerve (motor), C3-C4 (proprioception); elevates, retracts, depresses and upwardly rotates scapula.",
+     "Latissimus dorsi: spines T7-T12, thoracolumbar fascia, iliac crest, lower 3-4 ribs → floor of intertubercular sulcus of humerus; thoracodorsal nerve (C6-C8); extends, adducts and medially rotates the arm.",
+     "Levator scapulae: transverse processes C1-C4 → medial border of scapula above the spine; dorsal scapular nerve (C5) and C3-C4; elevates scapula, rotates glenoid downward.",
+     "Rhomboid minor: ligamentum nuchae, spines C7-T1 → medial border at root of scapular spine; dorsal scapular nerve; retracts scapula.",
+     "Rhomboid major: spines T2-T5 → medial border below the spine; dorsal scapular nerve; retracts and downwardly rotates scapula."
+    ]
+   },
+   {
+    "h": "Intermediate group (respiratory)",
+    "items": [
+     "Serratus posterior superior: ligamentum nuchae, spines C7-T3 → upper borders of ribs 2-5; intercostal nerves T2-T5; classically elevates ribs.",
+     "Serratus posterior inferior: spines T11-L2 → lower borders of ribs 9-12; anterior rami T9-T12; classically depresses ribs.",
+     "Both are thin sheets with a minor and debated role in breathing; they lie superficial to the deep (intrinsic) back muscles."
+    ]
+   },
+   {
+    "h": "Deep (intrinsic) group: posterior rami",
+    "items": [
+     "Splenius capitis: ligamentum nuchae, spines C7-T3/T4 → mastoid process and lateral superior nuchal line; extends head, rotates face to same side.",
+     "Splenius colli: spines T3-T6 → transverse processes C1-C3; extends and rotates neck.",
+     "Erector spinae: common tendon from posterior iliac crest, sacrum, sacroiliac ligaments and lumbar spines; three columns from lateral to medial.",
+     "Iliocostalis (lumborum, thoracis, colli): → angles of ribs and cervical transverse processes.",
+     "Longissimus (thoracis, colli, capitis): → transverse processes, ribs and mastoid process.",
+     "Spinalis (thoracis, colli, capitis): → spinous processes; bilateral erector spinae extends, unilateral laterally flexes the column.",
+     "Transversospinalis: semispinalis (spans 4-6 segments), multifidus (2-4 segments, thickest in lumbar region), rotatores (1-2 segments, best developed in thoracic region); transverse processes → spinous processes above; extend and rotate.",
+     "Minor deep muscles: interspinales, intertransversarii and levatores costarum (transverse processes C7-T11 → rib below).",
+     "Suboccipital muscles (rectus capitis posterior major and minor, obliquus capitis superior and inferior): suboccipital nerve (posterior ramus of C1); extend and rotate the head."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Accessory nerve injury in the posterior triangle (e.g. lymph node biopsy) paralyses trapezius: drooping shoulder and difficulty raising the arm above the head.",
+     "Triangle of auscultation (trapezius, latissimus dorsi, medial border of scapula) is a thin area for listening to lung sounds.",
+     "Lumbar triangle of Petit (latissimus dorsi, external oblique, iliac crest) is a rare site of lumbar hernia.",
+     "Mechanical low back pain often comes from strain or spasm of erector spinae and multifidus.",
+     "Latissimus dorsi is commonly used as a pedicled flap in breast reconstruction (thoracodorsal vessels)."
+    ]
+   }
+  ],
+  "mnemonic": "Erector spinae from lateral to medial: I Love Spine (Iliocostalis, Longissimus, Spinalis).",
+  "faq": [
+   {
+    "q": "What are the three layers of back muscles?",
+    "a": "Superficial (trapezius, latissimus dorsi, levator scapulae, rhomboids), intermediate (serratus posterior superior and inferior), and deep or intrinsic (splenius, erector spinae, transversospinalis and small segmental muscles)."
+   },
+   {
+    "q": "What nerve supplies the deep back muscles?",
+    "a": "The posterior (dorsal) rami of the spinal nerves. The superficial and intermediate muscles are supplied by anterior rami or, for trapezius, the accessory nerve."
+   },
+   {
+    "q": "What are the parts of erector spinae?",
+    "a": "Iliocostalis (lateral), longissimus (intermediate) and spinalis (medial). Each has lumbar/thoracic, cervical and sometimes capitis parts."
+   },
+   {
+    "q": "Which nerve supplies latissimus dorsi?",
+    "a": "The thoracodorsal nerve (C6-C8) from the posterior cord of the brachial plexus."
+   },
+   {
+    "q": "What is the triangle of auscultation?",
+    "a": "A small gap bounded by trapezius, latissimus dorsi and the medial border of the scapula, where there is less muscle between skin and the chest wall."
+   }
+  ],
+  "related": [
+   "bones-of-the-vertebral-column",
+   "brachial-plexus",
+   "abdominal-wall-muscles",
+   "lumbar-puncture",
+   "muscles-of-the-gluteal-region"
+  ],
+  "bn": {
+   "h1": "পিঠের মাংসপেশি",
+   "summary": "পিঠের মাংসপেশি তিন স্তরে সাজানো। Superficial (trapezius, latissimus dorsi, levator scapulae, rhomboid) আর intermediate (serratus posterior) group হাত বা পাঁজর নাড়ায়, আর anterior rami বা accessory nerve থেকে supply পায়। Deep বা intrinsic group (splenius, erector spinae, transversospinalis) spinal nerve-এর posterior rami থেকে supply পায় আর মেরুদণ্ড সোজা ও স্থির রাখে।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "abdominal-wall-muscles",
+  "kind": "list",
+  "title": "Abdominal wall muscles in 3D: obliques, rectus and sheath",
+  "h1": "Muscles of the anterior abdominal wall",
+  "description": "Abdominal wall muscles in 3D: external and internal oblique, transversus abdominis, rectus abdominis, rectus sheath and arcuate line, nerves and actions.",
+  "region": "abdomen_pelvis",
+  "highlight": [
+   "External abdominal oblique muscle",
+   "Internal abdominal oblique muscle",
+   "Transversus abdominis muscle",
+   "Rectus abdominis muscle",
+   "Pyramidalis muscle",
+   "Linea alba",
+   "Inguinal ligament",
+   "Quadratus lumborum muscle"
+  ],
+  "context": [
+   "Hip bone",
+   "Xiphoid process",
+   "Costal cartilage of fifth rib",
+   "Costal cartilage of sixth rib",
+   "Costal cartilage of seventh rib",
+   "Superior epigastric artery",
+   "Inferior epigastric artery",
+   "Intercostal nerves",
+   "Iliohypogastric nerve",
+   "Ilio-inguinal nerve",
+   "Umbilicus",
+   "Psoas major",
+   "Iliacus muscle"
+  ],
+  "summary": "The anterolateral abdominal wall has three flat muscles (external oblique, internal oblique, transversus abdominis) and two vertical muscles (rectus abdominis and pyramidalis). The aponeuroses of the flat muscles form the rectus sheath and meet in the midline at the linea alba. They are supplied by the lower six thoracic nerves (T7-T12) and L1, and they compress the abdomen, flex and rotate the trunk.",
+  "sections": [
+   {
+    "h": "Flat muscles",
+    "items": [
+     "External oblique: external surfaces of ribs 5-12 → linea alba, pubic tubercle, anterior iliac crest; T7-T11 and subcostal nerve (T12); fibres run down and medially (hands in pockets); free lower edge forms the inguinal ligament.",
+     "Internal oblique: thoracolumbar fascia, anterior iliac crest, lateral part of inguinal ligament → lower ribs 10-12, linea alba, pubis via conjoint tendon; T7-T12 and L1; fibres run up and medially.",
+     "Transversus abdominis: internal surfaces of costal cartilages 7-12, thoracolumbar fascia, iliac crest, lateral inguinal ligament → linea alba, pubic crest and pecten via conjoint tendon; T7-T12 and L1; fibres horizontal.",
+     "Actions: compress and support viscera, raise intra-abdominal pressure (coughing, defecation, childbirth), flex and rotate the trunk."
+    ]
+   },
+   {
+    "h": "Vertical muscles",
+    "items": [
+     "Rectus abdominis: pubic symphysis and pubic crest → xiphoid process and costal cartilages 5-7; T7-T12; flexes the trunk; three tendinous intersections attach it to the anterior sheath.",
+     "Pyramidalis: front of pubis → linea alba; subcostal nerve (T12); tenses linea alba; absent in some people.",
+     "Quadratus lumborum (posterior wall): iliac crest and iliolumbar ligament → 12th rib and transverse processes L1-L4; T12 and L1-L4 anterior rami; fixes 12th rib, lateral flexion."
+    ]
+   },
+   {
+    "h": "Rectus sheath",
+    "items": [
+     "Above the arcuate line: anterior layer = external oblique aponeurosis + anterior lamina of internal oblique; posterior layer = posterior lamina of internal oblique + transversus abdominis aponeurosis.",
+     "Below the arcuate line (roughly one-third to halfway from the umbilicus to the pubic symphysis; position varies): all three aponeuroses pass in front of rectus; posteriorly only transversalis fascia remains.",
+     "Above the costal margin: only external oblique aponeurosis lies in front; rectus rests directly on costal cartilages.",
+     "Contents: rectus abdominis, pyramidalis, superior and inferior epigastric vessels, and the terminal parts of T7-T12 nerves.",
+     "The inferior epigastric artery enters the sheath near the arcuate line."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Rectus sheath haematoma: bleeding from the epigastric vessels (usually inferior) or a torn rectus muscle; below the arcuate line there is no posterior sheath, so blood can spread widely.",
+     "Linea alba is relatively avascular, so midline laparotomy is quick, but epigastric and incisional hernias can occur.",
+     "Divarication of recti: separation of the two recti along the linea alba, common after pregnancy.",
+     "Gridiron (McBurney) incision for appendicectomy splits the three flat muscles along their fibres; the iliohypogastric and ilio-inguinal nerves can be injured.",
+     "Transversus abdominis plane (TAP) block: local anaesthetic is placed between internal oblique and transversus abdominis, where the T6/T7-L1 nerves run. A lateral (mid-axillary) injection reliably covers only about T10-T12 (wall below the umbilicus); upper abdominal cover (T6-T9) needs a subcostal injection and L1 an injection medial to the anterior superior iliac spine. It numbs the abdominal wall and parietal peritoneum only, not visceral pain."
+    ]
+   }
+  ],
+  "mnemonic": "External oblique runs like hands in your front pockets; internal oblique runs at right angles to it.",
+  "faq": [
+   {
+    "q": "What are the muscles of the anterior abdominal wall?",
+    "a": "External oblique, internal oblique and transversus abdominis (flat muscles), and rectus abdominis and pyramidalis (vertical muscles)."
+   },
+   {
+    "q": "What is the arcuate line?",
+    "a": "A curved lower edge of the posterior rectus sheath, roughly one-third to halfway from the umbilicus to the pubic symphysis. Below it, all aponeuroses pass in front of rectus and only transversalis fascia lies behind it."
+   },
+   {
+    "q": "What forms the inguinal ligament?",
+    "a": "The thickened, folded lower free edge of the external oblique aponeurosis, from the anterior superior iliac spine to the pubic tubercle."
+   },
+   {
+    "q": "What nerves supply the abdominal muscles?",
+    "a": "The thoracoabdominal nerves (T7-T11), subcostal nerve (T12), and for the lower parts of internal oblique and transversus, the iliohypogastric and ilio-inguinal nerves (L1)."
+   },
+   {
+    "q": "What does the rectus sheath contain?",
+    "a": "Rectus abdominis, pyramidalis, the superior and inferior epigastric vessels, and the terminal parts of the lower thoracic nerves."
+   }
+  ],
+  "related": [
+   "inguinal-canal",
+   "muscles-of-the-back",
+   "lumbar-and-sacral-plexus",
+   "branches-of-the-femoral-artery",
+   "kidney-anatomy"
+  ],
+  "bn": {
+   "h1": "পেটের সামনের দেয়ালের মাংসপেশি",
+   "summary": "পেটের anterolateral wall-এ তিনটা flat muscle (external oblique, internal oblique, transversus abdominis) আর দুটো খাড়া muscle (rectus abdominis, pyramidalis) থাকে। Flat muscle-গুলোর aponeurosis মিলে rectus sheath তৈরি করে আর মাঝখানে linea alba-তে মেশে। এরা T7-T12 আর L1 nerve থেকে supply পায়, পেট চেপে রাখে আর শরীর সামনে বাঁকায় ও ঘোরায়।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "muscles-of-the-gluteal-region",
+  "kind": "list",
+  "title": "Gluteal muscles in 3D: attachments, nerves and actions",
+  "h1": "Muscles of the gluteal region",
+  "description": "Gluteal region muscles in 3D: gluteus maximus, medius, minimus, piriformis, gemelli, obturator internus, quadratus femoris, Trendelenburg sign.",
+  "region": "lower_limb",
+  "highlight": [
+   "Gluteus maximus muscle",
+   "Gluteus medius muscle",
+   "Gluteus minimus muscle",
+   "Piriformis muscle",
+   "Superior gemellus muscle",
+   "Obturator internus",
+   "Inferior gemellus muscle",
+   "Quadratus femoris muscle"
+  ],
+  "context": [
+   "Hip bone",
+   "Sacrum",
+   "Coccyx",
+   "Femur",
+   "Iliotibial tract",
+   "Obturator externus",
+   "Sciatic nerve",
+   "Superior gluteal nerve",
+   "Superior gluteal artery",
+   "Inferior gluteal artery",
+   "Superior gluteal veins",
+   "Inferior gluteal veins",
+   "Posterior femoral cutaneous nerve",
+   "Pudendal nerve",
+   "Internal pudendal artery",
+   "Nerve to quadratus femoris muscle",
+   "Nerve to piriformis muscle",
+   "Gluteal region"
+  ],
+  "summary": "The gluteal region contains the large glutei, which extend and abduct the hip, and a deep group of small lateral rotators. Gluteus maximus is supplied by the inferior gluteal nerve, while gluteus medius and minimus (with tensor fasciae latae) are supplied by the superior gluteal nerve and keep the pelvis level when walking. Piriformis is the key landmark: most gluteal nerves and vessels emerge above or below it.",
+  "sections": [
+   {
+    "h": "Glutei and tensor fasciae latae",
+    "items": [
+     "Gluteus maximus: posterior ilium behind posterior gluteal line, dorsal sacrum and coccyx, sacrotuberous ligament → iliotibial tract and gluteal tuberosity; inferior gluteal nerve (L5-S2); extends and laterally rotates thigh (rising from sitting, climbing stairs).",
+     "Gluteus medius: outer ilium between anterior and posterior gluteal lines → lateral surface of greater trochanter; superior gluteal nerve (L4-S1); abducts and medially rotates thigh, keeps pelvis level in single-leg stance.",
+     "Gluteus minimus: outer ilium between anterior and inferior gluteal lines → anterior surface of greater trochanter; superior gluteal nerve; same actions as medius.",
+     "Tensor fasciae latae: anterior superior iliac spine and anterior iliac crest → iliotibial tract; superior gluteal nerve; abducts, medially rotates and flexes thigh, steadies extended knee."
+    ]
+   },
+   {
+    "h": "Deep lateral rotators",
+    "items": [
+     "Piriformis: anterior surface of sacrum → superior border of greater trochanter; nerve to piriformis (S1-S2); laterally rotates extended thigh, abducts flexed thigh; leaves pelvis through greater sciatic foramen.",
+     "Superior gemellus: ischial spine → tendon of obturator internus to greater trochanter; nerve to obturator internus.",
+     "Obturator internus: inner surface of obturator membrane and surrounding bone → medial surface of greater trochanter; nerve to obturator internus (L5-S2); exits via lesser sciatic foramen.",
+     "Inferior gemellus: ischial tuberosity → tendon of obturator internus; nerve to quadratus femoris.",
+     "Quadratus femoris: lateral border of ischial tuberosity → quadrate tubercle of intertrochanteric crest; nerve to quadratus femoris (L4-S1); lateral rotation.",
+     "Obturator externus is also a lateral rotator but belongs to the medial thigh (obturator nerve)."
+    ]
+   },
+   {
+    "h": "Piriformis as the key landmark",
+    "items": [
+     "Above piriformis (suprapiriform part of greater sciatic foramen): superior gluteal nerve and vessels.",
+     "Below piriformis: sciatic nerve, inferior gluteal nerve and vessels, posterior femoral cutaneous nerve, pudendal nerve, internal pudendal vessels, nerve to obturator internus, nerve to quadratus femoris.",
+     "The sciatic nerve may pass through or above piriformis as a variation, which may contribute to piriformis syndrome."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Superior gluteal nerve injury: positive Trendelenburg sign, the pelvis drops on the unsupported (opposite) side when standing on the affected leg; waddling or lurching gait.",
+     "Gluteus maximus weakness: difficulty climbing stairs and rising from a chair.",
+     "Intramuscular injections are given in the upper outer quadrant of the buttock (or ventrogluteal site) to avoid the sciatic nerve.",
+     "Piriformis syndrome: buttock pain and sciatica-like symptoms from compression of the sciatic nerve by piriformis."
+    ]
+   }
+  ],
+  "mnemonic": "Deep lateral rotators from above down: Piriformis, Superior gemellus, Obturator internus, Inferior gemellus, Quadratus femoris - 'Play Golf Or Go Quickly'.",
+  "faq": [
+   {
+    "q": "Which nerve supplies gluteus maximus?",
+    "a": "The inferior gluteal nerve (L5-S2), which leaves the pelvis below piriformis."
+   },
+   {
+    "q": "What causes a positive Trendelenburg sign?",
+    "a": "Weakness of gluteus medius and minimus, usually from superior gluteal nerve injury or hip disease. Standing on the affected leg, the pelvis drops on the opposite side."
+   },
+   {
+    "q": "Which structures pass below piriformis?",
+    "a": "Sciatic nerve, inferior gluteal nerve and vessels, posterior femoral cutaneous nerve, pudendal nerve with internal pudendal vessels, and the nerves to obturator internus and quadratus femoris."
+   },
+   {
+    "q": "Why give gluteal injections in the upper outer quadrant?",
+    "a": "The sciatic nerve runs through the lower medial part of the buttock, so the upper outer quadrant avoids it."
+   },
+   {
+    "q": "What are the lateral rotators of the hip?",
+    "a": "Piriformis, superior and inferior gemelli, obturator internus, quadratus femoris and obturator externus, helped by gluteus maximus."
+   }
+  ],
+  "related": [
+   "im-injection-sites",
+   "sciatica-sciatic-nerve",
+   "lumbar-and-sacral-plexus",
+   "muscles-of-the-thigh",
+   "branches-of-the-femoral-artery"
+  ],
+  "bn": {
+   "h1": "নিতম্বের (gluteal region) মাংসপেশি",
+   "summary": "Gluteal region-এ বড় gluteus muscle-গুলো hip-কে extend আর abduct করে, আর এর নিচে কয়েকটা ছোট lateral rotator থাকে। Gluteus maximus inferior gluteal nerve থেকে, আর gluteus medius ও minimus superior gluteal nerve থেকে supply পায়; হাঁটার সময় pelvis সোজা রাখে এরাই। Piriformis হল মূল landmark: বেশিরভাগ nerve আর vessel এর উপর বা নিচ দিয়ে বের হয়।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "branches-of-the-femoral-artery",
+  "kind": "list",
+  "title": "Femoral artery branches in 3D: profunda and circumflex",
+  "h1": "Branches of the femoral artery",
+  "description": "Femoral artery and its branches in 3D: superficial branches, profunda femoris, medial and lateral circumflex femoral, perforating arteries and anastomoses.",
+  "region": "lower_limb",
+  "highlight": [
+   "Femoral artery",
+   "Superficial epigastric artery",
+   "Superficial external pudendal artery",
+   "Deep external pudendal artery",
+   "Deep femoral artery",
+   "Medial circumflex femoral artery",
+   "Lateral circumflex femoral artery",
+   "Descending branch of lateral circumflex femoral artery",
+   "Perforating femoral arteries",
+   "Popliteal artery"
+  ],
+  "context": [
+   "External iliac artery",
+   "Inguinal ligament",
+   "Femoral vein",
+   "Femoral nerve",
+   "Great saphenous vein",
+   "Saphenous nerve",
+   "Sartorius muscle",
+   "Adductor longus",
+   "Adductor magnus",
+   "Femur",
+   "Inferior gluteal artery",
+   "Superior gluteal artery",
+   "Femoral triangle"
+  ],
+  "summary": "The femoral artery is the continuation of the external iliac artery below the inguinal ligament at the mid-inguinal point. It runs through the femoral triangle and adductor canal and becomes the popliteal artery at the adductor hiatus. Its largest branch, the deep femoral (profunda femoris) artery, gives the circumflex femoral and perforating arteries that supply the thigh and the head of the femur.",
+  "sections": [
+   {
+    "h": "Course",
+    "items": [
+     "Begins behind the inguinal ligament at the mid-inguinal point (midway between anterior superior iliac spine and pubic symphysis).",
+     "In the femoral triangle it lies in the femoral sheath, with the femoral vein medial and the femoral nerve lateral (outside the sheath).",
+     "Passes through the adductor (subsartorial) canal under sartorius with the femoral vein and saphenous nerve.",
+     "Ends at the adductor hiatus in adductor magnus, becoming the popliteal artery."
+    ]
+   },
+   {
+    "h": "Direct branches",
+    "items": [
+     "Superficial epigastric artery: up toward the umbilicus in superficial fascia.",
+     "Superficial circumflex iliac artery: laterally toward the anterior superior iliac spine.",
+     "Superficial external pudendal artery: medially to the skin of the lower abdomen and external genitalia.",
+     "Deep external pudendal artery: medially, deep to fascia, to the external genitalia.",
+     "Deep femoral (profunda femoris) artery: largest branch, arising from the lateral or posterior side a few centimetres below the inguinal ligament.",
+     "Descending genicular artery: from the adductor canal, joins the anastomosis around the knee."
+    ]
+   },
+   {
+    "h": "Branches of the deep femoral artery",
+    "items": [
+     "Medial circumflex femoral artery: passes posteriorly between pectineus and iliopsoas; main supply to the head and neck of the femur via retinacular branches.",
+     "Lateral circumflex femoral artery: passes laterally deep to sartorius and rectus femoris; ascending, transverse and descending branches (descending branch supplies vastus lateralis and joins the knee anastomosis).",
+     "Perforating arteries (usually 3-4, the last being the terminal profunda): pierce adductor magnus to supply the posterior thigh.",
+     "The circumflex arteries sometimes arise directly from the femoral artery."
+    ]
+   },
+   {
+    "h": "Anastomoses and clinical relevance",
+    "items": [
+     "Cruciate anastomosis (behind the upper femur): inferior gluteal, medial and lateral circumflex femoral, and first perforating arteries; a collateral route if the femoral artery is blocked.",
+     "Trochanteric anastomosis: superior and inferior gluteal and the circumflex femoral arteries; supplies the femoral head.",
+     "Displaced intracapsular femoral neck fracture can tear retinacular vessels from the medial circumflex femoral artery, causing avascular necrosis of the femoral head.",
+     "Femoral pulse and arterial puncture (angiography, PCI, ABG) are done just below the inguinal ligament over the femoral head.",
+     "Pseudoaneurysm can follow femoral arterial puncture."
+    ]
+   }
+  ],
+  "mnemonic": "Femoral triangle contents lateral to medial: NAVEL - Nerve, Artery, Vein, Empty space, Lymphatics.",
+  "faq": [
+   {
+    "q": "What is the largest branch of the femoral artery?",
+    "a": "The deep femoral (profunda femoris) artery, which gives the medial and lateral circumflex femoral and perforating arteries."
+   },
+   {
+    "q": "Which artery mainly supplies the femoral head?",
+    "a": "The medial circumflex femoral artery, through retinacular branches running along the femoral neck."
+   },
+   {
+    "q": "Where is the femoral pulse felt?",
+    "a": "Just below the inguinal ligament at the mid-inguinal point, midway between the anterior superior iliac spine and the pubic symphysis."
+   },
+   {
+    "q": "Where does the femoral artery become the popliteal artery?",
+    "a": "At the adductor hiatus, an opening in adductor magnus at the lower end of the adductor canal."
+   },
+   {
+    "q": "What forms the cruciate anastomosis?",
+    "a": "The inferior gluteal artery, the medial and lateral circumflex femoral arteries and the first perforating artery."
+   }
+  ],
+  "related": [
+   "femoral-triangle",
+   "muscles-of-the-thigh",
+   "veins-of-the-lower-limb-varicose-veins",
+   "popliteal-fossa",
+   "femoral-nerve-injury"
+  ],
+  "bn": {
+   "h1": "Femoral artery-র branch",
+   "summary": "External iliac artery inguinal ligament-এর নিচে এসে mid-inguinal point-এ femoral artery হয়। এটা femoral triangle আর adductor canal পার হয়ে adductor hiatus-এ popliteal artery হয়ে যায়। এর সবচেয়ে বড় branch deep femoral (profunda femoris) artery, যেটা circumflex femoral আর perforating artery দিয়ে উরু আর femur-এর head-এ রক্ত দেয়।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "veins-of-the-lower-limb-varicose-veins",
+  "kind": "region",
+  "title": "Lower limb veins in 3D: saphenous veins, varicose veins, DVT",
+  "h1": "Veins of the lower limb, varicose veins and DVT",
+  "description": "Lower limb veins in 3D: great and small saphenous veins, perforators, deep veins, plus varicose veins, venous ulcers and deep vein thrombosis.",
+  "region": "lower_limb",
+  "highlight": [
+   "Great saphenous vein",
+   "Small saphenous vein",
+   "Perforating veins",
+   "Dorsal venous arch of foot",
+   "Femoral vein",
+   "Popliteal vein",
+   "Deep femoral vein",
+   "Posterior tibial veins",
+   "Anterior tibial veins",
+   "Fibular veins"
+  ],
+  "context": [
+   "External iliac vein",
+   "External pudendal veins",
+   "Superficial epigastric vein",
+   "Saphenous nerve",
+   "Sural nerve",
+   "Femoral artery",
+   "Medial head of gastrocnemius",
+   "Lateral head of gastrocnemius",
+   "Soleus muscle",
+   "Femur",
+   "Tibia",
+   "Fibula",
+   "Medial malleolus",
+   "Lateral malleolus",
+   "Popliteal fossa"
+  ],
+  "summary": "Lower limb veins form a superficial system (great and small saphenous veins) in subcutaneous tissue and a deep system accompanying the arteries, joined by perforating veins whose valves let blood flow only from superficial to deep. The calf muscle pump drives blood upward. Failure of these valves causes varicose veins, while clotting in the deep veins (DVT) risks pulmonary embolism.",
+  "sections": [
+   {
+    "h": "Superficial veins",
+    "items": [
+     "Great saphenous vein: begins at the medial end of the dorsal venous arch, passes in front of the medial malleolus, ascends on the medial leg with the saphenous nerve, passes behind the medial condyles of the femur, and joins the femoral vein through the saphenous opening about 3-4 cm below and lateral to the pubic tubercle.",
+     "Near its termination it receives the superficial epigastric, superficial circumflex iliac and superficial external pudendal veins.",
+     "Small saphenous vein: begins at the lateral end of the dorsal venous arch, passes behind the lateral malleolus with the sural nerve, ascends in the midline of the calf and usually joins the popliteal vein in the popliteal fossa.",
+     "Both saphenous veins have many valves."
+    ]
+   },
+   {
+    "h": "Deep veins and perforators",
+    "items": [
+     "Deep veins accompany the arteries: paired anterior tibial, posterior tibial and fibular veins in the leg join to form the popliteal vein.",
+     "Popliteal vein becomes the femoral vein at the adductor hiatus; femoral vein receives the deep femoral vein and becomes the external iliac vein at the inguinal ligament.",
+     "The femoral vein in the thigh (sometimes called 'superficial femoral vein') is a deep vein.",
+     "Perforating veins pass through deep fascia linking superficial to deep veins; important groups are in the medial leg, below the knee and in the thigh.",
+     "Calf muscle pump: contraction of soleus and gastrocnemius squeezes deep veins (soleal sinuses), pushing blood toward the heart."
+    ]
+   },
+   {
+    "h": "Varicose veins",
+    "items": [
+     "Dilated, tortuous superficial veins from valve incompetence, most commonly at the saphenofemoral junction.",
+     "Risk factors: family history, female sex, pregnancy, prolonged standing, obesity, previous DVT.",
+     "Complications (chronic venous insufficiency): oedema, pigmentation, eczema, lipodermatosclerosis and venous ulcers, typically above the medial malleolus (gaiter area); bleeding and superficial thrombophlebitis.",
+     "Duplex ultrasound is the investigation of choice; bedside tests (Trendelenburg, tourniquet) are classical.",
+     "Treatment: compression, endovenous thermal ablation, foam sclerotherapy or surgery; the saphenous nerve (GSV) and sural nerve (SSV) can be injured."
+    ]
+   },
+   {
+    "h": "Deep vein thrombosis (DVT)",
+    "items": [
+     "Virchow triad: venous stasis, endothelial injury and hypercoagulability.",
+     "Usually starts in calf veins; proximal DVT (popliteal and above) carries a higher risk of pulmonary embolism.",
+     "Features: unilateral calf swelling, pain, tenderness and warmth; may be silent.",
+     "Assessment: Wells score, D-dimer and compression ultrasound.",
+     "Prevention and treatment: early mobilisation, compression and anticoagulation."
+    ]
+   }
+  ],
+  "mnemonic": "Great saphenous goes in front of the medial malleolus; small saphenous goes behind the lateral malleolus.",
+  "faq": [
+   {
+    "q": "Where does the great saphenous vein end?",
+    "a": "It joins the femoral vein at the saphenofemoral junction after passing through the saphenous opening, about 3-4 cm below and lateral to the pubic tubercle."
+   },
+   {
+    "q": "Where is the great saphenous vein used for cannulation or cutdown?",
+    "a": "In front of the medial malleolus, where its position is constant."
+   },
+   {
+    "q": "What causes varicose veins?",
+    "a": "Incompetent valves in the superficial or perforating veins let blood flow backward, so superficial veins dilate and become tortuous."
+   },
+   {
+    "q": "Is the superficial femoral vein a deep vein?",
+    "a": "Yes. The femoral vein in the thigh is part of the deep system, and a clot there is a DVT that needs anticoagulation."
+   },
+   {
+    "q": "Why is the great saphenous vein used in bypass surgery?",
+    "a": "It is long, accessible and expendable. It is reversed (or its valves are disrupted) so the valves do not block arterial flow."
+   }
+  ],
+  "related": [
+   "branches-of-the-femoral-artery",
+   "popliteal-fossa",
+   "femoral-triangle",
+   "muscles-of-the-leg",
+   "tibial-nerve-injury"
+  ],
+  "bn": {
+   "h1": "পায়ের vein, varicose vein আর DVT",
+   "summary": "পায়ের vein দুই রকম: চামড়ার নিচে superficial (great আর small saphenous vein) আর artery-র সাথে চলা deep vein; perforating vein এদের যুক্ত করে আর এর valve রক্তকে শুধু superficial থেকে deep-এ যেতে দেয়। Calf muscle pump রক্তকে উপরে ঠেলে দেয়। Valve নষ্ট হলে varicose vein হয়, আর deep vein-এ রক্ত জমাট বাঁধলে (DVT) pulmonary embolism-এর ঝুঁকি থাকে।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "lumbar-and-sacral-plexus",
+  "kind": "region",
+  "title": "Lumbar and sacral plexus in 3D: roots, branches, mnemonics",
+  "h1": "Lumbar and sacral plexus",
+  "description": "Lumbar plexus (L1-L4) and sacral plexus (L4-S4) in 3D: every branch with roots, relation to psoas and piriformis, mnemonics and clinical points.",
+  "region": "abdomen_pelvis",
+  "highlight": [
+   "Iliohypogastric nerve",
+   "Ilio-inguinal nerve",
+   "Genitofemoral nerve",
+   "Genital branch of genitofemoral nerve",
+   "Femoral branch of genitofemoral nerve",
+   "Lateral femoral cutaneous nerve",
+   "Femoral nerve",
+   "Obturator nerve",
+   "Sciatic nerve",
+   "Superior gluteal nerve",
+   "Posterior femoral cutaneous nerve",
+   "Pudendal nerve",
+   "Nerve to piriformis muscle",
+   "Nerve to quadratus femoris muscle"
+  ],
+  "context": [
+   "Psoas major",
+   "Iliacus muscle",
+   "Quadratus lumborum muscle",
+   "Piriformis muscle",
+   "Vertebra L1",
+   "Vertebra L2",
+   "Vertebra L3",
+   "Vertebra L4",
+   "Vertebra L5",
+   "Sacrum",
+   "Hip bone",
+   "Cauda equina",
+   "Sympathetic trunk",
+   "Tibial nerve",
+   "Common fibular nerve"
+  ],
+  "summary": "The lumbar plexus forms from the anterior rami of L1-L4 (with a contribution from T12) inside psoas major and supplies the lower abdominal wall, groin and the front and medial thigh. The sacral plexus forms from L4-S4 (via the lumbosacral trunk) on piriformis and supplies the buttock, back of the thigh, leg, foot and perineum. The femoral, obturator and sciatic nerves are the main nerves of the lower limb.",
+  "sections": [
+   {
+    "h": "Lumbar plexus branches (L1-L4)",
+    "items": [
+     "Iliohypogastric nerve (L1): skin over the iliac crest and suprapubic region; internal oblique and transversus abdominis.",
+     "Ilio-inguinal nerve (L1): runs through the inguinal canal (entering through its wall, not the deep ring) and leaves by the superficial ring; skin of upper medial thigh and anterior scrotum or labium majus.",
+     "Genitofemoral nerve (L1-L2): emerges on the front of psoas; genital branch to cremaster and scrotal skin, femoral branch to skin over the femoral triangle.",
+     "Lateral femoral cutaneous nerve (L2-L3): skin of the lateral thigh; passes under or through the inguinal ligament near the anterior superior iliac spine.",
+     "Femoral nerve (L2-L4, posterior divisions): iliacus, pectineus, sartorius, quadriceps; skin of anterior thigh and, via saphenous nerve, medial leg and foot.",
+     "Obturator nerve (L2-L4, anterior divisions): adductor muscles, gracilis, obturator externus; skin of medial thigh.",
+     "Lumbosacral trunk (L4-L5): joins the sacral plexus."
+    ]
+   },
+   {
+    "h": "Relation to psoas major",
+    "items": [
+     "Lateral border: iliohypogastric, ilio-inguinal, lateral femoral cutaneous and femoral nerves.",
+     "Anterior surface: genitofemoral nerve.",
+     "Medial border: obturator nerve and lumbosacral trunk."
+    ]
+   },
+   {
+    "h": "Sacral plexus branches (L4-S4)",
+    "items": [
+     "Superior gluteal nerve (L4-S1): gluteus medius, gluteus minimus, tensor fasciae latae; exits above piriformis.",
+     "Inferior gluteal nerve (L5-S2): gluteus maximus; exits below piriformis.",
+     "Sciatic nerve (L4-S3): hamstrings and hamstring part of adductor magnus; divides into tibial (anterior divisions) and common fibular (posterior divisions) nerves.",
+     "Posterior femoral cutaneous nerve (S1-S3): skin of the back of the thigh and popliteal fossa.",
+     "Pudendal nerve (S2-S4): perineal muscles, external anal and urethral sphincters, skin of perineum and genitalia.",
+     "Nerve to piriformis (S1-S2), nerve to obturator internus (L5-S2), nerve to quadratus femoris (L4-S1).",
+     "Pelvic splanchnic nerves (S2-S4): parasympathetic to pelvic viscera and hindgut."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Cremasteric reflex tests L1-L2 (genitofemoral and ilio-inguinal nerves).",
+     "Meralgia paresthetica: compression of the lateral femoral cutaneous nerve at the inguinal ligament, causing burning numbness of the lateral thigh.",
+     "Psoas haematoma or abscess can compress the femoral nerve.",
+     "Iliohypogastric and ilio-inguinal nerves can be injured in hernia repair and appendicectomy incisions.",
+     "Pudendal nerve block near the ischial spine is used for perineal analgesia in labour.",
+     "Lumbar disc prolapse usually compresses the lower root: L4/5 disc affects L5, L5/S1 disc affects S1."
+    ]
+   }
+  ],
+  "mnemonic": "Lumbar plexus '2 from 1, 2 from 2, 2 from 3': two nerves from one root (iliohypogastric, ilio-inguinal: L1), two from two roots (genitofemoral L1-L2, lateral femoral cutaneous L2-L3), two from three roots (femoral, obturator: L2-L4). Order: I, I Get Lunch On Fridays.",
+  "faq": [
+   {
+    "q": "What are the roots of the lumbar plexus?",
+    "a": "Anterior rami of L1-L4, often with a contribution from T12. It forms inside psoas major."
+   },
+   {
+    "q": "What are the roots of the sacral plexus?",
+    "a": "L4-S4: the lumbosacral trunk (L4-L5) joins the anterior rami of S1-S4 on the front of piriformis."
+   },
+   {
+    "q": "Which nerve emerges from the medial border of psoas?",
+    "a": "The obturator nerve (with the lumbosacral trunk). The genitofemoral nerve pierces its anterior surface; the others emerge laterally."
+   },
+   {
+    "q": "What are the branches of the sacral plexus?",
+    "a": "Superior and inferior gluteal nerves, sciatic nerve, posterior femoral cutaneous nerve, pudendal nerve, nerves to piriformis, obturator internus and quadratus femoris, and pelvic splanchnic nerves."
+   },
+   {
+    "q": "What is the largest branch of the lumbar plexus?",
+    "a": "The femoral nerve (L2-L4), which supplies the anterior thigh muscles and skin of the anterior thigh and medial leg."
+   }
+  ],
+  "related": [
+   "femoral-nerve-injury",
+   "obturator-nerve",
+   "sciatica-sciatic-nerve",
+   "meralgia-paresthetica",
+   "muscles-of-the-gluteal-region",
+   "inguinal-canal",
+   "lumbar-puncture"
+  ],
+  "bn": {
+   "h1": "Lumbar আর sacral plexus",
+   "summary": "Lumbar plexus L1-L4 (সাথে T12-এর কিছু অংশ) anterior rami থেকে psoas major-এর ভেতরে তৈরি হয়; নিচের পেটের দেয়াল, কুঁচকি আর উরুর সামনে ও ভেতরের দিক supply করে। Sacral plexus L4-S4 থেকে piriformis-এর উপরে তৈরি হয়; নিতম্ব, উরুর পেছন, পা আর perineum supply করে। পায়ের প্রধান nerve হল femoral, obturator আর sciatic।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "tibial-nerve-injury",
+  "kind": "injury",
+  "title": "Tibial nerve injury in 3D: causes, signs, tarsal tunnel",
+  "h1": "Tibial nerve injury",
+  "description": "Tibial nerve injury in 3D: course, muscles paralysed, loss of plantarflexion and toe flexion, sensory loss of the sole and tarsal tunnel syndrome.",
+  "region": "lower_limb",
+  "highlight": [
+   "Tibial nerve",
+   "Medial plantar nerve",
+   "Lateral plantar nerve",
+   "Medial sural cutaneous nerve",
+   "Sural nerve",
+   "Sciatic nerve"
+  ],
+  "affected": [
+   "Medial head of gastrocnemius",
+   "Lateral head of gastrocnemius",
+   "Soleus muscle",
+   "Plantaris muscle",
+   "Popliteus muscle",
+   "Tibialis posterior muscle",
+   "Flexor digitorum longus",
+   "Flexor hallucis longus",
+   "Abductor hallucis",
+   "Flexor digitorum brevis",
+   "Medial head of flexor hallucis brevis",
+   "Lateral head of flexor hallucis brevis",
+   "Lumbrical muscles of foot",
+   "Quadratus plantae muscle",
+   "Abductor digiti minimi of foot",
+   "Flexor digiti minimi of foot",
+   "Oblique head of adductor hallucis",
+   "Transverse head of adductor hallucis",
+   "Plantar interossei muscles",
+   "Dorsal interossei muscles of foot"
+  ],
+  "context": [
+   "Popliteal artery",
+   "Popliteal vein",
+   "Posterior tibial artery",
+   "Femur",
+   "Tibia",
+   "Fibula",
+   "Calcaneus",
+   "Calcaneal tendon",
+   "Common fibular nerve",
+   "Medial malleolus",
+   "Popliteal fossa"
+  ],
+  "summary": "The tibial nerve (L4-S3) is the larger terminal branch of the sciatic nerve and supplies all muscles of the back of the leg and, through the medial and lateral plantar nerves, all intrinsic muscles of the sole. A high injury causes loss of plantarflexion and toe flexion, weak inversion, a lost ankle jerk and numbness of the sole. Compression behind the medial malleolus causes tarsal tunnel syndrome, which mainly affects the sole.",
+  "sections": [
+   {
+    "h": "Course",
+    "items": [
+     "Arises from the sciatic nerve, usually at the apex of the popliteal fossa.",
+     "Descends through the popliteal fossa, superficial to the popliteal vessels, crossing from their lateral to medial side.",
+     "Passes deep to soleus with the posterior tibial artery, lying on tibialis posterior.",
+     "Enters the foot behind the medial malleolus under the flexor retinaculum (tarsal tunnel) and divides into medial and lateral plantar nerves.",
+     "Cutaneous branches: medial sural cutaneous nerve (forms the sural nerve) and medial calcaneal branches to the heel."
+    ]
+   },
+   {
+    "h": "Muscles supplied",
+    "items": [
+     "Superficial posterior leg: gastrocnemius, soleus, plantaris.",
+     "Deep posterior leg: popliteus, tibialis posterior, flexor digitorum longus, flexor hallucis longus.",
+     "Medial plantar nerve: abductor hallucis, flexor digitorum brevis, flexor hallucis brevis, first lumbrical.",
+     "Lateral plantar nerve: quadratus plantae, abductor digiti minimi, flexor digiti minimi brevis, adductor hallucis, all interossei, lateral three lumbricals."
+    ]
+   },
+   {
+    "h": "Signs of injury",
+    "items": [
+     "High lesion (popliteal fossa): cannot plantarflex the ankle or stand on tiptoe; loss of push-off in gait.",
+     "Weak inversion (tibialis posterior) and loss of toe flexion.",
+     "Foot tends to be held dorsiflexed and everted (calcaneovalgus) by unopposed anterior and lateral leg muscles.",
+     "Ankle jerk (S1) is lost.",
+     "Sensory loss over the sole of the foot (and lateral foot if the sural contribution is affected).",
+     "Clawing of the toes can develop from loss of the intrinsic foot muscles."
+    ]
+   },
+   {
+    "h": "Causes and tarsal tunnel syndrome",
+    "items": [
+     "The nerve is deep and well protected, so injury is less common than common fibular nerve injury.",
+     "Causes: penetrating wounds or fractures around the knee and tibia, posterior knee dislocation, popliteal artery aneurysm or cysts, compartment syndrome of the posterior leg.",
+     "Tarsal tunnel syndrome: compression under the flexor retinaculum (ganglion, tenosynovitis, trauma, flat foot) causing burning pain and paraesthesia of the sole, worse at night; Tinel sign behind the medial malleolus.",
+     "In tarsal tunnel syndrome the calf muscles and ankle jerk are normal; the heel may be spared if the calcaneal branches arise above the tunnel."
+    ]
+   }
+  ],
+  "mnemonic": "Behind the medial malleolus, front to back: Tom, Dick And Very Nervous Harry - Tibialis posterior, flexor Digitorum longus, posterior tibial Artery and Vein, tibial Nerve, flexor Hallucis longus.",
+  "faq": [
+   {
+    "q": "What movement is lost in tibial nerve injury?",
+    "a": "Plantarflexion of the ankle and flexion of the toes, with weak inversion. The patient cannot stand on tiptoe."
+   },
+   {
+    "q": "Which reflex is lost in tibial nerve injury?",
+    "a": "The ankle jerk (Achilles reflex, S1), because gastrocnemius and soleus are paralysed."
+   },
+   {
+    "q": "What is tarsal tunnel syndrome?",
+    "a": "Compression of the tibial nerve or its plantar branches under the flexor retinaculum behind the medial malleolus, causing burning pain and numbness of the sole."
+   },
+   {
+    "q": "What muscles does the tibial nerve supply?",
+    "a": "All muscles of the posterior compartment of the leg and, via the medial and lateral plantar nerves, all intrinsic muscles of the sole."
+   },
+   {
+    "q": "How does tibial nerve injury differ from common fibular nerve injury?",
+    "a": "Common fibular injury causes foot drop (loss of dorsiflexion and eversion). Tibial injury causes loss of plantarflexion and toe flexion with numbness of the sole."
+   }
+  ],
+  "related": [
+   "foot-drop",
+   "sciatica-sciatic-nerve",
+   "popliteal-fossa",
+   "muscles-of-the-leg",
+   "bones-of-the-foot",
+   "lumbar-and-sacral-plexus"
+  ],
+  "bn": {
+   "h1": "Tibial nerve injury",
+   "summary": "Tibial nerve (L4-S3) sciatic nerve-এর বড় শাখা; পায়ের পেছনের সব muscle আর medial ও lateral plantar nerve দিয়ে পায়ের তলার সব ছোট muscle supply করে। উপরে injury হলে পায়ের পাতা নিচে নামানো (plantarflexion) আর আঙুল বাঁকানো যায় না, ankle jerk চলে যায়, পায়ের তলা অবশ হয়। Medial malleolus-এর পেছনে চাপ পড়লে tarsal tunnel syndrome হয়, যাতে মূলত পায়ের তলা জ্বলে ও ঝিনঝিন করে।"
+  }
+ },
+ {
+  "slug": "femoral-nerve-injury",
+  "kind": "injury",
+  "title": "Femoral nerve injury in 3D: causes, signs and examination",
+  "h1": "Femoral nerve injury",
+  "description": "Femoral nerve injury in 3D: course, quadriceps weakness, lost knee jerk, numb anterior thigh and medial leg, causes and how to tell it from L4 root.",
+  "region": "lower_limb",
+  "highlight": [
+   "Femoral nerve",
+   "Saphenous nerve",
+   "Anterior cutaneous branches of femoral nerve",
+   "Infrapatellar branch of saphenous nerve",
+   "Medial crural cutaneous branches of saphenous nerve"
+  ],
+  "affected": [
+   "Rectus femoris muscle",
+   "Vastus lateralis muscle",
+   "Vastus medialis muscle",
+   "Vastus intermedius muscle",
+   "Sartorius muscle",
+   "Pectineus muscle",
+   "Iliacus muscle"
+  ],
+  "context": [
+   "Psoas major",
+   "Inguinal ligament",
+   "Femoral artery",
+   "Femoral vein",
+   "Hip bone",
+   "Femur",
+   "Patella",
+   "Obturator nerve",
+   "Lateral femoral cutaneous nerve",
+   "Femoral triangle"
+  ],
+  "summary": "The femoral nerve (L2-L4) is the largest branch of the lumbar plexus and supplies the quadriceps, sartorius, pectineus and iliacus, plus the skin of the anterior thigh and, through the saphenous nerve, the medial leg and foot. Injury causes weak knee extension with the knee giving way, a reduced or absent knee jerk and numbness of the anterior thigh and medial leg. Hip flexion is clearly weak only if the lesion is in the abdomen above the branch to iliacus.",
+  "sections": [
+   {
+    "h": "Course",
+    "items": [
+     "Formed in psoas major from the posterior divisions of the anterior rami of L2-L4.",
+     "Emerges from the lateral border of psoas and runs in the groove between psoas and iliacus, deep to iliac fascia; supplies iliacus here.",
+     "Enters the thigh behind the inguinal ligament, lateral to the femoral artery and outside the femoral sheath.",
+     "Divides a few centimetres below the ligament into muscular and cutaneous branches; the saphenous nerve continues through the adductor canal to the medial leg."
+    ]
+   },
+   {
+    "h": "Clinical features",
+    "items": [
+     "Weak knee extension (quadriceps): the knee buckles, especially on stairs or downhill; patients may push on the thigh with a hand to lock the knee.",
+     "Quadriceps wasting.",
+     "Knee jerk (L3-L4) reduced or absent.",
+     "Obvious hip flexion weakness only with lesions inside the abdomen (iliacus); lesions at or below the inguinal ligament cause only minor weakness (rectus femoris, sartorius). Psoas is supplied directly by lumbar anterior rami.",
+     "Sensory loss over the anterior and medial thigh and, via the saphenous nerve, the medial leg and medial border of the foot."
+    ]
+   },
+   {
+    "h": "Causes",
+    "items": [
+     "Retroperitoneal or psoas haematoma (anticoagulants, haemophilia) or psoas abscess.",
+     "Pelvic and abdominal surgery, especially from self-retaining retractors; prolonged lithotomy position.",
+     "Hip arthroplasty, femoral vessel catheterisation, and penetrating wounds in the femoral triangle.",
+     "Diabetic lumbosacral radiculoplexus neuropathy (diabetic amyotrophy).",
+     "Saphenous nerve alone can be injured during great saphenous vein stripping or harvest, causing medial leg numbness."
+    ]
+   },
+   {
+    "h": "Differentiating from L4 radiculopathy",
+    "items": [
+     "Femoral neuropathy spares hip adduction (obturator nerve) and ankle dorsiflexion (deep fibular nerve).",
+     "L4 root lesion weakens hip adduction and often tibialis anterior, and may cause back pain radiating down the leg.",
+     "Nerve conduction studies and EMG help localise the lesion."
+    ]
+   }
+  ],
+  "mnemonic": "Femoral triangle lateral to medial: NAVEL - Nerve (outside the sheath), Artery, Vein, Empty space, Lymphatics.",
+  "faq": [
+   {
+    "q": "What are the signs of femoral nerve injury?",
+    "a": "Weak knee extension with the knee giving way, quadriceps wasting, reduced or absent knee jerk, and numbness over the anterior thigh and medial leg."
+   },
+   {
+    "q": "Is hip flexion lost in femoral nerve palsy?",
+    "a": "It is weakened but not lost. Weakness is obvious only if the lesion is in the abdomen above the branch to iliacus; psoas major is supplied directly by lumbar anterior rami, so useful hip flexion is preserved."
+   },
+   {
+    "q": "Which reflex is affected in femoral nerve injury?",
+    "a": "The knee jerk (patellar reflex), which tests L3-L4 through the femoral nerve and quadriceps."
+   },
+   {
+    "q": "What is the commonest cause of femoral nerve palsy?",
+    "a": "Iatrogenic injury during pelvic or hip surgery and compression by a retroperitoneal (psoas) haematoma are common causes."
+   },
+   {
+    "q": "What does the saphenous nerve supply?",
+    "a": "Skin of the medial side of the leg and the medial border of the foot. It is the longest cutaneous branch of the femoral nerve."
+   }
+  ],
+  "related": [
+   "femoral-nerve-block",
+   "femoral-triangle",
+   "lumbar-and-sacral-plexus",
+   "muscles-of-the-thigh",
+   "obturator-nerve",
+   "meralgia-paresthetica"
+  ],
+  "bn": {
+   "h1": "Femoral nerve injury",
+   "summary": "Femoral nerve (L2-L4) lumbar plexus-এর সবচেয়ে বড় শাখা; quadriceps, sartorius, pectineus আর iliacus muscle, উরুর সামনের চামড়া আর saphenous nerve দিয়ে পায়ের ভেতরের দিক supply করে। Injury হলে হাঁটু সোজা করতে কষ্ট হয়, হাঁটু ভেঙে পড়ে, knee jerk কমে বা চলে যায়, আর উরুর সামনে ও পায়ের ভেতরের দিকে অবশ লাগে। Lesion পেটের ভেতরে হলে তবেই hip flexion দুর্বল হয়।"
+  }
+ },
+ {
+  "slug": "obturator-nerve",
+  "kind": "region",
+  "title": "Obturator nerve in 3D: course, branches and injury",
+  "h1": "Obturator nerve",
+  "description": "Obturator nerve in 3D: L2-L4 origin, pelvic course, obturator canal, anterior and posterior branches, adductor supply, injury and referred knee pain.",
+  "region": "lower_limb",
+  "highlight": [
+   "Obturator nerve",
+   "Anterior branch of obturator nerve",
+   "Posterior branch of obturator nerve",
+   "Adductor longus",
+   "Adductor brevis",
+   "Adductor magnus",
+   "Gracilis muscle",
+   "Obturator externus"
+  ],
+  "context": [
+   "Psoas major",
+   "Obturator internus",
+   "Obturator artery",
+   "Pectineus muscle",
+   "Hip bone",
+   "Femur",
+   "Sacrum",
+   "Femoral nerve",
+   "Common iliac artery",
+   "Internal iliac artery",
+   "Ureter"
+  ],
+  "summary": "The obturator nerve (L2-L4, anterior divisions) is the nerve of the medial compartment of the thigh. It leaves the medial border of psoas, runs along the lateral pelvic wall and passes through the obturator canal into the thigh, where it divides into anterior and posterior branches around adductor brevis. Injury weakens hip adduction and numbs a patch of the medial thigh.",
+  "sections": [
+   {
+    "h": "Course",
+    "items": [
+     "Formed in psoas major from the anterior divisions of the anterior rami of L2-L4.",
+     "Emerges from the medial border of psoas at the pelvic brim, behind the common iliac vessels and lateral to the internal iliac vessels and ureter.",
+     "Runs forward on the lateral pelvic wall, on obturator internus, above the obturator vessels.",
+     "Passes through the obturator canal (upper part of the obturator foramen) into the medial thigh and divides into anterior and posterior branches."
+    ]
+   },
+   {
+    "h": "Branches",
+    "items": [
+     "Anterior branch: lies in front of adductor brevis, behind pectineus and adductor longus; supplies adductor longus, adductor brevis, gracilis and sometimes pectineus; skin of the medial thigh; articular branch to the hip.",
+     "Posterior branch: pierces and supplies obturator externus, runs behind adductor brevis; supplies the adductor part of adductor magnus (and sometimes adductor brevis); articular branch to the knee.",
+     "The hamstring part of adductor magnus is supplied by the tibial part of the sciatic nerve, so adductor magnus has a dual supply.",
+     "An inconstant accessory obturator nerve (L3-L4) may cross the superior pubic ramus to supply pectineus."
+    ]
+   },
+   {
+    "h": "Obturator nerve injury",
+    "items": [
+     "Causes: pelvic surgery (lymph node dissection), pelvic fractures, hip arthroplasty, prolonged lithotomy, compression by the fetal head or forceps during childbirth, obturator hernia.",
+     "Weak hip adduction; the leg swings outward when walking (circumduction or wide-based gait).",
+     "Sensory loss or pain in a small area of the medial thigh.",
+     "Usually little disability because adductor magnus keeps partial supply from the sciatic nerve."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Referred pain: hip disease can present as knee pain (for example slipped capital femoral epiphysis or Perthes disease in children) because the obturator nerve supplies both joints.",
+     "Obturator hernia (mainly in thin elderly women) compresses the nerve, causing medial thigh and knee pain (Howship-Romberg sign).",
+     "Ovarian or pelvic peritoneal disease can irritate the nerve on the lateral pelvic wall, causing medial thigh pain.",
+     "Obturator nerve block prevents adductor jerk during transurethral resection of lateral bladder wall tumours and helps adductor spasticity."
+    ]
+   }
+  ],
+  "mnemonic": "Femoral = posterior divisions (front of thigh); obturator = anterior divisions (medial thigh) - both from L2, L3, L4.",
+  "faq": [
+   {
+    "q": "What are the root values of the obturator nerve?",
+    "a": "L2, L3 and L4 (anterior divisions of the anterior rami)."
+   },
+   {
+    "q": "What muscles does the obturator nerve supply?",
+    "a": "Adductor longus, adductor brevis, the adductor part of adductor magnus, gracilis, obturator externus and sometimes pectineus."
+   },
+   {
+    "q": "Why does hip pain refer to the knee?",
+    "a": "The obturator nerve supplies both the hip and knee joints, so pain from the hip can be felt at the knee."
+   },
+   {
+    "q": "What is the Howship-Romberg sign?",
+    "a": "Pain along the medial thigh to the knee caused by compression of the obturator nerve by an obturator hernia."
+   },
+   {
+    "q": "What happens in obturator nerve palsy?",
+    "a": "Weak hip adduction with an outward-swinging gait and numbness over a small area of the medial thigh."
+   }
+  ],
+  "related": [
+   "lumbar-and-sacral-plexus",
+   "femoral-nerve-injury",
+   "muscles-of-the-thigh",
+   "femoral-triangle",
+   "muscles-of-the-gluteal-region"
+  ],
+  "bn": {
+   "h1": "Obturator nerve",
+   "summary": "Obturator nerve (L2-L4, anterior division) উরুর ভেতরের দিকের (medial compartment) nerve। এটা psoas-এর medial border থেকে বেরিয়ে pelvis-এর পাশের দেয়াল ধরে obturator canal দিয়ে উরুতে ঢোকে, আর adductor brevis-এর সামনে-পেছনে anterior ও posterior branch-এ ভাগ হয়। Injury হলে উরু ভেতরে টানা (adduction) দুর্বল হয় আর উরুর ভেতরের দিকে একটু জায়গা অবশ হয়।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "facial-nerve-branches",
+  "kind": "list",
+  "title": "Facial nerve branches in 3D: 5 branches, parotid, mnemonic",
+  "h1": "Branches of the facial nerve",
+  "description": "Facial nerve branches in 3D: temporal, zygomatic, buccal, marginal mandibular and cervical in the parotid, intracranial branches, mnemonic and lesions.",
+  "region": "head_neck",
+  "highlight": [
+   "Facial nerve (VII)",
+   "Parotid gland",
+   "Chorda tympani",
+   "Frontalis muscle",
+   "Orbital part of orbicularis oculi",
+   "Palpebral part of orbicularis oculi",
+   "Zygomaticus major muscle",
+   "Bucinator",
+   "Orbicularis oris muscle",
+   "Depressor anguli oris",
+   "Mentalis muscle",
+   "Platysma"
+  ],
+  "context": [
+   "Parotid duct",
+   "Temporal bone",
+   "Mandible",
+   "Retromandibular vein",
+   "External carotid artery",
+   "Posterior belly of digastric muscle",
+   "Stylohyoid muscle",
+   "Occipitalis muscle",
+   "Corrugator supercilii",
+   "Zygomaticus minor muscle",
+   "Levator labii superioris",
+   "Risorius muscle",
+   "Depressor labii inferioris",
+   "Superficial part of masseter",
+   "Lingual nerve",
+   "Submandibular gland",
+   "Sublingual gland",
+   "Motor nucleus of facial nerve"
+  ],
+  "summary": "After leaving the skull through the stylomastoid foramen, the facial nerve gives the posterior auricular nerve and branches to the posterior belly of digastric and stylohyoid, then enters the parotid gland and divides into five terminal branches: temporal, zygomatic, buccal, marginal mandibular and cervical. These supply the muscles of facial expression. Inside the temporal bone it gives the greater petrosal nerve, nerve to stapedius and chorda tympani.",
+  "sections": [
+   {
+    "h": "Five terminal branches (in the parotid)",
+    "items": [
+     "Temporal: crosses the zygomatic arch; frontalis, upper orbicularis oculi, corrugator supercilii, auricular muscles; raises the eyebrow.",
+     "Zygomatic: runs toward the lateral eye; orbicularis oculi; closes the eye.",
+     "Buccal: runs with the parotid duct; buccinator, zygomaticus, levator labii superioris, orbicularis oris (upper part), nasal muscles; smiling, blowing cheeks.",
+     "Marginal mandibular: runs along the lower border of the mandible deep to platysma; depressor anguli oris, depressor labii inferioris, mentalis; lowers the lip corner.",
+     "Cervical: below the mandible into the neck; platysma.",
+     "Inside the parotid the nerve divides into temporofacial and cervicofacial trunks, lying superficial to the retromandibular vein and external carotid artery."
+    ]
+   },
+   {
+    "h": "Branches before the parotid",
+    "items": [
+     "Posterior auricular nerve: occipitalis and posterior auricular muscles.",
+     "Nerve to the posterior belly of digastric.",
+     "Nerve to stylohyoid."
+    ]
+   },
+   {
+    "h": "Branches inside the temporal bone",
+    "items": [
+     "Greater petrosal nerve (from the geniculate ganglion): secretomotor to lacrimal, nasal and palatine glands via the pterygopalatine ganglion.",
+     "Nerve to stapedius: damps loud sounds; loss causes hyperacusis.",
+     "Chorda tympani: taste from the anterior two-thirds of the tongue and secretomotor to submandibular and sublingual glands via the submandibular ganglion; joins the lingual nerve.",
+     "The facial nerve passes through the parotid but does not supply it; parotid secretion is from the glossopharyngeal nerve via the otic ganglion and auriculotemporal nerve."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Lower motor neuron lesion (e.g. Bell palsy): whole half of the face is weak, including the forehead.",
+     "Upper motor neuron lesion (e.g. stroke): forehead is spared because the upper face has bilateral cortical supply.",
+     "Level of lesion: hyperacusis (above nerve to stapedius), loss of taste (above chorda tympani), dry eye (at or above geniculate ganglion).",
+     "Parotid surgery or malignant parotid tumours can damage branches; facial palsy with a parotid mass suggests malignancy.",
+     "Marginal mandibular branch injury in submandibular surgery causes an asymmetric smile.",
+     "In newborns the mastoid process is absent, so the nerve at the stylomastoid foramen is superficial and vulnerable to forceps."
+    ]
+   }
+  ],
+  "mnemonic": "Two Zebras Bit My Clavicle (or To Zanzibar By Motor Car): Temporal, Zygomatic, Buccal, Marginal mandibular, Cervical.",
+  "faq": [
+   {
+    "q": "What are the five branches of the facial nerve?",
+    "a": "Temporal, zygomatic, buccal, marginal mandibular and cervical. They arise inside the parotid gland."
+   },
+   {
+    "q": "Does the facial nerve supply the parotid gland?",
+    "a": "No. It passes through the parotid but the gland's secretomotor supply comes from the glossopharyngeal nerve via the otic ganglion and auriculotemporal nerve."
+   },
+   {
+    "q": "Why is the forehead spared in a stroke?",
+    "a": "Neurons supplying the upper face receive input from both cerebral hemispheres, so a one-sided upper motor neuron lesion leaves forehead movement intact."
+   },
+   {
+    "q": "Which branch closes the eye?",
+    "a": "Mainly the zygomatic branch (with help from the temporal branch) supplying orbicularis oculi."
+   },
+   {
+    "q": "What does the chorda tympani carry?",
+    "a": "Taste fibres from the anterior two-thirds of the tongue and parasympathetic fibres to the submandibular and sublingual glands."
+   }
+  ],
+  "related": [
+   "bells-palsy-facial-nerve",
+   "muscles-of-facial-expression",
+   "cranial-nerves",
+   "muscles-of-mastication",
+   "trigeminal-neuralgia",
+   "muscles-of-the-tongue-and-hypoglossal-nerve"
+  ],
+  "bn": {
+   "h1": "Facial nerve-এর branch",
+   "summary": "Stylomastoid foramen দিয়ে বের হয়ে facial nerve প্রথমে posterior auricular nerve আর digastric-এর posterior belly ও stylohyoid-এর branch দেয়, তারপর parotid gland-এর ভেতরে ঢুকে পাঁচটা branch-এ ভাগ হয়: temporal, zygomatic, buccal, marginal mandibular আর cervical। এরা মুখের অভিব্যক্তির muscle গুলো supply করে। Temporal bone-এর ভেতরে এটা greater petrosal nerve, nerve to stapedius আর chorda tympani দেয়।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "muscles-of-the-tongue-and-hypoglossal-nerve",
+  "kind": "list",
+  "title": "Tongue muscles and hypoglossal nerve in 3D: supply, palsy",
+  "h1": "Muscles of the tongue and the hypoglossal nerve",
+  "description": "Tongue muscles in 3D: intrinsic and extrinsic muscles, hypoglossal nerve course, sensory and taste supply, and why the tongue deviates in CN XII palsy.",
+  "region": "head_neck",
+  "highlight": [
+   "Tongue",
+   "Genioglossus muscle",
+   "Hyoglossus muscle",
+   "Hypoglossal nerve (XII)",
+   "Nucleus of hypoglossal nerve"
+  ],
+  "context": [
+   "Hyoid bone",
+   "Mandible",
+   "Geniohyoid muscle",
+   "Mylohyoid muscle",
+   "Lingual nerve",
+   "Chorda tympani",
+   "Glossopharyngeal nerve (IX)",
+   "Vagus nerve (X)",
+   "Submandibular gland",
+   "Submandibular duct",
+   "Sublingual gland",
+   "Lingual vein",
+   "Posterior belly of digastric muscle",
+   "Stylohyoid muscle",
+   "Internal carotid artery",
+   "External carotid artery",
+   "Internal jugular vein",
+   "Occipital artery",
+   "Soft palate",
+   "Epiglottis",
+   "Medulla oblongata"
+  ],
+  "summary": "The tongue has four intrinsic muscles that change its shape and four extrinsic muscles (genioglossus, hyoglossus, styloglossus, palatoglossus) that move it. All are supplied by the hypoglossal nerve (CN XII) except palatoglossus, which is supplied by the vagus via the pharyngeal plexus. In a lower motor neuron hypoglossal lesion the protruded tongue deviates toward the paralysed side.",
+  "sections": [
+   {
+    "h": "Intrinsic muscles (CN XII; change shape)",
+    "items": [
+     "Superior longitudinal: shortens the tongue and curls the tip upward.",
+     "Inferior longitudinal: shortens the tongue and curls the tip downward.",
+     "Transverse: narrows and elongates the tongue.",
+     "Vertical: flattens and broadens the tongue."
+    ]
+   },
+   {
+    "h": "Extrinsic muscles (move the tongue)",
+    "items": [
+     "Genioglossus: superior mental spine (genial tubercle) of the mandible → dorsum of tongue and body of hyoid; CN XII; protrudes the tongue and depresses its centre; prevents the tongue falling back.",
+     "Hyoglossus: body and greater horn of hyoid → side and undersurface of tongue; CN XII; depresses and retracts the tongue.",
+     "Styloglossus: styloid process and stylohyoid ligament → side and undersurface of tongue; CN XII; retracts and elevates the tongue.",
+     "Palatoglossus: palatine aponeurosis → side of tongue; vagus (pharyngeal plexus); elevates the back of the tongue and narrows the oropharyngeal isthmus."
+    ]
+   },
+   {
+    "h": "Hypoglossal nerve course",
+    "items": [
+     "Nucleus in the medulla; rootlets emerge between the pyramid and olive.",
+     "Leaves the skull through the hypoglossal canal.",
+     "Descends between the internal carotid artery and internal jugular vein, then hooks around the occipital artery.",
+     "Crosses superficial to the internal and external carotid arteries and the loop of the lingual artery.",
+     "Passes deep to the posterior belly of digastric and stylohyoid, then forward on the lateral surface of hyoglossus below the lingual nerve and submandibular duct, into the tongue.",
+     "C1 fibres travel with it to form the superior root of the ansa cervicalis and supply thyrohyoid and geniohyoid."
+    ]
+   },
+   {
+    "h": "Sensory supply and clinical relevance",
+    "items": [
+     "Anterior two-thirds: general sensation by the lingual nerve (V3); taste by the chorda tympani (VII).",
+     "Posterior third (including vallate papillae): general sensation and taste by the glossopharyngeal nerve (IX).",
+     "Root of tongue near the epiglottis: internal laryngeal branch of the vagus (X).",
+     "Lower motor neuron lesion of CN XII: tongue deviates toward the side of the lesion on protrusion, with wasting and fasciculation on that side.",
+     "Upper motor neuron lesion: tongue deviates away from the side of the cortical lesion, without wasting.",
+     "Causes of CN XII injury: carotid endarterectomy, neck dissection, submandibular gland surgery, skull base tumours, medial medullary syndrome."
+    ]
+   }
+  ],
+  "mnemonic": "All extrinsic tongue muscles end in -glossus. Every tongue muscle (intrinsic and extrinsic) is supplied by CN XII except palatoglossus, which is a palate muscle by nerve supply (vagus via the pharyngeal plexus). LMN lesion: tongue 'licks the lesion'.",
+  "faq": [
+   {
+    "q": "Which tongue muscle is not supplied by the hypoglossal nerve?",
+    "a": "Palatoglossus, which is supplied by the vagus nerve through the pharyngeal plexus."
+   },
+   {
+    "q": "Which way does the tongue deviate in hypoglossal nerve palsy?",
+    "a": "Toward the side of the lesion, because the healthy genioglossus on the other side pushes the tongue across."
+   },
+   {
+    "q": "Which muscle protrudes the tongue?",
+    "a": "Genioglossus. Paralysis of both genioglossi can let the tongue fall back and obstruct the airway."
+   },
+   {
+    "q": "What nerves carry taste from the tongue?",
+    "a": "The chorda tympani (facial nerve) for the anterior two-thirds and the glossopharyngeal nerve for the posterior third, with the vagus near the epiglottis."
+   },
+   {
+    "q": "What lies on the lateral surface of hyoglossus?",
+    "a": "From above down: the lingual nerve, the submandibular duct and the hypoglossal nerve. The lingual artery runs deep to hyoglossus."
+   }
+  ],
+  "related": [
+   "cranial-nerves",
+   "triangles-of-the-neck",
+   "facial-nerve-branches",
+   "branches-of-external-carotid-artery",
+   "thyroid-gland-anatomy"
+  ],
+  "bn": {
+   "h1": "জিহ্বার মাংসপেশি আর hypoglossal nerve",
+   "summary": "জিহ্বায় চারটা intrinsic muscle আকার বদলায় আর চারটা extrinsic muscle (genioglossus, hyoglossus, styloglossus, palatoglossus) জিহ্বা নাড়ায়। Palatoglossus বাদে সবগুলো hypoglossal nerve (CN XII) থেকে supply পায়; palatoglossus পায় vagus থেকে। Lower motor neuron hypoglossal lesion-এ জিহ্বা বের করলে সেটা আক্রান্ত দিকে বেঁকে যায়।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "bones-of-the-vertebral-column",
+  "kind": "list",
+  "title": "Vertebral column in 3D: typical and atypical vertebrae",
+  "h1": "Bones of the vertebral column",
+  "description": "Vertebral column in 3D: 33 vertebrae, typical cervical, thoracic and lumbar features, atypical vertebrae (C1, C2, C7, T1, T12, L5), sacrum and coccyx.",
+  "region": "thorax",
+  "highlight": [
+   "Atlas (C1)",
+   "Axis (C2)",
+   "Vertebra C3",
+   "Vertebra C4",
+   "Vertebra C5",
+   "Vertebra C6",
+   "Vertebra C7",
+   "Vertebra T1",
+   "Vertebra T2",
+   "Vertebra T3",
+   "Vertebra T4",
+   "Vertebra T5",
+   "Vertebra T6",
+   "Vertebra T7",
+   "Vertebra T8",
+   "Vertebra T9",
+   "Vertebra T10",
+   "Vertebra T11",
+   "Vertebra T12",
+   "Vertebra L1",
+   "Vertebra L2",
+   "Vertebra L3",
+   "Vertebra L4",
+   "Vertebra L5",
+   "Sacrum",
+   "Coccyx"
+  ],
+  "context": [
+   "Occipital bone",
+   "First rib",
+   "Twelfth rib",
+   "Hip bone",
+   "Vertebral artery",
+   "Spinal dura",
+   "Cauda equina"
+  ],
+  "summary": "The vertebral column has 33 vertebrae: 7 cervical, 12 thoracic, 5 lumbar, 5 fused sacral and about 4 fused coccygeal. Each region has distinctive features: cervical vertebrae have foramina transversaria, thoracic vertebrae have costal facets, and lumbar vertebrae have large kidney-shaped bodies. Atypical vertebrae such as the atlas, axis, C7, T1, T10-T12 and L5 are favourite viva questions.",
+  "sections": [
+   {
+    "h": "Typical vertebra",
+    "items": [
+     "Body in front and vertebral arch behind, enclosing the vertebral foramen (together forming the vertebral canal).",
+     "Arch: two pedicles and two laminae.",
+     "Seven processes: one spinous, two transverse, two superior and two inferior articular processes.",
+     "Intervertebral foramina between adjacent pedicles transmit spinal nerves.",
+     "Curvatures: primary (thoracic and sacral, concave forward) and secondary (cervical and lumbar, convex forward)."
+    ]
+   },
+   {
+    "h": "Regional features",
+    "items": [
+     "Cervical (C3-C6 typical): foramen transversarium, small oval body with uncinate processes, bifid spine, large triangular vertebral foramen, anterior and posterior tubercles.",
+     "Thoracic (T2-T9 typical): heart-shaped body, costal facets on the body and transverse processes, long spine sloping downward, small circular vertebral foramen.",
+     "Lumbar: large kidney-shaped body, no foramen transversarium or costal facets, short broad (hatchet-shaped) spine, mamillary and accessory processes, triangular vertebral foramen.",
+     "Sacrum: five fused vertebrae, promontory, alae, four pairs of anterior and posterior sacral foramina, sacral hiatus, auricular surface for the sacroiliac joint.",
+     "Coccyx: about four fused rudimentary vertebrae."
+    ]
+   },
+   {
+    "h": "Atypical vertebrae",
+    "items": [
+     "Atlas (C1): no body and no spinous process; anterior and posterior arches with lateral masses; superior facets articulate with the occipital condyles.",
+     "Axis (C2): dens (odontoid process) projecting up from the body, around which the atlas rotates.",
+     "C7 (vertebra prominens): long non-bifid spine; small foramen transversarium that usually does not transmit the vertebral artery.",
+     "C6: large anterior tubercle (carotid tubercle) against which the common carotid can be compressed.",
+     "T1: full facet for rib 1 and a demifacet for rib 2; T10-T12 have single full facets; T11 and T12 lack transverse costal facets; T12 has lumbar-like inferior articular processes.",
+     "L5: largest body, wedge-shaped (taller in front), thick transverse processes attached to the body and pedicles."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Surface landmarks: C7 spine (vertebra prominens), T3 at the root of the scapular spine, T7 at the inferior angle of the scapula, L4 at the iliac crests (supracristal line).",
+     "Lumbar puncture is done at L3/L4 or L4/L5, below the end of the spinal cord (about L1/L2 in adults).",
+     "Jefferson fracture: burst fracture of the atlas; hangman fracture: bilateral pars/pedicle fracture of the axis; dens fractures in elderly falls.",
+     "Spondylolisthesis: forward slip, often L5 on S1, from a pars interarticularis defect.",
+     "Disc prolapse is usually posterolateral at L4/L5 or L5/S1, compressing the lower nerve root.",
+     "Caudal epidural block is given through the sacral hiatus."
+    ]
+   }
+  ],
+  "mnemonic": "Breakfast at 7, lunch at 12, dinner at 5: 7 cervical, 12 thoracic, 5 lumbar vertebrae.",
+  "faq": [
+   {
+    "q": "How many vertebrae are there?",
+    "a": "33: 7 cervical, 12 thoracic, 5 lumbar, 5 fused sacral and about 4 fused coccygeal vertebrae."
+   },
+   {
+    "q": "Which vertebrae are atypical?",
+    "a": "C1 (atlas), C2 (axis), C7, T1, T10, T11, T12 and L5 are usually described as atypical; T9 is sometimes included."
+   },
+   {
+    "q": "What is unique about cervical vertebrae?",
+    "a": "They have a foramen transversarium in each transverse process. The vertebral artery passes through those of C6 to C1."
+   },
+   {
+    "q": "Why is C7 called vertebra prominens?",
+    "a": "It has a long, non-bifid spinous process that is easily felt at the base of the neck and is used as a landmark."
+   },
+   {
+    "q": "How do you identify a thoracic vertebra?",
+    "a": "By costal facets on the body (and on the transverse processes for T1-T10), a heart-shaped body and a long downward-sloping spine."
+   }
+  ],
+  "related": [
+   "lumbar-puncture",
+   "muscles-of-the-back",
+   "bones-of-the-skull",
+   "lumbar-and-sacral-plexus",
+   "sciatica-sciatic-nerve"
+  ],
+  "bn": {
+   "h1": "মেরুদণ্ডের হাড় (vertebral column)",
+   "summary": "মেরুদণ্ডে ৩৩টা vertebra: ৭টা cervical, ১২টা thoracic, ৫টা lumbar, ৫টা জোড়া লাগা sacral আর প্রায় ৪টা coccygeal। প্রতিটা অঞ্চলের আলাদা চিহ্ন আছে: cervical-এ foramen transversarium, thoracic-এ costal facet, আর lumbar-এ বড় কিডনি আকৃতির body। Atlas, axis, C7, T1, T10-T12 আর L5-এর মতো atypical vertebra viva-তে প্রায়ই জিজ্ঞেস করা হয়।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "paranasal-sinuses",
+  "kind": "region",
+  "title": "Paranasal sinuses in 3D: drainage, relations and sinusitis",
+  "h1": "Paranasal sinuses",
+  "description": "Paranasal sinuses in 3D: frontal, ethmoidal, sphenoidal and maxillary sinuses, where each drains, nerve supply, relations and clinical sinusitis.",
+  "region": "head_neck",
+  "highlight": [
+   "Sinus of frontal bone",
+   "Anterior cells of ethmoid bone",
+   "Middle cells of ethmoid bone",
+   "Posterior cells of ethmoid bone",
+   "Sinus of sphenoid bone",
+   "Maxilla"
+  ],
+  "context": [
+   "Frontal bone",
+   "Ethmoid bone",
+   "Sphenoid bone",
+   "Inferior nasal concha bone",
+   "Mucosa of nasal cavity",
+   "Nasal septal cartilage",
+   "Vomer",
+   "Nasolacrimal duct",
+   "Optic nerve (II)",
+   "Cavernous sinus",
+   "Internal carotid artery",
+   "Adenohypophysis",
+   "Maxillary nerve",
+   "Ophthalmic nerve",
+   "Upper first molar tooth",
+   "Upper second molar tooth",
+   "Upper second premolar",
+   "Nasopharynx"
+  ],
+  "summary": "The paranasal sinuses are air-filled spaces in the frontal, ethmoid, sphenoid and maxillary bones, lined by respiratory mucosa and opening into the nasal cavity. The frontal, maxillary and anterior ethmoidal sinuses drain into the middle meatus, the posterior ethmoidal cells into the superior meatus, and the sphenoidal sinus into the sphenoethmoidal recess. Their close relations to the orbit, brain, teeth and pituitary explain the complications of sinusitis.",
+  "sections": [
+   {
+    "h": "Drainage",
+    "items": [
+     "Frontal sinus: through the frontonasal duct into the ethmoidal infundibulum or semilunar hiatus of the middle meatus.",
+     "Anterior ethmoidal cells: middle meatus (ethmoidal infundibulum or semilunar hiatus).",
+     "Middle ethmoidal cells: middle meatus, on or above the ethmoidal bulla.",
+     "Posterior ethmoidal cells: superior meatus.",
+     "Sphenoidal sinus: sphenoethmoidal recess above the superior concha.",
+     "Maxillary sinus: semilunar hiatus of the middle meatus; its opening is high on the medial wall, so drainage is poor when upright.",
+     "Nasolacrimal duct (not a sinus) opens into the inferior meatus."
+    ]
+   },
+   {
+    "h": "Individual sinuses",
+    "items": [
+     "Maxillary: largest, pyramidal, in the body of the maxilla; roof is the orbital floor carrying the infra-orbital nerve; floor related to the roots of upper premolars and molars.",
+     "Frontal: in the frontal bone behind the superciliary arches; often asymmetric; separated from the anterior cranial fossa by thin bone.",
+     "Ethmoidal: many small air cells (anterior, middle, posterior) between the nose and orbit; separated from the orbit by the thin lamina papyracea.",
+     "Sphenoidal: in the body of the sphenoid; the pituitary gland lies above, and the cavernous sinus, internal carotid artery and optic nerve lie laterally and above.",
+     "Maxillary and ethmoidal sinuses are present (small) at birth; the sphenoidal sinus is only a rudiment and pneumatises from about 2-3 years; the frontal sinus appears last (visible on X-ray from about 6-7 years). All enlarge until adolescence."
+    ]
+   },
+   {
+    "h": "Nerve supply",
+    "items": [
+     "Maxillary sinus: infra-orbital and superior alveolar nerves (V2).",
+     "Frontal sinus: supra-orbital nerve (V1).",
+     "Ethmoidal cells: anterior and posterior ethmoidal nerves (V1) and orbital branches of V2.",
+     "Sphenoidal sinus: posterior ethmoidal nerve (V1) and orbital branches of V2.",
+     "Shared nerve supply explains why maxillary sinusitis can be felt as upper toothache."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Maxillary sinusitis is the most common sinusitis in adults; dental infection of upper molars can spread into the sinus.",
+     "Extraction of an upper molar can create an oro-antral fistula.",
+     "Ethmoid sinusitis can spread through the lamina papyracea to cause orbital cellulitis, especially in children.",
+     "Frontal sinusitis can cause frontal bone osteomyelitis (Pott puffy tumour) or intracranial abscess.",
+     "Transsphenoidal surgery reaches the pituitary through the sphenoidal sinus.",
+     "The ostiomeatal complex in the middle meatus is the key area opened in functional endoscopic sinus surgery."
+    ]
+   }
+  ],
+  "mnemonic": "Middle meatus gets the 'front' sinuses (frontal, maxillary, anterior ethmoid); superior meatus gets the posterior ethmoids; sphenoid goes to the sphenoethmoidal recess.",
+  "faq": [
+   {
+    "q": "Where does the maxillary sinus drain?",
+    "a": "Into the semilunar hiatus of the middle meatus. The opening is high on its medial wall, so it drains poorly when upright."
+   },
+   {
+    "q": "Which sinus drains into the superior meatus?",
+    "a": "The posterior ethmoidal air cells."
+   },
+   {
+    "q": "Which sinuses are present at birth?",
+    "a": "The maxillary and ethmoidal sinuses are present as small air spaces. The sphenoidal sinus is only a rudiment at birth and the frontal sinus is absent; both pneumatise later in childhood."
+   },
+   {
+    "q": "Why can sinusitis cause toothache?",
+    "a": "The superior alveolar nerves supply both the maxillary sinus lining and the upper teeth, and the roots of upper molars lie close to the sinus floor."
+   },
+   {
+    "q": "What lies above the sphenoidal sinus?",
+    "a": "The pituitary gland in the sella turcica, which is why transsphenoidal pituitary surgery passes through this sinus."
+   }
+  ],
+  "related": [
+   "bones-of-the-skull",
+   "cavernous-sinus",
+   "cranial-nerves",
+   "trigeminal-neuralgia",
+   "extraocular-muscles"
+  ],
+  "bn": {
+   "h1": "Paranasal sinus",
+   "summary": "Paranasal sinus হল frontal, ethmoid, sphenoid আর maxillary হাড়ের ভেতরের বাতাসভরা জায়গা, যেগুলো নাকের ভেতরে খোলে। Frontal, maxillary আর anterior ethmoidal sinus middle meatus-এ, posterior ethmoidal cell superior meatus-এ, আর sphenoidal sinus sphenoethmoidal recess-এ drain করে। চোখ, মস্তিষ্ক, দাঁত আর pituitary-র কাছে থাকায় sinusitis থেকে জটিলতা হতে পারে।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "extraocular-muscles",
+  "kind": "list",
+  "title": "Extraocular muscles in 3D: actions, nerves and testing",
+  "h1": "Extraocular muscles",
+  "description": "Extraocular muscles in 3D: four recti, two obliques and levator palpebrae, their nerves (LR6 SO4 rest 3), actions, H-test and nerve palsies.",
+  "region": "head_neck",
+  "highlight": [
+   "Superior rectus muscle",
+   "Inferior rectus muscle",
+   "Medial rectus muscle",
+   "Lateral rectus muscle",
+   "Superior oblique muscle",
+   "Trochlea of superior oblique muscle",
+   "Inferior oblique muscle",
+   "Levator palpebrae superioris",
+   "Common tendinous ring",
+   "Oculomotor nerve (III)",
+   "Trochlear nerve (IV)",
+   "Abducens nerve (VI)"
+  ],
+  "context": [
+   "Optic nerve (II)",
+   "Ophthalmic artery",
+   "Superior ophthalmic vein",
+   "Ophthalmic nerve",
+   "Sclera",
+   "Cornea",
+   "Lens",
+   "Frontal bone",
+   "Sphenoid bone",
+   "Zygomatic bone",
+   "Maxilla",
+   "Ethmoid bone",
+   "Lacrimal gland",
+   "Cavernous sinus",
+   "Nucleus of oculomotor nerve",
+   "Nucleus of trochlear nerve",
+   "Nucleus of abducens nerve"
+  ],
+  "summary": "Seven extraocular muscles lie in the orbit: four recti, two obliques and levator palpebrae superioris. The lateral rectus is supplied by the abducens nerve (VI), the superior oblique by the trochlear nerve (IV), and all the others by the oculomotor nerve (III). Each muscle is tested clinically in the gaze direction where it is the main mover, using the H pattern.",
+  "sections": [
+   {
+    "h": "Recti",
+    "items": [
+     "Superior rectus: common tendinous ring → sclera above the cornea; CN III (superior division); elevation, adduction, intorsion.",
+     "Inferior rectus: common tendinous ring → sclera below the cornea; CN III (inferior division); depression, adduction, extorsion.",
+     "Medial rectus: common tendinous ring → medial sclera; CN III (inferior division); adduction.",
+     "Lateral rectus: common tendinous ring → lateral sclera; CN VI; abduction."
+    ]
+   },
+   {
+    "h": "Obliques and levator",
+    "items": [
+     "Superior oblique: body of sphenoid above and medial to the optic canal → tendon through the trochlea → posterosuperolateral sclera; CN IV; intorsion, depression, abduction.",
+     "Inferior oblique: orbital floor near the nasolacrimal groove (the only one not from the back of the orbit) → posteroinferolateral sclera; CN III (inferior division); extorsion, elevation, abduction.",
+     "Levator palpebrae superioris: lesser wing of sphenoid above the optic canal → skin and tarsal plate of the upper eyelid; CN III (superior division); elevates the upper lid. Its smooth muscle part (superior tarsal, Muller muscle) is sympathetic.",
+     "Common tendinous ring (annulus of Zinn) encloses the optic nerve, ophthalmic artery, both divisions of CN III, nasociliary nerve and CN VI; trochlear, frontal and lacrimal nerves pass outside it."
+    ]
+   },
+   {
+    "h": "Clinical testing (H pattern)",
+    "items": [
+     "Lateral rectus: look laterally (abduction).",
+     "Medial rectus: look medially (adduction).",
+     "Superior rectus: look up when the eye is abducted.",
+     "Inferior rectus: look down when the eye is abducted.",
+     "Inferior oblique: look up when the eye is adducted.",
+     "Superior oblique: look down when the eye is adducted."
+    ]
+   },
+   {
+    "h": "Nerve palsies",
+    "items": [
+     "CN III palsy: eye 'down and out', ptosis, and a dilated pupil if compressive (e.g. posterior communicating artery aneurysm); diabetic microvascular palsy usually spares the pupil.",
+     "CN IV palsy: vertical diplopia worse looking down and in (reading, stairs); head tilted away from the affected side.",
+     "CN VI palsy: horizontal diplopia worse looking toward the affected side; eye turned in; a false localising sign of raised intracranial pressure because of its long intracranial course.",
+     "Horner syndrome gives only mild ptosis (Muller muscle), unlike the complete ptosis of CN III palsy."
+    ]
+   }
+  ],
+  "mnemonic": "LR6 SO4, rest 3: lateral rectus by CN VI, superior oblique by CN IV, all the rest by CN III. Superior muscles intort; inferior muscles extort.",
+  "faq": [
+   {
+    "q": "Which nerve supplies the superior oblique?",
+    "a": "The trochlear nerve (CN IV). Remember LR6 SO4: lateral rectus is CN VI, superior oblique is CN IV, the rest are CN III."
+   },
+   {
+    "q": "How do you test the superior oblique?",
+    "a": "Ask the patient to look down while the eye is adducted (look down and in toward the nose). In this position the superior oblique is the main depressor."
+   },
+   {
+    "q": "What is the position of the eye in third nerve palsy?",
+    "a": "Down and out, because the unopposed lateral rectus abducts and the superior oblique depresses the eye. There is also ptosis and often a dilated pupil."
+   },
+   {
+    "q": "Why is CN VI palsy a false localising sign?",
+    "a": "The abducens nerve has a long intracranial course and is stretched by raised intracranial pressure, so it can fail far from the actual lesion."
+   },
+   {
+    "q": "Which extraocular muscle does not arise from the common tendinous ring?",
+    "a": "The superior oblique, inferior oblique and levator palpebrae superioris do not; the inferior oblique is the only one arising from the front of the orbital floor."
+   }
+  ],
+  "related": [
+   "cranial-nerves",
+   "cavernous-sinus",
+   "paranasal-sinuses",
+   "circle-of-willis",
+   "bones-of-the-skull"
+  ],
+  "bn": {
+   "h1": "চোখ নাড়ানোর মাংসপেশি (extraocular muscles)",
+   "summary": "চোখের কোটরে সাতটা extraocular muscle থাকে: চারটা rectus, দুটো oblique আর levator palpebrae superioris। Lateral rectus abducens (VI), superior oblique trochlear (IV) আর বাকি সব oculomotor (III) nerve থেকে supply পায়। ক্লিনিক্যালি H pattern-এ প্রতিটা muscle সেই দিকে পরীক্ষা করা হয় যেখানে ওটাই প্রধানভাবে চোখ নাড়ায়।"
+  },
+  "affected": []
+ }
+]

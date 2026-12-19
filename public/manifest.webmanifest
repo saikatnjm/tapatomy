@@ -1,0 +1,14 @@
+{
+  "name": "Tapatomy: 3D anatomy & viva quiz",
+  "short_name": "Tapatomy",
+  "description": "Peel the arm layer by layer, tap any structure, and test yourself with the Show me viva quiz.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0f1720",
+  "theme_color": "#0f1720",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

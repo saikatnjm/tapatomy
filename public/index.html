@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tapatomy: free 3D human anatomy, whole body, nerves, vessels & viva quiz</title>
+<meta name="description" content="Free, lightweight 3D anatomy of the whole human body in your browser. Peel skin, muscles, organs, arteries, veins, nerves and bones. Tap any structure, then test yourself with the 'Show me' viva game.">
+<meta name="theme-color" content="#0f1720">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/style.css">
+<!--HEAD-->
+<script>
+  // Apply the saved theme before first paint (System is the default).
+  (function () { var t = localStorage.getItem("theme") || "system"; document.documentElement.dataset.theme = t;
+    if (localStorage.getItem("level") === "simple") document.documentElement.classList.add("simple"); })();
+</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/" aria-label="Tapatomy home"><span class="dot"></span>Tapatomy</a>
+  <nav class="modes" role="tablist">
+    <button role="tab" id="tab-explore" aria-selected="true" data-i18n="explore">Explore</button>
+    <button role="tab" id="tab-quiz" aria-selected="false" tabindex="-1" data-i18n="quiz">Show me</button>
+  </nav>
+  <button id="btn-more" class="chip more-btn" aria-label="Menu" aria-expanded="false" aria-controls="tools">⋯</button>
+  <div class="tools" id="tools">
+    <button id="btn-level" class="chip level"></button>
+    <a id="lnk-topics" class="chip" href="/topics/" data-i18n="topicsShort">Topics</a>
+    <label id="lang-wrap" class="chip lang-wrap"><span class="sr-only">Language</span><select id="btn-lang"><option value="en" lang="en">English</option><option value="bn" lang="bn">বাংলা</option><option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option><option value="fr" lang="fr">Français</option><option value="ru" lang="ru">Русский</option><option value="tr" lang="tr">Türkçe</option></select></label>
+    <button id="btn-theme" class="chip" aria-label="Theme">◐</button>
+  </div>
+</header>
+
+<main class="stage">
+  <canvas id="view" aria-label="3D model of the human body"></canvas>
+  <div id="loading" class="loading" role="status"><span class="spin"></span><span data-i18n="loading">Loading 3D body…</span></div>
+  <div id="tag" class="tag" hidden></div>
+  <div id="hover" class="tag hover" hidden></div>
+
+  <section id="explore-ui">
+    <div class="search">
+      <input id="search" type="search" autocomplete="off" spellcheck="false" aria-label="Search structures and topics" role="combobox" aria-controls="results" aria-expanded="false" aria-autocomplete="list">
+      <ul id="results" class="results" role="listbox" hidden></ul>
+    </div>
+    <select id="region" class="region" aria-label="Body region"></select>
+    <button id="btn-reset" class="fab" aria-label="Reset view" title="Reset view">⟲</button>
+  </section>
+
+  <section id="quiz-ui" hidden>
+    <div id="quiz-setup" class="card sheet">
+      <div id="qmode" class="seg" role="radiogroup" aria-label="Question type">
+        <button role="radio" id="qm-find" aria-checked="true"><b data-i18n="modeFind">Find it</b><small data-i18n="modeFindHint">Tap the structure</small></button>
+        <button role="radio" id="qm-name" aria-checked="false"><b data-i18n="modeName">Name it</b><small data-i18n="modeNameHint">Spotter: pick the name</small></button>
+        <button role="radio" id="qm-exam" aria-checked="false"><b data-i18n="modeExam">Exam</b><small data-i18n="modeExamHint">20 stations, 1 min each</small></button>
+      </div>
+      <h2 data-i18n="pick">Choose a topic</h2>
+      <div id="topics" class="topics"></div>
+      <label class="check"><input type="checkbox" id="hard"> <span data-i18n="hard">Hard mode: include small branches</span></label>
+      <div class="row">
+        <button id="btn-daily" class="primary" data-i18n="daily">Daily challenge</button>
+        <button id="btn-practice" class="ghost-btn" data-i18n="practice">Practice</button>
+      </div>
+      <button id="btn-review" class="linkish review" hidden></button>
+    </div>
+    <div id="quiz-play" class="quiz-bar" hidden>
+      <div class="qtop"><span id="q-count"></span><span id="q-score"></span><span id="q-time" class="timer"></span></div>
+      <div id="q-prompt" class="prompt"></div>
+      <div id="q-options" class="options" hidden></div>
+      <div id="q-feedback" class="feedback" aria-live="polite"></div>
+      <div class="row"><button id="btn-skip" class="ghost-btn" data-i18n="skip">Skip</button><button id="btn-next" class="primary" data-i18n="next" hidden>Next</button></div>
+    </div>
+    <div id="quiz-end" class="card sheet" hidden>
+      <h2 data-i18n="done">Round over</h2>
+      <p id="end-score" class="big"></p>
+      <p id="end-best" class="muted"></p>
+      <p id="end-tip" class="muted small" data-i18n="endTip">Tap a name to see it again.</p>
+      <ol id="end-list" class="end-list"></ol>
+      <div class="row"><button id="btn-share" class="primary" data-i18n="share">Share score</button><button id="btn-again" class="ghost-btn" data-i18n="again">Play again</button></div>
+    </div>
+  </section>
+
+  <div id="layers" class="layers" aria-label="Layers"></div>
+
+  <!--INFO-->
+  <div id="info" class="card info" hidden>
+    <button id="info-close" class="x" aria-label="Close">×</button>
+    <div id="info-layer" class="pill"></div>
+    <h2 id="info-name"></h2>
+    <p id="info-group" class="muted"></p>
+    <div id="info-supply" class="supply"></div>
+    <p id="info-def" class="def" tabindex="-1"></p>
+    <nav id="info-topics" class="related"></nav>
+    <nav id="info-related" class="related"></nav>
+    <div class="row"><button id="btn-isolate" class="ghost-btn"></button></div>
+  </div>
+  <!--/INFO-->
+  <!--TOPIC-->
+  <div id="update" class="card update" hidden>
+    <b id="upd-title"></b>
+    <ul id="upd-notes"></ul>
+    <div class="row"><button id="upd-yes" class="primary"></button><button id="upd-later" class="ghost-btn"></button></div>
+  </div>
+  <div id="toast" class="toast" hidden></div>
+</main>
+
+<footer class="foot">
+  <span class="muted" data-i18n="notMedical">For learning only. Not for diagnosis.</span>
+  <span class="muted small" data-i18n="credits">3D data: Z-Anatomy (CC BY-SA 4.0), BodyParts3D © DBCLS (CC BY 4.0) · Text: Wikipedia (CC BY-SA 3.0)</span>
+  <span class="links">
+    <a href="/a/" data-i18n="index">All structures</a>
+    <button id="btn-check" class="linkish" data-i18n="checkUpdates">Check for updates</button>
+    <a id="lnk-star" href="https://github.com/saikatnjm/tapatomy" target="_blank" rel="noopener">⭐ <span data-i18n="star">Star on GitHub</span></a>
+    <a href="https://buymeacoffee.com/njmsaikat" target="_blank" rel="noopener">☕ <span data-i18n="coffee">Buy me a coffee</span></a>
+  </span>
+</footer>
+<div id="who" class="card who" hidden role="region" aria-labelledby="who-h">
+  <button id="who-close" class="close" aria-label="Close">×</button>
+  <b id="who-h" data-i18n="whoTitle">How should Tapatomy talk to you?</b>
+  <div class="row">
+    <button id="who-simple" class="ghost-btn"><b data-i18n="levelSimple">Simple</b><small data-i18n="whoSimpleHint">Everyday words</small></button>
+    <button id="who-doctor" class="primary"><b data-i18n="levelDoctor">Doctor</b><small data-i18n="whoDoctorHint">Medical terms, for students</small></button>
+  </div>
+</div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,813 @@
+[
+ {
+  "slug": "foramina-of-the-skull-base",
+  "kind": "list",
+  "title": "Foramina of the skull base in 3D: what passes through each",
+  "h1": "Foramina of the skull base and their contents",
+  "description": "Skull base foramina in 3D: cribriform plate, optic canal, superior orbital fissure, foramen ovale, spinosum, jugular foramen, foramen magnum and contents.",
+  "region": "head_neck",
+  "highlight": [
+   "Olfactory nerve (I)",
+   "Optic nerve (II)",
+   "Ophthalmic artery",
+   "Oculomotor nerve (III)",
+   "Trochlear nerve (IV)",
+   "Ophthalmic nerve",
+   "Abducens nerve (VI)",
+   "Superior ophthalmic vein",
+   "Maxillary nerve",
+   "Anterior division of mandibular nerve",
+   "Posterior division of mandibular nerve",
+   "Middle meningeal artery",
+   "Internal carotid artery",
+   "Facial nerve (VII)",
+   "Vestibulocochlear nerve (VIII)",
+   "Glossopharyngeal nerve (IX)",
+   "Vagus nerve (X)",
+   "Accessory nerve (XI)",
+   "Hypoglossal nerve (XII)",
+   "Vertebral artery",
+   "Internal jugular vein",
+   "Sigmoid sinus",
+   "Inferior petrosal sinus"
+  ],
+  "context": [
+   "Frontal bone",
+   "Ethmoid bone",
+   "Sphenoid bone",
+   "Temporal bone",
+   "Occipital bone",
+   "Parietal bone",
+   "Accessory branch of middle meningeal artery",
+   "Cavernous sinus",
+   "Optic chiasm",
+   "Pons",
+   "Medulla oblongata"
+  ],
+  "summary": "The floor of the skull is divided into anterior, middle and posterior cranial fossae, and each is pierced by openings (foramina) that carry cranial nerves and vessels between the brain and the head and neck. Knowing what passes through each foramen explains the cranial nerve signs seen in skull base fractures, tumours and raised intracranial pressure. It is one of the most frequently asked viva and spotter questions in head and neck anatomy.",
+  "sections": [
+   {
+    "h": "Anterior cranial fossa",
+    "items": [
+     "Cribriform plate of the ethmoid: olfactory nerve filaments (CN I), anterior ethmoidal nerve and vessels.",
+     "Foramen caecum (in front of the crista galli): usually blind in adults; in a minority, mainly children, it carries an emissary vein from the nasal cavity to the superior sagittal sinus.",
+     "Anterior and posterior ethmoidal foramina (medial orbital wall): ethmoidal nerves and vessels."
+    ]
+   },
+   {
+    "h": "Middle cranial fossa",
+    "items": [
+     "Optic canal (lesser wing of sphenoid): optic nerve (CN II) with its meninges and the ophthalmic artery.",
+     "Superior orbital fissure (between lesser and greater wings): oculomotor (III, superior and inferior divisions), trochlear (IV), abducens (VI), lacrimal, frontal and nasociliary branches of the ophthalmic nerve (V1), superior ophthalmic vein and sympathetic fibres.",
+     "Foramen rotundum (greater wing): maxillary nerve (V2), opening into the pterygopalatine fossa.",
+     "Foramen ovale (greater wing): mandibular nerve (V3), accessory meningeal artery, lesser petrosal nerve (usually; sometimes through a separate canaliculus innominatus) and an emissary vein.",
+     "Foramen spinosum (greater wing, posterolateral to ovale): middle meningeal artery and vein and the meningeal branch of the mandibular nerve.",
+     "Carotid canal (petrous temporal): internal carotid artery with its sympathetic plexus; the artery then runs across the upper end of the foramen lacerum.",
+     "Foramen lacerum: closed by cartilage in life; nothing large passes vertically through it, only the meningeal branch of the ascending pharyngeal artery and emissary veins. The greater petrosal and deep petrosal nerves join here to form the nerve of the pterygoid canal.",
+     "Hiatus for the greater petrosal nerve (anterior surface of petrous temporal): greater petrosal nerve, a branch of the facial nerve."
+    ]
+   },
+   {
+    "h": "Posterior cranial fossa",
+    "items": [
+     "Internal acoustic meatus: facial nerve (VII) with nervus intermedius, vestibulocochlear nerve (VIII) and the labyrinthine artery.",
+     "Jugular foramen: anterior part inferior petrosal sinus; middle part glossopharyngeal (IX), vagus (X) and accessory (XI) nerves; posterior part sigmoid sinus, which becomes the internal jugular vein. Radiology texts instead describe two parts: a small anteromedial pars nervosa (IX and the inferior petrosal sinus) and a larger pars vascularis (X, XI and the jugular bulb).",
+     "Hypoglossal canal (above the occipital condyle): hypoglossal nerve (XII).",
+     "Foramen magnum: lower medulla becoming the spinal cord with meninges, vertebral arteries, anterior and posterior spinal arteries, spinal roots of the accessory nerve, and the tectorial membrane and apical and alar ligaments.",
+     "Condylar canal and mastoid foramen: emissary veins (the mastoid foramen also carries a meningeal branch of the occipital artery)."
+    ]
+   },
+   {
+    "h": "Openings on the outer skull base",
+    "items": [
+     "Stylomastoid foramen (between styloid and mastoid processes): facial nerve leaves the skull and the stylomastoid artery enters.",
+     "Petrotympanic fissure: chorda tympani leaves the middle ear.",
+     "Pterygoid canal: nerve and artery of the pterygoid canal to the pterygopalatine fossa.",
+     "Mandibular nerve divides into anterior and posterior divisions just below the foramen ovale, in the infratemporal fossa."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Anterior cranial fossa fracture: CSF rhinorrhoea, loss of smell (torn olfactory filaments) and periorbital bruising (raccoon eyes).",
+     "Middle cranial fossa (petrous temporal) fracture: CSF otorrhoea, bruising over the mastoid (Battle sign), facial palsy and hearing loss.",
+     "Fracture at the pterion can tear the middle meningeal artery after it enters through the foramen spinosum, causing an extradural haematoma.",
+     "Jugular foramen syndrome (Vernet): palsy of IX, X and XI, often from a glomus tumour or skull base tumour.",
+     "Superior orbital fissure syndrome: ophthalmoplegia, ptosis and forehead numbness from lesions involving III, IV, VI and V1.",
+     "Raised intracranial pressure can push the cerebellar tonsils through the foramen magnum (coning), compressing the medulla and causing respiratory arrest.",
+     "Percutaneous treatment of trigeminal neuralgia passes a needle through the foramen ovale to reach the trigeminal ganglion."
+    ]
+   }
+  ],
+  "mnemonic": "Superior orbital fissure: Lazy French Tarts Sit Naked In Anticipation (Lacrimal, Frontal, Trochlear, Superior division of III, Nasociliary, Inferior division of III, Abducens). Foramen ovale: MALE (Mandibular nerve, Accessory meningeal artery, Lesser petrosal nerve, Emissary vein). Middle fossa from front to back: Rotundum, Ovale, Spinosum = 'R-O-S' (V2, V3, middle meningeal artery).",
+  "faq": [
+   {
+    "q": "What passes through the foramen ovale?",
+    "a": "The mandibular nerve (V3), the accessory meningeal artery, the lesser petrosal nerve (usually) and an emissary vein connecting the cavernous sinus and the pterygoid venous plexus."
+   },
+   {
+    "q": "What passes through the jugular foramen?",
+    "a": "The glossopharyngeal, vagus and accessory nerves (IX, X, XI), the inferior petrosal sinus in front and the sigmoid sinus behind, which becomes the internal jugular vein."
+   },
+   {
+    "q": "Which artery passes through the foramen spinosum?",
+    "a": "The middle meningeal artery, a branch of the maxillary artery. Its tear under the pterion causes an extradural haematoma."
+   },
+   {
+    "q": "What passes through the foramen magnum?",
+    "a": "The medulla oblongata continuing as the spinal cord with its meninges, both vertebral arteries, the anterior and posterior spinal arteries and the spinal roots of the accessory nerve, plus ligaments of the craniovertebral joints."
+   },
+   {
+    "q": "Does the internal carotid artery pass through the foramen lacerum?",
+    "a": "Not through it. The artery comes out of the carotid canal and runs across the upper part of the foramen lacerum, which is closed by cartilage in life, then enters the cavernous sinus."
+   },
+   {
+    "q": "What passes through the internal acoustic meatus?",
+    "a": "The facial nerve with the nervus intermedius, the vestibulocochlear nerve and the labyrinthine artery."
+   }
+  ],
+  "related": [
+   "cranial-nerves",
+   "bones-of-the-skull",
+   "cavernous-sinus",
+   "dural-venous-sinuses",
+   "bells-palsy-facial-nerve",
+   "trigeminal-neuralgia",
+   "circle-of-willis"
+  ],
+  "bn": {
+   "h1": "Skull base-এর foramina আর এদের মধ্য দিয়ে কী যায়",
+   "summary": "খুলির মেঝে anterior, middle আর posterior cranial fossa-তে ভাগ করা, আর প্রতিটায় ছিদ্র (foramen) আছে যার মধ্য দিয়ে cranial nerve আর রক্তনালী মস্তিষ্ক থেকে মাথা-গলায় যায়। কোন foramen দিয়ে কী যায় জানলে skull base fracture, টিউমার বা raised intracranial pressure-এ কোন nerve-এর লক্ষণ দেখা দেয় তা বোঝা যায়। Viva আর spotter-এ এটা সবচেয়ে বেশি জিজ্ঞেস করা প্রশ্নগুলোর একটা।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "dermatomes-myotomes-lower-limb",
+  "kind": "list",
+  "title": "Dermatomes and myotomes of the lower limb in 3D: L1 to S5 and reflexes",
+  "h1": "Dermatomes, myotomes and reflexes of the lower limb",
+  "description": "Lower limb dermatomes L1-S5, myotomes and reflexes (knee jerk L3-L4, ankle jerk S1) in 3D, with L4/L5 and L5/S1 disc prolapse and cauda equina signs.",
+  "region": "lower_limb",
+  "highlight": [
+   "Cauda equina",
+   "Anterior root of spinal nerve",
+   "Posterior root of spinal nerve",
+   "Spinal ganglion",
+   "Femoral nerve",
+   "Obturator nerve",
+   "Sciatic nerve",
+   "Tibial nerve",
+   "Common fibular nerve",
+   "Deep fibular nerve",
+   "Superficial fibular nerve",
+   "Saphenous nerve",
+   "Sural nerve",
+   "Lateral femoral cutaneous nerve",
+   "Posterior femoral cutaneous nerve"
+  ],
+  "context": [
+   "Vertebra L1",
+   "Vertebra L2",
+   "Vertebra L3",
+   "Vertebra L4",
+   "Vertebra L5",
+   "Sacrum",
+   "Inguinal region",
+   "Anterior region of thigh",
+   "Anterior region of knee",
+   "Anterior region of leg",
+   "Medial malleolus",
+   "Dorsum of foot",
+   "Lateral border of foot",
+   "Sole",
+   "Heel region",
+   "Posterior region of thigh",
+   "Popliteal fossa",
+   "Posterior region of leg",
+   "Psoas major",
+   "Iliacus muscle",
+   "Rectus femoris muscle",
+   "Vastus medialis muscle",
+   "Tibialis anterior muscle",
+   "Extensor hallucis longus",
+   "Medial head of gastrocnemius",
+   "Lateral head of gastrocnemius",
+   "Soleus muscle",
+   "Calcaneal tendon",
+   "Patella"
+  ],
+  "summary": "A dermatome is the strip of skin supplied by one spinal nerve root, and a myotome is the group of muscles mainly supplied by one root. In the lower limb the roots L1 to S2 run down the front of the limb, across the leg and foot, and up the back, with S3 to S5 over the medial buttock and around the anus (saddle area). Testing sensation at key points, key muscle movements and the knee and ankle reflexes tells you which root is affected, for example in a prolapsed lumbar disc.",
+  "sections": [
+   {
+    "h": "Dermatomes (key sensory points)",
+    "items": [
+     "L1: groin and the area just below the inguinal ligament.",
+     "L2: front of the upper and middle thigh.",
+     "L3: lower front of the thigh and the medial side of the knee (key point: medial femoral condyle).",
+     "L4: medial side of the leg down to the medial malleolus (key point) and the medial border of the foot.",
+     "L5: lateral side of the leg and the dorsum of the foot including the big toe (key point: dorsum of foot at the third metatarsophalangeal joint).",
+     "S1: lateral border of the foot, little toe, lateral heel and much of the sole (key point: lateral heel).",
+     "S2: back of the thigh and leg (key point: midline of the popliteal fossa).",
+     "S3 to S5: buttock near the ischial tuberosity and concentric rings around the anus (saddle area)."
+    ]
+   },
+   {
+    "h": "Myotomes (key muscle tests)",
+    "items": [
+     "L2: hip flexion (iliopsoas).",
+     "L3: knee extension (quadriceps femoris).",
+     "L4: ankle dorsiflexion (tibialis anterior); also foot inversion (L4-L5).",
+     "L5: big toe extension (extensor hallucis longus); also hip abduction (L4-S1, mainly L5).",
+     "S1: ankle plantarflexion (gastrocnemius and soleus); also foot eversion (L5-S1).",
+     "Joint rule: hip flexion L2-L3, extension L4-L5; knee extension L3-L4, flexion L5-S1; ankle dorsiflexion L4-L5, plantarflexion S1-S2."
+    ]
+   },
+   {
+    "h": "Reflexes",
+    "items": [
+     "Knee jerk (patellar reflex): L3 and L4, mainly L4; tap the patellar tendon.",
+     "Ankle jerk (Achilles reflex): S1 (with S2); tap the calcaneal tendon.",
+     "Medial hamstring reflex: L5 (sometimes used to test the L5 root, which has no reliable standard reflex).",
+     "Cremasteric reflex: L1 and L2.",
+     "Anal reflex and bulbocavernosus reflex: S2 to S4.",
+     "Plantar response: mainly S1 (L5 to S2); an extensor (upgoing) response is the Babinski sign of an upper motor neuron lesion."
+    ]
+   },
+   {
+    "h": "Clinical relevance: disc prolapse",
+    "items": [
+     "A posterolateral (paracentral) lumbar disc usually compresses the traversing root, the one that exits at the level below and carries the number of the lower vertebra (L4/L5 disc gives an L5 lesion). A far lateral disc instead compresses the exiting root (L4 at L4/L5).",
+     "L3/L4 disc compresses L4: pain and numbness over the medial leg, weak dorsiflexion and quadriceps, reduced knee jerk.",
+     "L4/L5 disc compresses L5 (most common with L5/S1): numbness over the dorsum of the foot and big toe, weak big toe extension and foot drop, reflexes usually normal.",
+     "L5/S1 disc compresses S1: numbness over the lateral foot and sole, weak plantarflexion (cannot stand on tiptoe), reduced or absent ankle jerk.",
+     "Straight leg raising test stretches L5 and S1 roots; femoral stretch test stretches L2 to L4 roots.",
+     "Cauda equina syndrome (large central disc): saddle anaesthesia, urinary retention or incontinence, bowel dysfunction and bilateral leg symptoms. It is a surgical emergency."
+    ]
+   }
+  ],
+  "mnemonic": "Reflexes count up the limb: S1-2 'buckle my shoe' (ankle), L3-4 'kick the door' (knee). Dermatomes: L3 at the knee, L4 down the medial leg to the medial malleolus, L5 on the big toe and dorsum, S1 on the little toe and lateral foot; 'S1 - stand on it' (sole and heel).",
+  "faq": [
+   {
+    "q": "Which root is tested by the knee jerk?",
+    "a": "L3 and L4, mainly L4. The ankle jerk tests S1 (with S2)."
+   },
+   {
+    "q": "Which dermatome supplies the big toe?",
+    "a": "L5 supplies the dorsum of the foot and the big toe. L4 supplies the medial side of the leg and foot, and S1 the little toe and lateral foot."
+   },
+   {
+    "q": "Which nerve root is affected in an L4/L5 disc prolapse?",
+    "a": "Usually the L5 root, causing numbness over the dorsum of the foot and weakness of big toe extension and ankle dorsiflexion, with normal knee and ankle reflexes."
+   },
+   {
+    "q": "What is the myotome for ankle dorsiflexion?",
+    "a": "L4 (with L5), tested with tibialis anterior. Plantarflexion is S1 (with S2), tested with gastrocnemius and soleus."
+   },
+   {
+    "q": "What are the red flags of cauda equina syndrome?",
+    "a": "Numbness in the saddle area, new difficulty passing urine or loss of bladder or bowel control, and weakness or numbness in both legs. It needs an emergency MRI and, if confirmed, urgent surgical decompression."
+   }
+  ],
+  "related": [
+   "dermatomes-myotomes-upper-limb",
+   "lumbar-and-sacral-plexus",
+   "sciatica-sciatic-nerve",
+   "foot-drop",
+   "lumbar-puncture",
+   "femoral-nerve-injury",
+   "bones-of-the-vertebral-column"
+  ],
+  "bn": {
+   "h1": "নিচের অঙ্গের dermatome, myotome আর reflex",
+   "summary": "Dermatome হল একটা spinal nerve root যে চামড়ার অংশে অনুভূতি দেয়, আর myotome হল একটা root প্রধানত যে মাংসপেশিগুলো চালায়। পায়ে L1 থেকে S2 উরুর সামনে দিয়ে নেমে, পা আর পায়ের পাতা ঘুরে, পেছন দিয়ে ওপরে ওঠে, আর S3 থেকে S5 নিতম্বের ভেতরের দিকে ও মলদ্বারের চারপাশে (saddle area)। কিছু নির্দিষ্ট জায়গায় অনুভূতি, পেশির জোর আর knee ও ankle jerk পরীক্ষা করে বোঝা যায় কোন root আক্রান্ত, যেমন disc prolapse-এ।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "dural-venous-sinuses",
+  "kind": "region",
+  "title": "Dural venous sinuses in 3D: superior sagittal, transverse, sigmoid, cavernous",
+  "h1": "Dural venous sinuses",
+  "description": "Dural venous sinuses in 3D: sagittal, straight, transverse, sigmoid, petrosal and cavernous sinuses, drainage to the IJV and venous sinus thrombosis.",
+  "region": "head_neck",
+  "highlight": [
+   "Superior sagittal sinus",
+   "Inferior sagittal sinus",
+   "Straight sinus",
+   "Occipital sinus",
+   "Transverse sinus",
+   "Sigmoid sinus",
+   "Cavernous sinus",
+   "Superior petrosal sinus",
+   "Inferior petrosal sinus",
+   "Anterior intercavernous sinus",
+   "Posterior intercavernous sinus",
+   "Basilar venous plexus",
+   "Internal jugular vein"
+  ],
+  "context": [
+   "Falx cerebri",
+   "Tentorium cerebelli",
+   "Corpus callosum",
+   "Superior ophthalmic vein",
+   "Inferior ophthalmic vein",
+   "Angular vein",
+   "Facial vein",
+   "Internal carotid artery",
+   "Adenohypophysis",
+   "Frontal bone",
+   "Parietal bone",
+   "Occipital bone",
+   "Temporal bone",
+   "Sphenoid bone"
+  ],
+  "summary": "Dural venous sinuses are endothelium-lined venous channels between the outer (endosteal) and inner (meningeal) layers of the dura mater. They collect blood from the brain, meninges and skull, and absorb CSF through arachnoid granulations. Almost all of this blood flows back to the sigmoid sinuses and leaves the skull through the jugular foramen as the internal jugular veins. Their walls have no muscle and they have no valves, so infection and clots can spread through them.",
+  "sections": [
+   {
+    "h": "General features",
+    "items": [
+     "Lie between the endosteal and meningeal layers of dura, mostly along the attachments of the falx cerebri and tentorium cerebelli.",
+     "Lined by endothelium, with no muscle in the wall and no valves.",
+     "Receive cerebral, cerebellar, diploic, meningeal and ophthalmic veins.",
+     "Arachnoid granulations project into the sinuses (especially the superior sagittal sinus and its lateral lacunae) and return CSF to the blood.",
+     "Emissary veins (mastoid, parietal, condylar and others) connect the sinuses with veins outside the skull."
+    ]
+   },
+   {
+    "h": "Unpaired sinuses",
+    "items": [
+     "Superior sagittal sinus: along the attached upper border of the falx cerebri from the crista galli to the internal occipital protuberance; usually continues as the right transverse sinus.",
+     "Inferior sagittal sinus: in the free lower margin of the falx cerebri; joins the great cerebral vein (of Galen) to form the straight sinus.",
+     "Straight sinus: along the junction of the falx cerebri and tentorium cerebelli; usually continues as the left transverse sinus.",
+     "Confluence of sinuses: meeting point of the superior sagittal, straight, occipital and transverse sinuses at the internal occipital protuberance.",
+     "Occipital sinus: smallest sinus, in the attached margin of the falx cerebelli.",
+     "Intercavernous sinuses (anterior and posterior) link the two cavernous sinuses around the pituitary; the basilar plexus lies on the clivus and links the petrosal sinuses with the vertebral venous plexus."
+    ]
+   },
+   {
+    "h": "Paired sinuses",
+    "items": [
+     "Transverse sinus: in the attached margin of the tentorium along the occipital bone, from the confluence to the petrous temporal bone.",
+     "Sigmoid sinus: S-shaped groove on the mastoid part of the temporal bone; passes through the posterior part of the jugular foramen to become the internal jugular vein.",
+     "Cavernous sinus: on each side of the body of the sphenoid and the pituitary; contains the internal carotid artery and abducens nerve, with III, IV, V1 and V2 in its lateral wall.",
+     "Superior petrosal sinus: along the petrous ridge in the tentorium, from the cavernous sinus to the transverse-sigmoid junction.",
+     "Inferior petrosal sinus: from the cavernous sinus along the petro-occipital fissure to the anterior part of the jugular foramen, ending in the internal jugular vein.",
+     "Sphenoparietal sinus: along the lesser wing of the sphenoid into the cavernous sinus."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Cerebral venous sinus thrombosis: headache, seizures, papilloedema and focal deficits; risk factors include pregnancy and puerperium, oral contraceptives, dehydration and thrombophilia. The superior sagittal and transverse sinuses are most often involved.",
+     "Cavernous sinus thrombosis: infection from the danger area of the face spreads via the facial and ophthalmic veins; causes proptosis, chemosis, ophthalmoplegia and fever.",
+     "Otitis media or mastoiditis can spread to the sigmoid and transverse sinuses (lateral sinus thrombosis).",
+     "Subdural haematoma results from tearing of bridging cerebral veins as they cross the subdural space to enter the superior sagittal sinus.",
+     "Scalp infections can reach the sinuses through emissary veins, so the loose connective tissue layer of the scalp is called the danger area.",
+     "On contrast CT, a clot in the superior sagittal sinus may show the empty delta sign."
+    ]
+   }
+  ],
+  "mnemonic": "Blood flows back: superior sagittal + straight to the confluence, then transverse to sigmoid to the internal jugular vein. 'Inferior sagittal + Galen = straight.'",
+  "faq": [
+   {
+    "q": "Where do the dural venous sinuses drain?",
+    "a": "Mainly into the internal jugular veins: the transverse sinuses continue as the sigmoid sinuses, which pass through the jugular foramen. The cavernous sinus drains through the superior and inferior petrosal sinuses."
+   },
+   {
+    "q": "What forms the straight sinus?",
+    "a": "The union of the inferior sagittal sinus and the great cerebral vein (of Galen). It lies along the junction of the falx cerebri and tentorium cerebelli."
+   },
+   {
+    "q": "Why do dural sinuses spread infection?",
+    "a": "They have no valves and are connected to veins of the face, scalp and ear through ophthalmic and emissary veins, so infection and clots can travel into the skull."
+   },
+   {
+    "q": "Where is CSF absorbed?",
+    "a": "Mainly through arachnoid granulations that project into the superior sagittal sinus and its lateral lacunae."
+   },
+   {
+    "q": "Which structures pass through the cavernous sinus?",
+    "a": "The internal carotid artery and abducens nerve pass through it; the oculomotor, trochlear, ophthalmic and maxillary nerves run in its lateral wall."
+   }
+  ],
+  "related": [
+   "cavernous-sinus",
+   "foramina-of-the-skull-base",
+   "layers-of-the-scalp",
+   "bones-of-the-skull",
+   "circle-of-willis",
+   "central-line-internal-jugular-subclavian"
+  ],
+  "bn": {
+   "h1": "Dural venous sinus",
+   "summary": "Dural venous sinus হল dura mater-এর দুই স্তরের (endosteal আর meningeal) মাঝখানে endothelium দিয়ে ঢাকা শিরার নালা। এরা মস্তিষ্ক, meninges আর খুলি থেকে রক্ত জমা করে, আর arachnoid granulation দিয়ে CSF শোষণ করে। প্রায় সব রক্ত sigmoid sinus হয়ে jugular foramen দিয়ে internal jugular vein-এ যায়। এদের দেয়ালে পেশি নেই, valve নেই, তাই infection আর clot সহজে ছড়াতে পারে।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "arteries-of-the-upper-limb",
+  "kind": "list",
+  "title": "Arteries of the upper limb in 3D: axillary, brachial, radial, ulnar, palmar arches",
+  "h1": "Arteries of the upper limb",
+  "description": "Upper limb arteries in 3D: subclavian, axillary, brachial and profunda brachii, radial and ulnar arteries, palmar arches, elbow anastomosis and pulses.",
+  "region": "upper_limb",
+  "highlight": [
+   "Right subclavian artery",
+   "Axillary artery",
+   "Brachial artery",
+   "Deep brachial artery",
+   "Radial collateral artery",
+   "Middle collateral artery",
+   "Superior ulnar collateral artery",
+   "Inferior ulnar collateral artery",
+   "Radial artery",
+   "Ulnar artery",
+   "Common interosseous artery",
+   "Posterior interosseous artery",
+   "Recurrent interosseous artery",
+   "Superficial palmar arch",
+   "Deep palmar arch",
+   "Common palmar digital arteries",
+   "Proper palmar digital arteries"
+  ],
+  "context": [
+   "Brachiocephalic trunk",
+   "Left subclavian artery",
+   "First rib",
+   "Clavicle",
+   "Pectoralis minor muscle",
+   "Teres major muscle",
+   "Humerus",
+   "Radius",
+   "Ulna",
+   "Median nerve",
+   "Radial nerve",
+   "Ulnar nerve",
+   "Brachialis muscle",
+   "Short head of biceps brachii",
+   "Brachioradialis muscle",
+   "Flexor carpi radialis",
+   "Pisiform bone",
+   "Cubital fossa",
+   "Brachial veins"
+  ],
+  "summary": "One continuous artery supplies the upper limb and changes its name as it passes landmarks: the subclavian artery becomes the axillary artery at the outer border of the first rib, and the axillary becomes the brachial artery at the lower border of teres major. In the cubital fossa the brachial artery divides into the radial and ulnar arteries, which end in the hand as the deep and superficial palmar arches. Anastomoses around the shoulder, elbow and wrist keep the limb alive if one segment is blocked.",
+  "sections": [
+   {
+    "h": "Subclavian and axillary arteries",
+    "items": [
+     "Right subclavian artery arises from the brachiocephalic trunk; left subclavian from the arch of the aorta.",
+     "The subclavian becomes the axillary artery at the outer border of the first rib.",
+     "The axillary artery is divided into three parts by pectoralis minor and gives six branches (superior thoracic; thoraco-acromial and lateral thoracic; subscapular and anterior and posterior circumflex humeral).",
+     "It becomes the brachial artery at the lower border of teres major."
+    ]
+   },
+   {
+    "h": "Brachial artery",
+    "items": [
+     "Runs down the medial side of the arm, first medial and then anterior to the humerus, with the median nerve crossing it from lateral to medial in mid-arm.",
+     "Profunda brachii (deep brachial) artery runs with the radial nerve in the radial (spiral) groove and ends as the middle and radial collateral arteries.",
+     "Superior ulnar collateral artery accompanies the ulnar nerve; inferior ulnar collateral artery arises just above the elbow.",
+     "Also gives a nutrient artery to the humerus and muscular branches.",
+     "In the cubital fossa it lies medial to the biceps tendon and lateral to the median nerve, under the bicipital aponeurosis.",
+     "Divides into radial and ulnar arteries at the level of the neck of the radius, about 1 cm distal to the elbow joint."
+    ]
+   },
+   {
+    "h": "Radial and ulnar arteries",
+    "items": [
+     "Radial artery: runs under brachioradialis; at the wrist lies lateral to the flexor carpi radialis tendon (radial pulse); crosses the anatomical snuffbox, passes between the two heads of the first dorsal interosseous and forms the deep palmar arch.",
+     "Radial artery branches: radial recurrent, palmar and dorsal carpal, superficial palmar branch, princeps pollicis and radialis indicis.",
+     "Ulnar artery: the larger terminal branch; passes deep to pronator teres, runs on the lateral (radial) side of the ulnar nerve in the lower forearm and enters the hand superficial to the flexor retinaculum beside the pisiform (Guyon canal).",
+     "Ulnar artery branches: anterior and posterior ulnar recurrent, common interosseous (anterior and posterior interosseous arteries), carpal branches and the deep palmar branch.",
+     "Superficial palmar arch: mainly the ulnar artery, completed by the superficial palmar branch of the radial; lies at the level of the distal border of the outstretched thumb.",
+     "Deep palmar arch: mainly the radial artery, completed by the deep branch of the ulnar; lies about a finger's breadth proximal to the superficial arch."
+    ]
+   },
+   {
+    "h": "Anastomoses and pulses",
+    "items": [
+     "Scapular anastomosis links branches of the subclavian (suprascapular, dorsal scapular) with the axillary (subscapular, circumflex scapular), allowing collateral flow if the main artery is blocked between the thyrocervical trunk and the subscapular artery (third part of subclavian or first part of axillary).",
+     "Elbow anastomosis: superior ulnar collateral with posterior ulnar recurrent, inferior ulnar collateral with anterior ulnar recurrent, radial collateral with radial recurrent, middle collateral with recurrent interosseous.",
+     "Pulses: subclavian (above the middle of the clavicle), axillary (in the axilla against the humerus), brachial (cubital fossa medial to biceps tendon), radial and ulnar (wrist)."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Blood pressure is measured over the brachial artery in the cubital fossa.",
+     "Supracondylar fracture of the humerus in children can injure the brachial artery, leading to forearm compartment syndrome and Volkmann ischaemic contracture.",
+     "Bleeding in the arm can be controlled by pressing the brachial artery against the humerus from the medial side.",
+     "The radial artery is used for arterial blood gas sampling, arterial lines and coronary angiography; check the ulnar collateral supply first (Allen test).",
+     "The radial artery is also harvested as a coronary bypass graft.",
+     "Deep palm lacerations bleed heavily because both arches anastomose, so both ends must be tied."
+    ]
+   }
+  ],
+  "mnemonic": "Name changes at the landmarks: first rib (subclavian to axillary), teres major (axillary to brachial), neck of radius (brachial to radial and ulnar). Superficial arch = Ulnar mainly; deep arch = Radial mainly ('U on top, R underneath').",
+  "faq": [
+   {
+    "q": "Where does the axillary artery become the brachial artery?",
+    "a": "At the lower border of the teres major muscle."
+   },
+   {
+    "q": "Where does the brachial artery divide?",
+    "a": "In the cubital fossa, at the level of the neck of the radius, about 1 cm distal to the elbow joint, into the radial and ulnar arteries."
+   },
+   {
+    "q": "Which artery forms the superficial palmar arch?",
+    "a": "Mainly the ulnar artery, completed by the superficial palmar branch of the radial artery. The deep palmar arch is formed mainly by the radial artery."
+   },
+   {
+    "q": "Which artery runs with the radial nerve in the spiral groove?",
+    "a": "The profunda brachii (deep brachial) artery."
+   },
+   {
+    "q": "Why is the brachial artery at risk in a supracondylar fracture?",
+    "a": "It lies directly in front of the lower humerus, so the displaced bone fragment can compress or tear it, risking forearm ischaemia and Volkmann contracture."
+   }
+  ],
+  "related": [
+   "branches-of-axillary-artery",
+   "radial-artery-abg-allen-test",
+   "cubital-fossa",
+   "anatomical-snuffbox",
+   "branches-of-the-aortic-arch",
+   "axilla",
+   "arteries-of-the-lower-limb"
+  ],
+  "bn": {
+   "h1": "হাতের ধমনী (Arteries of the upper limb)",
+   "summary": "হাতে একটাই টানা ধমনী রক্ত দেয়, কিন্তু বিভিন্ন landmark পার হলে তার নাম বদলায়: first rib-এর বাইরের কিনারায় subclavian হয় axillary, আর teres major-এর নিচের কিনারায় axillary হয় brachial। Cubital fossa-তে brachial artery ভাগ হয়ে radial আর ulnar artery হয়, যারা হাতের তালুতে deep আর superficial palmar arch তৈরি করে। কাঁধ, কনুই আর কব্জির চারপাশের anastomosis একটা অংশ বন্ধ হলেও হাতে রক্ত পৌঁছে দেয়।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "arteries-of-the-lower-limb",
+  "kind": "list",
+  "title": "Arteries of the lower limb in 3D: femoral, popliteal, tibial, dorsalis pedis",
+  "h1": "Arteries of the lower limb",
+  "description": "Lower limb arteries in 3D: femoral, popliteal and genicular, anterior and posterior tibial, fibular, dorsalis pedis and plantar arch, pulses and limb ischaemia.",
+  "region": "lower_limb",
+  "highlight": [
+   "Common iliac artery",
+   "External iliac artery",
+   "Femoral artery",
+   "Deep femoral artery",
+   "Popliteal artery",
+   "Superior medial genicular artery",
+   "Superior lateral genicular artery",
+   "Middle genicular artery",
+   "Inferior medial genicular artery",
+   "Inferior lateral genicular artery",
+   "Anterior tibial artery",
+   "Posterior tibial artery",
+   "Fibular artery",
+   "Dorsalis pedis artery",
+   "Arcuate artery",
+   "Lateral tarsal artery",
+   "Deep plantar artery",
+   "Medial plantar artery",
+   "Lateral plantar artery",
+   "Plantar arch"
+  ],
+  "context": [
+   "Abdominal aorta",
+   "Internal iliac artery",
+   "Superior gluteal artery",
+   "Inferior gluteal artery",
+   "Inguinal ligament",
+   "Femoral vein",
+   "Popliteal vein",
+   "Femur",
+   "Tibia",
+   "Fibula",
+   "Adductor magnus",
+   "Popliteus muscle",
+   "Soleus muscle",
+   "Tibial nerve",
+   "Deep fibular nerve",
+   "Extensor hallucis longus",
+   "Flexor hallucis longus",
+   "Flexor digitorum longus",
+   "Medial malleolus",
+   "Femoral triangle",
+   "Popliteal fossa"
+  ],
+  "summary": "The external iliac artery becomes the femoral artery behind the inguinal ligament, passes through the femoral triangle and adductor canal, and becomes the popliteal artery at the adductor hiatus. At the lower border of popliteus the popliteal artery divides into the anterior tibial artery, which becomes the dorsalis pedis on the foot, and the posterior tibial artery, which gives the fibular artery and ends as the plantar arteries. Feeling the femoral, popliteal, posterior tibial and dorsalis pedis pulses is a core clinical skill in peripheral vascular disease.",
+  "sections": [
+   {
+    "h": "From the aorta to the knee",
+    "items": [
+     "The abdominal aorta divides at L4 into the common iliac arteries, which divide in front of the sacro-iliac joint into external and internal iliac arteries.",
+     "The internal iliac supplies the pelvis and gluteal region (superior and inferior gluteal, obturator arteries).",
+     "The external iliac becomes the femoral artery behind the inguinal ligament at the mid-inguinal point (midway between the anterior superior iliac spine and the pubic symphysis).",
+     "The femoral artery gives the profunda femoris (deep femoral) artery, which supplies the thigh through the circumflex femoral and perforating arteries.",
+     "The femoral artery passes through the adductor canal and through the adductor hiatus in adductor magnus to become the popliteal artery."
+    ]
+   },
+   {
+    "h": "Popliteal artery",
+    "items": [
+     "The deepest structure in the popliteal fossa, lying on the femur, knee joint capsule and popliteus; the tibial nerve is most superficial and the popliteal vein between them.",
+     "Gives five genicular arteries (superior medial and lateral, middle, inferior medial and lateral) that form the genicular anastomosis around the knee.",
+     "Ends at the lower border of popliteus by dividing into the anterior and posterior tibial arteries."
+    ]
+   },
+   {
+    "h": "Leg and foot",
+    "items": [
+     "Anterior tibial artery: passes forward above the interosseous membrane into the anterior compartment, runs with the deep fibular nerve and becomes the dorsalis pedis artery in front of the ankle, midway between the malleoli.",
+     "Dorsalis pedis artery: runs on the dorsum of the foot lateral to the extensor hallucis longus tendon; gives the lateral tarsal, arcuate and first dorsal metatarsal arteries, then dives as the deep plantar artery between the first two metatarsals to join the plantar arch.",
+     "Posterior tibial artery: runs in the deep posterior compartment under soleus with the tibial nerve; passes behind the medial malleolus between the tendons of flexor digitorum longus and flexor hallucis longus.",
+     "Fibular (peroneal) artery: the largest branch of the posterior tibial, arising about 2.5 cm below the lower border of popliteus; runs along the fibula and supplies the lateral compartment muscles by perforating branches.",
+     "Under the flexor retinaculum the posterior tibial divides into medial and lateral plantar arteries; the lateral plantar artery forms the plantar arch with the deep plantar branch of the dorsalis pedis."
+    ]
+   },
+   {
+    "h": "Pulses",
+    "items": [
+     "Femoral: just below the inguinal ligament at the mid-inguinal point.",
+     "Popliteal: deep in the popliteal fossa with the knee slightly flexed, pressing forward against the bone; often hard to feel.",
+     "Posterior tibial: behind the medial malleolus, about halfway between it and the calcaneal tendon.",
+     "Dorsalis pedis: on the dorsum of the foot just lateral to the extensor hallucis longus tendon, proximal to the first intermetatarsal space, pressed against the tarsal bones; it is absent or impalpable in a small proportion of healthy people (figures from about 2% to 10% are quoted)."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Peripheral arterial disease: intermittent claudication in the calf suggests femoropopliteal disease; a resting ankle-brachial pressure index below 0.9 indicates arterial disease (below about 0.5 suggests severe disease; values above 1.3 are unreliable because of calcified vessels, as in diabetes).",
+     "Acute limb ischaemia: the 6 Ps (pain, pallor, pulselessness, paraesthesia, paralysis, perishing cold) need urgent treatment.",
+     "Knee dislocation and supracondylar femoral fractures can damage the popliteal artery because it is fixed close to the bone.",
+     "Popliteal aneurysm is the commonest peripheral arterial aneurysm and may thrombose or embolise.",
+     "The femoral artery is a common access route for angiography and arterial puncture.",
+     "Compartment syndrome of the leg compresses the vessels and nerves; pulses may still be present, so pain on passive stretch is the key early sign."
+    ]
+   }
+  ],
+  "mnemonic": "Name changes: inguinal ligament (external iliac to femoral), adductor hiatus (femoral to popliteal), lower border of popliteus (popliteal to anterior and posterior tibial), ankle (anterior tibial to dorsalis pedis). Behind the medial malleolus: 'Tom, Dick And Very Nervous Harry' (Tibialis posterior, flexor Digitorum longus, Artery, Vein, Nerve, flexor Hallucis longus).",
+  "faq": [
+   {
+    "q": "Where does the femoral artery become the popliteal artery?",
+    "a": "At the adductor hiatus, an opening in the adductor magnus muscle, where the artery passes from the adductor canal into the popliteal fossa."
+   },
+   {
+    "q": "Where is the dorsalis pedis pulse felt?",
+    "a": "On the top of the foot just lateral to the extensor hallucis longus tendon, proximal to the first intermetatarsal space, pressed against the tarsal bones."
+   },
+   {
+    "q": "Where is the posterior tibial pulse felt?",
+    "a": "Behind the medial malleolus, about halfway between the malleolus and the Achilles (calcaneal) tendon."
+   },
+   {
+    "q": "Which artery forms the plantar arch?",
+    "a": "Mainly the lateral plantar artery, completed by the deep plantar branch of the dorsalis pedis artery."
+   },
+   {
+    "q": "Why is the popliteal pulse hard to feel?",
+    "a": "The popliteal artery is the deepest structure in the popliteal fossa, lying on the bone under thick fascia and fat, so it must be pressed forward against the femur or tibia with the knee slightly bent."
+   }
+  ],
+  "related": [
+   "branches-of-the-femoral-artery",
+   "femoral-triangle",
+   "popliteal-fossa",
+   "veins-of-the-lower-limb-varicose-veins",
+   "muscles-of-the-leg",
+   "bones-of-the-foot",
+   "arteries-of-the-upper-limb"
+  ],
+  "bn": {
+   "h1": "পায়ের ধমনী (Arteries of the lower limb)",
+   "summary": "External iliac artery inguinal ligament-এর পেছনে femoral artery হয়, femoral triangle আর adductor canal পার হয়ে adductor hiatus-এ popliteal artery হয়। Popliteus-এর নিচের কিনারায় popliteal artery ভাগ হয়ে anterior tibial (পায়ের পাতার ওপরে dorsalis pedis হয়) আর posterior tibial artery (fibular artery দেয়, শেষে plantar artery হয়) তৈরি করে। Peripheral vascular disease-এ femoral, popliteal, posterior tibial আর dorsalis pedis pulse দেখা একটা জরুরি clinical skill।"
+  },
+  "affected": []
+ },
+ {
+  "slug": "larynx-cartilages-and-muscles",
+  "kind": "region",
+  "title": "Larynx in 3D: cartilages, muscles, vocal cords and nerve supply",
+  "h1": "Larynx: cartilages, muscles and nerves",
+  "description": "Larynx in 3D: thyroid, cricoid, arytenoid and epiglottis cartilages, intrinsic muscles, the only abductor, laryngeal nerves and cricothyroidotomy.",
+  "region": "head_neck",
+  "highlight": [
+   "Thyroid cartilage",
+   "Cricoid cartilage",
+   "Arytenoid cartilage",
+   "Corniculate cartilage",
+   "Epiglottis",
+   "Posterior crico-arytenoid muscle",
+   "Lateral crico-arytenoid muscle",
+   "Transverse arytenoid muscle",
+   "Ary-epiglottic part of oblique arytenoid muscle",
+   "External part of thyro-arytenoid muscle",
+   "Thyro-epiglottic part of thyro-arytenoid muscle",
+   "Straight part of cricothyroid muscle",
+   "Oblique part of cricothyroid muscle"
+  ],
+  "context": [
+   "Hyoid bone",
+   "Trachea",
+   "Laryngopharynx",
+   "Oesophagus",
+   "Thyroid gland",
+   "Thyrohyoid muscle",
+   "Sternothyroid muscle",
+   "Inferior pharyngeal constrictor",
+   "Vagus nerve (X)",
+   "Inferior thyroid artery",
+   "Right subclavian artery",
+   "Aortic arch"
+  ],
+  "summary": "The larynx is the voice box and the guard of the lower airway, lying in front of the laryngopharynx from about C3 to C6 in adults. Its skeleton is made of three unpaired cartilages (thyroid, cricoid, epiglottis) and paired arytenoid, corniculate and cuneiform cartilages, moved by small intrinsic muscles that open, close, tense and relax the vocal folds. All intrinsic muscles are supplied by the recurrent laryngeal nerve except cricothyroid, which is supplied by the external laryngeal nerve.",
+  "sections": [
+   {
+    "h": "Cartilages",
+    "items": [
+     "Thyroid cartilage: two laminae meeting in front at the laryngeal prominence (Adam's apple), with superior and inferior horns; the inferior horns articulate with the cricoid.",
+     "Cricoid cartilage: the only complete cartilaginous ring of the airway, shaped like a signet ring with the broad lamina behind; lies at the level of C6.",
+     "Arytenoid cartilages: pyramid-shaped, sitting on the upper border of the cricoid lamina; the vocal process gives attachment to the vocal ligament and the muscular process to the cricoarytenoid muscles.",
+     "Epiglottis: leaf-shaped elastic cartilage behind the tongue and hyoid, attached to the back of the thyroid angle; it folds over the inlet during swallowing.",
+     "Corniculate and cuneiform cartilages: small elastic cartilages in the aryepiglottic folds.",
+     "Thyroid, cricoid and most of the arytenoids are hyaline and may calcify or ossify with age; the epiglottis, corniculate, cuneiform and the apex and vocal process of each arytenoid are elastic cartilage."
+    ]
+   },
+   {
+    "h": "Membranes, folds and cavity",
+    "items": [
+     "Thyrohyoid membrane joins the thyroid cartilage to the hyoid and is pierced by the internal laryngeal nerve and superior laryngeal vessels.",
+     "Cricothyroid membrane (conus elasticus): its thickened upper free border is the vocal ligament inside each vocal fold; the median part in front is the site for emergency cricothyroidotomy.",
+     "Quadrangular membrane: its lower free border forms the vestibular ligament (false vocal fold).",
+     "The cavity has three parts: vestibule (inlet to vestibular folds), ventricle (between vestibular and vocal folds) and infraglottic cavity (below the vocal folds, continuous with the trachea).",
+     "The rima glottidis, the gap between the vocal folds, is the narrowest part of the adult larynx; in infants and young children the subglottic region at the cricoid ring is traditionally taught as the narrowest (some imaging studies find the glottis narrowest here too)."
+    ]
+   },
+   {
+    "h": "Intrinsic muscles and their actions",
+    "items": [
+     "Posterior cricoarytenoid: the only abductor of the vocal folds (opens the rima glottidis).",
+     "Lateral cricoarytenoid: adducts the vocal folds.",
+     "Transverse and oblique arytenoids: bring the arytenoids together to close the back of the rima; the aryepiglottic part helps close the laryngeal inlet.",
+     "Thyroarytenoid (including vocalis): shortens and relaxes the vocal folds; vocalis fine-tunes pitch.",
+     "Cricothyroid: tilts the thyroid cartilage forward on the cricoid, lengthening and tensing the vocal folds for high pitch; it is the only intrinsic muscle on the outside of the larynx.",
+     "Thyro-epiglottic part: widens the laryngeal inlet."
+    ]
+   },
+   {
+    "h": "Nerve and blood supply",
+    "items": [
+     "Superior laryngeal nerve (from the vagus) divides into internal laryngeal (sensory to mucosa above the vocal folds) and external laryngeal (motor to cricothyroid).",
+     "Recurrent laryngeal nerve: motor to all intrinsic muscles except cricothyroid, and sensory below the vocal folds.",
+     "The right recurrent laryngeal nerve hooks under the right subclavian artery; the left hooks under the arch of the aorta beside the ligamentum arteriosum, so the left nerve is longer and more often involved by chest disease (lung or oesophageal cancer, aortic aneurysm, enlarged left atrium).",
+     "Arteries: superior laryngeal (from the superior thyroid) and inferior laryngeal (from the inferior thyroid).",
+     "Lymph above the vocal folds drains to the upper deep cervical nodes; below them to prelaryngeal, pretracheal and lower deep cervical nodes. The vocal folds themselves have very little lymphatic drainage."
+    ]
+   },
+   {
+    "h": "Clinical relevance",
+    "items": [
+     "Unilateral recurrent laryngeal nerve palsy causes hoarseness; bilateral palsy can cause stridor and airway obstruction.",
+     "External laryngeal nerve injury during thyroidectomy (it runs close to the superior thyroid artery near the upper pole, so the artery is tied close to the gland; the recurrent nerve lies close to the inferior thyroid artery) causes a weak voice that tires easily and loss of high notes.",
+     "Emergency cricothyroidotomy is done through the cricothyroid membrane, between the thyroid and cricoid cartilages.",
+     "Glottic cancer presents early with hoarseness and spreads late because the vocal folds have few lymphatics.",
+     "Acute epiglottitis can rapidly block the airway, especially in children; the patient should not be laid flat or examined forcibly."
+    ]
+   }
+  ],
+  "mnemonic": "'Posterior cricoarytenoid Pulls apart' - the only abductor; if it fails, the vocal folds cannot open. 'Cricothyroid tenses (high pitch), External laryngeal supplies it; Recurrent laryngeal supplies the Rest.'",
+  "faq": [
+   {
+    "q": "Which is the only abductor of the vocal cords?",
+    "a": "The posterior cricoarytenoid muscle. It rotates the arytenoid cartilages to open the rima glottidis."
+   },
+   {
+    "q": "Which laryngeal muscle is not supplied by the recurrent laryngeal nerve?",
+    "a": "The cricothyroid, which is supplied by the external laryngeal branch of the superior laryngeal nerve."
+   },
+   {
+    "q": "Which is the only complete cartilage ring in the airway?",
+    "a": "The cricoid cartilage, at the level of C6."
+   },
+   {
+    "q": "Where is a cricothyroidotomy done?",
+    "a": "Through the cricothyroid membrane in the midline, in the soft gap felt between the thyroid cartilage above and the cricoid cartilage below."
+   },
+   {
+    "q": "What is the sensory supply of the larynx?",
+    "a": "Above the vocal folds by the internal laryngeal nerve and below them by the recurrent laryngeal nerve, both from the vagus."
+   }
+  ],
+  "related": [
+   "recurrent-laryngeal-nerve-injury",
+   "thyroid-gland-anatomy",
+   "triangles-of-the-neck",
+   "cranial-nerves",
+   "branches-of-external-carotid-artery"
+  ],
+  "bn": {
+   "h1": "Larynx (স্বরযন্ত্র): cartilage, muscle আর nerve",
+   "summary": "Larynx হল স্বরযন্ত্র আর নিচের শ্বাসনালীর পাহারাদার, বড়দের ক্ষেত্রে মোটামুটি C3 থেকে C6 পর্যন্ত laryngopharynx-এর সামনে থাকে। এর কাঠামো তিনটা একক cartilage (thyroid, cricoid, epiglottis) আর জোড়া arytenoid, corniculate ও cuneiform cartilage দিয়ে তৈরি, যাদের ছোট ছোট intrinsic muscle vocal fold খোলে, বন্ধ করে, টানটান বা ঢিলা করে। Cricothyroid ছাড়া সব intrinsic muscle recurrent laryngeal nerve থেকে সাপ্লাই পায়; cricothyroid পায় external laryngeal nerve থেকে।"
+  },
+  "affected": []
+ }
+]

@@ -1,0 +1,2241 @@
+[
+{
+ "slug": "wrist-drop",
+ "kind": "injury",
+ "title": "Wrist drop in 3D: radial nerve injury, causes and signs",
+ "h1": "Wrist drop",
+ "description": "Wrist drop explained in 3D: radial nerve injury at the spiral groove, Saturday night palsy, paralysed extensors, signs, sensory loss and exam points.",
+ "region": "upper_limb",
+ "highlight": [
+  "Radial nerve",
+  "Deep branch of radial nerve",
+  "Posterior interosseous nerve of forearm",
+  "Superficial branch of radial nerve"
+ ],
+ "affected": [
+  "Brachioradialis muscle",
+  "Extensor carpi radialis longus",
+  "Extensor carpi radialis brevis",
+  "Extensor digitorum",
+  "Extensor digiti minimi",
+  "Humeral head of extensor carpi ulnaris",
+  "Ulnar head of extensor carpi ulnaris",
+  "Supinator",
+  "Abductor pollicis longus",
+  "Extensor pollicis longus",
+  "Extensor pollicis brevis",
+  "Extensor indicis"
+ ],
+ "context": [
+  "Humerus",
+  "Radius",
+  "Ulna",
+  "Deep brachial artery",
+  "Lateral head of triceps brachii",
+  "Medial head of triceps brachii"
+ ],
+ "summary": "Wrist drop is the inability to extend the wrist and fingers because the radial nerve is damaged, most often in the spiral (radial) groove of the humerus. The hand hangs flexed at the wrist, the fingers cannot be straightened at the knuckles, and there is a numb patch over the back of the first web space.",
+ "sections": [
+  {
+   "h": "Anatomy of the radial nerve",
+   "items": [
+    "Largest branch of the posterior cord of the brachial plexus (C5 to T1).",
+    "Runs with the deep brachial artery in the spiral groove on the back of the humerus, between the lateral and medial heads of triceps.",
+    "Pierces the lateral intermuscular septum and enters the front of the elbow between brachialis and brachioradialis.",
+    "At the lateral epicondyle it divides into a superficial (sensory) branch and a deep (motor) branch.",
+    "The deep branch pierces supinator and continues as the posterior interosseous nerve to the forearm extensors."
+   ]
+  },
+  {
+   "h": "Causes",
+   "items": [
+    "Fracture of the shaft of the humerus (spiral groove): the classic cause.",
+    "Saturday night palsy: compression of the arm against a chair back during deep sleep or intoxication.",
+    "Crutch palsy: pressure in the axilla from badly fitted crutches; triceps is also weak.",
+    "Tight tourniquet, prolonged pressure during anaesthesia, or a misplaced injection.",
+    "Posterior interosseous nerve compression at the arcade of Frohse (supinator) gives finger drop with little or no wrist drop."
+   ]
+  },
+  {
+   "h": "Signs on examination",
+   "items": [
+    "Wrist hangs flexed and cannot be actively extended.",
+    "Cannot extend the fingers and thumb at the metacarpophalangeal joints; interphalangeal joints still extend through the lumbricals and interossei.",
+    "Weak grip, because the wrist cannot be held in extension.",
+    "Sensory loss over the dorsum of the first web space (superficial branch).",
+    "In spiral groove lesions triceps and the triceps reflex are usually spared; in axillary lesions they are lost."
+   ]
+  },
+  {
+   "h": "Key exam points",
+   "items": [
+    "Level of lesion decides the picture: axilla (triceps lost), spiral groove (triceps spared), elbow or forearm (posterior interosseous, no sensory loss).",
+    "PIN lesion: radial deviation on wrist extension because extensor carpi radialis longus is spared.",
+    "Brachioradialis is supplied above the elbow, so it is weak in spiral groove lesions.",
+    "Most compression palsies recover in weeks to months; a cock-up splint keeps the wrist extended meanwhile."
+   ]
+  }
+ ],
+ "mnemonic": "BEST: the radial nerve supplies Brachioradialis, Extensors, Supinator and Triceps.",
+ "faq": [
+  {
+   "q": "Which nerve is injured in wrist drop?",
+   "a": "The radial nerve, most often where it runs in the spiral groove of the humerus."
+  },
+  {
+   "q": "What is Saturday night palsy?",
+   "a": "A compression injury of the radial nerve when the arm hangs over a chair back for hours during deep or drunken sleep. It causes wrist drop and usually recovers on its own."
+  },
+  {
+   "q": "Why is triceps spared in a midshaft humerus fracture?",
+   "a": "The branches to triceps usually leave the radial nerve in the axilla or upper arm, above the spiral groove, so they escape the injury."
+  },
+  {
+   "q": "Where is the sensory loss in radial nerve injury?",
+   "a": "Mainly over the back of the hand at the first web space, between the thumb and index finger."
+  },
+  {
+   "q": "Does posterior interosseous nerve injury cause wrist drop?",
+   "a": "Usually not fully. Extensor carpi radialis longus is spared, so the wrist still extends but deviates radially; the fingers and thumb drop and there is no sensory loss."
+  }
+ ],
+ "related": [
+  "claw-hand",
+  "ape-hand-median-nerve-injury",
+  "brachial-plexus",
+  "cubital-fossa",
+  "axillary-nerve-injury"
+ ],
+ "bn": {
+  "h1": "Wrist drop (রেডিয়াল নার্ভ ইনজুরি)",
+  "summary": "Radial nerve ক্ষতিগ্রস্ত হলে, বেশিরভাগ সময় humerus এর spiral groove এ, কব্জি আর আঙুল সোজা করা যায় না। হাত কব্জিতে ঝুলে থাকে, knuckle এ আঙুল সোজা হয় না, আর বুড়ো আঙুল ও তর্জনীর মাঝখানের পেছনের দিকে অবশ লাগে।"
+ }
+},
+{
+ "slug": "claw-hand",
+ "kind": "injury",
+ "title": "Claw hand in 3D: ulnar nerve injury, signs and ulnar paradox",
+ "h1": "Claw hand (ulnar claw)",
+ "description": "Ulnar claw hand in 3D: why the ring and little fingers claw, Froment's sign, card test, the ulnar paradox, and wrist vs elbow lesions.",
+ "region": "upper_limb",
+ "highlight": [
+  "Ulnar nerve",
+  "Deep branch of ulnar nerve",
+  "Superficial branch of ulnar nerve",
+  "Dorsal branch of ulnar nerve",
+  "Muscular branches of ulnar nerve"
+ ],
+ "affected": [
+  "Dorsal interossei muscles of hand",
+  "Palmar interossei muscles",
+  "Lumbrical muscles of hand",
+  "Abductor digiti minimi of hand",
+  "Flexor digiti minimi of hand",
+  "Opponens digiti minimi muscle of hand",
+  "Oblique head of adductor pollicis",
+  "Transverse head of adductor pollicis",
+  "Deep head of flexor pollicis brevis"
+ ],
+ "context": [
+  "Pisiform bone",
+  "Hamate bone",
+  "Ulna",
+  "Ulnar artery",
+  "Humeral head of flexor carpi ulnaris",
+  "Ulnar head of flexor carpi ulnaris",
+  "Flexor digitorum profundus"
+ ],
+ "summary": "Ulnar claw hand is hyperextension at the knuckles and flexion of the finger joints of the ring and little fingers, caused by paralysis of the medial two lumbricals and the interossei after ulnar nerve injury. It is most obvious when the nerve is cut at the wrist, and there is numbness of the little finger and half of the ring finger.",
+ "sections": [
+  {
+   "h": "Anatomy of the ulnar nerve",
+   "items": [
+    "Continuation of the medial cord of the brachial plexus (C8, T1).",
+    "Passes behind the medial epicondyle in the cubital tunnel, then between the two heads of flexor carpi ulnaris.",
+    "In the forearm it supplies flexor carpi ulnaris and the medial half of flexor digitorum profundus (ring and little fingers).",
+    "The dorsal cutaneous branch leaves about 5 cm above the wrist; the palmar branch also arises in the forearm.",
+    "Enters the hand through Guyon's canal, lateral to the pisiform, and splits into superficial (sensory) and deep (motor) branches.",
+    "Deep branch supplies hypothenar muscles, all interossei, medial two lumbricals, adductor pollicis and the deep head of flexor pollicis brevis."
+   ]
+  },
+  {
+   "h": "Causes",
+   "items": [
+    "Cuts and lacerations at the wrist (glass, knife).",
+    "Compression in Guyon's canal: cyclists, ganglion, hook of hamate fracture.",
+    "Elbow lesions: fracture of the medial epicondyle, cubitus valgus, cubital tunnel syndrome.",
+    "Leprosy commonly thickens the ulnar nerve at the elbow (relevant in South Asia)."
+   ]
+  },
+  {
+   "h": "Signs on examination",
+   "items": [
+    "Claw of ring and little fingers: MCP joints hyperextended, IP joints flexed.",
+    "Wasting of the hypothenar eminence and first dorsal interosseous; guttering between metacarpals on the dorsum.",
+    "Froment's sign: when gripping paper between thumb and index, the thumb IP joint flexes because flexor pollicis longus (median) replaces adductor pollicis.",
+    "Card test: weak finger adduction (palmar interossei); weak abduction (dorsal interossei).",
+    "Wartenberg's sign: the little finger rests abducted.",
+    "Sensory loss over the little finger and medial half of the ring finger."
+   ]
+  },
+  {
+   "h": "Key exam points",
+   "items": [
+    "Ulnar paradox: a low (wrist) lesion gives a worse claw than a high (elbow) lesion, because in high lesions flexor digitorum profundus is also paralysed and cannot curl the fingers.",
+    "Index and middle fingers claw less because their lumbricals are supplied by the median nerve.",
+    "Wrist lesion spares dorsal hand sensation; an elbow lesion does not.",
+    "Combined median and ulnar injury gives a full claw hand of all four fingers."
+   ]
+  }
+ ],
+ "mnemonic": "Ulnar nerve: the more distal the lesion, the more the claw (ulnar paradox).",
+ "faq": [
+  {
+   "q": "Which nerve is injured in claw hand?",
+   "a": "Usually the ulnar nerve. A claw of all four fingers suggests combined median and ulnar injury or a lower brachial plexus (Klumpke) lesion."
+  },
+  {
+   "q": "Why are only the ring and little fingers clawed?",
+   "a": "The lumbricals of the index and middle fingers are supplied by the median nerve, so they still flex the MCP joints and extend the IP joints of those fingers."
+  },
+  {
+   "q": "What is the ulnar paradox?",
+   "a": "A lesion at the wrist produces more clawing than one at the elbow. In elbow lesions the ulnar half of flexor digitorum profundus is also lost, so the fingers flex less."
+  },
+  {
+   "q": "What is Froment's sign?",
+   "a": "When the patient pinches a sheet of paper between thumb and index finger, the thumb tip bends because flexor pollicis longus substitutes for the paralysed adductor pollicis."
+  },
+  {
+   "q": "Where does the ulnar nerve enter the hand?",
+   "a": "Through Guyon's canal, between the pisiform and the hook of the hamate, superficial to the flexor retinaculum."
+  }
+ ],
+ "related": [
+  "cubital-tunnel-syndrome",
+  "klumpke-palsy",
+  "ape-hand-median-nerve-injury",
+  "carpal-tunnel",
+  "brachial-plexus"
+ ],
+ "bn": {
+  "h1": "Claw hand (আলনার নার্ভ ইনজুরি)",
+  "summary": "Ulnar nerve কাটা বা চাপ খেলে medial দুইটা lumbrical আর interossei অবশ হয়ে যায়, তখন অনামিকা আর কনিষ্ঠা knuckle এ পেছনে বেঁকে আর আঙুলের জোড়ায় ভাঁজ হয়ে থাবার মতো দেখায়। কব্জির কাছে নার্ভ কাটলে claw সবচেয়ে বেশি হয়, আর কনিষ্ঠা ও অনামিকার অর্ধেক অবশ লাগে।"
+ }
+},
+{
+ "slug": "carpal-tunnel-syndrome",
+ "kind": "injury",
+ "title": "Carpal tunnel syndrome in 3D: median nerve at the wrist",
+ "h1": "Carpal tunnel syndrome",
+ "description": "Carpal tunnel syndrome in 3D: median nerve compression under the flexor retinaculum, LOAF muscles, Phalen's and Tinel's tests, causes and exam tips.",
+ "region": "upper_limb",
+ "highlight": [
+  "Median nerve",
+  "Common palmar digital branches of median nerve",
+  "Proper palmar digital branches of median nerve",
+  "Palmar branch of median nerve"
+ ],
+ "affected": [
+  "Abductor pollicis brevis",
+  "Opponens pollicis muscle",
+  "Superficial head of flexor pollicis brevis",
+  "Lumbrical muscles of hand"
+ ],
+ "context": [
+  "Scaphoid bone",
+  "Trapezium bone",
+  "Pisiform bone",
+  "Hamate bone",
+  "Lunate bone",
+  "Capitate bone",
+  "Flexor pollicis longus",
+  "Flexor digitorum profundus",
+  "Humero-ulnar head of flexor digitorum superficialis"
+ ],
+ "summary": "Carpal tunnel syndrome is compression of the median nerve as it passes under the flexor retinaculum at the wrist. It causes tingling and numbness of the thumb, index, middle and half of the ring finger, often worse at night, and later wasting of the thenar muscles.",
+ "sections": [
+  {
+   "h": "Anatomy of the carpal tunnel",
+   "items": [
+    "Floor and walls: the carpal bones; roof: the flexor retinaculum (transverse carpal ligament).",
+    "Retinaculum attaches to the scaphoid tubercle and trapezium laterally, the pisiform and hook of hamate medially.",
+    "Contents: median nerve plus 9 tendons (4 flexor digitorum superficialis, 4 flexor digitorum profundus, flexor pollicis longus).",
+    "Flexor carpi radialis runs in its own split in the retinaculum; ulnar nerve and artery pass superficial to it in Guyon's canal.",
+    "The palmar cutaneous branch of the median nerve arises above the wrist and passes superficial to the retinaculum."
+   ]
+  },
+  {
+   "h": "Causes and risk factors",
+   "items": [
+    "Idiopathic, common in middle-aged women.",
+    "Pregnancy, hypothyroidism, diabetes, obesity, acromegaly.",
+    "Rheumatoid arthritis and tenosynovitis of the flexor tendons.",
+    "Old distal radius (Colles) fracture or lunate dislocation.",
+    "Repetitive wrist flexion work and vibrating tools."
+   ]
+  },
+  {
+   "h": "Signs on examination",
+   "items": [
+    "Paraesthesia in the lateral three and a half digits, often waking the patient at night; shaking the hand relieves it.",
+    "Sensation over the thenar eminence is spared (palmar cutaneous branch).",
+    "Thenar wasting and weak thumb abduction (abductor pollicis brevis) in established cases.",
+    "Phalen's test: full wrist flexion for 60 seconds reproduces symptoms.",
+    "Tinel's sign: tapping over the retinaculum causes tingling in the median distribution.",
+    "Durkan's (carpal compression) test: direct pressure over the tunnel reproduces symptoms."
+   ]
+  },
+  {
+   "h": "Key exam points",
+   "items": [
+    "Median nerve in the hand supplies the LOAF muscles.",
+    "Spared thenar sensation helps tell carpal tunnel syndrome from a proximal median nerve lesion.",
+    "Nerve conduction studies confirm the diagnosis.",
+    "Treatment: night splint in neutral, steroid injection, or surgical division of the flexor retinaculum.",
+    "Recurrent (motor) branch to the thenar muscles is at risk during surgery."
+   ]
+  }
+ ],
+ "mnemonic": "LOAF: Lateral two Lumbricals, Opponens pollicis, Abductor pollicis brevis, Flexor pollicis brevis.",
+ "faq": [
+  {
+   "q": "Which nerve is compressed in carpal tunnel syndrome?",
+   "a": "The median nerve, under the flexor retinaculum at the wrist."
+  },
+  {
+   "q": "What are the contents of the carpal tunnel?",
+   "a": "The median nerve and nine tendons: four of flexor digitorum superficialis, four of flexor digitorum profundus and flexor pollicis longus."
+  },
+  {
+   "q": "Why is the palm sensation spared in carpal tunnel syndrome?",
+   "a": "The palmar cutaneous branch of the median nerve leaves above the wrist and runs over the flexor retinaculum, not through the tunnel."
+  },
+  {
+   "q": "What is the difference between Phalen's and Tinel's test?",
+   "a": "Phalen's test holds the wrist fully flexed for about a minute to reproduce symptoms; Tinel's test taps over the nerve to provoke tingling."
+  },
+  {
+   "q": "Why is carpal tunnel syndrome common in pregnancy?",
+   "a": "Fluid retention swells the tissues in the tight tunnel and compresses the median nerve. It usually settles after delivery."
+  }
+ ],
+ "related": [
+  "carpal-tunnel",
+  "ape-hand-median-nerve-injury",
+  "claw-hand",
+  "wrist-drop",
+  "anatomical-snuffbox"
+ ],
+ "bn": {
+  "h1": "Carpal tunnel syndrome (কব্জিতে মিডিয়ান নার্ভে চাপ)",
+  "summary": "কব্জিতে flexor retinaculum এর নিচ দিয়ে যাওয়ার সময় median nerve চাপ খেলে এটা হয়। বুড়ো আঙুল, তর্জনী, মধ্যমা আর অনামিকার অর্ধেকে ঝিনঝিন আর অবশ লাগে, রাতে বেশি হয়, পরে বুড়ো আঙুলের গোড়ার মাংস (thenar) শুকিয়ে যায়।"
+ }
+},
+{
+ "slug": "ape-hand-median-nerve-injury",
+ "kind": "injury",
+ "title": "Ape hand and hand of benediction in 3D: median nerve injury",
+ "h1": "Ape hand and hand of benediction",
+ "description": "Median nerve injury in 3D: ape hand (thenar wasting), hand of benediction, pointing index, anterior interosseous nerve and the OK sign.",
+ "region": "upper_limb",
+ "highlight": [
+  "Median nerve",
+  "Anterior interosseous nerve of forearm",
+  "Muscular branches of median nerve",
+  "Proper palmar digital branches of median nerve"
+ ],
+ "affected": [
+  "Superficial head of pronator teres",
+  "Deep head of pronator teres",
+  "Flexor carpi radialis",
+  "Palmaris longus muscle",
+  "Humero-ulnar head of flexor digitorum superficialis",
+  "Radial head of flexor digitorum superficialis",
+  "Flexor pollicis longus",
+  "Pronator quadratus",
+  "Abductor pollicis brevis",
+  "Opponens pollicis muscle",
+  "Superficial head of flexor pollicis brevis"
+ ],
+ "context": [
+  "Humerus",
+  "Brachial artery",
+  "Radius",
+  "Ulna",
+  "Flexor digitorum profundus",
+  "Lumbrical muscles of hand"
+ ],
+ "summary": "Ape hand is a flat hand with thenar wasting and a thumb that lies in line with the fingers because opposition and abduction are lost after median nerve injury. If the nerve is injured at or above the elbow, the index and middle fingers stay straight when the patient tries to make a fist, giving the hand of benediction.",
+ "sections": [
+  {
+   "h": "Anatomy of the median nerve",
+   "items": [
+    "Formed from the lateral and medial cords of the brachial plexus (C6 to T1, with C5 in some descriptions).",
+    "Runs with the brachial artery in the arm, crossing it from lateral to medial.",
+    "Enters the forearm between the two heads of pronator teres and runs under flexor digitorum superficialis.",
+    "Anterior interosseous branch supplies flexor pollicis longus, the lateral half of flexor digitorum profundus and pronator quadratus.",
+    "Passes through the carpal tunnel to supply the LOAF muscles and the skin of the lateral three and a half digits."
+   ]
+  },
+  {
+   "h": "Causes",
+   "items": [
+    "Supracondylar fracture of the humerus in children (high lesion).",
+    "Lacerations at the wrist (low lesion), often with tendon injury.",
+    "Carpal tunnel syndrome (chronic low lesion).",
+    "Pronator teres syndrome and anterior interosseous nerve syndrome in the forearm."
+   ]
+  },
+  {
+   "h": "Signs on examination",
+   "items": [
+    "Ape hand: flattened thenar eminence, thumb adducted and laterally rotated, in the plane of the palm.",
+    "Loss of thumb opposition and abduction (abductor pollicis brevis test: lift thumb up from the palm against resistance).",
+    "Hand of benediction (high lesion): on trying to make a fist, index and middle fingers stay extended while ring and little fingers flex.",
+    "Ochsner's clasping test: when hands are clasped, the index finger of the affected side does not flex (pointing index).",
+    "Anterior interosseous nerve lesion: cannot make an OK sign; pinch is flat because the thumb IP and index DIP joints do not flex; no sensory loss.",
+    "Sensory loss over the lateral three and a half digits; the lateral palm is also numb unless the lesion is in the carpal tunnel (palmar cutaneous branch spared)."
+   ]
+  },
+  {
+   "h": "Key exam points",
+   "items": [
+    "Low lesion (wrist): ape hand and sensory loss; forearm flexors spared.",
+    "High lesion (elbow or above): ape hand plus hand of benediction, weak pronation and wrist flexion with ulnar deviation.",
+    "Median nerve is called the labourer's nerve because it supplies the forearm flexors and thenar muscles used for coarse, powerful grip; the ulnar nerve is the musician's nerve (fine finger movements).",
+    "Check the radial pulse and median nerve in every supracondylar fracture before and after reduction."
+   ]
+  }
+ ],
+ "mnemonic": "Median nerve in the hand: LOAF (lateral Lumbricals, Opponens, Abductor pollicis brevis, Flexor pollicis brevis).",
+ "faq": [
+  {
+   "q": "What is ape hand deformity?",
+   "a": "A flat hand with a wasted thenar eminence and a thumb lying beside the index finger, unable to oppose, caused by median nerve injury."
+  },
+  {
+   "q": "What is the hand of benediction?",
+   "a": "In a high median nerve lesion, when the patient tries to make a fist the index and middle fingers remain straight, resembling a priest's blessing. The ring and little fingers flex because their deep flexor is supplied by the ulnar nerve."
+  },
+  {
+   "q": "What is the OK sign test?",
+   "a": "The patient makes a circle with thumb and index finger. In anterior interosseous nerve palsy the tip joints cannot flex, so the circle looks flattened."
+  },
+  {
+   "q": "Which fracture commonly injures the median nerve?",
+   "a": "Supracondylar fracture of the humerus in children; the anterior interosseous branch is especially at risk."
+  },
+  {
+   "q": "What is the difference between median nerve injury at the wrist and elbow?",
+   "a": "At the wrist only the thenar muscles, lateral lumbricals and skin are affected. At the elbow the long flexors and pronators are also lost, adding the hand of benediction."
+  }
+ ],
+ "related": [
+  "carpal-tunnel-syndrome",
+  "claw-hand",
+  "wrist-drop",
+  "cubital-fossa",
+  "carpal-tunnel"
+ ],
+ "bn": {
+  "h1": "Ape hand ও hand of benediction (মিডিয়ান নার্ভ ইনজুরি)",
+  "summary": "Median nerve ক্ষতিগ্রস্ত হলে thenar মাংস শুকিয়ে হাত চ্যাপ্টা হয়ে যায়, বুড়ো আঙুল আর opposition করতে পারে না, আঙুলের সারিতে পড়ে থাকে, এটাই ape hand। কনুই বা তার উপরে নার্ভ ইনজুরি হলে মুঠো করতে গেলে তর্জনী আর মধ্যমা সোজা থেকে যায়, এটা hand of benediction।"
+ }
+},
+{
+ "slug": "erbs-palsy",
+ "kind": "injury",
+ "title": "Erb's palsy in 3D: C5-C6 upper trunk injury, waiter's tip",
+ "h1": "Erb's palsy (Erb-Duchenne palsy)",
+ "description": "Erb's palsy in 3D: upper trunk (C5-C6) brachial plexus injury, Erb's point, waiter's tip posture, paralysed muscles and birth injury causes.",
+ "region": "upper_limb",
+ "highlight": [
+  "Superior trunk of brachial plexus",
+  "Roots of brachial plexus",
+  "Suprascapular nerve",
+  "Axillary nerve",
+  "Musculocutaneous nerve"
+ ],
+ "affected": [
+  "Acromial part of deltoid muscle",
+  "Clavicular part of deltoid muscle",
+  "Scapular spinal part of deltoid muscle",
+  "Supraspinatus muscle",
+  "Infraspinatus muscle",
+  "Teres minor muscle",
+  "Long head of biceps brachii",
+  "Short head of biceps brachii",
+  "Brachialis muscle",
+  "Brachioradialis muscle",
+  "Supinator"
+ ],
+ "context": [
+  "Clavicle",
+  "Scapula",
+  "Humerus",
+  "Scalenus anterior muscle",
+  "Scalenus medius muscle",
+  "Middle trunk of brachial plexus",
+  "Inferior trunk of brachial plexus"
+ ],
+ "summary": "Erb's palsy is injury to the upper trunk of the brachial plexus (C5 and C6 roots), usually from a forceful widening of the angle between the neck and shoulder, such as a difficult birth. The arm hangs by the side, rotated inwards, with the elbow straight and the forearm pronated: the waiter's tip posture.",
+ "sections": [
+  {
+   "h": "Anatomy",
+   "items": [
+    "C5 and C6 roots join to form the upper (superior) trunk between scalenus anterior and medius.",
+    "Erb's point: where six nerves meet at the upper trunk (C5, C6 roots, two divisions, suprascapular nerve, nerve to subclavius).",
+    "Branches carrying C5 and C6 supply the shoulder abductors and lateral rotators, elbow flexors and supinators.",
+    "Lateral arm and forearm skin is C5 and C6 dermatome."
+   ]
+  },
+  {
+   "h": "Causes",
+   "items": [
+    "Birth injury: shoulder dystocia or excessive lateral traction on the head during delivery.",
+    "Fall on the shoulder that forces the head to the opposite side (motorcycle accidents).",
+    "Stab wounds or traction during surgery under anaesthesia."
+   ]
+  },
+  {
+   "h": "Signs on examination",
+   "items": [
+    "Arm adducted (deltoid and supraspinatus lost).",
+    "Medially rotated (infraspinatus and teres minor lost).",
+    "Elbow extended (biceps and brachialis lost).",
+    "Forearm pronated (biceps and supinator lost); wrist may be flexed.",
+    "Sensory loss over the lateral arm and forearm.",
+    "Biceps reflex lost; in a newborn the Moro reflex is asymmetrical while grasp is preserved."
+   ]
+  },
+  {
+   "h": "Key exam points",
+   "items": [
+    "Waiter's tip (porter's tip) posture is the classic picture.",
+    "Hand muscles are normal because C8 and T1 are intact: compare Klumpke palsy.",
+    "Most neonatal cases improve; physiotherapy prevents contracture, and surgery is considered if biceps does not recover in the first months.",
+    "Dorsal scapular and long thoracic nerves come from roots, so rhomboids and serratus anterior are spared in a pure trunk lesion."
+   ]
+  }
+ ],
+ "mnemonic": "Erb's point: 6 nerves meet. Waiter's tip = adducted, medially rotated, extended, pronated.",
+ "faq": [
+  {
+   "q": "Which nerve roots are injured in Erb's palsy?",
+   "a": "C5 and C6, at the upper trunk of the brachial plexus."
+  },
+  {
+   "q": "What is the waiter's tip position?",
+   "a": "Arm hanging by the side, rotated inwards, elbow straight and forearm turned palm-backwards, like a waiter discreetly asking for a tip."
+  },
+  {
+   "q": "What causes Erb's palsy in newborns?",
+   "a": "Excessive traction on the head and neck during a difficult delivery, especially shoulder dystocia, which stretches the C5 and C6 roots."
+  },
+  {
+   "q": "What is the difference between Erb's palsy and Klumpke's palsy?",
+   "a": "Erb's palsy affects C5-C6 and paralyses shoulder and elbow muscles. Klumpke's palsy affects C8-T1 and paralyses the small muscles of the hand, giving a claw hand."
+  },
+  {
+   "q": "What is Erb's point?",
+   "a": "The point on the upper trunk of the brachial plexus where six nerves meet. The same name is also used for a point on the neck where cervical plexus nerves emerge behind sternocleidomastoid."
+  }
+ ],
+ "related": [
+  "klumpke-palsy",
+  "brachial-plexus",
+  "axillary-nerve-injury",
+  "winged-scapula",
+  "triangles-of-the-neck"
+ ],
+ "bn": {
+  "h1": "Erb's palsy (C5-C6 ব্র্যাকিয়াল প্লেক্সাস ইনজুরি)",
+  "summary": "Brachial plexus এর upper trunk (C5, C6) এ টান লেগে ক্ষতিগ্রস্ত হলে Erb's palsy হয়, সাধারণত কঠিন ডেলিভারির সময় ঘাড় আর কাঁধের মাঝে জোরে টান পড়লে। হাত শরীরের পাশে ঝুলে থাকে, ভেতরের দিকে ঘোরানো, কনুই সোজা আর হাতের তালু পেছনে ঘোরানো, যাকে waiter's tip বলে।"
+ }
+},
+{
+ "slug": "klumpke-palsy",
+ "kind": "injury",
+ "title": "Klumpke palsy in 3D: C8-T1 lower trunk injury and claw hand",
+ "h1": "Klumpke palsy",
+ "description": "Klumpke palsy in 3D: lower trunk (C8-T1) brachial plexus injury, claw hand, Horner syndrome, causes like breech birth, cervical rib and Pancoast tumour.",
+ "region": "upper_limb",
+ "highlight": [
+  "Inferior trunk of brachial plexus",
+  "Roots of brachial plexus",
+  "Ulnar nerve",
+  "Median nerve",
+  "Medial antebrachial cutaneous nerve"
+ ],
+ "affected": [
+  "Dorsal interossei muscles of hand",
+  "Palmar interossei muscles",
+  "Lumbrical muscles of hand",
+  "Abductor digiti minimi of hand",
+  "Flexor digiti minimi of hand",
+  "Opponens digiti minimi muscle of hand",
+  "Abductor pollicis brevis",
+  "Opponens pollicis muscle",
+  "Oblique head of adductor pollicis",
+  "Transverse head of adductor pollicis",
+  "Flexor digitorum profundus"
+ ],
+ "context": [
+  "First rib",
+  "Clavicle",
+  "Scalenus anterior muscle",
+  "Right subclavian artery",
+  "Superior trunk of brachial plexus",
+  "Middle trunk of brachial plexus"
+ ],
+ "summary": "Klumpke palsy is injury to the lower trunk of the brachial plexus (C8 and T1), usually when the arm is pulled forcefully upwards. All the small muscles of the hand are paralysed, giving a claw hand, with numbness along the inner forearm and hand, and sometimes Horner syndrome.",
+ "sections": [
+  {
+   "h": "Anatomy",
+   "items": [
+    "C8 and T1 roots join behind the subclavian artery, on the first rib, to form the lower (inferior) trunk.",
+    "C8 and T1 (mainly T1) supply all intrinsic hand muscles through the ulnar and median nerves.",
+    "C8 and T1 dermatomes cover the medial hand and medial forearm.",
+    "T1 also carries preganglionic sympathetic fibres to the head, explaining Horner syndrome."
+   ]
+  },
+  {
+   "h": "Causes",
+   "items": [
+    "Breech delivery with the arm above the head, or traction on an abducted arm at birth.",
+    "Grabbing something to stop a fall from a height (sudden hyperabduction).",
+    "Cervical rib or fibrous band (thoracic outlet syndrome).",
+    "Pancoast tumour at the lung apex invading the lower trunk."
+   ]
+  },
+  {
+   "h": "Signs on examination",
+   "items": [
+    "Claw hand of all fingers: MCP joints extended and IP joints flexed (lumbricals and interossei lost).",
+    "Wasting of thenar, hypothenar and interosseous muscles.",
+    "Sensory loss over the medial hand and medial forearm.",
+    "Horner syndrome if T1 is avulsed close to the cord: ptosis, miosis, anhidrosis on the same side."
+   ]
+  },
+  {
+   "h": "Key exam points",
+   "items": [
+    "Horner syndrome suggests a preganglionic root avulsion and a poorer prognosis.",
+    "Erb's palsy is upper (C5-C6) and spares the hand; Klumpke palsy is lower (C8-T1) and spares the shoulder.",
+    "Pure Klumpke palsy is much rarer than Erb's palsy at birth.",
+    "In an adult with a wasted hand and Horner syndrome, think of Pancoast tumour and order a chest X-ray."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which roots are affected in Klumpke palsy?",
+   "a": "C8 and T1, which form the lower trunk of the brachial plexus."
+  },
+  {
+   "q": "Why does Klumpke palsy cause claw hand?",
+   "a": "C8 and T1 (mainly T1) supply all the intrinsic hand muscles. Losing the lumbricals and interossei leaves the long extensors and flexors unopposed, so the knuckles extend and the finger joints flex."
+  },
+  {
+   "q": "Why does Horner syndrome occur with Klumpke palsy?",
+   "a": "The T1 root carries sympathetic fibres to the head and eye. Damage near the spinal cord interrupts them, causing a drooping eyelid, a small pupil and reduced sweating on that side of the face."
+  },
+  {
+   "q": "What mechanism causes Klumpke palsy?",
+   "a": "Forceful upward pulling of the arm, for example in breech delivery or when a falling person grabs a branch."
+  }
+ ],
+ "related": [
+  "erbs-palsy",
+  "claw-hand",
+  "brachial-plexus",
+  "winged-scapula",
+  "axilla"
+ ],
+ "bn": {
+  "h1": "Klumpke palsy (C8-T1 ব্র্যাকিয়াল প্লেক্সাস ইনজুরি)",
+  "summary": "হাত জোরে উপরের দিকে টান লাগলে brachial plexus এর lower trunk (C8, T1) ক্ষতিগ্রস্ত হয়, এটাই Klumpke palsy। হাতের সব ছোট মাংসপেশি অবশ হয়ে claw hand হয়, হাত আর forearm এর ভেতরের দিকে অবশ লাগে, কখনো Horner syndrome ও থাকে।"
+ }
+},
+{
+ "slug": "winged-scapula",
+ "kind": "injury",
+ "title": "Winged scapula in 3D: long thoracic nerve and serratus anterior",
+ "h1": "Winged scapula",
+ "description": "Winged scapula in 3D: long thoracic nerve injury paralysing serratus anterior, causes like mastectomy, wall push test, and medial vs lateral winging.",
+ "region": "thorax",
+ "highlight": [
+  "Long thoracic nerve",
+  "Roots of brachial plexus"
+ ],
+ "affected": [
+  "Serratus anterior muscle"
+ ],
+ "context": [
+  "Scapula",
+  "Second rib",
+  "Fourth rib",
+  "Sixth rib",
+  "Eighth rib",
+  "Rhomboid major muscle",
+  "Descending part of trapezius muscle",
+  "Latissimus dorsi muscle",
+  "Lateral thoracic artery"
+ ],
+ "summary": "Winged scapula is when the inner border of the shoulder blade sticks out from the back, most often because the long thoracic nerve is damaged and serratus anterior is paralysed. It is most visible when the patient pushes against a wall, and the arm cannot be raised fully above the head.",
+ "sections": [
+  {
+   "h": "Anatomy",
+   "items": [
+    "Long thoracic nerve (nerve of Bell) arises from the roots C5, C6 and C7.",
+    "Runs down behind the brachial plexus and then on the outer surface of serratus anterior, in the medial wall of the axilla.",
+    "Serratus anterior arises from the upper eight or nine ribs and inserts on the costal surface of the medial border of the scapula.",
+    "It holds the scapula against the chest wall and rotates it upward with trapezius during abduction above 90 degrees."
+   ]
+  },
+  {
+   "h": "Causes",
+   "items": [
+    "Surgery in the axilla: radical mastectomy and axillary lymph node clearance.",
+    "Chest drain or thoracic surgery on the lateral chest wall.",
+    "Carrying heavy loads on the shoulder (rucksack palsy) and repeated overhead sport.",
+    "Stab wounds of the lateral chest wall; viral or idiopathic neuritis (Parsonage-Turner)."
+   ]
+  },
+  {
+   "h": "Signs on examination",
+   "items": [
+    "Medial border and inferior angle of the scapula stand out from the chest wall.",
+    "Wall push test: pushing against a wall with straight arms makes the winging obvious.",
+    "Difficulty raising the arm above the head (overhead abduction and flexion).",
+    "No sensory loss, because the nerve is purely motor."
+   ]
+  },
+  {
+   "h": "Key exam points",
+   "items": [
+    "Medial winging: long thoracic nerve and serratus anterior.",
+    "Lateral winging: accessory nerve palsy affecting trapezius (for example after posterior triangle lymph node biopsy), or dorsal scapular nerve palsy affecting the rhomboids.",
+    "The superficial course of the nerve on serratus anterior makes it vulnerable in axillary surgery; surgeons identify and protect it.",
+    "The nerve arises directly from the roots, so serratus anterior paralysis together with a brachial plexus injury suggests a root-level lesion rather than a trunk lesion."
+   ]
+  }
+ ],
+ "mnemonic": "C5, 6, 7 raise your wings to heaven: long thoracic nerve.",
+ "faq": [
+  {
+   "q": "Which nerve injury causes winged scapula?",
+   "a": "Most often the long thoracic nerve, which supplies serratus anterior. Accessory nerve injury can also cause winging through trapezius weakness."
+  },
+  {
+   "q": "How do you test for winged scapula?",
+   "a": "Ask the patient to push against a wall with arms straight. The medial border of the scapula lifts away from the chest wall on the affected side."
+  },
+  {
+   "q": "Why can't the patient raise the arm above the head?",
+   "a": "Serratus anterior rotates the scapula upward. Without it, the glenoid cannot turn up, so abduction beyond about 90 degrees is weak."
+  },
+  {
+   "q": "Which surgery commonly injures the long thoracic nerve?",
+   "a": "Radical mastectomy and axillary lymph node dissection, because the nerve lies on the medial wall of the axilla."
+  }
+ ],
+ "related": [
+  "axilla",
+  "brachial-plexus",
+  "erbs-palsy",
+  "chest-drain-triangle-of-safety",
+  "rotator-cuff"
+ ],
+ "bn": {
+  "h1": "Winged scapula (ডানার মতো বের হওয়া স্ক্যাপুলা)",
+  "summary": "Long thoracic nerve ক্ষতিগ্রস্ত হয়ে serratus anterior অবশ হলে স্ক্যাপুলার ভেতরের কিনারা পিঠ থেকে ডানার মতো বের হয়ে থাকে। দেয়ালে দুই হাতে ধাক্কা দিলে সবচেয়ে ভালো বোঝা যায়, আর হাত মাথার উপরে পুরো তোলা যায় না।"
+ }
+},
+{
+ "slug": "axillary-nerve-injury",
+ "kind": "injury",
+ "title": "Axillary nerve injury in 3D: shoulder dislocation and deltoid",
+ "h1": "Axillary nerve injury",
+ "description": "Axillary nerve injury in 3D: surgical neck fracture and shoulder dislocation, deltoid paralysis, regimental badge sensory loss, quadrangular space.",
+ "region": "upper_limb",
+ "highlight": [
+  "Axillary nerve",
+  "Muscular branches of axillary nerve",
+  "Superior lateral brachial cutaneous nerve",
+  "Posterior circumflex humeral artery"
+ ],
+ "affected": [
+  "Acromial part of deltoid muscle",
+  "Clavicular part of deltoid muscle",
+  "Scapular spinal part of deltoid muscle",
+  "Teres minor muscle"
+ ],
+ "context": [
+  "Humerus",
+  "Scapula",
+  "Posterior cord of brachial plexus",
+  "Teres major muscle",
+  "Long head of triceps brachii",
+  "Subscapularis muscle",
+  "Deltoid region"
+ ],
+ "summary": "The axillary nerve wraps around the surgical neck of the humerus, so it is injured by fractures there and by shoulder dislocation. Deltoid is paralysed, so the arm cannot be lifted sideways beyond the first few degrees, and the skin over the lower deltoid (regimental badge area) becomes numb.",
+ "sections": [
+  {
+   "h": "Anatomy",
+   "items": [
+    "Branch of the posterior cord of the brachial plexus (C5, C6).",
+    "Passes through the quadrangular space with the posterior circumflex humeral artery.",
+    "Quadrangular space: teres minor above, teres major below, long head of triceps medially, surgical neck of humerus laterally.",
+    "Supplies deltoid and teres minor, and the skin over the lower deltoid through the superior lateral brachial cutaneous nerve."
+   ]
+  },
+  {
+   "h": "Causes",
+   "items": [
+    "Anterior (inferior) dislocation of the shoulder.",
+    "Fracture of the surgical neck of the humerus.",
+    "Badly placed deltoid injection or pressure from crutches.",
+    "Quadrangular space syndrome in overhead athletes."
+   ]
+  },
+  {
+   "h": "Signs on examination",
+   "items": [
+    "Loss of shoulder abduction beyond the first 15 degrees (supraspinatus starts abduction).",
+    "Flattened shoulder with loss of the normal rounded contour and a prominent acromion as deltoid wastes.",
+    "Weak lateral rotation (teres minor), often masked by infraspinatus.",
+    "Numb patch over the lower half of the deltoid (regimental badge area)."
+   ]
+  },
+  {
+   "h": "Key exam points",
+   "items": [
+    "Test and document regimental badge sensation before and after reducing a dislocated shoulder.",
+    "The posterior circumflex humeral artery runs with the nerve and may be injured with it in surgical neck fractures.",
+    "Deltoid injections are given about 2.5 to 5 cm below the acromion to avoid the nerve.",
+    "Most neuropraxias after dislocation recover in a few months."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which nerve is injured in surgical neck fracture of the humerus?",
+   "a": "The axillary nerve; the posterior circumflex humeral artery winds around the surgical neck with it and may also be damaged."
+  },
+  {
+   "q": "What is the regimental badge area?",
+   "a": "The skin over the lower part of the deltoid, supplied by the axillary nerve. Numbness here suggests axillary nerve injury."
+  },
+  {
+   "q": "Which muscle starts abduction if deltoid is paralysed?",
+   "a": "Supraspinatus initiates the first 15 degrees of abduction, so some movement remains even with a complete axillary nerve palsy."
+  },
+  {
+   "q": "What passes through the quadrangular space?",
+   "a": "The axillary nerve and the posterior circumflex humeral vessels."
+  }
+ ],
+ "related": [
+  "rotator-cuff",
+  "axilla",
+  "brachial-plexus",
+  "wrist-drop",
+  "im-injection-sites"
+ ],
+ "bn": {
+  "h1": "Axillary nerve ইনজুরি",
+  "summary": "Axillary nerve humerus এর surgical neck পেঁচিয়ে যায়, তাই ওখানে ভাঙলে বা কাঁধ ডিসলোকেট হলে এটা ক্ষতিগ্রস্ত হয়। Deltoid অবশ হয়ে হাত পাশের দিকে তোলা যায় না, আর deltoid এর নিচের অংশের চামড়া (regimental badge area) অবশ হয়ে যায়।"
+ }
+},
+{
+ "slug": "cubital-tunnel-syndrome",
+ "kind": "injury",
+ "title": "Cubital tunnel syndrome in 3D: ulnar nerve at the elbow",
+ "h1": "Cubital tunnel syndrome",
+ "description": "Cubital tunnel syndrome in 3D: ulnar nerve compression behind the medial epicondyle, causes, elbow flexion test, signs, and vs Guyon's canal.",
+ "region": "upper_limb",
+ "highlight": [
+  "Ulnar nerve",
+  "Muscular branches of ulnar nerve",
+  "Dorsal branch of ulnar nerve"
+ ],
+ "affected": [
+  "Humeral head of flexor carpi ulnaris",
+  "Ulnar head of flexor carpi ulnaris",
+  "Flexor digitorum profundus",
+  "Dorsal interossei muscles of hand",
+  "Palmar interossei muscles",
+  "Abductor digiti minimi of hand",
+  "Oblique head of adductor pollicis",
+  "Transverse head of adductor pollicis"
+ ],
+ "context": [
+  "Humerus",
+  "Ulna",
+  "Superior ulnar collateral artery",
+  "Medial head of triceps brachii",
+  "Anconeus muscle"
+ ],
+ "summary": "Cubital tunnel syndrome is compression of the ulnar nerve behind the medial epicondyle at the elbow, the funny bone. It causes tingling of the little and ring fingers, including the back of the hand, and with time weakness and wasting of the small hand muscles.",
+ "sections": [
+  {
+   "h": "Anatomy",
+   "items": [
+    "The ulnar nerve passes behind the medial epicondyle in the ulnar groove.",
+    "It enters the forearm between the humeral and ulnar heads of flexor carpi ulnaris, under a fibrous arch (Osborne's ligament).",
+    "Floor: medial collateral ligament of the elbow and the joint capsule.",
+    "Elbow flexion stretches the nerve and narrows the tunnel, raising pressure."
+   ]
+  },
+  {
+   "h": "Causes",
+   "items": [
+    "Prolonged elbow flexion (sleeping with arms bent, long phone calls) and leaning on the elbow.",
+    "Cubitus valgus after an old lateral condyle fracture: tardy ulnar nerve palsy.",
+    "Osteoarthritis and osteophytes of the elbow.",
+    "Recurrent subluxation of the nerve over the epicondyle; fracture of the medial epicondyle."
+   ]
+  },
+  {
+   "h": "Signs on examination",
+   "items": [
+    "Paraesthesia in the little finger and medial half of the ring finger, on both palm and dorsum.",
+    "Positive Tinel's sign behind the medial epicondyle; elbow flexion test reproduces symptoms.",
+    "Weak finger abduction and adduction, Froment's sign, wasting of the first dorsal interosseous.",
+    "Weak flexion of the little finger tip (flexor digitorum profundus).",
+    "Claw is milder than in a wrist lesion (ulnar paradox)."
+   ]
+  },
+  {
+   "h": "Key exam points",
+   "items": [
+    "Second most common nerve entrapment after carpal tunnel syndrome.",
+    "Dorsal hand numbness points to the elbow; Guyon's canal compression spares the dorsum because the dorsal cutaneous branch arises proximal to the wrist.",
+    "Nerve conduction studies localise the slowing across the elbow.",
+    "Treatment: avoid prolonged flexion, night splint in extension, then decompression or anterior transposition."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is cubital tunnel syndrome?",
+   "a": "Compression or stretching of the ulnar nerve where it runs behind the medial epicondyle at the elbow."
+  },
+  {
+   "q": "How is cubital tunnel different from Guyon's canal syndrome?",
+   "a": "In cubital tunnel syndrome the back of the little finger side of the hand is numb and flexor carpi ulnaris may be weak. In Guyon's canal syndrome dorsal sensation and the forearm muscles are spared."
+  },
+  {
+   "q": "What is tardy ulnar nerve palsy?",
+   "a": "A slowly developing ulnar nerve palsy years after a childhood lateral condyle fracture, caused by stretching from cubitus valgus."
+  },
+  {
+   "q": "Why does hitting the funny bone tingle?",
+   "a": "The ulnar nerve lies just under the skin behind the medial epicondyle, so a knock there stimulates it and sends tingling to the little finger."
+  }
+ ],
+ "related": [
+  "claw-hand",
+  "carpal-tunnel-syndrome",
+  "cubital-fossa",
+  "klumpke-palsy",
+  "brachial-plexus"
+ ],
+ "bn": {
+  "h1": "Cubital tunnel syndrome (কনুইতে আলনার নার্ভে চাপ)",
+  "summary": "কনুইয়ের medial epicondyle এর পেছনে, যেটাকে funny bone বলে, ulnar nerve চাপ খেলে এটা হয়। কনিষ্ঠা আর অনামিকায়, হাতের পেছনের দিকেও, ঝিনঝিন লাগে, আর সময়ের সাথে হাতের ছোট মাংসপেশি দুর্বল ও শুকিয়ে যায়।"
+ }
+},
+{
+ "slug": "foot-drop",
+ "kind": "injury",
+ "title": "Foot drop in 3D: common fibular (peroneal) nerve injury",
+ "h1": "Foot drop",
+ "description": "Foot drop in 3D: common fibular nerve injury at the fibular neck, high-stepping gait, paralysed muscles, sensory loss and L5 root lesion vs palsy.",
+ "region": "lower_limb",
+ "highlight": [
+  "Common fibular nerve",
+  "Deep fibular nerve",
+  "Superficial fibular nerve",
+  "Muscular branches of deep fibular nerve"
+ ],
+ "affected": [
+  "Tibialis anterior muscle",
+  "Extensor hallucis longus",
+  "Extensor digitorum longus",
+  "Fibularis tertius muscle",
+  "Fibularis longus muscle",
+  "Fibularis brevis muscle",
+  "Extensor digitorum brevis",
+  "Extensor hallucis brevis"
+ ],
+ "context": [
+  "Fibula",
+  "Tibia",
+  "Sciatic nerve",
+  "Tibial nerve",
+  "Short head of biceps femoris",
+  "Lateral head of gastrocnemius",
+  "Anterior tibial artery"
+ ],
+ "summary": "Foot drop is the inability to lift the front of the foot, most often because the common fibular (peroneal) nerve is damaged where it winds around the neck of the fibula. The toes drag, the patient walks with a high-stepping gait, and the top of the foot and outer leg are numb.",
+ "sections": [
+  {
+   "h": "Anatomy",
+   "items": [
+    "Common fibular nerve (L4 to S2) is a terminal branch of the sciatic nerve in the popliteal fossa.",
+    "Runs along the medial border of biceps femoris and winds around the neck of the fibula, just under the skin.",
+    "Divides into the deep fibular nerve (anterior compartment: dorsiflexors and toe extensors) and superficial fibular nerve (lateral compartment: evertors).",
+    "Deep fibular nerve gives skin to the first web space; superficial fibular to most of the dorsum of the foot and lower lateral leg."
+   ]
+  },
+  {
+   "h": "Causes",
+   "items": [
+    "Fracture of the neck of the fibula or knee dislocation.",
+    "Tight below-knee plaster cast or bandage pressing on the neck of the fibula.",
+    "Habitual leg crossing, prolonged squatting or kneeling, rapid weight loss.",
+    "Pressure during anaesthesia or prolonged bed rest; Baker's cyst or ganglion."
+   ]
+  },
+  {
+   "h": "Signs on examination",
+   "items": [
+    "Loss of dorsiflexion of the ankle and extension of the toes.",
+    "Loss of eversion (fibularis longus and brevis).",
+    "High-stepping (steppage) gait and foot slap.",
+    "Foot rests plantarflexed and inverted (equinovarus) at rest.",
+    "Sensory loss over the lateral leg and dorsum of the foot."
+   ]
+  },
+  {
+   "h": "Key exam points",
+   "items": [
+    "Inversion is preserved (tibialis posterior, tibial nerve) in fibular nerve palsy but weak in an L5 root lesion.",
+    "Hip abduction (gluteus medius) is weak in L5 radiculopathy but normal in fibular nerve palsy.",
+    "Ankle reflex is preserved in fibular nerve palsy.",
+    "Always check fibular nerve function and pad the fibular head when applying a cast.",
+    "An ankle-foot orthosis helps walking while the nerve recovers."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which nerve is damaged in foot drop?",
+   "a": "Usually the common fibular (common peroneal) nerve at the neck of the fibula. L5 root lesions and sciatic nerve injury can also cause it."
+  },
+  {
+   "q": "What gait is seen in foot drop?",
+   "a": "A high-stepping or steppage gait: the patient lifts the knee high to clear the toes and the foot slaps down."
+  },
+  {
+   "q": "How do you tell fibular nerve palsy from L5 radiculopathy?",
+   "a": "In fibular nerve palsy foot inversion and hip abduction are normal. In L5 radiculopathy both are weak and there is often back pain."
+  },
+  {
+   "q": "Why is the common fibular nerve easily injured?",
+   "a": "It lies superficially on the neck of the fibula, where it can be compressed against bone or stretched by fractures and knee injuries."
+  },
+  {
+   "q": "Which muscles are paralysed in foot drop?",
+   "a": "Tibialis anterior, extensor hallucis longus, extensor digitorum longus and fibularis tertius, plus the fibularis longus and brevis if the common trunk is injured."
+  }
+ ],
+ "related": [
+  "sciatica-sciatic-nerve",
+  "popliteal-fossa",
+  "femoral-triangle",
+  "meralgia-paresthetica",
+  "femoral-nerve-block"
+ ],
+ "bn": {
+  "h1": "Foot drop (কমন ফিবুলার নার্ভ ইনজুরি)",
+  "summary": "Fibula এর neck পেঁচিয়ে যাওয়ার জায়গায় common fibular (peroneal) nerve ক্ষতিগ্রস্ত হলে পায়ের সামনের অংশ উপরে তোলা যায় না। হাঁটার সময় আঙুল মাটিতে ঘষে যায়, রোগী হাঁটু উঁচু করে হাঁটে (high-stepping gait), আর পায়ের পাতার উপর ও পায়ের বাইরের দিক অবশ লাগে।"
+ }
+},
+{
+ "slug": "sciatica-sciatic-nerve",
+ "kind": "injury",
+ "title": "Sciatica and sciatic nerve in 3D: course, causes, SLR test",
+ "h1": "Sciatica and the sciatic nerve",
+ "description": "Sciatica in 3D: sciatic nerve course from L4-S3 under piriformis, disc prolapse, straight leg raise, L5 vs S1 signs and cauda equina red flags.",
+ "region": "lower_limb",
+ "highlight": [
+  "Sciatic nerve",
+  "Tibial nerve",
+  "Common fibular nerve",
+  "Cauda equina"
+ ],
+ "affected": [
+  "Long head of biceps femoris",
+  "Short head of biceps femoris",
+  "Semitendinosus muscle",
+  "Semimembranosus muscle",
+  "Adductor magnus"
+ ],
+ "context": [
+  "Piriformis muscle",
+  "Gluteus maximus muscle",
+  "Hip bone",
+  "Sacrum",
+  "Femur",
+  "Vertebra L4",
+  "Vertebra L5",
+  "Superior gemellus muscle",
+  "Quadratus femoris muscle"
+ ],
+ "summary": "Sciatica is pain that shoots from the buttock down the back of the leg along the sciatic nerve, most often because a lumbar disc (L4-L5 or L5-S1) presses on the L5 or S1 nerve root. The sciatic nerve itself leaves the pelvis below piriformis and divides into the tibial and common fibular nerves above the knee.",
+ "sections": [
+  {
+   "h": "Anatomy of the sciatic nerve",
+   "items": [
+    "Largest nerve in the body, from the L4 to S3 roots of the sacral plexus.",
+    "Leaves the pelvis through the greater sciatic foramen, usually below piriformis.",
+    "Lies under gluteus maximus, midway between the ischial tuberosity and the greater trochanter.",
+    "Supplies the hamstrings and the hamstring part of adductor magnus.",
+    "Divides into tibial and common fibular nerves, usually at the upper angle of the popliteal fossa."
+   ]
+  },
+  {
+   "h": "Causes",
+   "items": [
+    "Lumbar disc prolapse compressing the L5 or S1 root (the commonest cause of sciatica).",
+    "Lumbar canal stenosis, spondylolisthesis.",
+    "Piriformis syndrome (nerve compressed by or passing through piriformis).",
+    "Direct nerve injury: posterior dislocation of the hip, acetabular fracture, misplaced gluteal injection."
+   ]
+  },
+  {
+   "h": "Signs on examination",
+   "items": [
+    "Straight leg raise (Lasegue) test reproduces leg pain between about 30 and 70 degrees.",
+    "Crossed straight leg raise: raising the good leg causes pain in the affected leg; highly specific for disc prolapse.",
+    "L5 root: weak big toe extension and ankle dorsiflexion, numb dorsum of foot.",
+    "S1 root: weak plantarflexion, lost ankle reflex, numb lateral foot and sole.",
+    "Complete sciatic nerve lesion: weak knee flexion and all muscles below the knee; foot drop."
+   ]
+  },
+  {
+   "h": "Key exam points",
+   "items": [
+    "Red flags for cauda equina syndrome: saddle anaesthesia, urinary retention or incontinence, bilateral leg symptoms. This is a surgical emergency.",
+    "Inject in the upper outer quadrant of the buttock (or ventrogluteal site) to avoid the sciatic nerve.",
+    "Common fibular division is more often injured than the tibial division in hip and gluteal lesions.",
+    "Most disc-related sciatica settles with analgesia and staying active."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What causes sciatica?",
+   "a": "Most often a herniated lumbar disc at L4-L5 or L5-S1 pressing on a nerve root that contributes to the sciatic nerve."
+  },
+  {
+   "q": "Where does the sciatic nerve run?",
+   "a": "From the lower spine through the greater sciatic foramen under piriformis, deep to gluteus maximus, down the back of the thigh to just above the knee, where it divides."
+  },
+  {
+   "q": "What is the straight leg raise test?",
+   "a": "With the patient lying flat, the straight leg is lifted. Pain shooting below the knee between about 30 and 70 degrees suggests nerve root irritation."
+  },
+  {
+   "q": "What are the red flags in sciatica?",
+   "a": "Numbness around the anus and genitals, new bladder or bowel problems, or weakness in both legs. These suggest cauda equina syndrome and need urgent imaging."
+  },
+  {
+   "q": "What is piriformis syndrome?",
+   "a": "Buttock and leg pain from compression of the sciatic nerve by the piriformis muscle, without a disc problem."
+  }
+ ],
+ "related": [
+  "foot-drop",
+  "lumbar-puncture",
+  "im-injection-sites",
+  "popliteal-fossa",
+  "femoral-triangle"
+ ],
+ "bn": {
+  "h1": "Sciatica (সায়াটিকা) ও সায়াটিক নার্ভ",
+  "summary": "Sciatica হলো কোমর থেকে নিতম্ব হয়ে পায়ের পেছন দিয়ে নামা ব্যথা, বেশিরভাগ সময় L4-L5 বা L5-S1 ডিস্ক L5 বা S1 root এ চাপ দিলে হয়। Sciatic nerve নিজে piriformis এর নিচ দিয়ে পেলভিস থেকে বের হয় আর হাঁটুর উপরে tibial ও common fibular nerve এ ভাগ হয়।"
+ }
+},
+{
+ "slug": "bells-palsy-facial-nerve",
+ "kind": "injury",
+ "title": "Bell's palsy in 3D: facial nerve course, signs and UMN vs LMN",
+ "h1": "Bell's palsy (facial nerve palsy)",
+ "description": "Bell's palsy in 3D: facial nerve course and branches, paralysed muscles of facial expression, forehead sparing in UMN vs LMN lesions, and exam points.",
+ "region": "head_neck",
+ "highlight": [
+  "Facial nerve (VII)",
+  "Chorda tympani",
+  "Motor nucleus of facial nerve"
+ ],
+ "affected": [
+  "Frontalis muscle",
+  "Corrugator supercilii",
+  "Orbital part of orbicularis oculi",
+  "Palpebral part of orbicularis oculi",
+  "Zygomaticus major muscle",
+  "Zygomaticus minor muscle",
+  "Levator labii superioris",
+  "Bucinator",
+  "Orbicularis oris muscle",
+  "Risorius muscle",
+  "Depressor anguli oris",
+  "Platysma"
+ ],
+ "context": [
+  "Parotid gland",
+  "Parotid duct",
+  "Posterior belly of digastric muscle",
+  "Stylohyoid muscle",
+  "Superficial part of masseter"
+ ],
+ "summary": "Bell's palsy is a sudden weakness of one whole side of the face from an idiopathic lower motor neuron lesion of the facial nerve, thought to be swelling within the facial canal. The forehead cannot wrinkle, the eye cannot close and the mouth droops, unlike a stroke, where the forehead is spared.",
+ "sections": [
+  {
+   "h": "Anatomy of the facial nerve",
+   "items": [
+    "Motor nucleus in the pons; the nerve leaves the brainstem at the cerebellopontine angle with VIII.",
+    "Enters the internal acoustic meatus and runs in the facial canal of the temporal bone, bending at the geniculate ganglion.",
+    "In the canal it gives the greater petrosal nerve (tear gland), nerve to stapedius and chorda tympani (taste to anterior two thirds of the tongue).",
+    "Exits through the stylomastoid foramen, supplies posterior digastric and stylohyoid, then enters the parotid gland.",
+    "Five terminal branches in the parotid: temporal, zygomatic, buccal, marginal mandibular and cervical."
+   ]
+  },
+  {
+   "h": "Causes of facial palsy",
+   "items": [
+    "Bell's palsy: idiopathic, probably viral (herpes simplex) inflammation; the commonest cause.",
+    "Ramsay Hunt syndrome: herpes zoster of the geniculate ganglion with vesicles in the ear.",
+    "Parotid tumours or parotid surgery.",
+    "Temporal bone fracture, middle ear infection or cholesteatoma.",
+    "Acoustic neuroma at the cerebellopontine angle; Lyme disease and sarcoidosis (bilateral)."
+   ]
+  },
+  {
+   "h": "Signs on examination",
+   "items": [
+    "Cannot raise the eyebrow or wrinkle the forehead on the affected side.",
+    "Incomplete eye closure; the eyeball rolls up on attempted closure (Bell's phenomenon).",
+    "Flattened nasolabial fold and drooping mouth corner; cannot puff the cheek or show teeth on that side.",
+    "Food collects between cheek and gum (buccinator) and drooling occurs.",
+    "Hyperacusis (stapedius), loss of taste anterior two thirds of the tongue (chorda tympani), dry eye (greater petrosal) depending on the level."
+   ]
+  },
+  {
+   "h": "Key exam points",
+   "items": [
+    "UMN lesion (stroke) spares the forehead because the upper face receives cortical input from both hemispheres; LMN lesion paralyses the whole half of the face.",
+    "Level of lesion can be worked out from taste, hearing and tear involvement.",
+    "Oral prednisolone within 72 hours improves recovery; protect the eye with lubricants and taping.",
+    "About 70 percent recover fully even without treatment, and more with early steroids."
+   ]
+  }
+ ],
+ "mnemonic": "Facial nerve branches: To Zanzibar By Motor Car (Temporal, Zygomatic, Buccal, Marginal mandibular, Cervical).",
+ "faq": [
+  {
+   "q": "Which nerve is affected in Bell's palsy?",
+   "a": "The facial nerve (cranial nerve VII), usually within its bony canal in the temporal bone."
+  },
+  {
+   "q": "How do you tell Bell's palsy from a stroke?",
+   "a": "In Bell's palsy the forehead is paralysed too. In a stroke (upper motor neuron lesion) the forehead is spared because it receives input from both sides of the brain."
+  },
+  {
+   "q": "What is Bell's phenomenon?",
+   "a": "When the patient tries to close the affected eye, the eyeball rolls upward and outward, visible because the lids do not close."
+  },
+  {
+   "q": "What are the five branches of the facial nerve?",
+   "a": "Temporal, zygomatic, buccal, marginal mandibular and cervical, given off within the parotid gland."
+  },
+  {
+   "q": "Why is there loss of taste in Bell's palsy?",
+   "a": "The chorda tympani, which carries taste from the front two thirds of the tongue, branches from the facial nerve inside the facial canal, above the stylomastoid foramen."
+  },
+  {
+   "q": "Does Bell's palsy go away?",
+   "a": "Most people recover over weeks to a few months, especially with early steroid treatment."
+  }
+ ],
+ "related": [
+  "cranial-nerves",
+  "trigeminal-neuralgia",
+  "triangles-of-the-neck",
+  "circle-of-willis"
+ ],
+ "bn": {
+  "h1": "Bell's palsy (ফেসিয়াল নার্ভ প্যালসি)",
+  "summary": "Bell's palsy তে হঠাৎ মুখের এক পাশ পুরোটা অবশ হয়ে যায়, facial nerve এর lower motor neuron লেশন, সম্ভবত facial canal এর ভেতরে নার্ভ ফুলে যাওয়ার কারণে। কপাল কোঁচকানো যায় না, চোখ বন্ধ হয় না, মুখের কোণা ঝুলে পড়ে, স্ট্রোকে কিন্তু কপাল ঠিক থাকে।"
+ }
+},
+{
+ "slug": "trigeminal-neuralgia",
+ "kind": "injury",
+ "title": "Trigeminal neuralgia in 3D: trigeminal nerve divisions and pain",
+ "h1": "Trigeminal neuralgia",
+ "description": "Trigeminal neuralgia in 3D: the three divisions of the trigeminal nerve, electric shock facial pain, triggers, vascular compression and treatment basics.",
+ "region": "head_neck",
+ "highlight": [
+  "Trigeminal nerve (V)",
+  "Sensory root of trigeminal nerve",
+  "Maxillary nerve",
+  "Anterior division of mandibular nerve",
+  "Posterior division of mandibular nerve",
+  "Ophthalmic nerve"
+ ],
+ "affected": [],
+ "context": [
+  "Motor root of trigeminal nerve",
+  "Inferior alveolar nerve",
+  "Mental nerve",
+  "Lingual nerve",
+  "Buccal nerve",
+  "Temporalis muscle",
+  "Superficial part of masseter"
+ ],
+ "summary": "Trigeminal neuralgia is sudden, severe, electric shock-like pain in one side of the face along branches of the trigeminal nerve, most often the maxillary and mandibular divisions. Attacks last seconds and are triggered by light touch, chewing, talking or brushing teeth, usually from a blood vessel pressing on the nerve root.",
+ "sections": [
+  {
+   "h": "Anatomy of the trigeminal nerve",
+   "items": [
+    "Largest cranial nerve; leaves the pons as a large sensory root and a small motor root.",
+    "Trigeminal ganglion lies in Meckel's cave near the apex of the petrous temporal bone.",
+    "Ophthalmic (V1) exits via the superior orbital fissure: forehead, upper eyelid, cornea, nose.",
+    "Maxillary (V2) exits via the foramen rotundum: cheek, upper lip, upper teeth.",
+    "Mandibular (V3) exits via the foramen ovale: lower lip, chin, lower teeth, and it carries motor fibres to the muscles of mastication."
+   ]
+  },
+  {
+   "h": "Causes",
+   "items": [
+    "Compression of the nerve root near the pons by a blood vessel, most often the superior cerebellar artery.",
+    "Multiple sclerosis (demyelinating plaque); suspect in young or bilateral cases.",
+    "Tumours at the cerebellopontine angle such as meningioma or acoustic neuroma.",
+    "Often no cause is found (idiopathic)."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "items": [
+    "Paroxysms of stabbing pain lasting a fraction of a second to two minutes, in V2 or V3 territory more than V1.",
+    "Trigger zones around the nose and lips; triggers include washing, shaving, eating, talking, cold wind.",
+    "Patient may avoid touching or washing that side of the face.",
+    "Neurological examination is normal in classic cases."
+   ]
+  },
+  {
+   "h": "Key exam points",
+   "items": [
+    "Sensory loss, absent corneal reflex or weak jaw muscles suggest a secondary cause: get an MRI.",
+    "Carbamazepine is the first-line drug.",
+    "Microvascular decompression treats vascular compression; ablative options include radiofrequency rhizotomy and gamma knife.",
+    "Corneal reflex: afferent V1, efferent VII."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which nerve is involved in trigeminal neuralgia?",
+   "a": "The trigeminal nerve (cranial nerve V), most often its maxillary and mandibular divisions."
+  },
+  {
+   "q": "What triggers trigeminal neuralgia?",
+   "a": "Light touch to the face, chewing, talking, brushing teeth, shaving or a cold breeze."
+  },
+  {
+   "q": "What is the first-line treatment for trigeminal neuralgia?",
+   "a": "Carbamazepine. Surgery such as microvascular decompression is considered if drugs fail or are not tolerated."
+  },
+  {
+   "q": "What causes trigeminal neuralgia?",
+   "a": "Usually a blood vessel, typically the superior cerebellar artery, compressing the nerve root near the brainstem. Multiple sclerosis and tumours are less common causes."
+  },
+  {
+   "q": "Through which foramina do the trigeminal divisions leave the skull?",
+   "a": "V1 through the superior orbital fissure, V2 through the foramen rotundum and V3 through the foramen ovale."
+  }
+ ],
+ "related": [
+  "cranial-nerves",
+  "bells-palsy-facial-nerve",
+  "circle-of-willis"
+ ],
+ "bn": {
+  "h1": "Trigeminal neuralgia (মুখে বিদ্যুতের মতো ব্যথা)",
+  "summary": "Trigeminal neuralgia তে মুখের এক পাশে হঠাৎ তীব্র, বিদ্যুতের শকের মতো ব্যথা হয়, বেশিরভাগ maxillary আর mandibular শাখার এলাকায়। কয়েক সেকেন্ড থাকে, মুখ ছোঁয়া, চিবানো, কথা বলা বা দাঁত ব্রাশে শুরু হয়, সাধারণত কোনো রক্তনালী নার্ভ root এ চাপ দেওয়ার কারণে।"
+ }
+},
+{
+ "slug": "recurrent-laryngeal-nerve-injury",
+ "kind": "injury",
+ "title": "Recurrent laryngeal nerve injury in 3D: course and hoarseness",
+ "h1": "Recurrent laryngeal nerve injury",
+ "description": "Recurrent laryngeal nerve injury in 3D: right vs left course, thyroidectomy risk, hoarseness and stridor, intrinsic laryngeal muscles and exam points.",
+ "region": "head_neck",
+ "highlight": [
+  "Vagus nerve (X)",
+  "Inferior thyroid artery",
+  "Thyroid gland"
+ ],
+ "affected": [
+  "Posterior crico-arytenoid muscle",
+  "Lateral crico-arytenoid muscle",
+  "Transverse arytenoid muscle",
+  "External part of thyro-arytenoid muscle"
+ ],
+ "context": [
+  "Trachea",
+  "Oesophagus",
+  "Aortic arch",
+  "Right subclavian artery",
+  "Thyroid cartilage",
+  "Straight part of cricothyroid muscle",
+  "Oblique part of cricothyroid muscle",
+  "Right common carotid artery"
+ ],
+ "summary": "The recurrent laryngeal nerve is a branch of the vagus that loops under the subclavian artery on the right and the aortic arch on the left, then climbs beside the trachea to supply almost all muscles of the larynx. Damage, classically during thyroid surgery, causes a hoarse voice, and damage on both sides can cause stridor. The 3D model shows the vagus nerve; the recurrent branch itself is not drawn.",
+ "sections": [
+  {
+   "h": "Anatomy",
+   "items": [
+    "Right nerve hooks under the right subclavian artery; left nerve hooks under the arch of the aorta beside the ligamentum arteriosum.",
+    "Both ascend in the groove between trachea and oesophagus.",
+    "Near the lower pole of the thyroid each nerve is closely related to the inferior thyroid artery.",
+    "Enters the larynx below the inferior constrictor, behind the cricothyroid joint.",
+    "Supplies all intrinsic laryngeal muscles except cricothyroid (external laryngeal nerve), and sensation below the vocal folds."
+   ]
+  },
+  {
+   "h": "Causes",
+   "items": [
+    "Thyroidectomy and parathyroid surgery (most common iatrogenic cause).",
+    "Left side: aortic arch aneurysm, left hilar lung cancer, mediastinal lymph nodes, enlarged left atrium in mitral stenosis (Ortner syndrome).",
+    "Right side: apical lung cancer.",
+    "Thyroid cancer, oesophageal cancer, neck trauma, intubation."
+   ]
+  },
+  {
+   "h": "Signs",
+   "items": [
+    "Unilateral injury: hoarse, weak, breathy voice; affected cord lies near the midline (paramedian).",
+    "Bilateral injury: both cords near midline, causing stridor and breathing difficulty, an airway emergency.",
+    "Weak cough and risk of aspiration.",
+    "Laryngoscopy shows the immobile cord."
+   ]
+  },
+  {
+   "h": "Key exam points",
+   "items": [
+    "Posterior crico-arytenoid is the only abductor of the vocal cords.",
+    "The left nerve is longer and has an intrathoracic course, so it is more often affected by chest disease.",
+    "A non-recurrent laryngeal nerve can occur on the right with an aberrant right subclavian artery.",
+    "Classic teaching: ligate the inferior thyroid artery away from the gland to protect the recurrent nerve, and the superior thyroid artery close to the gland to protect the external laryngeal nerve. In practice the nerve is identified first.",
+    "External laryngeal nerve injury (branch of the superior laryngeal nerve) causes loss of high pitch and a voice that tires easily, because cricothyroid is paralysed."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the recurrent laryngeal nerve supply?",
+   "a": "All the intrinsic muscles of the larynx except cricothyroid, and sensation to the larynx below the vocal folds."
+  },
+  {
+   "q": "Why is the left recurrent laryngeal nerve longer?",
+   "a": "It loops under the aortic arch in the chest, while the right loops higher under the right subclavian artery in the root of the neck."
+  },
+  {
+   "q": "What happens if both recurrent laryngeal nerves are injured?",
+   "a": "Both vocal cords lie near the midline, narrowing the airway. The patient may develop stridor and need an urgent airway such as tracheostomy."
+  },
+  {
+   "q": "Which artery is related to the recurrent laryngeal nerve in thyroidectomy?",
+   "a": "The inferior thyroid artery, near the lower pole of the thyroid gland."
+  },
+  {
+   "q": "What is Ortner syndrome?",
+   "a": "Hoarseness from compression of the left recurrent laryngeal nerve by a greatly enlarged left atrium or pulmonary artery, classically in mitral stenosis."
+  }
+ ],
+ "related": [
+  "triangles-of-the-neck",
+  "cranial-nerves",
+  "central-line-internal-jugular-subclavian",
+  "bells-palsy-facial-nerve"
+ ],
+ "bn": {
+  "h1": "Recurrent laryngeal nerve ইনজুরি (গলা বসে যাওয়া)",
+  "summary": "Recurrent laryngeal nerve হলো vagus এর শাখা, ডানে subclavian artery আর বামে aortic arch এর নিচে ঘুরে trachea এর পাশ দিয়ে উঠে larynx এর প্রায় সব মাংসপেশি নিয়ন্ত্রণ করে। থাইরয়েড অপারেশনে বেশি ক্ষতিগ্রস্ত হয়, তখন গলা বসে যায়, দুই পাশে হলে শ্বাস নিতে কষ্ট আর stridor হয়।"
+ }
+},
+{
+ "slug": "meralgia-paresthetica",
+ "kind": "injury",
+ "title": "Meralgia paresthetica in 3D: lateral femoral cutaneous nerve",
+ "h1": "Meralgia paresthetica",
+ "description": "Meralgia paresthetica in 3D: lateral femoral cutaneous nerve trapped at the inguinal ligament near the ASIS, burning thigh numbness, causes and treatment.",
+ "region": "lower_limb",
+ "highlight": [
+  "Lateral femoral cutaneous nerve"
+ ],
+ "affected": [],
+ "context": [
+  "Inguinal ligament",
+  "Hip bone",
+  "Sartorius muscle",
+  "Iliacus muscle",
+  "Psoas major",
+  "Femoral nerve",
+  "Anterior region of thigh"
+ ],
+ "summary": "Meralgia paresthetica is burning, tingling or numbness on the outer front of the thigh caused by compression of the lateral femoral cutaneous nerve as it passes under the inguinal ligament near the anterior superior iliac spine. It is purely sensory, so there is no weakness and the knee reflex is normal.",
+ "sections": [
+  {
+   "h": "Anatomy",
+   "items": [
+    "Branch of the lumbar plexus from L2 and L3.",
+    "Emerges at the lateral border of psoas major and crosses iliacus toward the anterior superior iliac spine (ASIS).",
+    "Passes under or through the lateral end of the inguinal ligament, about 1 cm medial to the ASIS.",
+    "Purely sensory: supplies skin of the anterolateral thigh."
+   ]
+  },
+  {
+   "h": "Causes",
+   "items": [
+    "Tight belts, trousers or tool belts.",
+    "Obesity, pregnancy and weight gain.",
+    "Diabetes mellitus.",
+    "Surgery near the ASIS: iliac crest bone graft harvest, hip replacement, laparoscopic hernia repair.",
+    "Prolonged standing or walking, seat belt injury."
+   ]
+  },
+  {
+   "h": "Signs on examination",
+   "items": [
+    "Burning pain, tingling or numbness over the anterolateral thigh, often worse on standing.",
+    "Tenderness or Tinel's sign just medial to the ASIS.",
+    "Pelvic compression test may relieve symptoms.",
+    "Normal power, normal knee reflex, no back pain."
+   ]
+  },
+  {
+   "h": "Key exam points",
+   "items": [
+    "Normal knee reflex and quadriceps power distinguish it from L3 radiculopathy and femoral nerve lesions.",
+    "Treatment is conservative: loosen clothing, lose weight; local anaesthetic and steroid injection if needed.",
+    "The name means painful thigh (Greek meros, thigh)."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which nerve is affected in meralgia paresthetica?",
+   "a": "The lateral femoral cutaneous nerve of the thigh (L2-L3)."
+  },
+  {
+   "q": "Where is the nerve compressed?",
+   "a": "Under or through the inguinal ligament just medial to the anterior superior iliac spine."
+  },
+  {
+   "q": "Does meralgia paresthetica cause leg weakness?",
+   "a": "No. The nerve is purely sensory, so weakness suggests another diagnosis such as a femoral nerve or L3 root lesion."
+  },
+  {
+   "q": "What causes meralgia paresthetica?",
+   "a": "Tight belts or clothing, obesity, pregnancy, diabetes and surgery near the hip bone are common causes."
+  }
+ ],
+ "related": [
+  "femoral-triangle",
+  "inguinal-canal",
+  "femoral-nerve-block",
+  "sciatica-sciatic-nerve"
+ ],
+ "bn": {
+  "h1": "Meralgia paresthetica (উরুর বাইরে জ্বালা ও অবশ)",
+  "summary": "Lateral femoral cutaneous nerve যখন ASIS এর কাছে inguinal ligament এর নিচে চাপ খায়, তখন উরুর সামনের বাইরের দিকে জ্বালা, ঝিনঝিন বা অবশ লাগে। এটা শুধু sensory নার্ভ, তাই মাংসপেশি দুর্বল হয় না আর knee reflex স্বাভাবিক থাকে।"
+ }
+},
+{
+ "slug": "im-injection-sites",
+ "kind": "procedure",
+ "title": "IM injection sites in 3D: deltoid, gluteal and vastus lateralis",
+ "h1": "Intramuscular injection sites",
+ "description": "IM injection sites in 3D: deltoid, ventrogluteal, dorsogluteal and vastus lateralis landmarks, and the nerves at risk (axillary, radial, sciatic).",
+ "region": "lower_limb",
+ "highlight": [
+  "Acromial part of deltoid muscle",
+  "Gluteus medius muscle",
+  "Vastus lateralis muscle",
+  "Gluteus maximus muscle"
+ ],
+ "affected": [
+  "Sciatic nerve",
+  "Axillary nerve",
+  "Radial nerve",
+  "Superior gluteal nerve",
+  "Superior gluteal artery",
+  "Inferior gluteal artery"
+ ],
+ "context": [
+  "Humerus",
+  "Hip bone",
+  "Femur",
+  "Gluteus minimus muscle",
+  "Rectus femoris muscle",
+  "Iliotibial tract",
+  "Deltoid region",
+  "Gluteal region"
+ ],
+ "summary": "The main intramuscular injection sites are the deltoid, the ventrogluteal site (gluteus medius), the upper outer quadrant of the buttock and vastus lateralis in the thigh. Each is chosen to keep the needle away from major nerves and vessels: the axillary and radial nerves in the arm and the sciatic nerve in the buttock. This page is a learning aid, not a procedural guide.",
+ "sections": [
+  {
+   "h": "Landmarks",
+   "items": [
+    "Deltoid: 2.5 to 5 cm (about 2 to 3 finger breadths) below the acromion in the middle of the muscle; small volumes only.",
+    "Ventrogluteal: palm on the greater trochanter, index finger on the anterior superior iliac spine, middle finger spread along the iliac crest; inject in the V between the fingers into gluteus medius.",
+    "Dorsogluteal: upper outer quadrant of the buttock, above a line from the posterior superior iliac spine to the greater trochanter.",
+    "Vastus lateralis: middle third of the anterolateral thigh; preferred site in infants."
+   ]
+  },
+  {
+   "h": "Structures at risk",
+   "items": [
+    "Deltoid too high: subacromial bursa and shoulder joint (shoulder injury related to vaccine administration). Too low or posterior: axillary nerve and posterior circumflex humeral artery, and lower still the radial nerve in the spiral groove.",
+    "Buttock too low or medial: sciatic nerve, causing foot drop or sciatic palsy.",
+    "Superior gluteal nerve and vessels above piriformis in the dorsogluteal site.",
+    "Inferior gluteal vessels and nerve below piriformis."
+   ]
+  },
+  {
+   "h": "Anatomy tips",
+   "items": [
+    "The ventrogluteal site is free of major nerves and vessels and has thick muscle with a thin fat layer, so many guidelines prefer it over the dorsogluteal site.",
+    "Never inject into the lower or inner quadrants of the buttock.",
+    "Vastus lateralis lies lateral to rectus femoris and away from the femoral vessels.",
+    "Subcutaneous fat over the buttock is thick in many adults, so injections may not reach muscle."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "items": [
+    "Using the whole buttock as a target instead of the upper outer quadrant.",
+    "Injecting the deltoid too high (into the subacromial bursa) or too low (near the radial nerve).",
+    "Giving large volumes into the small deltoid.",
+    "Using the gluteal site in infants, whose gluteal muscles are underdeveloped."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the safest site for an IM injection?",
+   "a": "The ventrogluteal site (gluteus medius) is often considered safest because it is away from major nerves and vessels. The deltoid is common for vaccines and the vastus lateralis for infants."
+  },
+  {
+   "q": "Which nerve is at risk in gluteal injections?",
+   "a": "The sciatic nerve, if the injection is placed too low or too medial in the buttock."
+  },
+  {
+   "q": "Which nerve is at risk in deltoid injections?",
+   "a": "The axillary nerve, which winds around the surgical neck of the humerus deep to the deltoid, and the radial nerve if the injection is too low on the arm."
+  },
+  {
+   "q": "Why is vastus lateralis used in babies?",
+   "a": "It is well developed at birth, has no major nerves or vessels at the injection site, and gluteal muscles are small until a child walks."
+  }
+ ],
+ "related": [
+  "sciatica-sciatic-nerve",
+  "axillary-nerve-injury",
+  "wrist-drop",
+  "femoral-triangle"
+ ],
+ "bn": {
+  "h1": "IM ইনজেকশনের জায়গা (ডেল্টয়েড, নিতম্ব, উরু)",
+  "summary": "IM ইনজেকশনের মূল জায়গা deltoid, ventrogluteal (gluteus medius), নিতম্বের উপরের বাইরের চতুর্থাংশ আর উরুর vastus lateralis। এগুলো বাছা হয় বড় নার্ভ আর রক্তনালী এড়াতে, হাতে axillary ও radial nerve আর নিতম্বে sciatic nerve। এটা শেখার সহায়ক, procedure গাইড না।"
+ }
+},
+{
+ "slug": "lumbar-puncture",
+ "kind": "procedure",
+ "title": "Lumbar puncture anatomy in 3D: landmarks, layers and level",
+ "h1": "Lumbar puncture anatomy",
+ "description": "Lumbar puncture anatomy in 3D: why L3-L4 or L4-L5, Tuffier's line, layers the needle crosses, where the spinal cord ends, and common mistakes.",
+ "region": "abdomen_pelvis",
+ "highlight": [
+  "Cauda equina",
+  "Spinal dura",
+  "Vertebra L4",
+  "Vertebra L3",
+  "Vertebra L5"
+ ],
+ "affected": [],
+ "context": [
+  "Vertebra L1",
+  "Vertebra L2",
+  "Sacrum",
+  "Hip bone",
+  "Multifidus lumborum muscle",
+  "Interspinales lumborum muscles",
+  "Posterior root of spinal nerve"
+ ],
+ "summary": "Lumbar puncture is done at the L3-L4 or L4-L5 interspace, below the end of the spinal cord (about L1-L2 in adults), so the needle enters the CSF-filled space among the floating nerve roots of the cauda equina. The line joining the top of the iliac crests usually crosses the L4 spinous process. This page is a learning aid, not a procedural guide.",
+ "sections": [
+  {
+   "h": "Landmarks",
+   "items": [
+    "Spinal cord ends (conus medullaris) at about L1-L2 in adults and around L3 in newborns.",
+    "Subarachnoid space (dural sac) continues to about S2.",
+    "Tuffier's (intercristal) line joining the iliac crests crosses the L4 spinous process or L4-L5 interspace.",
+    "Patient curled in the lateral position or sitting leaning forward to open the interspinous spaces."
+   ]
+  },
+  {
+   "h": "Layers crossed (midline approach)",
+   "items": [
+    "Skin and subcutaneous tissue.",
+    "Supraspinous ligament, then interspinous ligament.",
+    "Ligamentum flavum (a give or pop is felt).",
+    "Epidural space with fat and veins.",
+    "Dura mater and arachnoid mater, into the subarachnoid space with CSF."
+   ]
+  },
+  {
+   "h": "Structures at risk",
+   "items": [
+    "Spinal cord if the level is too high, especially in children or if the level is misjudged.",
+    "Epidural venous plexus: bloody tap.",
+    "Nerve roots: brief shooting leg pain.",
+    "Herniation of the brain if raised intracranial pressure with a mass lesion was missed."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "items": [
+    "Misidentifying the level; landmarks can be one space out, especially in obese patients.",
+    "Not checking for raised intracranial pressure signs, anticoagulation or local skin infection first.",
+    "Angling the needle off the midline; aim slightly toward the umbilicus.",
+    "Using a large cutting needle, which raises the risk of post-dural puncture headache (worse on sitting up)."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "At what level is lumbar puncture done?",
+   "a": "At the L3-L4 or L4-L5 interspace in adults, below the end of the spinal cord."
+  },
+  {
+   "q": "Where does the spinal cord end?",
+   "a": "Around the L1-L2 vertebral level in adults and around L3 in newborns."
+  },
+  {
+   "q": "What layers does the LP needle pass through?",
+   "a": "Skin, subcutaneous tissue, supraspinous ligament, interspinous ligament, ligamentum flavum, epidural space, dura and arachnoid, into the subarachnoid space."
+  },
+  {
+   "q": "What is Tuffier's line?",
+   "a": "The line joining the highest points of the iliac crests. It usually crosses the L4 spinous process and is used to find the LP level."
+  },
+  {
+   "q": "Why does headache occur after lumbar puncture?",
+   "a": "CSF leaks through the dural hole and lowers CSF pressure, pulling on pain-sensitive structures. It is worse when upright and better lying flat."
+  }
+ ],
+ "related": [
+  "sciatica-sciatic-nerve",
+  "cranial-nerves",
+  "femoral-nerve-block",
+  "central-line-internal-jugular-subclavian"
+ ],
+ "bn": {
+  "h1": "Lumbar puncture এর অ্যানাটমি",
+  "summary": "Lumbar puncture করা হয় L3-L4 বা L4-L5 এর ফাঁকে, প্রাপ্তবয়স্কে spinal cord শেষ হয় L1-L2 তে, তাই সুঁই cord এর নিচে cauda equina এর ভাসমান root এর মধ্যে CSF এ ঢোকে। দুই iliac crest এর উপরের দিক যোগ করা লাইন সাধারণত L4 spinous process এর উপর দিয়ে যায়। এটা শেখার সহায়ক, procedure গাইড না।"
+ }
+},
+{
+ "slug": "central-line-internal-jugular-subclavian",
+ "kind": "procedure",
+ "title": "Central line anatomy in 3D: internal jugular and subclavian vein",
+ "h1": "Central line anatomy: internal jugular and subclavian",
+ "description": "Central venous catheter anatomy in 3D: internal jugular and subclavian vein landmarks, carotid and pleura at risk, why the right side is preferred.",
+ "region": "head_neck",
+ "highlight": [
+  "Internal jugular vein",
+  "Right subclavian vein",
+  "Right brachiocephalic vein",
+  "Superior vena cava"
+ ],
+ "affected": [
+  "Right common carotid artery",
+  "Right subclavian artery",
+  "Pleura",
+  "Superior lobe of right lung",
+  "Vagus nerve (X)"
+ ],
+ "context": [
+  "Sternocleidomastoid muscle",
+  "Clavicle",
+  "First rib",
+  "Scalenus anterior muscle",
+  "External jugular vein",
+  "Right atrium"
+ ],
+ "summary": "Central lines are usually placed in the internal jugular vein in the neck or the subclavian vein under the clavicle, with the tip sitting near where the superior vena cava meets the right atrium. The carotid artery, subclavian artery and the top of the lung lie right next to these veins. Ultrasound guidance is standard for the jugular route. This page is a learning aid, not a procedural guide.",
+ "sections": [
+  {
+   "h": "Landmarks",
+   "items": [
+    "Internal jugular vein runs in the carotid sheath, lateral to the common carotid artery, with the vagus nerve behind and between them.",
+    "Classic central approach: apex of the triangle formed by the sternal and clavicular heads of sternocleidomastoid and the clavicle, needle aimed toward the ipsilateral nipple.",
+    "Subclavian vein lies behind the medial clavicle, in front of scalenus anterior; the subclavian artery lies behind the muscle.",
+    "Infraclavicular subclavian approach: just below the clavicle at the junction of its medial and middle thirds, aiming at the sternal notch.",
+    "Catheter tip should lie in the lower superior vena cava or at the cavo-atrial junction."
+   ]
+  },
+  {
+   "h": "Structures at risk",
+   "items": [
+    "Carotid artery puncture (jugular route) and subclavian artery puncture (subclavian route).",
+    "Pleura and lung apex: pneumothorax, commoner with the subclavian route.",
+    "Thoracic duct on the left side.",
+    "Brachial plexus and vagus nerve; air embolism if the hub is open with the patient sitting up.",
+    "Guidewire in the right heart may trigger arrhythmias."
+   ]
+  },
+  {
+   "h": "Anatomy tips",
+   "items": [
+    "Right internal jugular is preferred: straight path to the SVC, no thoracic duct, and the lung apex is lower.",
+    "Head-down tilt fills the vein and reduces the risk of air embolism.",
+    "Turning the head far to the opposite side can bring the vein over the carotid artery.",
+    "Subclavian route has the lowest infection rate but cannot be compressed if it bleeds."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "items": [
+    "Going too medial into the carotid artery.",
+    "Going too deep or too steep near the lung apex.",
+    "Not confirming venous placement before dilating.",
+    "Not checking the tip position and excluding pneumothorax with an X-ray afterwards."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why is the right internal jugular vein preferred for central lines?",
+   "a": "It runs in an almost straight line to the superior vena cava, the thoracic duct is on the left, and the dome of the right pleura is lower."
+  },
+  {
+   "q": "What is the relation of the internal jugular vein to the carotid artery?",
+   "a": "The internal jugular vein lies lateral to the common carotid artery inside the carotid sheath, with the vagus nerve behind and between them."
+  },
+  {
+   "q": "Where should the tip of a central line be?",
+   "a": "In the lower superior vena cava or at the junction of the superior vena cava with the right atrium."
+  },
+  {
+   "q": "Which central line route has the highest risk of pneumothorax?",
+   "a": "The subclavian route, because the vein lies close to the dome of the pleura over the first rib."
+  },
+  {
+   "q": "What separates the subclavian vein from the subclavian artery?",
+   "a": "The scalenus anterior muscle: the vein passes in front of it and the artery behind it."
+  }
+ ],
+ "related": [
+  "triangles-of-the-neck",
+  "recurrent-laryngeal-nerve-injury",
+  "chest-drain-triangle-of-safety",
+  "axilla",
+  "brachial-plexus"
+ ],
+ "bn": {
+  "h1": "Central line এর অ্যানাটমি (ইন্টারনাল জুগুলার ও সাবক্লেভিয়ান)",
+  "summary": "Central line সাধারণত গলার internal jugular vein বা clavicle এর নিচের subclavian vein এ দেওয়া হয়, টিপ থাকে superior vena cava আর right atrium এর সংযোগের কাছে। এই শিরাগুলোর ঠিক পাশে carotid artery, subclavian artery আর ফুসফুসের চূড়া থাকে, তাই jugular এর জন্য ultrasound guidance এখন নিয়ম। এটা শেখার সহায়ক, procedure গাইড না।"
+ }
+},
+{
+ "slug": "venepuncture-cubital-fossa",
+ "kind": "procedure",
+ "title": "Venepuncture anatomy in 3D: median cubital vein, cubital fossa",
+ "h1": "Venepuncture at the cubital fossa",
+ "description": "Venepuncture anatomy in 3D: median cubital, cephalic and basilic veins, the bicipital aponeurosis, and the brachial artery and median nerve at risk.",
+ "region": "upper_limb",
+ "highlight": [
+  "Median cubital vein",
+  "Cephalic vein",
+  "Basilic vein",
+  "Median antebrachial vein"
+ ],
+ "affected": [
+  "Brachial artery",
+  "Median nerve",
+  "Lateral antebrachial cutaneous nerve",
+  "Medial antebrachial cutaneous nerve"
+ ],
+ "context": [
+  "Cubital fossa",
+  "Humerus",
+  "Radius",
+  "Ulna",
+  "Brachioradialis muscle",
+  "Superficial head of pronator teres",
+  "Long head of biceps brachii",
+  "Brachialis muscle"
+ ],
+ "summary": "The median cubital vein at the front of the elbow is the usual vein for taking blood, because it is large, superficial and separated from the brachial artery and median nerve by the bicipital aponeurosis. It joins the cephalic vein on the thumb side to the basilic vein on the little finger side. This page is a learning aid, not a procedural guide.",
+ "sections": [
+  {
+   "h": "Landmarks",
+   "items": [
+    "Cephalic vein runs up the lateral (thumb) side; basilic vein up the medial side.",
+    "Median cubital vein crosses the cubital fossa obliquely from cephalic (below, lateral) to basilic (above, medial).",
+    "Bicipital aponeurosis lies deep to the median cubital vein and protects the brachial artery and median nerve.",
+    "Vein patterns vary; some people have an M-shaped pattern with a median antebrachial vein dividing into two branches."
+   ]
+  },
+  {
+   "h": "Structures at risk",
+   "items": [
+    "Brachial artery: bright red pulsatile blood means arterial puncture; withdraw and press firmly.",
+    "Median nerve, medial to the brachial artery, deep to the aponeurosis: sudden electric pain down the forearm.",
+    "Lateral antebrachial cutaneous nerve beside the cephalic vein; medial antebrachial cutaneous nerve beside the basilic vein.",
+    "Haematoma from going through the back wall of the vein."
+   ]
+  },
+  {
+   "h": "Anatomy tips",
+   "items": [
+    "Median cubital vein is the first choice; cephalic vein is the second choice.",
+    "Basilic vein is the riskiest because it lies near the brachial artery and median nerve.",
+    "A tourniquet about 7 to 10 cm (4 to 5 finger widths) above the puncture site fills the veins without blocking arterial flow.",
+    "A shallow needle angle (30 degrees or less) keeps the needle superficial."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "items": [
+    "Probing deeply or sideways when the vein is missed.",
+    "Choosing the medial basilic vein when a lateral vein is available.",
+    "Leaving the tourniquet on for more than about a minute, which causes haemoconcentration and affects some results.",
+    "Not pressing long enough after removing the needle."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which vein is used for venepuncture?",
+   "a": "Most often the median cubital vein in the cubital fossa. The cephalic vein and veins on the back of the hand are alternatives."
+  },
+  {
+   "q": "What protects the brachial artery during venepuncture?",
+   "a": "The bicipital aponeurosis, a flat tendon sheet from biceps that lies between the median cubital vein and the brachial artery and median nerve."
+  },
+  {
+   "q": "Which nerve can be injured during venepuncture?",
+   "a": "The median nerve if the needle goes deep and medial, and the cutaneous nerves of the forearm that run beside the superficial veins."
+  },
+  {
+   "q": "What are the contents of the cubital fossa?",
+   "a": "From lateral to medial: the biceps tendon, the brachial artery and the median nerve, with the radial nerve at the lateral edge."
+  }
+ ],
+ "related": [
+  "cubital-fossa",
+  "radial-artery-abg-allen-test",
+  "carpal-tunnel-syndrome",
+  "ape-hand-median-nerve-injury"
+ ],
+ "bn": {
+  "h1": "কনুইয়ে রক্ত নেওয়া (Venepuncture) এর অ্যানাটমি",
+  "summary": "কনুইয়ের সামনের median cubital vein থেকেই সাধারণত রক্ত নেওয়া হয়, কারণ এটা বড়, চামড়ার কাছে, আর bicipital aponeurosis এটাকে নিচের brachial artery ও median nerve থেকে আলাদা রাখে। এই শিরা বুড়ো আঙুলের দিকের cephalic vein কে কনিষ্ঠার দিকের basilic vein এর সাথে যুক্ত করে। এটা শেখার সহায়ক, procedure গাইড না।"
+ }
+},
+{
+ "slug": "chest-drain-triangle-of-safety",
+ "kind": "procedure",
+ "title": "Chest drain triangle of safety in 3D: borders and anatomy",
+ "h1": "Chest drain: the triangle of safety",
+ "description": "Triangle of safety for chest drain in 3D: borders (pectoralis major, latissimus dorsi, 5th intercostal space), neurovascular bundle and structures at risk.",
+ "region": "thorax",
+ "highlight": [
+  "Latissimus dorsi muscle",
+  "Sternocostal head of pectoralis major muscle",
+  "Fifth rib",
+  "Sixth rib"
+ ],
+ "affected": [
+  "Intercostal nerves",
+  "Posterior intercostal arteries",
+  "Long thoracic nerve",
+  "Diaphragm",
+  "Liver"
+ ],
+ "context": [
+  "Serratus anterior muscle",
+  "External intercostal muscles",
+  "Internal intercostal muscles",
+  "Innermost intercostal muscles",
+  "Pleura",
+  "Inferior lobe of right lung",
+  "Fourth rib",
+  "Lateral region of thorax"
+ ],
+ "summary": "The triangle of safety is the area on the side of the chest used for chest drain insertion: bounded by the lateral edge of pectoralis major, the front edge of latissimus dorsi and a line at the level of the nipple (fifth intercostal space), with its apex below the armpit. The drain goes just over the top of the rib below to avoid the vessels and nerve under each rib. This page is a learning aid, not a procedural guide.",
+ "sections": [
+  {
+   "h": "Landmarks",
+   "items": [
+    "Anterior border: lateral edge of pectoralis major.",
+    "Posterior border: anterior edge of latissimus dorsi.",
+    "Inferior border: horizontal line at about the level of the nipple, the fifth intercostal space (the nipple is an unreliable landmark in women).",
+    "Apex: just below the axilla.",
+    "Usual entry: fourth or fifth intercostal space, just anterior to the mid-axillary line."
+   ]
+  },
+  {
+   "h": "Structures at risk",
+   "items": [
+    "Intercostal vein, artery and nerve in the costal groove on the lower border of each rib (VAN, from above down).",
+    "Long thoracic nerve running down serratus anterior at about the mid-axillary line, if the drain is placed too far back.",
+    "Diaphragm, liver (right) and spleen (left) if the drain is placed too low.",
+    "Lung, heart and great vessels if a trocar is pushed in with force."
+   ]
+  },
+  {
+   "h": "Steps (anatomy view)",
+   "items": [
+    "Skin and subcutaneous fat, then serratus anterior.",
+    "External, internal and innermost intercostal muscles, entering just above the upper border of the rib below.",
+    "Parietal pleura, then the pleural cavity, confirmed by blunt finger sweep.",
+    "Tube directed toward the apex for air and toward the base for fluid."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "items": [
+    "Inserting too low, below the nipple line, risking abdominal organs.",
+    "Going along the lower border of the rib and injuring the neurovascular bundle.",
+    "Inserting too posteriorly, where the tube kinks when the patient lies down and the long thoracic nerve is at risk.",
+    "Using a sharp trocar for large drains instead of blunt dissection."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What are the borders of the triangle of safety?",
+   "a": "The lateral border of pectoralis major in front, the anterior border of latissimus dorsi behind, a horizontal line at the nipple level (fifth intercostal space) below, and the apex just below the axilla."
+  },
+  {
+   "q": "Why is the chest drain inserted above the rib?",
+   "a": "The intercostal vein, artery and nerve run in the groove under the lower border of each rib, so passing over the upper border of the rib below avoids them."
+  },
+  {
+   "q": "In which intercostal space is a chest drain inserted?",
+   "a": "Usually the fourth or fifth intercostal space just anterior to the mid-axillary line, within the triangle of safety."
+  },
+  {
+   "q": "What is the order of the intercostal neurovascular bundle?",
+   "a": "From above down: vein, artery, nerve (VAN), lying between the internal and innermost intercostal muscles."
+  }
+ ],
+ "related": [
+  "winged-scapula",
+  "central-line-internal-jugular-subclavian",
+  "axilla",
+  "lumbar-puncture"
+ ],
+ "bn": {
+  "h1": "Chest drain এর triangle of safety",
+  "summary": "Triangle of safety হলো বুকের পাশে chest drain দেওয়ার জায়গা, সামনে pectoralis major এর বাইরের কিনারা, পেছনে latissimus dorsi এর সামনের কিনারা, নিচে নিপলের লেভেল (পঞ্চম intercostal space), আর চূড়া বগলের ঠিক নিচে। নিচের রিবের উপরের কিনারা ঘেঁষে ঢোকানো হয়, যাতে রিবের নিচের নার্ভ আর রক্তনালী বাঁচে। এটা শেখার সহায়ক, procedure গাইড না।"
+ }
+},
+{
+ "slug": "radial-artery-abg-allen-test",
+ "kind": "procedure",
+ "title": "Radial artery ABG and Allen test in 3D: wrist anatomy",
+ "h1": "Radial artery puncture (ABG) and Allen's test",
+ "description": "Arterial blood gas anatomy in 3D: radial artery at the wrist, palmar arches, the modified Allen's test, nearby nerves and common mistakes.",
+ "region": "upper_limb",
+ "highlight": [
+  "Radial artery",
+  "Ulnar artery",
+  "Superficial palmar arch",
+  "Deep palmar arch"
+ ],
+ "affected": [
+  "Median nerve",
+  "Superficial branch of radial nerve",
+  "Palmar carpal branch of radial artery"
+ ],
+ "context": [
+  "Radius",
+  "Scaphoid bone",
+  "Flexor carpi radialis",
+  "Brachioradialis muscle",
+  "Ulna",
+  "Pisiform bone",
+  "Anterior region of wrist"
+ ],
+ "summary": "Arterial blood gas samples are usually taken from the radial artery at the wrist, where it lies just under the skin, lateral to the flexor carpi radialis tendon and against the lower end of the radius. Before puncture, the modified Allen's test checks that the ulnar artery can supply the hand through the palmar arches. This page is a learning aid, not a procedural guide.",
+ "sections": [
+  {
+   "h": "Landmarks",
+   "items": [
+    "Radial pulse is felt at the wrist lateral to the flexor carpi radialis tendon, on the distal radius.",
+    "The bone behind the artery allows easy palpation and compression afterwards.",
+    "Wrist slightly extended over a small roll brings the artery closer to the surface.",
+    "Ulnar artery is felt lateral to the flexor carpi ulnaris tendon, near the pisiform."
+   ]
+  },
+  {
+   "h": "Modified Allen's test",
+   "items": [
+    "Patient clenches the fist; examiner compresses both radial and ulnar arteries.",
+    "Hand is opened, without overextending the fingers, and looks pale.",
+    "Pressure on the ulnar artery is released while the radial stays compressed.",
+    "Colour should return within about 5 to 15 seconds (cut-offs vary between sources), showing good ulnar collateral flow.",
+    "Colour that does not return in that time suggests poor ulnar collateral flow: choose another site."
+   ]
+  },
+  {
+   "h": "Structures at risk",
+   "items": [
+    "Median nerve, medial to the flexor carpi radialis tendon.",
+    "Superficial branch of the radial nerve over the lateral wrist.",
+    "The artery itself: haematoma, spasm, thrombosis and rarely hand ischaemia."
+   ]
+  },
+  {
+   "h": "Common mistakes",
+   "items": [
+    "Puncturing too medially toward the median nerve.",
+    "Skipping the collateral circulation check.",
+    "Not pressing firmly for at least five minutes afterwards (longer with anticoagulants).",
+    "Repeated attempts at the same spot, causing spasm and haematoma."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why is the radial artery used for ABG?",
+   "a": "It is superficial, easy to feel against the radius, easy to compress afterwards, and the hand has a backup supply from the ulnar artery."
+  },
+  {
+   "q": "What is Allen's test?",
+   "a": "A bedside check of the hand's collateral blood supply: both wrist arteries are compressed, then the ulnar artery is released to see whether colour returns quickly to the palm."
+  },
+  {
+   "q": "Which palmar arch is formed mainly by the ulnar artery?",
+   "a": "The superficial palmar arch. The deep palmar arch is formed mainly by the radial artery."
+  },
+  {
+   "q": "Where is the radial pulse felt?",
+   "a": "At the front of the wrist, lateral to the flexor carpi radialis tendon. It can also be felt in the anatomical snuffbox."
+  }
+ ],
+ "related": [
+  "anatomical-snuffbox",
+  "carpal-tunnel",
+  "venepuncture-cubital-fossa",
+  "carpal-tunnel-syndrome",
+  "cubital-fossa"
+ ],
+ "bn": {
+  "h1": "Radial artery থেকে ABG ও Allen's test",
+  "summary": "ABG সাধারণত কব্জির radial artery থেকে নেওয়া হয়, এখানে এটা চামড়ার ঠিক নিচে, flexor carpi radialis tendon এর বাইরের পাশে, radius এর উপর থাকে। সুঁই দেওয়ার আগে modified Allen's test দিয়ে দেখা হয় ulnar artery palmar arch দিয়ে হাতে রক্ত দিতে পারে কিনা। এটা শেখার সহায়ক, procedure গাইড না।"
+ }
+},
+{
+ "slug": "femoral-nerve-block",
+ "kind": "procedure",
+ "title": "Femoral nerve block anatomy in 3D: femoral triangle landmarks",
+ "h1": "Femoral nerve block anatomy",
+ "description": "Femoral nerve block anatomy in 3D: femoral nerve lateral to the femoral artery under fascia iliaca, NAVY order, uses for hip fracture and risks.",
+ "region": "lower_limb",
+ "highlight": [
+  "Femoral nerve",
+  "Anterior cutaneous branches of femoral nerve",
+  "Saphenous nerve"
+ ],
+ "affected": [
+  "Femoral artery",
+  "Femoral vein"
+ ],
+ "context": [
+  "Inguinal ligament",
+  "Iliacus muscle",
+  "Psoas major",
+  "Sartorius muscle",
+  "Adductor longus",
+  "Pectineus muscle",
+  "Rectus femoris muscle",
+  "Femur",
+  "Hip bone",
+  "Femoral triangle"
+ ],
+ "summary": "In a femoral nerve block, local anaesthetic is placed around the femoral nerve just below the inguinal ligament, where it lies lateral to the femoral artery under the fascia iliaca. It numbs the front of the thigh and is widely used for pain relief in hip and femur fractures. This page is a learning aid, not a procedural guide.",
+ "sections": [
+  {
+   "h": "Landmarks",
+   "items": [
+    "Femoral triangle: inguinal ligament above, medial border of sartorius laterally, medial border of adductor longus medially.",
+    "Order from lateral to medial: Nerve, Artery, Vein, (Y-fronts / empty space and lymphatics): NAVY.",
+    "Nerve lies outside the femoral sheath, in the groove between iliacus and psoas major, deep to the fascia iliaca.",
+    "Landmark technique: about 1 to 2 cm lateral to the femoral pulse just below the inguinal ligament; ultrasound is now preferred."
+   ]
+  },
+  {
+   "h": "Structures at risk",
+   "items": [
+    "Femoral artery and vein: intravascular injection and local anaesthetic toxicity.",
+    "Nerve itself if injected under high pressure.",
+    "Quadriceps weakness after the block increases fall risk."
+   ]
+  },
+  {
+   "h": "Anatomy tips",
+   "items": [
+    "Femoral nerve (L2 to L4) supplies quadriceps, sartorius, pectineus and iliacus, skin of the anterior thigh and, via the saphenous nerve, the medial leg.",
+    "Fascia iliaca block spreads anaesthetic under the fascia to reach the femoral and often the lateral femoral cutaneous nerve.",
+    "Always aspirate before injecting."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is the femoral nerve in relation to the femoral artery?",
+   "a": "Lateral to it, just below the inguinal ligament, and outside the femoral sheath."
+  },
+  {
+   "q": "What is a femoral nerve block used for?",
+   "a": "Pain relief for fractured neck or shaft of femur and for knee and thigh surgery."
+  },
+  {
+   "q": "What does NAVY stand for?",
+   "a": "The lateral to medial order in the femoral triangle: femoral Nerve, Artery, Vein, then the empty space (femoral canal) containing lymphatics."
+  },
+  {
+   "q": "What does the femoral nerve supply?",
+   "a": "Quadriceps femoris, sartorius and pectineus, the skin of the front of the thigh, and the medial leg through the saphenous nerve."
+  }
+ ],
+ "related": [
+  "femoral-triangle",
+  "meralgia-paresthetica",
+  "inguinal-canal",
+  "im-injection-sites"
+ ],
+ "bn": {
+  "h1": "Femoral nerve block এর অ্যানাটমি",
+  "summary": "Femoral nerve block এ inguinal ligament এর ঠিক নিচে femoral nerve এর চারপাশে local anaesthetic দেওয়া হয়, এখানে নার্ভ femoral artery এর বাইরের পাশে fascia iliaca এর নিচে থাকে। এতে উরুর সামনের দিক অবশ হয়, হিপ আর femur ভাঙায় ব্যথা কমাতে খুব ব্যবহার হয়। এটা শেখার সহায়ক, procedure গাইড না।"
+ }
+}
+]

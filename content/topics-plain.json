@@ -1,0 +1,812 @@
+{
+ "wrist-drop": {
+  "title": "Wrist drop: when the hand can't lift at the wrist",
+  "summary": "Wrist drop means the hand hangs down limply and you cannot lift it back at the wrist or straighten the fingers. It happens when the radial nerve, which runs around the back of the upper arm bone, is pressed or hurt, for example by a broken arm or by sleeping with the arm hung over a chair.",
+  "points": [
+   "The hand flops down and you cannot bend it back or straighten your fingers at the knuckles.",
+   "There may be a numb patch on the back of the hand near the thumb.",
+   "Gripping feels weak because the wrist cannot be held steady.",
+   "See a doctor promptly if your hand suddenly droops after an injury, a broken arm or sleeping in an odd position."
+  ]
+ },
+ "claw-hand": {
+  "title": "Claw hand: when the ring and little fingers curl up",
+  "summary": "Claw hand is when the ring and little fingers bend into a hook shape and cannot be fully straightened. It happens when the ulnar nerve, which controls many small muscles in the hand, is damaged, often by a cut at the wrist or an injury near the elbow.",
+  "points": [
+   "The ring and little fingers curl, while their knuckles are pulled back.",
+   "The little finger and half of the ring finger may feel numb.",
+   "Fine tasks like buttoning or writing become clumsy and grip is weak.",
+   "See a doctor if your fingers start to curl, feel numb or get weaker, especially after a cut or elbow injury."
+  ]
+ },
+ "carpal-tunnel-syndrome": {
+  "title": "Carpal tunnel syndrome: tingling fingers from a squeezed wrist nerve",
+  "summary": "Carpal tunnel syndrome happens when a nerve (the median nerve) is squeezed in a narrow tunnel at the front of the wrist. It causes tingling, numbness or pain in the thumb and first fingers, often worse at night. It is common and often linked to pregnancy, diabetes, thyroid problems or repeated wrist use.",
+  "points": [
+   "Tingling or numbness in the thumb, index, middle and half of the ring finger.",
+   "Symptoms often wake you at night; shaking the hand may help.",
+   "Over time grip can weaken and the muscle at the base of the thumb can shrink.",
+   "See a doctor if tingling is getting worse, does not go away or keeps coming back, or your hand feels weak."
+  ]
+ },
+ "ape-hand-median-nerve-injury": {
+  "title": "Ape hand: when the thumb can't reach across the palm",
+  "summary": "Ape hand is a flat-looking hand where the thumb lies in line with the fingers and cannot move across the palm to touch the other fingertips. It happens when the median nerve is badly damaged, for example by a deep cut at the wrist or an injury near the elbow. If the injury is high up, the index and middle fingers stay straight when you try to make a fist.",
+  "points": [
+   "The fleshy pad at the base of the thumb becomes flat or thin.",
+   "Pinching, holding a pen or picking up small things becomes hard.",
+   "The thumb side of the palm and the first fingers may feel numb.",
+   "See a doctor urgently after any deep cut at the wrist or forearm, even if it looks small."
+  ]
+ },
+ "erbs-palsy": {
+  "title": "Erb's palsy: a weak arm after a nerve stretch at the neck",
+  "summary": "Erb's palsy is weakness of the shoulder and upper arm caused by stretching of the upper nerves that run from the neck to the arm. It most often happens to a baby during a difficult birth, or to adults after a fall or bike accident that pulls the head and shoulder apart. Many babies recover over the first months, but some need treatment, so early checking matters.",
+  "points": [
+   "The arm hangs by the side, turned inward, with the palm facing backward (the 'waiter's tip' look).",
+   "The shoulder cannot be lifted and the elbow does not bend well.",
+   "The outer side of the arm may feel numb.",
+   "See a doctor if a newborn does not move one arm, or after any accident that leaves an arm weak."
+  ]
+ },
+ "klumpke-palsy": {
+  "title": "Klumpke palsy: a weak, clawed hand after an upward arm pull",
+  "summary": "Klumpke palsy is damage to the lowest nerves of the arm network (the brachial plexus), usually when the arm is pulled hard upward, such as grabbing something during a fall or during a difficult birth. The small muscles of the hand stop working, so the hand becomes weak and claw-shaped.",
+  "points": [
+   "The fingers curl into a claw and the hand is very weak.",
+   "The inner side of the forearm and hand may feel numb.",
+   "Sometimes the eyelid on the same side droops and the pupil looks smaller.",
+   "See a doctor promptly if a baby's hand stays floppy or an adult's hand goes weak after an arm injury."
+  ]
+ },
+ "winged-scapula": {
+  "title": "Winged scapula: when the shoulder blade sticks out",
+  "summary": "A winged scapula is when the inner edge of the shoulder blade sticks out from the back like a small wing. It usually happens when the nerve to a chest-wall muscle (serratus anterior) that holds the shoulder blade against the ribs is hurt, for example by heavy lifting, sport, a blow or surgery near the armpit.",
+  "points": [
+   "The shoulder blade pokes out, most clearly when pushing against a wall.",
+   "It may be hard to lift the arm fully above the head.",
+   "The shoulder can ache or tire quickly.",
+   "See a doctor if your shoulder blade starts to stick out or you can't raise your arm properly."
+  ]
+ },
+ "axillary-nerve-injury": {
+  "title": "Axillary nerve injury: can't lift the arm out to the side",
+  "summary": "The axillary nerve wraps around the top of the upper arm bone and powers the rounded shoulder muscle (deltoid). It can be hurt when the shoulder dislocates or the top of the arm bone breaks. The arm then becomes hard to lift sideways and a patch of skin on the outer shoulder may go numb.",
+  "points": [
+   "Weakness when lifting the arm out to the side.",
+   "A numb patch on the outer upper arm, about where a badge would be sewn on a sleeve.",
+   "The rounded shape of the shoulder may flatten over time.",
+   "See a doctor after a shoulder dislocation or broken arm if the shoulder feels weak or the skin is numb."
+  ]
+ },
+ "cubital-tunnel-syndrome": {
+  "title": "Cubital tunnel syndrome: the 'funny bone' nerve squeezed at the elbow",
+  "summary": "Cubital tunnel syndrome happens when the ulnar nerve, the 'funny bone' nerve on the inner side of the elbow, is squeezed or stretched. Leaning on the elbow or keeping it bent for a long time, such as holding a phone or sleeping with arms bent, can make it worse.",
+  "points": [
+   "Tingling or numbness in the little finger and ring finger.",
+   "Symptoms are often worse when the elbow is bent for a long time.",
+   "Later the hand may feel weak or clumsy, with trouble gripping.",
+   "See a doctor if tingling lasts or your hand gets weak or thin between the thumb and index finger."
+  ]
+ },
+ "foot-drop": {
+  "title": "Foot drop: when the front of the foot drags",
+  "summary": "Foot drop means you cannot lift the front of your foot, so the toes catch or drag when you walk. It is often caused by pressure on a nerve just below the outer side of the knee (the common fibular nerve), for example from crossing the legs a lot, a tight plaster cast or a knee injury. It can also come from back or brain problems.",
+  "points": [
+   "The toes drag or catch, so you lift the knee high to step.",
+   "The foot may slap down on the floor with each step.",
+   "The top of the foot and outer lower leg may feel numb.",
+   "See a doctor if you cannot lift your foot; get emergency help if it comes with face or arm weakness or loss of bladder control."
+  ]
+ },
+ "sciatica-sciatic-nerve": {
+  "title": "Sciatica: pain running down the back of the leg",
+  "summary": "Sciatica is pain that travels from the lower back or buttock down the back of the leg, sometimes to the foot. It usually happens when a slipped (bulging) disc in the lower back presses on a nerve root that forms the sciatic nerve, the largest nerve in the body. It usually gets better in a few weeks to a few months.",
+  "points": [
+   "Sharp, burning or shooting pain from the buttock down the leg, usually one side.",
+   "Tingling, numbness or weakness in the leg or foot.",
+   "Pain may get worse with sitting, coughing or sneezing.",
+   "Get emergency help for numbness around the bottom or genitals, loss of bladder or bowel control, or symptoms in both legs."
+  ]
+ },
+ "bells-palsy-facial-nerve": {
+  "title": "Bell's palsy: sudden weakness on one side of the face",
+  "summary": "Bell's palsy is sudden weakness or drooping of one side of the face, usually developing over a few hours to a few days. It happens when the facial nerve, which moves the face muscles, becomes swollen. Most people get better within 6 months, but some do not recover fully. A stroke can look similar, so the face must be checked quickly.",
+  "points": [
+   "One side of the face droops: the mouth sags and the eye may not close.",
+   "You may not be able to wrinkle the forehead on that side.",
+   "Drooling, a dry eye, changed taste or sensitivity to loud sounds can occur.",
+   "Call emergency services for sudden face drooping with arm weakness or speech trouble. Any face droop needs a doctor urgently."
+  ]
+ },
+ "trigeminal-neuralgia": {
+  "title": "Trigeminal neuralgia: sudden electric-shock pain in the face",
+  "summary": "Trigeminal neuralgia causes short, very severe stabbing or electric-shock pain on one side of the face. It comes from the trigeminal nerve, which carries feeling from the face, often because a blood vessel presses on it. Attacks last from a few seconds to about 2 minutes but can repeat many times a day.",
+  "points": [
+   "Sudden shock-like pain in the cheek, jaw, teeth, gums or lips, usually on one side.",
+   "Attacks can be set off by light touch, chewing, talking, brushing teeth or a breeze.",
+   "Between attacks you may feel fine.",
+   "See a doctor if you have repeated sharp face pain; it is often mistaken for tooth pain."
+  ]
+ },
+ "recurrent-laryngeal-nerve-injury": {
+  "title": "Voice box nerve injury: a hoarse voice after neck surgery",
+  "summary": "The recurrent laryngeal nerve is a small nerve that controls the voice box (larynx). It branches off low in the neck or upper chest and loops back up beside the windpipe, close to the thyroid gland. If it is damaged, often during thyroid or neck surgery, the voice becomes hoarse or weak.",
+  "points": [
+   "A hoarse, breathy or weak voice.",
+   "Coughing or choking when drinking.",
+   "If both sides are affected, noisy or difficult breathing can happen.",
+   "See a doctor if hoarseness lasts more than 3 weeks; get emergency help for noisy or difficult breathing."
+  ]
+ },
+ "meralgia-paresthetica": {
+  "title": "Meralgia paresthetica: burning numbness on the outer thigh",
+  "summary": "Meralgia paresthetica is burning, tingling or numbness on the outer front of the thigh. It happens when a skin nerve is squeezed as it passes near the hip bone at the groin. Tight belts or clothing, weight gain and pregnancy are common triggers. It affects feeling only, not strength.",
+  "points": [
+   "Burning, tingling or numbness on the outer side of the thigh.",
+   "Usually on one side and worse after standing or walking.",
+   "The leg is not weak.",
+   "See a doctor if it does not settle, gets worse or comes with leg weakness or back pain."
+  ]
+ },
+ "im-injection-sites": {
+  "title": "Where injections into muscle are given, and why",
+  "summary": "Some vaccines and medicines are injected into a muscle. Nurses and doctors choose places such as the upper arm, the side of the hip or the outer thigh because these muscles are large and far from big nerves and blood vessels. This page is for learning only, not a guide to giving injections.",
+  "points": [
+   "The upper arm muscle (deltoid) is used for many vaccines.",
+   "The side of the hip and the outer thigh are used for larger amounts, and the thigh for babies.",
+   "Sites are picked to avoid big nerves, such as the large nerve in the buttock.",
+   "See a doctor if an injection site becomes very swollen, hot, red or painful, or the leg feels numb or weak."
+  ]
+ },
+ "lumbar-puncture": {
+  "title": "Lumbar puncture (spinal tap): what happens in your lower back",
+  "summary": "A lumbar puncture is a test where a thin needle is placed between the bones of the lower back to collect some of the fluid around the brain and spinal cord (CSF, cerebrospinal fluid). It is done below where the spinal cord ends, so the cord itself is not touched. This page is for learning only.",
+  "points": [
+   "It helps diagnose infections like meningitis, bleeding and some nerve diseases.",
+   "You lie curled on your side or sit bent forward to open the gaps between the bones.",
+   "A headache afterwards is common and usually goes away after a few days.",
+   "Get urgent medical help for a headache that won't go away or a fever; get emergency help for leg numbness or weakness."
+  ]
+ },
+ "central-line-internal-jugular-subclavian": {
+  "title": "Central line: a thin tube into a big vein near the heart",
+  "summary": "A central line is a thin tube placed into a large vein in the neck or under the collarbone, with its tip near the heart. It lets doctors give strong medicines, fluids or nutrition and take blood easily. It is usually put in using an ultrasound scan to guide the needle. This page is for learning only.",
+  "points": [
+   "Used in very ill patients, for chemotherapy or for long treatments.",
+   "The vein lies near a big artery and the top of the lung, so care is needed.",
+   "The skin around the line should be kept clean and dry.",
+   "Tell your care team quickly about fever, redness, swelling or pain at the line, or sudden breathlessness."
+  ]
+ },
+ "venepuncture-cubital-fossa": {
+  "title": "Why blood is usually taken from the inside of the elbow",
+  "summary": "When you have a blood test, the needle usually goes into a vein at the bend of the elbow. This vein is large, close to the skin and easy to see or feel, and a tough band of tissue lies between it and the deeper artery and nerve. This page is for learning only.",
+  "points": [
+   "The vein at the front of the elbow is the usual blood test site.",
+   "Small bruises afterwards are common and fade within days.",
+   "Pressing firmly on the spot for a few minutes helps prevent bruising.",
+   "Tell the person taking blood if you feel sharp shooting pain or tingling down the arm during the test."
+  ]
+ },
+ "chest-drain-triangle-of-safety": {
+  "title": "Chest drain: the safe area on the side of the chest",
+  "summary": "A chest drain is a tube placed between the ribs to let out air, fluid or blood that is squeezing the lung. Doctors put it in a 'safe triangle' on the side of the chest under the armpit, where there are fewer important structures. This page is for learning only.",
+  "points": [
+   "Used for a collapsed lung, fluid around the lung, or bleeding after injury.",
+   "The safe area is on the side of the chest, below the armpit and about level with the nipple.",
+   "The tube goes just above a rib because nerves and vessels run under each rib.",
+   "Get emergency help for sudden chest pain with breathlessness, especially after an injury."
+  ]
+ },
+ "radial-artery-abg-allen-test": {
+  "title": "Wrist artery blood test: checking oxygen in the blood",
+  "summary": "An arterial blood gas test takes blood from an artery, usually at the wrist on the thumb side, to measure oxygen, carbon dioxide and acid levels. It hurts a little more than a normal blood test. Before it, a quick hand check (the Allen test) makes sure the hand has a second artery supplying it. This page is for learning only.",
+  "points": [
+   "The artery used is the one where you feel the pulse at the wrist.",
+   "The test shows how well the lungs and kidneys are working in very ill patients.",
+   "Firm pressure afterwards is needed to stop bleeding from the artery.",
+   "Tell staff if your hand becomes cold, pale, numb or painful after the test."
+  ]
+ },
+ "femoral-nerve-block": {
+  "title": "Femoral nerve block: numbing the thigh for hip fracture pain",
+  "summary": "A femoral nerve block is an injection of numbing medicine near the main nerve at the front of the thigh, just below the groin crease. It reduces pain in the front of the thigh and is often used for people with a broken hip or thigh bone. This page is for learning only.",
+  "points": [
+   "The nerve lies at the top of the thigh, beside the main artery.",
+   "It is commonly used to ease pain from hip or thigh bone fractures.",
+   "The thigh may feel numb and weak for some hours, so walking can be unsafe.",
+   "Tell staff if numbness or weakness lasts much longer than expected or you feel dizzy or unwell."
+  ]
+ },
+ "brachial-plexus": {
+  "title": "Brachial plexus: the nerve network that powers your arm",
+  "summary": "The brachial plexus is a network of nerves that starts in the neck, passes behind the collarbone and through the armpit into the arm. It carries messages that let you move and feel your shoulder, arm and hand. Injuries can happen in falls, motorbike accidents or difficult births.",
+  "points": [
+   "It controls almost every movement from the shoulder down to the fingertips.",
+   "It ends in five main arm nerves, including the radial, median and ulnar nerves.",
+   "Damage can cause weakness, numbness or a floppy arm.",
+   "See a doctor urgently if your arm goes weak or numb after an accident or fall."
+  ]
+ },
+ "cranial-nerves": {
+  "title": "The 12 cranial nerves: wires from the brain to the head",
+  "summary": "Cranial nerves are 12 pairs of nerves that come straight from the brain rather than the spinal cord. They control smell, sight, eye movement, face feeling and movement, hearing, balance, swallowing, voice and tongue movement. Doctors test them by asking you to follow a finger, smile, swallow and so on.",
+  "points": [
+   "They give you smell, sight, hearing, balance and taste.",
+   "They move your eyes, face, jaw, tongue and throat.",
+   "One nerve (the vagus) also helps control heart rate and digestion.",
+   "Get emergency help for sudden double vision, face drooping, slurred speech or trouble swallowing."
+  ]
+ },
+ "circle-of-willis": {
+  "title": "Circle of Willis: the ring of arteries under the brain",
+  "summary": "The circle of Willis is a ring of arteries at the base of the brain that links the main blood supplies coming up the neck. If one artery narrows, blood can sometimes travel around the ring to keep the brain supplied. It is also the most common place for a small bulge in an artery (aneurysm) to form.",
+  "points": [
+   "It shares blood between the front and back, and left and right, of the brain.",
+   "This backup route can help protect the brain if one artery is blocked.",
+   "A burst aneurysm here causes bleeding around the brain.",
+   "Get emergency help for a sudden 'worst ever' headache, especially with a stiff neck, vomiting or collapse."
+  ]
+ },
+ "rotator-cuff": {
+  "title": "Rotator cuff: the four muscles that keep your shoulder in place",
+  "summary": "The rotator cuff is a group of four small muscles and their tendons that wrap around the shoulder joint. They hold the ball of the upper arm bone in its shallow socket and help you lift and turn your arm. Tears and inflammation are common, especially with age, sport or heavy lifting.",
+  "points": [
+   "They let you reach up, reach behind your back and throw.",
+   "Problems cause shoulder pain, often worse at night or when lifting the arm.",
+   "A tear can make it hard to lift the arm out to the side.",
+   "See a doctor if shoulder pain is not improving after 2 weeks, and urgently if you suddenly can't lift your arm after a fall."
+  ]
+ },
+ "inguinal-canal": {
+  "title": "Inguinal canal: the passage in the groin where hernias happen",
+  "summary": "The inguinal canal is a short tunnel through the lower belly wall, just above the groin crease. In men it carries the cord to the testicle; in women it carries a small supporting band of the womb. It is a weak spot, so fat or bowel can push through it, causing an inguinal hernia (a bulge in the groin).",
+  "points": [
+   "Hernias are much more common in men.",
+   "A hernia looks like a lump in the groin that may grow when coughing or standing.",
+   "The lump often goes back in when lying down.",
+   "Get emergency help if a groin lump becomes painful, hard, red or won't go back, or you are vomiting."
+  ]
+ },
+ "femoral-triangle": {
+  "title": "Femoral triangle: the hollow at the top of the thigh",
+  "summary": "The femoral triangle is a triangle-shaped area at the top front of the thigh, just below the groin crease. It holds the big nerve, artery and vein of the leg, plus lymph nodes. Doctors use it to feel the leg pulse and sometimes to reach the artery or vein for procedures.",
+  "points": [
+   "You can feel the strong femoral pulse here.",
+   "Lymph nodes here may swell with leg or groin infections.",
+   "A femoral hernia can appear as a lump just below the groin crease, more often in women.",
+   "See a doctor for any new groin or upper thigh lump; get emergency help if it turns painful or hard, or you are vomiting."
+  ]
+ },
+ "cubital-fossa": {
+  "title": "Cubital fossa: the hollow at the front of the elbow",
+  "summary": "The cubital fossa is the soft hollow at the front of the elbow. It holds the biceps tendon, the main arm artery and an important nerve, and has visible veins on top. This is why it is the usual place for blood tests and why doctors listen here when measuring blood pressure.",
+  "points": [
+   "Blood is usually taken from the veins in this area.",
+   "A stethoscope is placed here to hear the pulse during blood pressure checks.",
+   "The biceps tendon can be felt here as a firm cord when you bend the arm.",
+   "See a doctor if you get a sudden pop and bruising at the front of the elbow, or swelling after an injection."
+  ]
+ },
+ "carpal-tunnel": {
+  "title": "Carpal tunnel: the narrow tunnel at the front of the wrist",
+  "summary": "The carpal tunnel is a narrow passage at the front of the wrist, made by the small wrist bones and covered by a tough band of tissue. A nerve (the median nerve) and nine tendons that bend the fingers pass through it. If the space gets tight, the nerve is squeezed, causing carpal tunnel syndrome.",
+  "points": [
+   "The tendons inside let you bend your fingers and thumb to grip.",
+   "The nerve inside gives feeling to the thumb and first fingers.",
+   "Swelling inside the tunnel can cause tingling and numbness.",
+   "See a doctor if your thumb and fingers tingle often, especially at night."
+  ]
+ },
+ "popliteal-fossa": {
+  "title": "Popliteal fossa: the space behind the knee",
+  "summary": "The popliteal fossa is the diamond-shaped soft area behind the knee. It carries the main nerve, artery and vein down to the lower leg. Swellings here are common, such as a fluid-filled Baker's cyst, and doctors feel here for the pulse behind the knee.",
+  "points": [
+   "Important nerves and blood vessels pass behind the knee into the calf.",
+   "A soft lump here is often a Baker's cyst (a fluid pocket).",
+   "Knee bending stretches and squeezes this area.",
+   "Get urgent help for a hot, swollen, painful calf, which may be a blood clot."
+  ]
+ },
+ "axilla": {
+  "title": "Axilla: what's inside your armpit",
+  "summary": "The axilla, or armpit, is a pyramid-shaped space between the upper arm and the chest. Nerves and blood vessels pass through it to reach the arm, and it contains lymph nodes (small glands) that filter fluid from the arm and most of the breast. That is why doctors check the armpit during breast checks.",
+  "points": [
+   "It is a passage for the nerves and blood vessels of the arm.",
+   "Lymph nodes here can swell with infection in the arm or breast.",
+   "Lumps here are often harmless, but some need checking.",
+   "See a doctor for an armpit lump that lasts more than two weeks, grows or is hard."
+  ]
+ },
+ "triangles-of-the-neck": {
+  "title": "Triangles of the neck: a map for finding lumps",
+  "summary": "Doctors divide each side of the neck into areas called triangles, using the big muscle that runs from behind the ear to the collarbone as the main dividing line. This map helps them describe where a lump is and what it might be, such as a lymph node, salivary gland or thyroid swelling.",
+  "points": [
+   "The front triangle holds the windpipe, thyroid, voice box and the main neck artery.",
+   "The back triangle holds nerves to the shoulder and lymph nodes.",
+   "Most neck lumps are swollen lymph nodes from colds or throat infections.",
+   "See a doctor for a neck lump lasting more than 2 weeks, or with weight loss, night sweats or hoarseness."
+  ]
+ },
+ "anatomical-snuffbox": {
+  "title": "Anatomical snuffbox: the hollow at the base of the thumb",
+  "summary": "The anatomical snuffbox is the small hollow you see on the back of the wrist, on the thumb side, when you stretch your thumb out. A small wrist bone (the scaphoid) lies at its floor. Pain here after a fall on an outstretched hand can mean this bone is broken, even if the first X-ray looks normal.",
+  "points": [
+   "The scaphoid is the wrist bone most often broken in falls.",
+   "You can feel a pulse here from the artery that crosses it.",
+   "Tenderness in this hollow after a fall is a warning sign.",
+   "See a doctor after a fall on your hand if this area is painful; a scaphoid break can be missed and heal poorly."
+  ]
+ },
+ "coronary-arteries": {
+  "title": "Coronary arteries: the heart's own blood supply",
+  "summary": "The coronary arteries are the blood vessels that feed the heart muscle itself. There are two main ones, left and right, starting at the base of the main artery leaving the heart (the aorta). If they become narrowed or blocked by fatty build-up, it causes angina (chest pain) or a heart attack.",
+  "points": [
+   "They bring oxygen-rich blood to the heart muscle.",
+   "Narrowing can cause chest tightness when walking or climbing stairs.",
+   "A sudden blockage causes a heart attack.",
+   "Call emergency services for sudden chest pain or pressure that does not go away, especially with sweating or breathlessness."
+  ]
+ },
+ "portal-vein-portocaval-anastomosis": {
+  "title": "Portal vein: carrying gut blood to the liver",
+  "summary": "The portal vein carries blood from the stomach, bowel and spleen to the liver so it can be cleaned and processed. In serious liver disease, such as cirrhosis (liver scarring), the pressure in this vein rises. Blood then pushes into small side veins, which can swell and bleed.",
+  "points": [
+   "It takes digested nutrients from the gut to the liver.",
+   "Liver scarring can raise pressure and swell veins in the food pipe (varices).",
+   "Swollen veins may also show on the belly skin around the navel.",
+   "Get emergency help if you vomit blood, pass black tarry stools, or have liver disease and feel very unwell."
+  ]
+ },
+ "quadrangular-space": {
+  "title": "Quadrangular space: a small gap at the back of the shoulder",
+  "summary": "The quadrangular space is a small four-sided gap between muscles at the back of the shoulder. The nerve that powers the rounded shoulder muscle (axillary nerve) and an artery pass through it. Rarely, in overhead athletes, the nerve can be squeezed here, causing shoulder pain and weakness.",
+  "points": [
+   "It lets the shoulder nerve reach the deltoid muscle that lifts the arm sideways.",
+   "Overhead sports like swimming, throwing or volleyball can stress this area.",
+   "Squeezing here can cause vague pain at the back of the shoulder.",
+   "See a doctor if shoulder pain comes with weakness lifting the arm or numbness on the outer shoulder."
+  ]
+ },
+ "cavernous-sinus": {
+  "title": "Cavernous sinus: a vein space beside the pituitary gland",
+  "summary": "The cavernous sinuses are two spaces filled with venous blood on each side of the pituitary gland, deep behind the eyes. Several nerves that move the eyes and give feeling to the face pass through or beside them. Rarely, an infection of the face or sinuses can spread here and cause a dangerous clot.",
+  "points": [
+   "Nerves that move the eyes run through this area.",
+   "A big artery to the brain also passes through it.",
+   "A clot here can cause eye swelling, bulging, double vision and fever.",
+   "Get emergency help for a swollen bulging eye with fever, severe headache or double vision."
+  ]
+ },
+ "muscles-of-the-arm": {
+  "title": "Muscles of the upper arm: biceps and triceps",
+  "summary": "The upper arm has a front group of muscles, led by the biceps, that bends the elbow, and a back group, the triceps, that straightens it. They work as a team when you lift, push, carry or throw.",
+  "points": [
+   "Biceps and brachialis bend the elbow; biceps also turns the palm up, like turning a key.",
+   "Triceps straightens the elbow when you push yourself up from a chair.",
+   "A sudden pop with bruising at the front of the arm can mean a torn biceps tendon.",
+   "See a doctor if you feel a pop and lose strength, or arm weakness comes on without an injury."
+  ]
+ },
+ "muscles-of-the-forearm": {
+  "title": "Muscles of the forearm: the engines for your wrist and fingers",
+  "summary": "Most muscles that move your wrist and fingers sit in the forearm, with long tendons running to the hand. The front group bends the wrist and fingers for gripping; the back group straightens them and opens the hand.",
+  "points": [
+   "Front muscles help you grip, hold a cup and turn the palm down.",
+   "Back muscles lift the wrist and straighten the fingers.",
+   "Overuse can cause tennis elbow (outer elbow pain) or golfer's elbow (inner elbow pain).",
+   "See a doctor if forearm pain lasts for weeks, or your grip suddenly weakens."
+  ]
+ },
+ "muscles-of-the-hand": {
+  "title": "Muscles of the hand: small muscles for fine movement",
+  "summary": "Small muscles inside the hand give it fine control. Groups at the base of the thumb and little finger, plus tiny muscles between the bones, let you pinch, write, spread your fingers and hold small objects. Two nerves, the median and ulnar, power them.",
+  "points": [
+   "The thumb muscles let you touch each fingertip with your thumb.",
+   "Muscles between the bones spread and close the fingers.",
+   "Shrinking of these muscles can be an early sign of nerve pressure.",
+   "See a doctor if your hand becomes clumsy, weak, or looks thinner at the base of the thumb."
+  ]
+ },
+ "muscles-of-the-thigh": {
+  "title": "Muscles of the thigh: quadriceps, hamstrings and inner thigh",
+  "summary": "The thigh has three muscle groups. The front group (quadriceps) straightens the knee, the back group (hamstrings) bends the knee and pulls the leg back, and the inner group pulls the legs together. Together they let you stand, walk, climb stairs and run.",
+  "points": [
+   "The quadriceps help you stand up from a chair and climb stairs.",
+   "The hamstrings power running and bending the knee.",
+   "The inner thigh muscles keep the legs steady when walking.",
+   "See a doctor for a thigh injury with a pop, big bruise or inability to walk."
+  ]
+ },
+ "muscles-of-the-leg": {
+  "title": "Muscles of the lower leg: lifting, pointing and turning the foot",
+  "summary": "The lower leg has three muscle groups. The front group lifts the foot and toes, the outer group turns the sole outward, and the calf muscles at the back point the foot down and push you forward when walking.",
+  "points": [
+   "Front muscles stop your toes catching the ground when you step.",
+   "Calf muscles push you up onto your toes and pump blood back to the heart.",
+   "Outer muscles help keep the ankle steady on uneven ground.",
+   "Get urgent help for a sudden snap at the back of the ankle, or a hot, swollen, painful calf."
+  ]
+ },
+ "muscles-of-mastication": {
+  "title": "Chewing muscles: the four muscles that move your jaw",
+  "summary": "Four muscles on each side of the face move the lower jaw for chewing: the masseter at the cheek, the temporalis at the side of the head and two deeper pterygoid muscles. Three close the jaw and one helps open it. A branch of the trigeminal nerve controls all of them.",
+  "points": [
+   "The masseter and temporalis clench your teeth; you can feel them working.",
+   "The deeper muscles move the jaw side to side for grinding food.",
+   "Tight chewing muscles from teeth grinding can cause jaw pain and headaches.",
+   "See a doctor or dentist if jaw pain, clicking or locking lasts, or you cannot open your mouth fully."
+  ]
+ },
+ "muscles-of-facial-expression": {
+  "title": "Muscles of facial expression: how your face smiles and frowns",
+  "summary": "Many thin muscles under the skin of the face pull on it to show feelings, like smiling, frowning or raising the eyebrows. They also close the eyes and lips. All of them are controlled by the facial nerve.",
+  "points": [
+   "They let you smile, frown, raise eyebrows and close your eyes.",
+   "Lip and cheek muscles help with speech, eating and blowing.",
+   "If one side of the face suddenly droops, these muscles have lost their nerve signals.",
+   "Get emergency help for any sudden face drooping, as it can be a stroke."
+  ]
+ },
+ "carpal-bones": {
+  "title": "Wrist bones: the eight small bones of the wrist",
+  "summary": "The wrist is made of eight small bones arranged in two rows of four. They let the wrist bend and twist smoothly. The scaphoid, on the thumb side, is the one most often broken, usually from falling on an outstretched hand.",
+  "points": [
+   "The bones form a flexible bridge between the forearm and the hand.",
+   "They make a curved floor for the carpal tunnel.",
+   "A scaphoid break may not show on the first X-ray.",
+   "See a doctor if your wrist stays painful or swollen after a fall, even if you can still move it."
+  ]
+ },
+ "bones-of-the-skull": {
+  "title": "Bones of the skull: the head's protective shell",
+  "summary": "The adult skull is made of 22 bones: 8 that form a strong case around the brain and 14 that shape the face. Most are joined by tight, fixed joints called sutures; only the lower jaw moves. A baby's skull has soft spots that close as the child grows.",
+  "points": [
+   "The skull case protects the brain.",
+   "The face bones form the eye sockets, nose and jaws.",
+   "The lower jaw is the only skull bone that moves.",
+   "Get emergency help after a head injury with vomiting, confusion, drowsiness or clear fluid from the nose or ear."
+  ]
+ },
+ "bones-of-the-foot": {
+  "title": "Bones of the foot: 26 bones that carry your weight",
+  "summary": "Each foot has 26 bones: 7 in the back and middle of the foot (including the heel bone), 5 long bones across the foot and 14 small toe bones. Together they form arches that act like springs, absorbing shock and helping you walk, run and balance.",
+  "points": [
+   "The heel bone takes your weight when you step down.",
+   "The arches spread your weight and give spring to each step.",
+   "Repeated stress can cause small cracks (stress fractures) in the long foot bones.",
+   "See a doctor if you can't put weight on your foot after an injury, or foot pain keeps getting worse."
+  ]
+ },
+ "branches-of-external-carotid-artery": {
+  "title": "External carotid artery: the blood supply to your face and scalp",
+  "summary": "The external carotid artery is one of the two main arteries on each side of the neck. It splits into eight branches that carry blood to the face, scalp, tongue, throat, thyroid and the covering of the brain. The other main artery (the internal carotid) supplies the brain itself.",
+  "points": [
+   "It feeds the face, lips, tongue, teeth, scalp and neck.",
+   "The pulse you feel in front of the ear comes from one of its branches.",
+   "Its branches explain why face and scalp cuts bleed a lot.",
+   "Get emergency help for a nosebleed that lasts longer than 10 to 15 minutes or is very heavy."
+  ]
+ },
+ "branches-of-abdominal-aorta": {
+  "title": "Abdominal aorta: the main artery feeding your belly",
+  "summary": "The abdominal aorta is the body's main artery as it passes down through the belly. Its branches supply the stomach, bowel, liver, kidneys and other organs before it splits into the arteries of the legs. Sometimes its wall weakens and balloons out, called an abdominal aortic aneurysm.",
+  "points": [
+   "It supplies the gut, liver, spleen, kidneys and adrenal glands.",
+   "Near the belly button it splits into two arteries going to the legs.",
+   "An aneurysm often has no symptoms until it is large; screening is offered in some countries.",
+   "Call emergency services for sudden severe belly or back pain with fainting or a pulsing feeling in the belly."
+  ]
+ },
+ "branches-of-axillary-artery": {
+  "title": "Axillary artery: the main artery through the armpit",
+  "summary": "The axillary artery is the main artery passing through the armpit on its way to the arm. Along the way it gives branches that supply the chest wall, shoulder and armpit. Below the armpit it continues as the brachial artery of the arm.",
+  "points": [
+   "It carries blood from the chest to the whole arm.",
+   "Its branches feed the shoulder muscles and side of the chest.",
+   "It can be injured in shoulder dislocations or deep wounds of the armpit.",
+   "Get emergency help if an arm becomes cold, pale, numb or pulseless after an injury."
+  ]
+ },
+ "branches-of-the-aortic-arch": {
+  "title": "Aortic arch: where blood leaves the heart for the head and arms",
+  "summary": "The aortic arch is the curved top part of the body's main artery, just above the heart. Three large arteries come off it to carry blood to the head, neck and both arms. After the arch, the aorta runs down through the chest and belly.",
+  "points": [
+   "It sends blood to the brain through the arteries in the neck.",
+   "It also supplies both arms.",
+   "The arch is a common place for fatty build-up and, rarely, tears.",
+   "Call emergency services for sudden tearing chest or back pain, or stroke signs."
+  ]
+ },
+ "dermatomes-myotomes-upper-limb": {
+  "title": "Skin and muscle maps of the arm: which nerve does what",
+  "summary": "Each spinal nerve in the neck gives feeling to a strip of skin (a dermatome) and powers a group of muscles (a myotome) in the arm. Doctors use these maps to work out which nerve root is irritated, for example by a slipped disc in the neck.",
+  "points": [
+   "The thumb side gets its feeling from different nerves than the little finger side.",
+   "Tingling in a stripe down the arm can point to a pinched nerve in the neck.",
+   "Testing muscle strength helps doctors find the exact nerve involved.",
+   "See a doctor for lasting arm tingling or weakness; get emergency help if both arms or legs are affected or you lose bladder control."
+  ]
+ },
+ "layers-of-the-scalp": {
+  "title": "Layers of the scalp: why scalp cuts bleed so much",
+  "summary": "The scalp has five layers, from the skin down to a thin covering on the skull bone. It has a rich blood supply, so scalp cuts often bleed heavily even when small. One loose layer lets infection or bleeding spread more easily under the scalp.",
+  "points": [
+   "The scalp moves as one unit over the skull because of a loose layer underneath.",
+   "Many blood vessels mean scalp wounds bleed a lot but also heal well.",
+   "Bleeding under the scalp can spread and cause bruising around the eyes.",
+   "Press firmly on a bleeding scalp wound and get medical help if it gapes, keeps bleeding or followed a big knock."
+  ]
+ },
+ "heart-chambers-and-valves": {
+  "title": "Heart chambers and valves: how your heart pumps",
+  "summary": "The heart has four rooms (chambers). The two upper ones (atria) receive blood and the two lower ones (ventricles) pump it out, the right side to the lungs and the left side to the body. Four valves act like one-way doors to keep blood moving forward.",
+  "points": [
+   "The right side sends blood to the lungs to pick up oxygen.",
+   "The left side pumps oxygen-rich blood to the whole body.",
+   "A leaky or narrowed valve can cause a heart murmur (an extra sound).",
+   "See a doctor for breathlessness, swollen ankles or fainting; call emergency services for sudden chest pain that won't go away."
+  ]
+ },
+ "lobes-and-segments-of-the-lungs": {
+  "title": "Lobes of the lungs: how your lungs are divided",
+  "summary": "The right lung has three sections (lobes) and the left lung has two, because the heart takes up space on the left. Each lobe is split further into smaller segments with their own airway. Doctors use these divisions to describe where an infection or shadow is on an X-ray.",
+  "points": [
+   "Air goes down the windpipe and branches into each lobe.",
+   "Pneumonia often affects one lobe at a time.",
+   "Surgeons can remove one lobe or segment and leave the rest working.",
+   "See a doctor for a cough lasting over 3 weeks or worsening breathlessness, and urgently if you cough up blood."
+  ]
+ },
+ "liver-segments-couinaud": {
+  "title": "Liver segments: how the liver is divided into 8 parts",
+  "summary": "The liver can be divided into eight parts (segments), each with its own blood supply and bile drainage. Because each part works on its own, surgeons can remove one or more segments, for example to take out a tumour, while the rest of the liver keeps working and can regrow.",
+  "points": [
+   "The liver cleans the blood, stores energy and makes bile to digest fat.",
+   "Each segment has its own blood vessels and bile duct.",
+   "Doctors use the segment numbers to describe exactly where a lump is on a scan.",
+   "See a doctor urgently for yellow skin or eyes; also see a doctor for dark urine or pain in the upper right belly."
+  ]
+ },
+ "stomach-blood-supply": {
+  "title": "Blood supply of the stomach: why ulcers can bleed",
+  "summary": "The stomach gets blood from several arteries that run along its curved edges and join together. This rich, linked supply means the stomach rarely loses its blood flow. But a deep stomach ulcer can wear into one of these vessels and cause serious bleeding.",
+  "points": [
+   "Arteries run along both the inner and outer curves of the stomach.",
+   "Veins from the stomach drain into the vein that goes to the liver.",
+   "A bleeding ulcer can cause vomiting blood or black stools.",
+   "Get emergency help if you vomit blood or 'coffee grounds', or pass black, tarry stools."
+  ]
+ },
+ "kidney-anatomy": {
+  "title": "Kidneys: where they sit and how they get blood",
+  "summary": "You have two bean-shaped kidneys at the back of the belly, on either side of the spine, partly protected by the lower ribs. The right one sits a little lower because the liver is above it. They filter waste from the blood to make urine and get a large blood supply directly from the main artery.",
+  "points": [
+   "Kidneys filter blood, make urine and help control blood pressure.",
+   "Kidney pain is usually felt in the side or back, below the ribs.",
+   "Kidney stones can cause severe pain spreading toward the groin.",
+   "See a doctor urgently for blood in the urine or side pain with fever; also for swelling of the legs or face."
+  ]
+ },
+ "thyroid-gland-anatomy": {
+  "title": "Thyroid gland: the butterfly gland in your neck",
+  "summary": "The thyroid is a butterfly-shaped gland in the lower front of the neck, just below the voice box. It makes hormones that control how fast the body uses energy. It moves up when you swallow, and important nerves to the voice box run close to it.",
+  "points": [
+   "Too much thyroid hormone can cause weight loss, a fast heartbeat and shaking.",
+   "Too little can cause tiredness, weight gain and feeling cold.",
+   "A swelling here (goitre or nodule) moves up when you swallow.",
+   "See a doctor for a neck lump, a hoarse voice for over 3 weeks or trouble swallowing; get emergency help for trouble breathing."
+  ]
+ },
+ "cardiac-veins": {
+  "title": "Heart veins: how used blood leaves the heart muscle",
+  "summary": "After the heart muscle uses oxygen, the blood is collected by small heart veins. Most of them empty into one larger channel at the back of the heart (the coronary sinus), which drains into the heart's right upper chamber. Doctors sometimes thread pacemaker wires through these veins.",
+  "points": [
+   "They carry used blood away from the heart muscle.",
+   "Most drain into one main channel at the back of the heart.",
+   "Some special pacemakers place a wire inside these veins.",
+   "Call emergency services for chest pain, sudden breathlessness or fainting."
+  ]
+ },
+ "muscles-of-the-back": {
+  "title": "Muscles of the back: layers that move your arms and hold you upright",
+  "summary": "The back has three layers of muscles. The outer layers, like the trapezius and the large muscle along the side of the back (latissimus dorsi), move the shoulders and arms. The deep layers run along the spine and keep you upright, letting you bend, twist and straighten.",
+  "points": [
+   "Outer muscles lift the shoulders and pull the arms down and back.",
+   "Deep muscles along the spine keep you upright and steady.",
+   "Most back strains get better on their own within a few weeks.",
+   "Get emergency help for back pain with leg weakness or numbness, numbness around the bottom, or loss of bladder control."
+  ]
+ },
+ "abdominal-wall-muscles": {
+  "title": "Belly muscles: the 'six-pack' and side muscles",
+  "summary": "The front and sides of the belly are made of layered muscles: the straight 'six-pack' muscle down the middle and three flat side muscles. Together they protect the organs inside, help you bend and twist, and push when you cough, sneeze or strain.",
+  "points": [
+   "They help you sit up, bend forward and twist.",
+   "They squeeze the belly when you cough, breathe out hard or go to the toilet.",
+   "Weak spots can allow a hernia, a bulge in the belly wall.",
+   "See a doctor for a new belly lump, and get emergency help if it becomes painful and won't go back in."
+  ]
+ },
+ "muscles-of-the-gluteal-region": {
+  "title": "Buttock muscles: walking, standing and keeping the hips level",
+  "summary": "The buttock has large muscles that straighten the hip and help you climb stairs and stand up, and side muscles that keep the pelvis level when you stand on one leg. Under them lie smaller muscles that turn the hip, plus the large sciatic nerve.",
+  "points": [
+   "The big buttock muscle (gluteus maximus) powers climbing, running and rising from a chair.",
+   "Side muscles stop the hip dropping when you walk.",
+   "Weakness here can cause a waddling walk.",
+   "See a doctor for buttock pain spreading down the leg, or a new limp or hip weakness."
+  ]
+ },
+ "branches-of-the-femoral-artery": {
+  "title": "Femoral artery: the main artery of the thigh",
+  "summary": "The femoral artery is the main artery of the leg, starting at the groin and running down the thigh to the back of the knee. Its biggest branch goes deep into the thigh and also helps feed the top of the thigh bone. Doctors often use it to pass thin tubes to the heart.",
+  "points": [
+   "It carries blood from the belly to the whole leg.",
+   "You can feel its pulse in the groin crease.",
+   "Its branches feed the thigh muscles and the hip.",
+   "Get emergency help if a leg suddenly becomes cold, pale, numb or very painful."
+  ]
+ },
+ "veins-of-the-lower-limb-varicose-veins": {
+  "title": "Leg veins: varicose veins and blood clots",
+  "summary": "Leg veins carry blood back up to the heart. Surface veins lie under the skin and deep veins lie within the muscles. Small valves stop blood flowing backward, and calf muscles squeeze the veins when you walk. Weak valves cause varicose veins (swollen, twisted veins); a clot in a deep vein is called DVT (deep vein thrombosis).",
+  "points": [
+   "Walking helps your calf muscles pump blood back up.",
+   "Varicose veins look bulging and blue and can ache or itch.",
+   "A hot, swollen, painful calf, usually on one side, can be a DVT and needs urgent medical help the same day.",
+   "Get emergency help for leg swelling with sudden breathlessness or chest pain, which can mean a clot in the lung."
+  ]
+ },
+ "lumbar-and-sacral-plexus": {
+  "title": "Lower back nerve networks: the nerves of the leg",
+  "summary": "The lumbar and sacral plexuses are networks of nerves coming from the lower spine. They form the main leg nerves: the femoral nerve to the front of the thigh, the obturator nerve to the inner thigh and the sciatic nerve to the back of the thigh, leg and foot.",
+  "points": [
+   "They give movement and feeling to the hips, legs and feet.",
+   "They also supply the lower belly, groin and the area between the legs.",
+   "Pressure on these nerve roots in the spine can cause sciatica.",
+   "Get emergency help for both legs weak, numbness around the bottom, or loss of bladder or bowel control."
+  ]
+ },
+ "tibial-nerve-injury": {
+  "title": "Tibial nerve injury: weak calf and numb sole",
+  "summary": "The tibial nerve runs down the back of the knee and calf to the sole of the foot. It powers the calf muscles that push you onto your toes and the small muscles of the foot, and gives feeling to the sole. Injury can weaken pushing off; squeezing at the inner ankle causes tarsal tunnel syndrome.",
+  "points": [
+   "You may not be able to stand on tiptoe or push off when walking.",
+   "The sole of the foot may feel numb, burning or tingling.",
+   "Tarsal tunnel syndrome causes burning pain in the sole, often worse when walking.",
+   "See a doctor if your sole goes numb or your calf feels weak, especially after a knee or leg injury."
+  ]
+ },
+ "femoral-nerve-injury": {
+  "title": "Femoral nerve injury: when the knee gives way",
+  "summary": "The femoral nerve runs from the lower back through the groin into the front of the thigh. It powers the muscles that straighten the knee and gives feeling to the front of the thigh and the inner leg. If damaged, the knee can buckle and you may fall, especially on stairs.",
+  "points": [
+   "The knee gives way when walking or going down stairs.",
+   "The front of the thigh and inner lower leg may feel numb.",
+   "The thigh muscles may shrink over time.",
+   "See a doctor promptly for new thigh weakness or numbness, for example after surgery or a groin injury."
+  ]
+ },
+ "obturator-nerve": {
+  "title": "Obturator nerve: the nerve of the inner thigh",
+  "summary": "The obturator nerve runs inside the pelvis and passes through a hole in the hip bone into the inner thigh. It powers the muscles that pull the legs together and gives feeling to a patch of skin on the inner thigh. Injury is uncommon but can happen in pelvic surgery, childbirth or pelvic fractures.",
+  "points": [
+   "It lets you squeeze your knees together and steadies the leg when walking.",
+   "Injury may cause a wide-based or unsteady walk.",
+   "A patch on the inner thigh may become numb or painful.",
+   "See a doctor for new inner thigh numbness or leg weakness after childbirth, surgery or a pelvic injury."
+  ]
+ },
+ "facial-nerve-branches": {
+  "title": "Facial nerve branches: the wiring of your face",
+  "summary": "The facial nerve leaves the skull just below the ear, runs through the saliva gland in front of the ear (the parotid) and splits into five main branches that spread across the face. These branches move the forehead, eyes, cheeks, mouth and neck skin. Inside the skull, it also helps with taste and tears.",
+  "points": [
+   "Branches move the forehead, eyelids, cheeks, lips and neck skin.",
+   "It also helps with taste at the front of the tongue and tear making.",
+   "Surgery or swelling near the parotid gland can affect these branches.",
+   "Get emergency help for sudden face drooping; see a doctor for a lump in front of the ear."
+  ]
+ },
+ "muscles-of-the-tongue-and-hypoglossal-nerve": {
+  "title": "Tongue muscles: how your tongue moves",
+  "summary": "The tongue is made of muscles. Some change its shape, and others move it in and out and side to side. Almost all are controlled by the hypoglossal nerve. If this nerve on one side is damaged, the tongue points toward the weak side when you stick it out.",
+  "points": [
+   "The tongue helps you speak clearly, chew and swallow.",
+   "Inner muscles change its shape; outer muscles move it around.",
+   "Damage to its nerve can cause slurred speech or trouble swallowing.",
+   "Get emergency help for sudden slurred speech or tongue weakness, which can be a stroke."
+  ]
+ },
+ "bones-of-the-vertebral-column": {
+  "title": "The spine: the stack of bones that holds you up",
+  "summary": "Your spine is a stack of 33 bones (vertebrae): 7 in the neck, 12 in the upper back, 5 in the lower back, then the fused sacrum and tailbone. It holds you upright, lets you bend and twist, and protects the spinal cord inside. Soft discs between the bones act as cushions.",
+  "points": [
+   "Neck bones let you nod and turn your head.",
+   "Upper back bones join the ribs; lower back bones carry most of your weight.",
+   "Discs between the bones absorb shock but can bulge and press on nerves.",
+   "Get emergency help after a fall or accident with neck or back pain plus numbness, weakness or tingling."
+  ]
+ },
+ "paranasal-sinuses": {
+  "title": "Sinuses: the air spaces around your nose",
+  "summary": "The sinuses are air-filled spaces inside the bones of the face and skull, around the nose and eyes. They are lined with a moist layer that makes mucus, which drains into the nose through small openings. When these openings block, often after a cold, mucus builds up and causes sinusitis (sinus infection).",
+  "points": [
+   "They make the skull lighter and help warm and moisten the air you breathe.",
+   "Sinusitis causes a blocked nose and pain in the cheeks, forehead or around the eyes.",
+   "Most sinus infections clear up on their own within about 4 weeks.",
+   "Get urgent help for swelling or redness around the eye, vision changes, severe headache or a stiff neck."
+  ]
+ },
+ "extraocular-muscles": {
+  "title": "Eye muscles: the six muscles that move each eye",
+  "summary": "Each eye is moved by six small muscles that turn it up, down, in, out and twist it slightly; a seventh muscle lifts the upper eyelid. Three cranial nerves control them. Both eyes must move together exactly, otherwise you see double.",
+  "points": [
+   "They let you look in every direction without moving your head.",
+   "They keep both eyes pointing at the same thing.",
+   "Doctors test them by asking you to follow a finger in an 'H' shape.",
+   "Get emergency help for sudden double vision, a drooping eyelid or a 'wandering' eye with headache."
+  ]
+ },
+ "foramina-of-the-skull-base": {
+  "title": "Holes in the base of the skull: where nerves and blood vessels pass",
+  "summary": "The floor of the skull, which the brain rests on, has many small holes and slits. Nerves for smell, sight, eye movement, face feeling, hearing, swallowing and the tongue pass through them, along with the main blood vessels to and from the brain. A break in the skull base can hurt these nerves.",
+  "points": [
+   "The large hole at the bottom is where the brain joins the spinal cord.",
+   "Big neck vessels, such as the main vein that drains the brain, pass through these holes.",
+   "After a head injury, clear watery fluid from the nose or ear, bruising around both eyes or behind the ear can mean a skull base fracture.",
+   "Get emergency help after a head injury with any of these signs, or with being knocked out, repeated vomiting, drowsiness or confusion, a fit, a headache that keeps getting worse, a new facial droop or loss of hearing or smell."
+  ]
+ },
+ "dermatomes-myotomes-lower-limb": {
+  "title": "Nerve maps of the leg: which back nerve supplies which skin and muscle",
+  "summary": "Each nerve coming out of the lower back gives feeling to its own strip of skin on the leg and moves certain muscles. Doctors use these maps, along with the knee and ankle reflex taps, to tell which nerve is being pinched, for example by a slipped disc.",
+  "points": [
+   "Numbness on the top of the foot and big toe often points to the L5 nerve; on the outer foot and sole, to S1.",
+   "Weakness lifting the foot or big toe, or standing on tiptoe, helps show which nerve is affected.",
+   "The knee tap mainly checks L4 and the ankle tap checks S1.",
+   "Get emergency help for back pain with numbness between the legs, around the genitals or around the bottom, new trouble passing urine, loss of bladder or bowel control, or weakness in both legs."
+  ]
+ },
+ "dural-venous-sinuses": {
+  "title": "Brain vein channels: how blood drains out of the head",
+  "summary": "Used blood from the brain flows into wide channels inside the tough covering of the brain. These channels join together at the back of the head and empty into the big veins in the neck. They also absorb the clear fluid around the brain.",
+  "points": [
+   "The channels have no valves, so infection from the face, ear or scalp can sometimes spread inward.",
+   "A clot in these channels is rare but serious; it is more likely in pregnancy, after childbirth, with some birth control pills (those containing oestrogen) or with severe dehydration.",
+   "Warning signs include a new headache that keeps getting worse, fits, blurred or double vision, or weakness.",
+   "Get emergency help for a sudden severe headache, or any headache with fits, drowsiness, confusion, weakness or loss of vision, or for a swollen bulging eye with fever."
+  ]
+ },
+ "arteries-of-the-upper-limb": {
+  "title": "Arteries of the arm: how blood reaches the hand",
+  "summary": "One main artery carries blood from the chest down the arm, changing its name as it goes. At the elbow it splits into two arteries, one on the thumb side and one on the little-finger side, which join in loops in the palm so the hand has a backup supply.",
+  "points": [
+   "The pulse at the wrist (thumb side) and the blood pressure cuff at the elbow both use these arteries.",
+   "Blood tests for oxygen and some heart procedures use the wrist artery.",
+   "A broken bone just above the elbow in children can press on the main artery.",
+   "Get emergency help if an arm or hand becomes cold, pale or blue, numb or very painful, especially after an injury or a tight plaster."
+  ]
+ },
+ "arteries-of-the-lower-limb": {
+  "title": "Arteries of the leg: how blood reaches the foot",
+  "summary": "The main artery to the leg starts in the groin, runs down the inner thigh, passes behind the knee and then splits into branches for the front and back of the leg and the foot. Doctors feel the pulse in the groin, behind the knee, behind the inner ankle and on top of the foot to check blood flow.",
+  "points": [
+   "Narrowed leg arteries cause calf pain when walking that goes away after a few minutes of rest; see a doctor if this keeps happening.",
+   "Smoking, diabetes, high blood pressure and high cholesterol all raise the risk.",
+   "Sores on the feet that do not heal, or feet that stay cold and pale, can mean poor blood supply; see a doctor soon, especially if you have diabetes.",
+   "Get emergency help if a leg suddenly becomes cold, pale, numb, very painful or cannot move."
+  ]
+ },
+ "larynx-cartilages-and-muscles": {
+  "title": "The voice box: how we speak and protect the airway",
+  "summary": "The voice box sits in the front of the neck at the top of the windpipe; its front edge is the Adam's apple. It holds the vocal cords, which vibrate to make the voice, and it closes tightly when we swallow so food does not go into the lungs.",
+  "points": [
+   "Tiny muscles open the vocal cords for breathing and close and tighten them for speaking.",
+   "The nerves to the voice box run close to the thyroid gland, so thyroid surgery can sometimes change the voice.",
+   "See a doctor if hoarseness or a voice change lasts more than three weeks, especially if you smoke.",
+   "Get emergency help for noisy or difficult breathing, drooling with a very sore throat, or choking that does not clear."
+  ]
+ }
+}
