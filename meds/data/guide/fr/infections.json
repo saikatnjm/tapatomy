@@ -412,7 +412,8 @@
       "Vous avez déjà eu des problèmes de tendons avec un antibiotique de la famille des quinolones : ne la prenez pas",
       "Vous avez une myasthénie (maladie de faiblesse des muscles) : prévenez d'abord votre médecin",
       "Vous avez une artère principale dilatée (anévrisme de l'aorte) : prévenez d'abord votre médecin",
-      "Vous avez plus de 60 ans ou vous prenez des corticoïdes : le risque pour les tendons est plus élevé"
+      "Vous avez plus de 60 ans ou vous prenez des corticoïdes : le risque pour les tendons est plus élevé",
+      "Vous êtes enceinte ou allaitez : ne le prenez pas"
     ],
     "bf": "La notice du produit indique de ne pas l'utiliser pendant l'allaitement. Demandez conseil à votre médecin ; un autre antibiotique peut être choisi.",
     "ix": [
@@ -502,7 +503,9 @@
     "avoid": [
       "Vous avez de la fièvre avec une douleur dans le dos ou sur le côté (infection des reins) : elle ne la traite pas ; consultez un médecin",
       "Vous avez une porphyrie : ne la prenez pas",
-      "Vous avez une maladie des poumons, du diabète ou une atteinte des nerfs : prévenez d'abord votre médecin"
+      "Vous avez une maladie des poumons, du diabète ou une atteinte des nerfs : prévenez d'abord votre médecin",
+      "Vous avez un déficit en G6PD : ne le prenez pas",
+      "Vos reins fonctionnent moins bien : il n'est généralement pas utilisé, car il agit moins bien et les effets indésirables sont plus probables"
     ],
     "bf": "De petites quantités passent dans le lait maternel. C'est en général acceptable, mais pas si le bébé a moins de 1 mois, s'il est prématuré, malade ou s'il a un déficit en G6PD. Demandez conseil à votre médecin.",
     "ix": [
@@ -634,7 +637,7 @@
     ],
     "avoid": [
       "Vous êtes allergique à l'albendazole ou au mébendazole : ne le prenez pas",
-      "Vous êtes enceinte ou vous pourriez l'être : prévenez votre médecin avant de le prendre",
+      "Vous êtes ou pourriez être enceinte : la notice du fabricant indique de ne pas le prendre ; demandez d'abord à votre médecin",
       "Vous avez une maladie du foie : prévenez d'abord votre médecin"
     ],
     "bf": "Très peu passe dans le lait maternel. L'OMS considère qu'une dose unique est acceptable pendant l'allaitement. Demandez à votre médecin pour les traitements plus longs.",
@@ -668,7 +671,8 @@
     ],
     "avoid": [
       "Vous êtes allergique au mébendazole ou à l'albendazole : ne le prenez pas",
-      "L'enfant a moins de 2 ans : seulement sur avis d'un médecin"
+      "L'enfant a moins de 2 ans : seulement sur avis d'un médecin",
+      "Vous êtes ou pourriez être enceinte : la notice du fabricant indique de ne pas le prendre ; demandez d'abord à votre médecin"
     ],
     "bf": "Très peu est absorbé par l'organisme, donc très peu atteint le lait maternel. Il est en général considéré comme acceptable ; demandez conseil à votre médecin.",
     "ix": [

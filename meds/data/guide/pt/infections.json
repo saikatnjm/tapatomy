@@ -412,7 +412,8 @@
       "Você já teve problemas nos tendões com um antibiótico quinolona: não tome",
       "Você tem miastenia gravis (doença de fraqueza muscular): avise seu médico antes",
       "Você tem a principal artéria do corpo dilatada (aneurisma da aorta): avise seu médico antes",
-      "Você tem mais de 60 anos ou toma corticoides: o risco para os tendões é maior"
+      "Você tem mais de 60 anos ou toma corticoides: o risco para os tendões é maior",
+      "Você está grávida ou amamentando: não tome"
     ],
     "bf": "A bula diz para não usar durante a amamentação. Pergunte ao seu médico; outro antibiótico pode ser escolhido.",
     "ix": [
@@ -502,7 +503,9 @@
     "avoid": [
       "Você tem febre com dor nas costas ou no flanco (infecção nos rins): ele não trata isso; procure um médico",
       "Você tem porfiria: não tome",
-      "Você tem doença nos pulmões, diabetes ou lesão nos nervos: avise seu médico antes"
+      "Você tem doença nos pulmões, diabetes ou lesão nos nervos: avise seu médico antes",
+      "Você tem deficiência de G6PD: não tome",
+      "Seus rins não funcionam bem: geralmente não é usado, porque funciona pior e os efeitos colaterais são mais prováveis"
     ],
     "bf": "Pequenas quantidades passam para o leite materno. Geralmente não há problema, mas não se o bebê tem menos de 1 mês, é prematuro, está doente ou tem deficiência de G6PD. Pergunte ao seu médico.",
     "ix": [
@@ -634,7 +637,7 @@
     ],
     "avoid": [
       "Você tem alergia ao albendazol ou ao mebendazol: não tome",
-      "Você está grávida ou pode estar: avise seu médico antes de tomar",
+      "Você está ou pode estar grávida: a bula do fabricante diz para não tomar; pergunte antes ao seu médico",
       "Você tem doença no fígado: avise seu médico antes"
     ],
     "bf": "Muito pouco passa para o leite materno. A OMS considera aceitável uma dose única durante a amamentação. Pergunte ao seu médico sobre tratamentos mais longos.",
@@ -668,7 +671,8 @@
     ],
     "avoid": [
       "Você tem alergia ao mebendazol ou ao albendazol: não tome",
-      "A criança tem menos de 2 anos: só com orientação médica"
+      "A criança tem menos de 2 anos: só com orientação médica",
+      "Você está ou pode estar grávida: a bula do fabricante diz para não tomar; pergunte antes ao seu médico"
     ],
     "bf": "Muito pouco é absorvido pelo corpo, então muito pouco chega ao leite materno. Geralmente é considerado aceitável; pergunte ao seu médico.",
     "ix": [

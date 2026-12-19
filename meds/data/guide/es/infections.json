@@ -412,7 +412,8 @@
       "Ha tenido alguna vez problemas de los tendones con un antibiótico quinolónico: no lo tome",
       "Tiene miastenia gravis (enfermedad de debilidad muscular): avise antes a su médico",
       "Tiene la arteria principal agrandada (aneurisma de la aorta): avise antes a su médico",
-      "Tiene más de 60 años o toma corticoides: el riesgo para los tendones es mayor"
+      "Tiene más de 60 años o toma corticoides: el riesgo para los tendones es mayor",
+      "Está embarazada o dando el pecho: no lo tome"
     ],
     "bf": "La información del producto indica que no se use durante la lactancia. Consulte a su médico; puede elegirse otro antibiótico.",
     "ix": [
@@ -502,7 +503,9 @@
     "avoid": [
       "Tiene fiebre con dolor de espalda o de costado (infección de los riñones): no la trata; consulte a un médico",
       "Tiene porfiria: no la tome",
-      "Tiene una enfermedad del pulmón, diabetes o daño en los nervios: avise antes a su médico"
+      "Tiene una enfermedad del pulmón, diabetes o daño en los nervios: avise antes a su médico",
+      "Tiene deficiencia de G6PD: no lo tome",
+      "Sus riñones funcionan peor: normalmente no se usa, porque es menos eficaz y los efectos adversos son más probables"
     ],
     "bf": "Pasan pequeñas cantidades a la leche materna. Normalmente no hay problema, salvo que el bebé tenga menos de 1 mes, sea prematuro, esté enfermo o tenga deficiencia de G6PD. Consulte a su médico.",
     "ix": [
@@ -634,7 +637,7 @@
     ],
     "avoid": [
       "Es alérgico al albendazol o al mebendazol: no lo tome",
-      "Está embarazada o podría estarlo: avise a su médico antes de tomarlo",
+      "Está o podría estar embarazada: el prospecto del fabricante indica no tomarlo; consulte antes a su médico",
       "Tiene una enfermedad del hígado: avise antes a su médico"
     ],
     "bf": "Pasa muy poco a la leche materna. La OMS considera aceptable una dosis única durante la lactancia. Consulte a su médico sobre los tratamientos más largos.",
@@ -668,7 +671,8 @@
     ],
     "avoid": [
       "Es alérgico al mebendazol o al albendazol: no lo tome",
-      "El niño tiene menos de 2 años: solo por indicación de un médico"
+      "El niño tiene menos de 2 años: solo por indicación de un médico",
+      "Está o podría estar embarazada: el prospecto del fabricante indica no tomarlo; consulte antes a su médico"
     ],
     "bf": "Se absorbe muy poco en el cuerpo, por lo que llega muy poco a la leche materna. En general se considera aceptable; consulte a su médico.",
     "ix": [

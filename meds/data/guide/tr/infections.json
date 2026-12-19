@@ -412,7 +412,8 @@
       "Daha önce bir kinolon antibiyotikle tendon sorunu yaşadınız: almayın",
       "Miyasteni gravisiniz var (kas güçsüzlüğü hastalığı): önce doktorunuza söyleyin",
       "Ana atardamarınız genişlemiş (aort anevrizması): önce doktorunuza söyleyin",
-      "60 yaşın üzerindesiniz veya steroid ilaçlar kullanıyorsunuz: tendon riski daha yüksektir"
+      "60 yaşın üzerindesiniz veya steroid ilaçlar kullanıyorsunuz: tendon riski daha yüksektir",
+      "Gebesiniz veya emziriyorsunuz: kullanmayın"
     ],
     "bf": "Ürün bilgisi, emzirirken kullanılmamasını söyler. Doktorunuza sorun; başka bir antibiyotik seçilebilir.",
     "ix": [
@@ -502,7 +503,9 @@
     "avoid": [
       "Sırt veya yan ağrısıyla birlikte ateşiniz var (böbrek enfeksiyonu): bunu tedavi etmez; doktora gidin",
       "Porfiriniz var: almayın",
-      "Akciğer hastalığınız, diyabetiniz veya sinir hasarınız var: önce doktorunuza söyleyin"
+      "Akciğer hastalığınız, diyabetiniz veya sinir hasarınız var: önce doktorunuza söyleyin",
+      "G6PD eksikliğiniz var: kullanmayın",
+      "Böbrekleriniz iyi çalışmıyor: genellikle kullanılmaz, çünkü daha az etkilidir ve yan etki olasılığı artar"
     ],
     "bf": "Anne sütüne az miktarda geçer. Genellikle sorun olmaz, ancak bebek 1 aydan küçükse, erken doğmuşsa, hastaysa veya G6PD eksikliği varsa olmaz. Doktorunuza sorun.",
     "ix": [
@@ -634,7 +637,7 @@
     ],
     "avoid": [
       "Albendazole veya mebendazole alerjiniz var: almayın",
-      "Gebesiniz veya gebe olabilirsiniz: almadan önce doktorunuza söyleyin",
+      "Gebesiniz veya gebe olabilirsiniz: üreticinin prospektüsünde kullanılmaması gerektiği yazar; önce doktorunuza danışın",
       "Karaciğer hastalığınız var: önce doktorunuza söyleyin"
     ],
     "bf": "Anne sütüne çok az geçer. DSÖ, tek dozu emzirirken kabul edilebilir sayar. Daha uzun kürler için doktorunuza sorun.",
@@ -668,7 +671,8 @@
     ],
     "avoid": [
       "Mebendazole veya albendazole alerjiniz var: almayın",
-      "Çocuk 2 yaşından küçük: yalnızca doktor önerisiyle"
+      "Çocuk 2 yaşından küçük: yalnızca doktor önerisiyle",
+      "Gebesiniz veya gebe olabilirsiniz: üreticinin prospektüsünde kullanılmaması gerektiği yazar; önce doktorunuza danışın"
     ],
     "bf": "Vücuda çok az emilir, bu yüzden anne sütüne çok az geçer. Genellikle kabul edilebilir sayılır; doktorunuza sorun.",
     "ix": [

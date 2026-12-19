@@ -589,7 +589,8 @@
       "Doença ativa no fígado",
       "Amamentação: avise seu médico antes",
       "Consumo elevado de álcool: avise seu médico",
-      "Tireoide pouco ativa ou problemas musculares anteriores com uma estatina: avise seu médico antes"
+      "Tireoide pouco ativa ou problemas musculares anteriores com uma estatina: avise seu médico antes",
+      "Você está grávida ou tentando engravidar: não tome; avise o seu médico"
     ],
     "bf": "Não é recomendada durante a amamentação. Avise seu médico se você está amamentando ou pretende amamentar; geralmente ele vai pausar o remédio até você parar.",
     "ix": [
@@ -636,7 +637,8 @@
       "Doença ativa no fígado",
       "Amamentação: avise seu médico antes",
       "Tomar ciclosporina",
-      "Tireoide pouco ativa, consumo elevado de álcool ou problemas musculares anteriores com uma estatina: avise seu médico antes"
+      "Tireoide pouco ativa, consumo elevado de álcool ou problemas musculares anteriores com uma estatina: avise seu médico antes",
+      "Você está grávida ou tentando engravidar: não é recomendado; avise o seu médico imediatamente (normalmente é suspenso)"
     ],
     "bf": "Não é recomendada durante a amamentação. Avise seu médico se você está amamentando ou pretende amamentar; geralmente ele vai pausar o remédio até você parar.",
     "ix": [
@@ -725,7 +727,8 @@
       "Sangramento ativo ou úlcera sangrando no estômago",
       "Pressão muito alta sem controle",
       "AVC ou cirurgia recentes: avise seu médico antes",
-      "Cirurgia ou extração de dente planejadas: a clínica deve planejar sua dose antes"
+      "Cirurgia ou extração de dente planejadas: a clínica deve planejar sua dose antes",
+      "Você está grávida ou planejando engravidar: avise o seu médico imediatamente (não pare por conta própria); normalmente é usado outro anticoagulante"
     ],
     "bf": "A varfarina não passa para o leite materno em quantidades que prejudiquem o bebê. Pode ser usada durante a amamentação.",
     "ix": [

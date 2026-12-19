@@ -176,7 +176,7 @@ ${rel.length ? `<h2 class="h-rel">${E(t(G.related))}</h2><p class="rel">${rel.ma
     const mine = ids.filter((id) => text[l][id]);
     if (!mine.length) continue;
     const url = guideUrl(l);
-    const keys = (id) => [byId[id].n, ...(byId[id].a || []), ...(byId[id].k || []).flatMap((p) => p.split("|")), ...GUIDE_LANGS.map((x) => text[x][id] && text[x][id].name)].filter(Boolean).join(" ").toLowerCase();
+    const keys = (id) => [byId[id].n, ...(byId[id].a || []), ...(byId[id].k || []).flatMap((p) => p.split("|")), ...GUIDE_LANGS.map((x) => text[x][id] && text[x][id].name)].filter(Boolean).join(" ").toLowerCase().normalize("NFD");
     const item = (id) => `<li data-k="${esc(keys(id))}"><a href="${guideUrl(l, id)}"><b>${E(label(id))}</b></a><span class="muted small">${E(term("CLASS", byId[id].c))}</span></li>`;
     const az = [...mine].sort((a, b) => byId[a].n.localeCompare(byId[b].n));
     const letters = [...new Set(az.map((id) => byId[id].n[0].toUpperCase()))];
@@ -198,7 +198,7 @@ ${SECTIONS.filter((s) => mine.some((id) => section[id] === s)).map((s) => `<deta
 <nav class="letters">${letters.map((c) => `<a href="#l-${c}">${c}</a>`).join("")}</nav>
 ${letters.map((c) => `<h3 class="letter" id="l-${c}">${c}</h3><ul class="meds">${az.filter((id) => byId[id].n[0].toUpperCase() === c).map(item).join("")}</ul>`).join("\n")}
 </main>
-<script>(function(){var q=document.getElementById("q"),n=document.getElementById("none");q.oninput=function(){var v=q.value.trim().toLowerCase(),any=false;document.querySelectorAll("li[data-k]").forEach(function(li){var ok=!v||li.dataset.k.indexOf(v)>=0;li.hidden=!ok;if(ok)any=true;});document.querySelectorAll("details.grp").forEach(function(d){if(v)d.open=true;});document.querySelectorAll("h3.letter").forEach(function(h){var u=h.nextElementSibling;h.hidden=!u.querySelector("li:not([hidden])");});n.hidden=any;};})();</script>`;
+<script>(function(){var q=document.getElementById("q"),n=document.getElementById("none");q.oninput=function(){var v=q.value.trim().toLowerCase().normalize("NFD"),any=false;document.querySelectorAll("li[data-k]").forEach(function(li){var ok=!v||li.dataset.k.indexOf(v)>=0;li.hidden=!ok;if(ok)any=true;});document.querySelectorAll("details.grp").forEach(function(d){if(v)d.open=true;});document.querySelectorAll("h3.letter").forEach(function(h){var u=h.nextElementSibling;h.hidden=!u.querySelector("li:not([hidden])");});n.hidden=any;};})();</script>`;
     const dir = path.join(out, "..", url);
     fs.mkdirSync(dir, { recursive: true });
     fs.writeFileSync(path.join(dir, "index.html"), `${head({ url, title, desc, alts: alternates(GUIDE_LANGS.filter((x) => ids.some((id) => text[x][id])), null), ld })}\n${topbar(GUIDE_LANGS.filter((x) => ids.some((id) => text[x][id])), null)}\n${body}\n${foot}\n</body>\n</html>\n`);

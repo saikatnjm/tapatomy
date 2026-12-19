@@ -589,7 +589,8 @@
       "Enfermedad activa del hígado",
       "Lactancia: avise antes a su médico",
       "Consumo elevado de alcohol: avise a su médico",
-      "Tiroides poco activa o problemas musculares anteriores con una estatina: avise antes a su médico"
+      "Tiroides poco activa o problemas musculares anteriores con una estatina: avise antes a su médico",
+      "Está embarazada o intenta quedarse embarazada: no lo tome; avise a su médico"
     ],
     "bf": "No se recomienda durante la lactancia. Avise a su médico si está dando el pecho o piensa hacerlo; normalmente la suspenderá hasta que usted deje de dar el pecho.",
     "ix": [
@@ -636,7 +637,8 @@
       "Enfermedad activa del hígado",
       "Lactancia: avise antes a su médico",
       "Toma de ciclosporina",
-      "Tiroides poco activa, consumo elevado de alcohol o problemas musculares anteriores con una estatina: avise antes a su médico"
+      "Tiroides poco activa, consumo elevado de alcohol o problemas musculares anteriores con una estatina: avise antes a su médico",
+      "Está embarazada o intenta quedarse embarazada: no se recomienda; avise a su médico enseguida (normalmente se suspende)"
     ],
     "bf": "No se recomienda durante la lactancia. Avise a su médico si está dando el pecho o piensa hacerlo; normalmente la suspenderá hasta que usted deje de dar el pecho.",
     "ix": [
@@ -725,7 +727,8 @@
       "Hemorragia activa o una úlcera de estómago que sangra",
       "Presión arterial muy alta y sin controlar",
       "Un ictus o una operación recientes: avise antes a su médico",
-      "Cirugía o extracción dental previstas: la clínica debe planificar su dosis de antemano"
+      "Cirugía o extracción dental previstas: la clínica debe planificar su dosis de antemano",
+      "Está embarazada o planea un embarazo: avise a su médico enseguida (no lo deje por su cuenta); normalmente se usa otro anticoagulante"
     ],
     "bf": "La warfarina no pasa a la leche materna en cantidades que dañen al bebé. Se puede usar durante la lactancia.",
     "ix": [

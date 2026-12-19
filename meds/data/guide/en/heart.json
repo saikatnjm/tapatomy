@@ -582,7 +582,8 @@
       "Active liver disease",
       "Breastfeeding: tell your doctor first",
       "Drinking a lot of alcohol: tell your doctor",
-      "Underactive thyroid or past muscle problems with a statin: tell your doctor first"
+      "Underactive thyroid or past muscle problems with a statin: tell your doctor first",
+      "You are pregnant or trying for a baby: do not take it; tell your doctor"
     ],
     "bf": "It is not recommended while breastfeeding. Tell your doctor if you are breastfeeding or plan to; they will usually pause it until you stop.",
     "ix": [
@@ -625,7 +626,8 @@
       "Active liver disease",
       "Breastfeeding: tell your doctor first",
       "Taking ciclosporin",
-      "Underactive thyroid, heavy drinking or past muscle problems with a statin: tell your doctor first"
+      "Underactive thyroid, heavy drinking or past muscle problems with a statin: tell your doctor first",
+      "You are pregnant or trying for a baby: it is not recommended; tell your doctor straight away (it is usually stopped)"
     ],
     "bf": "It is not recommended while breastfeeding. Tell your doctor if you are breastfeeding or plan to; they will usually pause it until you stop.",
     "ix": [
@@ -709,7 +711,8 @@
       "Active bleeding or a bleeding stomach ulcer",
       "Very high blood pressure that is not controlled",
       "A recent stroke or operation: tell your doctor first",
-      "Planned surgery or tooth extraction: the clinic must plan your dose beforehand"
+      "Planned surgery or tooth extraction: the clinic must plan your dose beforehand",
+      "You are pregnant or planning a pregnancy: tell your doctor at once (do not stop it on your own); another blood thinner is usually used"
     ],
     "bf": "Warfarin does not pass into breast milk in amounts that harm the baby. It can be used while breastfeeding.",
     "ix": [

@@ -516,7 +516,8 @@
       "You ever had tendon problems with a quinolone antibiotic: do not take it",
       "You have myasthenia gravis (muscle weakness disease): tell your doctor first",
       "You have an enlarged main artery (aortic aneurysm): tell your doctor first",
-      "You are over 60 or take steroid medicines: the tendon risk is higher"
+      "You are over 60 or take steroid medicines: the tendon risk is higher",
+      "You are pregnant or breastfeeding: do not take it"
     ],
     "bf": "The product information says not to use it while breastfeeding. Ask your doctor; another antibiotic may be chosen.",
     "ix": [
@@ -628,7 +629,9 @@
     "avoid": [
       "You have fever with back or side pain (kidney infection): it does not treat this; see a doctor",
       "You have porphyria: do not take it",
-      "You have lung disease, diabetes or nerve damage: tell your doctor first"
+      "You have lung disease, diabetes or nerve damage: tell your doctor first",
+      "You have G6PD deficiency: do not take it",
+      "Your kidneys work less well: it is usually not used, as it works less well and side effects are more likely"
     ],
     "bf": "Small amounts pass into breast milk. It is usually fine, but not if the baby is under 1 month, premature, ill, or has G6PD deficiency. Ask your doctor.",
     "ix": [
@@ -792,7 +795,7 @@
     ],
     "avoid": [
       "You are allergic to albendazole or mebendazole: do not take it",
-      "You are or could be pregnant: tell your doctor before taking it",
+      "You are or could be pregnant: the maker's leaflet says not to take it; ask your doctor first",
       "You have liver disease: tell your doctor first"
     ],
     "bf": "Very little passes into breast milk. WHO considers a single dose acceptable while breastfeeding. Ask your doctor for longer courses.",
@@ -836,7 +839,8 @@
     ],
     "avoid": [
       "You are allergic to mebendazole or albendazole: do not take it",
-      "The child is under 2 years: only on a doctor's advice"
+      "The child is under 2 years: only on a doctor's advice",
+      "You are or could be pregnant: the maker's leaflet says not to take it; ask your doctor first"
     ],
     "bf": "Very little is absorbed into the body, so very little reaches breast milk. It is generally thought acceptable; ask your doctor.",
     "ix": [

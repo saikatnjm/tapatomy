@@ -589,7 +589,8 @@
       "Aktif karaciğer hastalığı",
       "Emzirme: önce doktorunuza söyleyin",
       "Çok alkol alma: doktorunuza söyleyin",
-      "Az çalışan tiroid veya geçmişte bir statine bağlı kas sorunları: önce doktorunuza söyleyin"
+      "Az çalışan tiroid veya geçmişte bir statine bağlı kas sorunları: önce doktorunuza söyleyin",
+      "Gebesiniz veya bebek sahibi olmaya çalışıyorsunuz: kullanmayın; doktorunuza söyleyin"
     ],
     "bf": "Emzirirken önerilmez. Emziriyorsanız veya emzirmeyi planlıyorsanız doktorunuza söyleyin; genellikle emzirmeyi bırakana kadar ilaca ara verilir.",
     "ix": [
@@ -636,7 +637,8 @@
       "Aktif karaciğer hastalığı",
       "Emzirme: önce doktorunuza söyleyin",
       "Siklosporin kullanımı",
-      "Az çalışan tiroid, çok alkol alma veya geçmişte bir statine bağlı kas sorunları: önce doktorunuza söyleyin"
+      "Az çalışan tiroid, çok alkol alma veya geçmişte bir statine bağlı kas sorunları: önce doktorunuza söyleyin",
+      "Gebesiniz veya bebek sahibi olmaya çalışıyorsunuz: önerilmez; hemen doktorunuza söyleyin (genellikle kesilir)"
     ],
     "bf": "Emzirirken önerilmez. Emziriyorsanız veya emzirmeyi planlıyorsanız doktorunuza söyleyin; genellikle emzirmeyi bırakana kadar ilaca ara verilir.",
     "ix": [
@@ -725,7 +727,8 @@
       "Aktif kanama veya kanayan mide ülseri",
       "Kontrol altında olmayan çok yüksek tansiyon",
       "Yakın zamanda geçirilmiş inme veya ameliyat: önce doktorunuza söyleyin",
-      "Planlanan ameliyat veya diş çekimi: klinik dozunuzu önceden planlamalıdır"
+      "Planlanan ameliyat veya diş çekimi: klinik dozunuzu önceden planlamalıdır",
+      "Gebesiniz veya gebelik planlıyorsunuz: hemen doktorunuza söyleyin (kendi başınıza bırakmayın); genellikle başka bir kan sulandırıcı kullanılır"
     ],
     "bf": "Varfarin, bebeğe zarar verecek miktarlarda anne sütüne geçmez. Emzirirken kullanılabilir.",
     "ix": [

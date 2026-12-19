@@ -556,7 +556,8 @@
       "Maladie active du foie",
       "Allaitement : prévenez d'abord votre médecin",
       "Consommation importante d'alcool : prévenez votre médecin",
-      "Thyroïde paresseuse ou problèmes musculaires passés avec une statine : prévenez d'abord votre médecin"
+      "Thyroïde paresseuse ou problèmes musculaires passés avec une statine : prévenez d'abord votre médecin",
+      "Vous êtes enceinte ou essayez d'avoir un bébé : ne le prenez pas ; prévenez votre médecin"
     ],
     "bf": "Elle n'est pas recommandée pendant l'allaitement. Dites à votre médecin si vous allaitez ou si vous prévoyez de le faire ; il la suspendra en général jusqu'à l'arrêt de l'allaitement.",
     "ix": [
@@ -597,7 +598,8 @@
       "Maladie active du foie",
       "Allaitement : prévenez d'abord votre médecin",
       "Prise de ciclosporine",
-      "Thyroïde paresseuse, consommation importante d'alcool ou problèmes musculaires passés avec une statine : prévenez d'abord votre médecin"
+      "Thyroïde paresseuse, consommation importante d'alcool ou problèmes musculaires passés avec une statine : prévenez d'abord votre médecin",
+      "Vous êtes enceinte ou essayez d'avoir un bébé : il n'est pas recommandé ; prévenez votre médecin tout de suite (il est généralement arrêté)"
     ],
     "bf": "Elle n'est pas recommandée pendant l'allaitement. Dites à votre médecin si vous allaitez ou si vous prévoyez de le faire ; il la suspendra en général jusqu'à l'arrêt de l'allaitement.",
     "ix": [
@@ -677,7 +679,8 @@
       "Saignement en cours ou ulcère de l'estomac qui saigne",
       "Hypertension (tension artérielle élevée) très élevée et non contrôlée",
       "Accident vasculaire cérébral (AVC) ou opération récents : prévenez d'abord votre médecin",
-      "Chirurgie ou extraction dentaire prévue : le centre de suivi doit planifier votre dose à l'avance"
+      "Chirurgie ou extraction dentaire prévue : le centre de suivi doit planifier votre dose à l'avance",
+      "Vous êtes enceinte ou prévoyez une grossesse : prévenez votre médecin tout de suite (ne l'arrêtez pas de vous-même) ; un autre anticoagulant est généralement utilisé"
     ],
     "bf": "La warfarine ne passe pas dans le lait maternel en quantités nocives pour le bébé. Elle peut être utilisée pendant l'allaitement.",
     "ix": [
