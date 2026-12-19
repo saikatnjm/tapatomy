@@ -6,7 +6,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tapatomy: free 3D human anatomy, whole body, nerves, vessels & viva quiz</title>
 <meta name="description" content="Free, lightweight 3D anatomy of the whole human body in your browser. Peel skin, muscles, organs, arteries, veins, nerves and bones. Tap any structure, then test yourself with the 'Show me' viva game.">
-<meta name="theme-color" content="#0f1720">
+<meta name="theme-color" content="#15121f">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="stylesheet" href="/style.css">
@@ -31,12 +34,13 @@
     <a id="lnk-topics" class="chip" href="/topics/" data-i18n="topicsShort">Topics</a>
     <a id="lnk-calc" class="chip" href="/calc/" data-i18n="calcShort">Calculators</a>
     <a id="lnk-repos" class="chip" href="/repos/" data-i18n="reposShort">Open repos</a>
+    <button id="btn-install" class="chip" hidden><i class="ic ic-install"></i> <span data-i18n="menuInstall">Install app</span></button>
     <a id="lnk-scan" class="chip" href="/scan/" data-i18n="scanShort">Scan viewer</a>
     <label id="lang-wrap" class="chip lang-wrap"><i class="ic ic-globe"></i><span class="sr-only">Language</span><select id="btn-lang"><option value="en" lang="en">English</option><option value="bn" lang="bn">বাংলা</option><option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option><option value="fr" lang="fr">Français</option><option value="ru" lang="ru">Русский</option><option value="tr" lang="tr">Türkçe</option></select></label>
     <label id="qual-wrap" class="chip lang-wrap"><i class="ic ic-spark"></i><span class="sr-only" data-i18n="menuQuality">Quality</span><select id="sel-quality"></select></label>
     <button id="btn-theme" class="chip" aria-label="Theme"><i class="ic ic-system"></i></button>
     <div id="accent-wrap" class="chip swatches" role="radiogroup" aria-label="Colour">
-      <button role="radio" data-a="iris" style="--sw:#5b4cf0"></button><button role="radio" data-a="rose" style="--sw:#d61f69"></button><button role="radio" data-a="orchid" style="--sw:#9b36d1"></button><button role="radio" data-a="saffron" style="--sw:#d97706"></button><button role="radio" data-a="moss" style="--sw:#65a30d"></button>
+      <button role="radio" data-a="sunflower" style="--sw:#facc15"></button><button role="radio" data-a="cherry" style="--sw:#dc2626"></button><button role="radio" data-a="blush" style="--sw:#ec4899"></button><button role="radio" data-a="peach" style="--sw:#ffbe98"></button><button role="radio" data-a="mocha" style="--sw:#a47864"></button><button role="radio" data-a="lavender" style="--sw:#7c3aed"></button><button role="radio" data-a="iris" style="--sw:#5b4cf0"></button><button role="radio" data-a="graphite" style="--sw:#475569"></button>
     </div>
   </div>
 </header>
@@ -53,6 +57,12 @@
       <ul id="results" class="results" role="listbox" hidden></ul>
     </div>
     <select id="region" class="region" aria-label="Body region"></select>
+    <div id="install" class="card install" role="dialog" aria-labelledby="install-msg" hidden>
+      <img src="/icon-192.png" alt="" width="36" height="36">
+      <span id="install-msg"></span>
+      <button id="install-go" class="primary"></button>
+      <button id="install-x" class="x" aria-label="Close">×</button>
+    </div>
     <button id="btn-reset" class="fab" aria-label="Reset view" title="Reset view"><i class="ic ic-reset"></i></button>
   </section>
 

@@ -18,7 +18,7 @@
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", "Noto Sans Bengali", "Hind Siliguri", sans-serif; }
-a { color: var(--accent); }
+a { color: var(--accent-text, var(--accent)); }
 button, input, select { font: inherit; color: inherit; }
 .muted { color: var(--muted); }
 .small { font-size: 13px; }
@@ -75,7 +75,7 @@ body.dragging .drop, body.dragging .stage { outline: 3px dashed var(--accent); o
 .info summary { cursor: pointer; font-weight: 600; }
 .info dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 8px 0 2px; }
 .info dt { color: var(--muted); } .info dd { margin: 0; overflow-wrap: anywhere; }
-.credits a { color: var(--accent); }
+.credits a { color: var(--accent-text, var(--accent)); }
 @media (max-width: 760px) {
   .viewer { grid-template-columns: 1fr; }
   .series { position: static; max-height: none; }

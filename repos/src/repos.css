@@ -18,7 +18,7 @@
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", "Noto Sans Bengali", "Hind Siliguri", sans-serif; }
-a { color: var(--accent); }
+a { color: var(--accent-text, var(--accent)); }
 button, input, select { font: inherit; color: inherit; }
 .muted { color: var(--muted); }
 .small { font-size: 13px; }
@@ -47,7 +47,7 @@ h2 { font-size: 1.1rem; margin: 22px 0 10px; }
 .hero { padding: 18px 18px 14px; border-radius: 16px; background: var(--panel); border: 1px solid var(--line); }
 .stats { display: flex; gap: 10px; flex-wrap: wrap; }
 .stats div { display: flex; flex-direction: column; padding: 8px 14px; border-radius: 12px; background: var(--bg); border: 1px solid var(--line); min-width: 110px; }
-.stats b { font-size: 1.4rem; color: var(--accent); }
+.stats b { font-size: 1.4rem; color: var(--accent-text, var(--accent)); }
 .stats span { font-size: 13px; color: var(--muted); }
 
 .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
@@ -94,7 +94,7 @@ button.badge { cursor: pointer; }
 .static table { border-collapse: collapse; } .static td { padding: 2px 8px; }
 
 /* repos Tapatomy itself uses */
-.badge.used { color: var(--accent); }
+.badge.used { color: var(--accent-text, var(--accent)); }
 .used-box { margin: 16px 0; padding: 4px 16px 12px; border-radius: 14px; border: 1px solid var(--accent); background: color-mix(in srgb, var(--accent) 7%, var(--panel)); }
 .used-box h2 { margin-top: 12px; }
 .used-box ul { padding-left: 20px; margin: 6px 0; } .used-box li { margin: 4px 0; }

@@ -23,14 +23,14 @@ function applyTheme() {
   viewer.setBackground();
   const th = document.documentElement.dataset.theme;
   const b = $("btn-theme");
-  b.innerHTML = `<i class="ic ic-${th}"></i>` + (matchMedia("(max-width: 1100px)").matches ? `<span>${t().theme[th]}</span>` : "");
+  b.innerHTML = `<i class="ic ic-${th}"></i>` + (matchMedia("(max-width: 1400px)").matches ? `<span>${t().theme[th]}</span>` : "");
   b.title = t().theme[th];
   applyAccent();
 }
 // ---------- colour (accent) ----------
-const ACCENTS = ["iris", "rose", "orchid", "saffron", "moss"];
+const ACCENTS = ["sunflower", "cherry", "blush", "peach", "mocha", "lavender", "iris", "graphite"];
 function applyAccent() {
-  const cur = ACCENTS.includes(document.documentElement.dataset.accent) ? document.documentElement.dataset.accent : "iris";
+  const cur = ACCENTS.includes(document.documentElement.dataset.accent) ? document.documentElement.dataset.accent : "sunflower";
   const names = t().accents || {};
   for (const sw of $("accent-wrap").querySelectorAll("[data-a]")) {
     sw.setAttribute("aria-checked", String(sw.dataset.a === cur));
@@ -44,7 +44,7 @@ $("accent-wrap").addEventListener("click", (e) => {
   const sw = e.target.closest("[data-a]");
   if (!sw) return;
   e.stopPropagation();
-  if (sw.dataset.a === "iris") { delete document.documentElement.dataset.accent; localStorage.removeItem("accent"); }
+  if (sw.dataset.a === "sunflower") { delete document.documentElement.dataset.accent; localStorage.removeItem("accent"); }
   else { document.documentElement.dataset.accent = sw.dataset.a; localStorage.setItem("accent", sw.dataset.a); }
   applyAccent();
 });
@@ -64,7 +64,7 @@ $("btn-theme").onclick = () => {
   applyTheme();
 };
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change", applyTheme);
-matchMedia("(max-width: 1100px)").addEventListener("change", applyTheme);
+matchMedia("(max-width: 1400px)").addEventListener("change", applyTheme);
 
 // ---------- phone menu ----------
 function closeMenu() {
@@ -1168,6 +1168,46 @@ $("btn-check").onclick = async () => {
 };
 // No automatic background checks: the browser only looks for a new version when the page is opened,
 // and nothing is applied until the user taps Update.
+// ---------- install as an app (PWA): a small card, at most once a day, never once installed ----------
+const isStandalone = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+let installEvt = null;
+function showInstall(force = false) {
+  if (isStandalone() || localStorage.getItem("installed")) return;
+  if (!installEvt && !isIOS) return;
+  const day = new Date().toDateString();
+  if (!force && localStorage.getItem("installAsk") === day) return;
+  localStorage.setItem("installAsk", day);
+  const s = t();
+  $("install-msg").textContent = installEvt ? s.installMsg : s.installIos;
+  $("install-go").textContent = s.installGo;
+  $("install-go").hidden = !installEvt;
+  $("install").hidden = false;
+  clearTimeout(showInstall.timer);
+  showInstall.timer = setTimeout(hideInstall, 15000);
+}
+function hideInstall() { $("install").hidden = true; }
+async function doInstall() {
+  hideInstall();
+  if (!installEvt) return showInstall(true); // iPhone/iPad: show the Share > Add to Home Screen hint
+  installEvt.prompt();
+  const { outcome } = await installEvt.userChoice;
+  installEvt = null;
+  $("btn-install").hidden = true;
+  if (outcome === "accepted") localStorage.setItem("installed", "1");
+}
+addEventListener("beforeinstallprompt", (e) => {
+  e.preventDefault();
+  installEvt = e;
+  $("btn-install").hidden = false;
+  setTimeout(showInstall, 20000); // after the visitor has had a look around
+});
+addEventListener("appinstalled", () => { localStorage.setItem("installed", "1"); hideInstall(); $("btn-install").hidden = true; });
+$("install-go").onclick = doInstall;
+$("install-x").onclick = hideInstall;
+$("btn-install").onclick = () => { closeMenu(); doInstall(); };
+if (isIOS && !isStandalone() && !localStorage.getItem("installed")) { $("btn-install").hidden = false; setTimeout(showInstall, 20000); }
+
 if ("serviceWorker" in navigator && !__DEV__) {
   navigator.serviceWorker.register("/sw.js").then((reg) => {
     swReg = reg;
