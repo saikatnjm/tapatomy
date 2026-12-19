@@ -9,6 +9,8 @@ export const UI = {
   library: { en: "Library", bn: "লাইব্রেরি", es: "Biblioteca", pt: "Biblioteca", fr: "Bibliothèque", ru: "Библиотека", tr: "Kütüphane" },
   quiz: { en: "Quiz", bn: "কুইজ", es: "Test", pt: "Quiz", fr: "Quiz", ru: "Тест", tr: "Test" },
   guide: { en: "How to read", bn: "কীভাবে পড়বে", es: "Cómo leer", pt: "Como ler", fr: "Comment lire", ru: "Как читать", tr: "Nasıl okunur" },
+  about: { en: "About", bn: "পরিচিতি", es: "Acerca de", pt: "Sobre", fr: "À propos", ru: "О проекте", tr: "Hakkında" },
+  photo: { en: "Photo reader", bn: "ছবি রিডার", es: "Lector de fotos", pt: "Leitor de fotos", fr: "Lecteur photo", ru: "ЭКГ по фото", tr: "Fotoğraf okuyucu" },
   all: { en: "All", bn: "সব", es: "Todos", pt: "Todos", fr: "Tous", ru: "Все", tr: "Tümü" },
   cases: { en: "{n} ECGs", bn: "{n}টি ইসিজি", es: "{n} ECG", pt: "{n} ECGs", fr: "{n} ECG", ru: "ЭКГ: {n}", tr: "{n} EKG" },
   ecgN: { en: "ECG #{n}", bn: "ইসিজি #{n}", es: "ECG n.º {n}", pt: "ECG nº {n}", fr: "ECG nº {n}", ru: "ЭКГ № {n}", tr: "EKG #{n}" },

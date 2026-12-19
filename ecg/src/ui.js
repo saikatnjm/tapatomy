@@ -1,6 +1,6 @@
 // Tapatomy ECG trainer: a library of 200 real 12-lead ECGs (LUDB) with the cardiologists' labels and wave marks,
 // calipers, and a quiz. build.mjs pre-renders /ecg/ for search engines; this script replaces it with the app.
-// Views (in the URL): /ecg/ library · ?f=<finding> filtered · ?id=<n> one ECG · ?view=quiz · ?view=guide
+// Views (in the URL): /ecg/ library · ?f=<finding> filtered · ?id=<n> one ECG · ?view=quiz · ?view=guide · ?view=photo (photo reader)
 import { decodeLead } from "./codec.js";
 import { labelKeys, walls, FILTERS, has, makeQuestion, caliper } from "./ecg.js";
 import { drawECG, paperSize, toPaper } from "./paper.js";
@@ -103,27 +103,25 @@ function header(r) {
     } }, "◐"));
 }
 function tabs(r) {
-  const cur = r.view === "quiz" ? "quiz" : r.view === "guide" ? "guide" : "lib";
+  const cur = ["quiz", "guide", "photo"].includes(r.view) ? r.view : "lib";
   return h("nav", { class: "tabs" },
     link({}, h("span", { class: cur === "lib" ? "on" : "" }, T(UI.library))),
     link({ view: "quiz" }, h("span", { class: cur === "quiz" ? "on" : "" }, T(UI.quiz))),
-    link({ view: "guide" }, h("span", { class: cur === "guide" ? "on" : "" }, T(UI.guide))));
+    link({ view: "guide" }, h("span", { class: cur === "guide" ? "on" : "" }, T(UI.guide))),
+    link({ view: "photo" }, h("span", { class: cur === "photo" ? "on" : "" }, "📷 ", T(UI.photo))));
 }
-function footer() {
+function footer(r = {}) {
   return h("footer", { class: "foot" },
-    h("p", { class: "muted small" }, T(UI.notDx)),
+    r.view === "photo" ? null : h("p", { class: "muted small" }, T(UI.notDx)), // the photo reader has its own measurement-aid note
     T(UI.machine) ? h("p", { class: "muted small" }, T(UI.machine)) : null,
-    h("p", { class: "muted small credits" },
-      h("a", { href: "https://physionet.org/content/ludb/1.0.1/" }, "LUDB"), " — ", T(UI.credits),
-      " ", h("a", { href: "https://doi.org/10.1109/ACCESS.2020.3029211" }, "doi:10.1109/ACCESS.2020.3029211"),
-      " · ", h("a", { href: "https://opendatacommons.org/licenses/by/1-0/" }, "ODC-By 1.0")),
+    // dataset credits (LUDB, PhysioNet, ODC-By) live on /about/ and in CREDITS.md
     h("p", { class: "links small" },
       h("a", { href: "/" }, "Tapatomy 3D"),
       h("a", { href: "/topics/" }, T(UI.topics)),
       h("a", { href: "/calc/" }, T(UI.calcs)),
       h("a", { href: "/scan/" }, T(UI.scan)),
       h("a", { href: "/repos/" }, T(UI.repos)),
-      h("a", { href: "https://github.com/saikatnjm/tapatomy" }, "⭐ Star on GitHub"),
+      h("a", { href: "/about/" }, T(UI.about)),
       h("a", { href: "https://buymeacoffee.com/njmsaikat" }, "☕ Buy me a coffee")));
 }
 
@@ -299,6 +297,18 @@ async function quiz(main, r) {
   p.redraw();
 }
 
+// The photo reader is its own file (/ecg/photo.js), fetched only when this view opens.
+const PHOTO_JS = "/ecg/photo.js";
+async function photo(main, r) {
+  const slot = h("div", {}, h("p", { class: "muted" }, "…"));
+  main.append(slot);
+  let mod;
+  try { mod = await import(PHOTO_JS); } catch { slot.replaceChildren(h("p", { class: "status" }, "Could not load the photo reader. Check your connection and reload.")); return; }
+  if (route().view !== "photo") return;
+  main.replaceChildren();
+  mod.photoView(main, { h, T, n2, tabs: tabs(r), loadRec, drawECG, paperSize });
+}
+
 function guide(main, r) {
   main.append(tabs(r), h("h1", {}, T(UI.guide)),
     lang !== "en" && lang !== "bn" ? h("p", { class: "muted small" }, T(UI.enOnly)) : null,
@@ -311,12 +321,13 @@ function guide(main, r) {
 async function render() {
   const r = route();
   document.documentElement.lang = lang;
-  const main = h("main", { class: r.id || r.view === "quiz" ? "wrap wide" : "wrap" });
-  document.body.replaceChildren(header(r), main, footer());
+  const main = h("main", { class: r.id || r.view === "quiz" || r.view === "photo" ? "wrap wide" : "wrap" });
+  document.body.replaceChildren(header(r), main, footer(r));
   applyTheme(localStorage.getItem("theme") || "system");
   document.title = `${T(UI.section)}: ${T(UI.title)} · Tapatomy`;
   try { await loadIndex(); } catch { main.append(h("p", { class: "status" }, "Could not load the ECGs. Check your connection and reload.")); return; }
   if (r.view !== "quiz") Q = Q && Q.picked == null ? Q : null; // a fresh question after leaving an answered one
+  if (r.view === "photo") { document.title = `${T(UI.photo)} · ${T(UI.section)} · Tapatomy`; await photo(main, r); return; }
   if (r.id) await caseView(main, r);
   else if (r.view === "quiz") await quiz(main, r);
   else if (r.view === "guide") guide(main, r);
