@@ -311,7 +311,8 @@
       "Es alérgico a la claritromicina, a la eritromicina o a otro macrólido: no la tome",
       "Tiene el potasio o el magnesio bajos en la sangre: no la tome hasta que su médico lo haya tratado",
       "Tiene a la vez una enfermedad grave del hígado y de los riñones: no la tome",
-      "Tiene miastenia gravis (enfermedad de debilidad muscular): avise antes a su médico"
+      "Tiene miastenia gravis (enfermedad de debilidad muscular): avise antes a su médico",
+      "Ha tenido un ritmo cardíaco con QT largo o un problema grave del ritmo cardíaco: no lo tome"
     ],
     "bf": "Pasan pequeñas cantidades a la leche materna. A veces se usa, pero consulte antes a su médico. Vigile si el bebé tiene diarrea.",
     "ix": [
@@ -460,7 +461,8 @@
     "avoid": [
       "Es alérgico a cualquier antibiótico tetraciclina: no la tome",
       "Tiene lupus (LES) o miastenia gravis: avise antes a su médico",
-      "Toma tabletas para el acné como la isotretinoína: avise antes a su médico"
+      "Toma tabletas para el acné como la isotretinoína: avise antes a su médico",
+      "Está embarazada: no lo tome"
     ],
     "bf": "Pasa a la leche materna. Un tratamiento corto puede ser aceptable si su médico decide que hace falta. Se evitan los tratamientos largos o repetidos, porque podrían afectar los dientes y los huesos del bebé. Consulte antes a su médico.",
     "ix": [
@@ -551,7 +553,8 @@
       "Tiene deficiencia de G6PD: avise antes a su médico",
       "Tiene anemia o folato bajo: avise antes a su médico",
       "Tiene porfiria: no lo tome",
-      "Es una persona mayor: los efectos secundarios son más probables; su médico puede controlar su sangre"
+      "Es una persona mayor: los efectos secundarios son más probables; su médico puede controlar su sangre",
+      "Está en los primeros 3 meses de embarazo: no lo tome; más adelante en el embarazo, consulte a su médico"
     ],
     "bf": "Normalmente no hay problema si el bebé está sano y nació a término. Evítelo si el bebé es recién nacido, prematuro, tiene ictericia o tiene deficiencia de G6PD. Consulte a su médico.",
     "ix": [
@@ -711,7 +714,8 @@
     "avoid": [
       "Ha vivido en África Central u Occidental (riesgo de la lombriz Loa loa): avise antes a su médico",
       "El niño pesa menos de 15 kg: normalmente no se usa",
-      "Tiene una enfermedad del hígado o defensas bajas: avise antes a su médico"
+      "Tiene una enfermedad del hígado o defensas bajas: avise antes a su médico",
+      "Está embarazada: solo si su médico dice que es realmente necesario"
     ],
     "bf": "Pasan pequeñas cantidades a la leche materna. A menudo se considera aceptable una dosis única, pero consulte antes a su médico.",
     "ix": [

@@ -260,7 +260,7 @@
     "avoid": [
       "Tiene o ha tenido una úlcera de estómago o una hemorragia del estómago.",
       "La aspirina u otro AINE le ha causado alguna vez una alergia o un ataque de asma.",
-      "Tiene una enfermedad grave de los riñones o del hígado.",
+      "Tiene una enfermedad grave de los riñones o del hígado. Si la enfermedad de hígado es más leve, normalmente se aconseja empezar con una dosis más baja (100 mg al día).",
       "Tiene la presión alta, el colesterol alto, diabetes o fuma: su riesgo para el corazón puede ser mayor.",
       "Tiene inflamación del intestino (colitis ulcerosa o enfermedad de Crohn).",
       "Tiene una enfermedad del corazón, insuficiencia cardíaca, mala circulación en las piernas o ha sufrido un ictus."
@@ -312,7 +312,8 @@
       "Tiene inflamación del intestino (colitis ulcerosa o enfermedad de Crohn).",
       "La aspirina u otro AINE le ha causado alguna vez una alergia o un ataque de asma.",
       "Tiene una enfermedad del corazón, insuficiencia cardíaca o la presión alta.",
-      "Tiene epilepsia (convulsiones)."
+      "Tiene epilepsia (convulsiones).",
+      "Tiene una enfermedad grave de riñón o de hígado."
     ],
     "bf": "Solo pasa una pequeña cantidad a la leche materna, pero los fabricantes no lo recomiendan. Consulte a su médico; a menudo se prefiere el ibuprofeno.",
     "ix": [
@@ -360,7 +361,7 @@
     "avoid": [
       "Tiene o ha tenido una úlcera de estómago o una hemorragia del estómago.",
       "Tiene un problema de coagulación, o ha tenido una hemorragia en el cerebro.",
-      "La aspirina u otro AINE le ha causado alguna vez una alergia o un ataque de asma.",
+      "Tiene o ha tenido asma, o la aspirina u otro AINE le ha causado alguna vez una alergia.",
       "Tiene insuficiencia cardíaca.",
       "Está deshidratado, por ejemplo por vómitos o diarrea.",
       "Tiene una enfermedad de riñón moderada o grave."
@@ -371,7 +372,8 @@
       "Anticoagulantes (warfarina, heparina): no deben tomarse juntos; riesgo grave de hemorragia.",
       "Clopidogrel: mayor riesgo de hemorragia; consulte antes a su médico.",
       "Medicamentos para la presión y diuréticos (ramipril, losartán, furosemida): se pueden dañar los riñones.",
-      "Corticoides en tabletas (prednisolona) o antidepresivos (ISRS/SSRI): mayor riesgo de hemorragia del estómago."
+      "Corticoides en tabletas (prednisolona) o antidepresivos (ISRS/SSRI): mayor riesgo de hemorragia del estómago.",
+      "Litio, probenecid o pentoxifilina: no deben tomarse juntos."
     ],
     "missed": null,
     "store": null,
@@ -462,7 +464,8 @@
       "Tiene una úlcera de estómago activa o una hemorragia del estómago.",
       "La aspirina u otro AINE le ha causado alguna vez una alergia o un ataque de asma.",
       "Tiene inflamación del intestino (colitis ulcerosa o enfermedad de Crohn).",
-      "Tiene la presión alta."
+      "Tiene la presión alta.",
+      "Tiene una enfermedad grave de riñón o de hígado."
     ],
     "bf": "Solo pasa una cantidad muy pequeña a la leche materna, pero los fabricantes no lo recomiendan. Consulte a su médico.",
     "ix": [

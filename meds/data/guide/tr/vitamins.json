@@ -236,8 +236,9 @@
     ],
     "avoid": [
       "Daha önce bayıldınız veya ayağa kalkınca baş dönmesi yaşıyorsunuz (düşük tansiyon)",
-      "Ağır böbrek hastalığınız var",
-      "Tamsulosine alerjiniz var"
+      "Ağır böbrek hastalığınız var: önce doktorunuza söyleyin",
+      "Tamsulosine alerjiniz var",
+      "Ağır karaciğer hastalığınız var: kullanmayın"
     ],
     "bf": "Kadınlarda kullanılmaz, bu yüzden geçerli değildir.",
     "ix": [

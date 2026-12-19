@@ -392,7 +392,8 @@
       "You are allergic to clarithromycin, erythromycin or another macrolide: do not take it",
       "You have low potassium or magnesium in the blood: do not take it until your doctor has treated this",
       "You have both severe liver and kidney disease: do not take it",
-      "You have myasthenia gravis (muscle weakness disease): tell your doctor first"
+      "You have myasthenia gravis (muscle weakness disease): tell your doctor first",
+      "You have had a long QT heart rhythm or a serious heart rhythm problem: do not take it"
     ],
     "bf": "Small amounts pass into breast milk. It is sometimes used, but ask your doctor first. Watch the baby for diarrhoea.",
     "ix": [
@@ -575,7 +576,8 @@
     "avoid": [
       "You are allergic to any tetracycline antibiotic: do not take it",
       "You have lupus (SLE) or myasthenia gravis: tell your doctor first",
-      "You take acne tablets like isotretinoin: tell your doctor first"
+      "You take acne tablets like isotretinoin: tell your doctor first",
+      "You are pregnant: do not take it"
     ],
     "bf": "It passes into breast milk. A short course may be acceptable if your doctor decides it is needed. Long or repeated courses are avoided, as they might affect the baby's teeth and bones. Ask your doctor first.",
     "ix": [
@@ -688,7 +690,8 @@
       "You have G6PD deficiency: tell your doctor first",
       "You have anaemia or low folate: tell your doctor first",
       "You have porphyria: do not take it",
-      "You are elderly: side effects are more likely; your doctor may check your blood"
+      "You are elderly: side effects are more likely; your doctor may check your blood",
+      "You are in the first 3 months of pregnancy: do not take it; later in pregnancy, ask your doctor"
     ],
     "bf": "Usually fine for a healthy, full-term baby. Avoid if the baby is newborn, premature, jaundiced or has G6PD deficiency. Ask your doctor.",
     "ix": [
@@ -889,7 +892,8 @@
     "avoid": [
       "You have lived in Central or West Africa (Loa loa worm risk): tell your doctor first",
       "The child weighs under 15 kg: not normally used",
-      "You have liver disease or a weak immune system: tell your doctor first"
+      "You have liver disease or a weak immune system: tell your doctor first",
+      "You are pregnant: only if your doctor says it is really needed"
     ],
     "bf": "Small amounts pass into breast milk. A single dose is often thought acceptable, but ask your doctor first.",
     "ix": [

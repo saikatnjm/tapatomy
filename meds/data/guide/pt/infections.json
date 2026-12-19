@@ -311,7 +311,8 @@
       "Você tem alergia à claritromicina, à eritromicina ou a outro macrolídeo: não tome",
       "Você tem potássio ou magnésio baixos no sangue: não tome até seu médico tratar isso",
       "Você tem doença grave no fígado e nos rins ao mesmo tempo: não tome",
-      "Você tem miastenia gravis (doença de fraqueza muscular): avise seu médico antes"
+      "Você tem miastenia gravis (doença de fraqueza muscular): avise seu médico antes",
+      "Você já teve ritmo cardíaco com QT longo ou um problema grave de ritmo cardíaco: não tome"
     ],
     "bf": "Pequenas quantidades passam para o leite materno. Às vezes é usada, mas pergunte antes ao seu médico. Observe se o bebê tem diarreia.",
     "ix": [
@@ -460,7 +461,8 @@
     "avoid": [
       "Você tem alergia a qualquer antibiótico tetraciclina: não tome",
       "Você tem lúpus (LES) ou miastenia gravis: avise seu médico antes",
-      "Você toma comprimidos para acne como a isotretinoína: avise seu médico antes"
+      "Você toma comprimidos para acne como a isotretinoína: avise seu médico antes",
+      "Você está grávida: não tome"
     ],
     "bf": "Passa para o leite materno. Um tratamento curto pode ser aceitável se seu médico decidir que é necessário. Tratamentos longos ou repetidos são evitados, pois podem afetar os dentes e os ossos do bebê. Pergunte antes ao seu médico.",
     "ix": [
@@ -551,7 +553,8 @@
       "Você tem deficiência de G6PD: avise seu médico antes",
       "Você tem anemia ou folato baixo: avise seu médico antes",
       "Você tem porfiria: não tome",
-      "Você é idoso(a): os efeitos colaterais são mais prováveis; seu médico pode conferir seu sangue"
+      "Você é idoso(a): os efeitos colaterais são mais prováveis; seu médico pode conferir seu sangue",
+      "Você está nos primeiros 3 meses de gravidez: não tome; mais adiante na gravidez, pergunte ao seu médico"
     ],
     "bf": "Geralmente não há problema para um bebê saudável e nascido a termo. Evite se o bebê for recém-nascido, prematuro, com icterícia ou com deficiência de G6PD. Pergunte ao seu médico.",
     "ix": [
@@ -711,7 +714,8 @@
     "avoid": [
       "Você viveu na África Central ou Ocidental (risco do verme Loa loa): avise seu médico antes",
       "A criança pesa menos de 15 kg: normalmente não é usada",
-      "Você tem doença no fígado ou imunidade fraca: avise seu médico antes"
+      "Você tem doença no fígado ou imunidade fraca: avise seu médico antes",
+      "Você está grávida: só se o seu médico disser que é realmente necessário"
     ],
     "bf": "Pequenas quantidades passam para o leite materno. Uma dose única muitas vezes é considerada aceitável, mas pergunte antes ao seu médico.",
     "ix": [

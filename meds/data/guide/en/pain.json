@@ -240,7 +240,7 @@
     "avoid": [
       "You have, or have had, a stomach ulcer or stomach bleeding.",
       "Aspirin or another NSAID has ever caused you an allergy or asthma attack.",
-      "You have severe kidney or liver disease.",
+      "You have severe kidney or liver disease. With milder liver disease, a lower starting dose (100 mg a day) is usually suggested.",
       "You have high blood pressure, high cholesterol, diabetes or you smoke: your heart risk may be higher.",
       "You have bowel inflammation (ulcerative colitis or Crohn's disease).",
       "You have heart disease, heart failure, poor leg circulation or have had a stroke."
@@ -288,7 +288,8 @@
       "You have bowel inflammation (ulcerative colitis or Crohn's disease).",
       "Aspirin or another NSAID has ever caused you an allergy or asthma attack.",
       "You have heart disease, heart failure or high blood pressure.",
-      "You have epilepsy (fits)."
+      "You have epilepsy (fits).",
+      "You have severe kidney or liver disease."
     ],
     "bf": "Only a small amount passes into breast milk, but the makers advise against it. Ask your doctor; ibuprofen is often preferred.",
     "ix": [
@@ -332,7 +333,7 @@
     "avoid": [
       "You have, or have had, a stomach ulcer or stomach bleeding.",
       "You have a bleeding problem, or a past bleed in the brain.",
-      "Aspirin or another NSAID has ever caused you an allergy or asthma attack.",
+      "You have or have had asthma, or aspirin or another NSAID has ever caused you an allergy.",
       "You have heart failure.",
       "You are dehydrated, for example with vomiting or diarrhoea.",
       "You have moderate or severe kidney disease."
@@ -343,7 +344,8 @@
       "Blood thinners (warfarin, heparin): must not be taken together; serious bleeding risk.",
       "Clopidogrel: higher risk of bleeding; ask your doctor first.",
       "Blood pressure and water tablets (ramipril, losartan, furosemide): the kidneys can be harmed.",
-      "Steroid tablets (prednisolone) or antidepressants (SSRIs): higher risk of stomach bleeding."
+      "Steroid tablets (prednisolone) or antidepressants (SSRIs): higher risk of stomach bleeding.",
+      "Lithium, probenecid or pentoxifylline: must not be taken together."
     ],
     "missed": null,
     "store": null,
@@ -426,7 +428,8 @@
       "You have an active stomach ulcer or stomach bleeding.",
       "Aspirin or another NSAID has ever caused you an allergy or asthma attack.",
       "You have bowel inflammation (ulcerative colitis or Crohn's disease).",
-      "You have high blood pressure."
+      "You have high blood pressure.",
+      "You have severe kidney or liver disease."
     ],
     "bf": "Only a very small amount passes into breast milk, but the makers advise against it. Ask your doctor.",
     "ix": [

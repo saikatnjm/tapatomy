@@ -246,8 +246,9 @@
     ],
     "avoid": [
       "You have fainted before or get dizzy on standing (low blood pressure)",
-      "You have severe kidney disease",
-      "You are allergic to tamsulosin"
+      "You have severe kidney disease: tell your doctor first",
+      "You are allergic to tamsulosin",
+      "You have severe liver disease: do not take it"
     ],
     "bf": "It is not used in women, so this does not apply.",
     "ix": [

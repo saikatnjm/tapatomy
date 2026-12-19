@@ -311,7 +311,8 @@
       "Vous êtes allergique à la clarithromycine, à l'érythromycine ou à un autre macrolide : ne le prenez pas",
       "Vous avez un taux de potassium ou de magnésium bas dans le sang : ne le prenez pas tant que votre médecin n'a pas traité ce problème",
       "Vous avez à la fois une maladie grave du foie et des reins : ne le prenez pas",
-      "Vous avez une myasthénie (maladie de faiblesse des muscles) : prévenez d'abord votre médecin"
+      "Vous avez une myasthénie (maladie de faiblesse des muscles) : prévenez d'abord votre médecin",
+      "Vous avez eu un QT long ou un trouble grave du rythme cardiaque : ne le prenez pas"
     ],
     "bf": "De petites quantités passent dans le lait maternel. Il est parfois utilisé, mais demandez d'abord conseil à votre médecin. Surveillez chez le bébé une diarrhée.",
     "ix": [
@@ -460,7 +461,8 @@
     "avoid": [
       "Vous êtes allergique à un antibiotique de la famille des tétracyclines : ne la prenez pas",
       "Vous avez un lupus (LES) ou une myasthénie : prévenez d'abord votre médecin",
-      "Vous prenez des comprimés contre l'acné comme l'isotrétinoïne : prévenez d'abord votre médecin"
+      "Vous prenez des comprimés contre l'acné comme l'isotrétinoïne : prévenez d'abord votre médecin",
+      "Vous êtes enceinte : ne le prenez pas"
     ],
     "bf": "Elle passe dans le lait maternel. Un traitement court peut être acceptable si votre médecin juge qu'il est nécessaire. Les traitements longs ou répétés sont évités, car ils pourraient affecter les dents et les os du bébé. Demandez d'abord conseil à votre médecin.",
     "ix": [
@@ -551,7 +553,8 @@
       "Vous avez un déficit en G6PD : prévenez d'abord votre médecin",
       "Vous avez une anémie ou un taux de folates bas : prévenez d'abord votre médecin",
       "Vous avez une porphyrie : ne le prenez pas",
-      "Vous êtes une personne âgée : les effets indésirables sont plus probables ; votre médecin peut contrôler votre sang"
+      "Vous êtes une personne âgée : les effets indésirables sont plus probables ; votre médecin peut contrôler votre sang",
+      "Vous êtes dans les 3 premiers mois de grossesse : ne le prenez pas ; plus tard dans la grossesse, demandez à votre médecin"
     ],
     "bf": "En général sans problème pour un bébé en bonne santé né à terme. À éviter si le bébé est un nouveau-né, s'il est prématuré, s'il a une jaunisse ou un déficit en G6PD. Demandez conseil à votre médecin.",
     "ix": [
@@ -711,7 +714,8 @@
     "avoid": [
       "Vous avez vécu en Afrique centrale ou occidentale (risque lié au ver Loa loa) : prévenez d'abord votre médecin",
       "L'enfant pèse moins de 15 kg : il n'est normalement pas utilisé",
-      "Vous avez une maladie du foie ou un système immunitaire affaibli : prévenez d'abord votre médecin"
+      "Vous avez une maladie du foie ou un système immunitaire affaibli : prévenez d'abord votre médecin",
+      "Vous êtes enceinte : seulement si votre médecin dit que c'est vraiment nécessaire"
     ],
     "bf": "De petites quantités passent dans le lait maternel. Une dose unique est souvent considérée comme acceptable, mais demandez d'abord conseil à votre médecin.",
     "ix": [

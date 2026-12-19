@@ -197,7 +197,8 @@
       "Taking sacubitril with valsartan: there must be a 36-hour gap",
       "Narrowing of the arteries to both kidneys (renal artery stenosis)",
       "Diabetes or kidney disease while also taking aliskiren",
-      "Vomiting, diarrhoea or dehydration: ask your doctor first"
+      "Vomiting, diarrhoea or dehydration: ask your doctor first",
+      "Pregnancy or planning a pregnancy: tell your doctor at once"
     ],
     "bf": "There is no information for ramipril in breastfeeding. Doctors usually prefer an ACE inhibitor with more data, such as enalapril; ask your doctor.",
     "ix": [
@@ -241,7 +242,8 @@
       "Very slow pulse or certain heart-rhythm blocks (heart block, sick sinus syndrome)",
       "Heart failure that has suddenly got worse",
       "Very low blood pressure or severe circulation problems in the legs",
-      "Diabetes or psoriasis: tell your doctor first"
+      "Diabetes or psoriasis: tell your doctor first",
+      "Severe asthma: do not take it; with milder asthma or COPD, tell your doctor first"
     ],
     "bf": "There is little information on bisoprolol in breast milk. Ask your doctor; another beta blocker may be preferred.",
     "ix": [
@@ -282,7 +284,8 @@
       "Very slow pulse or certain heart-rhythm blocks (heart block, sick sinus syndrome)",
       "Heart failure that is not under control",
       "Very low blood pressure or severe circulation problems in the legs",
-      "Diabetes or kidney disease: tell your doctor first"
+      "Diabetes or kidney disease: tell your doctor first",
+      "Asthma or a past history of wheezing: it is usually not used"
     ],
     "bf": "Atenolol passes into breast milk more than some other beta blockers, and slow heartbeat has been seen in babies. Doctors often choose another one; ask your doctor.",
     "ix": [
@@ -322,7 +325,8 @@
       "Very slow pulse or certain heart-rhythm blocks (heart block, sick sinus syndrome)",
       "Heart failure that is not under control",
       "Very low blood pressure or severe circulation problems in the legs",
-      "Diabetes: tell your doctor first"
+      "Diabetes: tell your doctor first",
+      "Severe asthma: do not take it; with milder asthma or COPD, tell your doctor first"
     ],
     "bf": "Only small amounts pass into breast milk, and it is generally considered acceptable. Ask your doctor, and watch the baby for unusual sleepiness or poor feeding.",
     "ix": [
@@ -413,7 +417,8 @@
       "Heart failure that has suddenly got worse and needs hospital care",
       "Very low blood pressure",
       "Liver disease (it is usually avoided)",
-      "Diabetes or psoriasis: tell your doctor first"
+      "Diabetes or psoriasis: tell your doctor first",
+      "Asthma or a past history of wheezing (bronchospasm): do not take it"
     ],
     "bf": "There is no good information on carvedilol in breast milk, so it is usually not recommended. Ask your doctor.",
     "ix": [

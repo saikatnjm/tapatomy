@@ -230,7 +230,7 @@
     "avoid": [
       "Vous avez, ou avez eu, un ulcère de l'estomac ou un saignement de l'estomac.",
       "L'aspirine ou un autre AINS vous a déjà provoqué une allergie ou une crise d'asthme.",
-      "Vous avez une maladie grave des reins ou du foie.",
+      "Vous avez une maladie grave des reins ou du foie. Si la maladie du foie est plus légère, une dose de départ plus faible (100 mg par jour) est généralement conseillée.",
       "Vous avez de l'hypertension (tension artérielle élevée), un cholestérol élevé, du diabète ou vous fumez : votre risque pour le cœur peut être plus élevé.",
       "Vous avez une inflammation de l'intestin (rectocolite hémorragique ou maladie de Crohn).",
       "Vous avez une maladie du cœur, une insuffisance cardiaque, une mauvaise circulation dans les jambes ou vous avez eu un accident vasculaire cérébral (AVC)."
@@ -276,7 +276,8 @@
       "Vous avez une inflammation de l'intestin (rectocolite hémorragique ou maladie de Crohn).",
       "L'aspirine ou un autre AINS vous a déjà provoqué une allergie ou une crise d'asthme.",
       "Vous avez une maladie du cœur, une insuffisance cardiaque ou de l'hypertension (tension artérielle élevée).",
-      "Vous avez de l'épilepsie (convulsions)."
+      "Vous avez de l'épilepsie (convulsions).",
+      "Vous avez une maladie grave des reins ou du foie."
     ],
     "bf": "Seule une petite quantité passe dans le lait maternel, mais les fabricants le déconseillent. Demandez conseil à votre médecin ; l'ibuprofène est souvent préféré.",
     "ix": [
@@ -318,7 +319,7 @@
     "avoid": [
       "Vous avez, ou avez eu, un ulcère de l'estomac ou un saignement de l'estomac.",
       "Vous avez un trouble de la coagulation, ou vous avez déjà eu un saignement dans le cerveau.",
-      "L'aspirine ou un autre AINS vous a déjà provoqué une allergie ou une crise d'asthme.",
+      "Vous avez ou avez eu de l'asthme, ou l'aspirine ou un autre AINS vous a déjà causé une allergie.",
       "Vous avez une insuffisance cardiaque.",
       "Vous êtes déshydraté(e), par exemple à cause de vomissements ou d'une diarrhée.",
       "Vous avez une maladie des reins modérée ou grave."
@@ -329,7 +330,8 @@
       "Médicaments qui fluidifient le sang (warfarine, héparine) : ne doivent pas être pris ensemble ; risque grave de saignement.",
       "Clopidogrel : risque de saignement plus élevé ; demandez d'abord l'avis de votre médecin.",
       "Médicaments contre la tension et diurétiques (ramipril, losartan, furosémide) : les reins peuvent être abîmés.",
-      "Corticoïdes en comprimés (prednisolone) ou antidépresseurs (ISRS) : risque de saignement de l'estomac plus élevé."
+      "Corticoïdes en comprimés (prednisolone) ou antidépresseurs (ISRS) : risque de saignement de l'estomac plus élevé.",
+      "Lithium, probénécide ou pentoxifylline : ne doivent pas être pris ensemble."
     ],
     "missed": null,
     "store": null,
@@ -408,7 +410,8 @@
       "Vous avez un ulcère de l'estomac en cours ou un saignement de l'estomac.",
       "L'aspirine ou un autre AINS vous a déjà provoqué une allergie ou une crise d'asthme.",
       "Vous avez une inflammation de l'intestin (rectocolite hémorragique ou maladie de Crohn).",
-      "Vous avez de l'hypertension (tension artérielle élevée)."
+      "Vous avez de l'hypertension (tension artérielle élevée).",
+      "Vous avez une maladie grave des reins ou du foie."
     ],
     "bf": "Seule une très petite quantité passe dans le lait maternel, mais les fabricants le déconseillent. Demandez conseil à votre médecin.",
     "ix": [

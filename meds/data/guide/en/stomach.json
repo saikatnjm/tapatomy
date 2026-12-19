@@ -192,7 +192,8 @@
       "You are allergic to rabeprazole or another PPI.",
       "You take atazanavir (HIV medicine).",
       "Tell your doctor first if you have trouble swallowing, vomit blood, have black stools or are losing weight without trying.",
-      "Tell your doctor if you have weak bones (osteoporosis) or low magnesium."
+      "Tell your doctor if you have weak bones (osteoporosis) or low magnesium.",
+      "You are breastfeeding: the maker's leaflet says not to take it."
     ],
     "bf": "The makers advise not to use it while breastfeeding, as there is no safety information. Ask your doctor; another acid medicine may be chosen.",
     "ix": [
@@ -715,7 +716,9 @@
     "avoid": [
       "You have myasthenia gravis (a muscle-weakness disease).",
       "You have a blocked or very swollen bowel (megacolon).",
-      "Tell your doctor first if you have a fast heartbeat (tachycardia) or a heart problem."
+      "Tell your doctor first if you have a fast heartbeat (tachycardia) or a heart problem.",
+      "You have narrow-angle glaucoma (a type of raised eye pressure): do not take it.",
+      "You have trouble passing urine or an enlarged prostate: tell your doctor first"
     ],
     "bf": "Very little gets into the blood from tablets, so little is expected to reach milk. Data are limited, so ask your doctor.",
     "ix": [

@@ -156,7 +156,8 @@
       "Você tem alergia ao rabeprazol ou a outro IBP.",
       "Você toma atazanavir (remédio para HIV).",
       "Avise seu médico antes se você tem dificuldade para engolir, vomita sangue, tem fezes pretas ou está perdendo peso sem querer.",
-      "Avise seu médico se você tem ossos fracos (osteoporose) ou magnésio baixo."
+      "Avise seu médico se você tem ossos fracos (osteoporose) ou magnésio baixo.",
+      "Você está amamentando: a bula do fabricante diz para não tomar."
     ],
     "bf": "Os fabricantes desaconselham o uso durante a amamentação, pois não há informações de segurança. Pergunte ao seu médico; pode ser escolhido outro remédio para o ácido.",
     "ix": [
@@ -575,7 +576,9 @@
     "avoid": [
       "Você tem miastenia gravis (uma doença de fraqueza muscular).",
       "Você tem intestino obstruído ou muito dilatado (megacólon).",
-      "Avise seu médico antes se você tem batimentos do coração rápidos (taquicardia) ou problema no coração."
+      "Avise seu médico antes se você tem batimentos do coração rápidos (taquicardia) ou problema no coração.",
+      "Você tem glaucoma de ângulo fechado (um tipo de pressão alta no olho): não tome.",
+      "Você tem dificuldade para urinar ou próstata aumentada: avise seu médico antes"
     ],
     "bf": "Muito pouco chega ao sangue a partir dos comprimidos, então pouco deve chegar ao leite. Os dados são limitados, por isso pergunte ao seu médico.",
     "ix": [

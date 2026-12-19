@@ -311,7 +311,8 @@
       "Klaritromisine, eritromisine veya başka bir makrolide alerjiniz var: almayın",
       "Kanda potasyum veya magnezyumunuz düşük: doktorunuz bunu tedavi edene kadar almayın",
       "Hem ağır karaciğer hem de böbrek hastalığınız var: almayın",
-      "Miyasteni gravisiniz var (kas güçsüzlüğü hastalığı): önce doktorunuza söyleyin"
+      "Miyasteni gravisiniz var (kas güçsüzlüğü hastalığı): önce doktorunuza söyleyin",
+      "Daha önce uzun QT kalp ritmi veya ciddi bir kalp ritmi sorununuz oldu: kullanmayın"
     ],
     "bf": "Anne sütüne az miktarda geçer. Bazen kullanılır, ancak önce doktorunuza sorun. Bebeği ishal açısından izleyin.",
     "ix": [
@@ -460,7 +461,8 @@
     "avoid": [
       "Herhangi bir tetrasiklin antibiyotiğe alerjiniz var: almayın",
       "Lupusunuz (SLE) veya miyasteni gravisiniz var: önce doktorunuza söyleyin",
-      "İzotretinoin gibi akne tabletleri kullanıyorsunuz: önce doktorunuza söyleyin"
+      "İzotretinoin gibi akne tabletleri kullanıyorsunuz: önce doktorunuza söyleyin",
+      "Gebesiniz: kullanmayın"
     ],
     "bf": "Anne sütüne geçer. Doktorunuz gerekli görürse kısa bir kür kabul edilebilir. Bebeğin dişlerini ve kemiklerini etkileyebileceği için uzun veya tekrarlayan kürlerden kaçınılır. Önce doktorunuza sorun.",
     "ix": [
@@ -551,7 +553,8 @@
       "G6PD eksikliğiniz var: önce doktorunuza söyleyin",
       "Kansızlığınız (anemi) veya düşük folatınız var: önce doktorunuza söyleyin",
       "Porfiriniz var: almayın",
-      "Yaşlısınız: yan etkiler daha olasıdır; doktorunuz kanınızı kontrol edebilir"
+      "Yaşlısınız: yan etkiler daha olasıdır; doktorunuz kanınızı kontrol edebilir",
+      "Gebeliğin ilk 3 ayındasınız: kullanmayın; gebeliğin ilerleyen dönemlerinde doktorunuza danışın"
     ],
     "bf": "Sağlıklı, miadında doğmuş bir bebek için genellikle sorun olmaz. Bebek yenidoğansa, erken doğmuşsa, sarılığı varsa veya G6PD eksikliği varsa kaçının. Doktorunuza sorun.",
     "ix": [
@@ -711,7 +714,8 @@
     "avoid": [
       "Orta veya Batı Afrika'da yaşadınız (Loa loa solucanı riski): önce doktorunuza söyleyin",
       "Çocuk 15 kg'ın altında: normalde kullanılmaz",
-      "Karaciğer hastalığınız var veya bağışıklık sisteminiz zayıf: önce doktorunuza söyleyin"
+      "Karaciğer hastalığınız var veya bağışıklık sisteminiz zayıf: önce doktorunuza söyleyin",
+      "Gebesiniz: yalnızca doktorunuz gerçekten gerekli derse"
     ],
     "bf": "Anne sütüne az miktarda geçer. Tek doz çoğu zaman kabul edilebilir sayılır, ancak önce doktorunuza sorun.",
     "ix": [

@@ -156,7 +156,8 @@
       "Es alérgico al rabeprazol o a otro IBP.",
       "Toma atazanavir (medicamento para el VIH).",
       "Avise primero a su médico si tiene dificultad para tragar, vomita sangre, tiene heces negras o está perdiendo peso sin proponérselo.",
-      "Avise a su médico si tiene los huesos débiles (osteoporosis) o el magnesio bajo."
+      "Avise a su médico si tiene los huesos débiles (osteoporosis) o el magnesio bajo.",
+      "Está dando el pecho: el prospecto del fabricante indica no tomarlo."
     ],
     "bf": "Los fabricantes no recomiendan usarlo durante la lactancia, porque no hay información sobre su seguridad. Consulte a su médico; puede elegirse otro medicamento para el ácido.",
     "ix": [
@@ -575,7 +576,9 @@
     "avoid": [
       "Tiene miastenia gravis (una enfermedad de debilidad muscular).",
       "Tiene una obstrucción del intestino o el intestino muy dilatado (megacolon).",
-      "Avise primero a su médico si tiene latidos rápidos (taquicardia) o un problema del corazón."
+      "Avise primero a su médico si tiene latidos rápidos (taquicardia) o un problema del corazón.",
+      "Tiene glaucoma de ángulo estrecho (un tipo de presión alta en el ojo): no lo tome.",
+      "Tiene dificultad para orinar o la próstata agrandada: avise antes a su médico"
     ],
     "bf": "Pasa muy poco a la sangre desde las tabletas, por lo que se espera que llegue poco a la leche. Los datos son limitados, así que consulte a su médico.",
     "ix": [

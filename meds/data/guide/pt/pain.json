@@ -260,7 +260,7 @@
     "avoid": [
       "Você tem ou já teve úlcera no estômago ou sangramento no estômago.",
       "A aspirina ou outro AINE já causou em você uma alergia ou uma crise de asma.",
-      "Você tem doença grave nos rins ou no fígado.",
+      "Você tem doença grave nos rins ou no fígado. Se a doença no fígado for mais leve, geralmente se sugere começar com uma dose menor (100 mg por dia).",
       "Você tem pressão alta, colesterol alto, diabetes ou fuma: seu risco para o coração pode ser maior.",
       "Você tem inflamação no intestino (retocolite ulcerativa ou doença de Crohn).",
       "Você tem doença do coração, insuficiência cardíaca, má circulação nas pernas ou já teve um AVC."
@@ -312,7 +312,8 @@
       "Você tem inflamação no intestino (retocolite ulcerativa ou doença de Crohn).",
       "A aspirina ou outro AINE já causou em você uma alergia ou uma crise de asma.",
       "Você tem doença do coração, insuficiência cardíaca ou pressão alta.",
-      "Você tem epilepsia (convulsões)."
+      "Você tem epilepsia (convulsões).",
+      "Você tem doença grave nos rins ou no fígado."
     ],
     "bf": "Só uma pequena quantidade passa para o leite materno, mas os fabricantes desaconselham o uso. Pergunte ao seu médico; o ibuprofeno geralmente é preferido.",
     "ix": [
@@ -360,7 +361,7 @@
     "avoid": [
       "Você tem ou já teve úlcera no estômago ou sangramento no estômago.",
       "Você tem problema de sangramento, ou já teve sangramento no cérebro.",
-      "A aspirina ou outro AINE já causou em você uma alergia ou uma crise de asma.",
+      "Você tem ou já teve asma, ou a aspirina ou outro AINE já lhe causou alergia.",
       "Você tem insuficiência cardíaca.",
       "Você está desidratado(a), por exemplo com vômito ou diarreia.",
       "Você tem doença nos rins moderada ou grave."
@@ -371,7 +372,8 @@
       "Anticoagulantes (varfarina, heparina): não podem ser tomados juntos; risco grave de sangramento.",
       "Clopidogrel: maior risco de sangramento; pergunte antes ao seu médico.",
       "Remédios para pressão e diuréticos (ramipril, losartana, furosemida): os rins podem ser prejudicados.",
-      "Corticoides em comprimidos (prednisolona) ou antidepressivos (ISRS): maior risco de sangramento no estômago."
+      "Corticoides em comprimidos (prednisolona) ou antidepressivos (ISRS): maior risco de sangramento no estômago.",
+      "Lítio, probenecida ou pentoxifilina: não devem ser tomados juntos."
     ],
     "missed": null,
     "store": null,
@@ -462,7 +464,8 @@
       "Você tem úlcera ativa no estômago ou sangramento no estômago.",
       "A aspirina ou outro AINE já causou em você uma alergia ou uma crise de asma.",
       "Você tem inflamação no intestino (retocolite ulcerativa ou doença de Crohn).",
-      "Você tem pressão alta."
+      "Você tem pressão alta.",
+      "Você tem doença grave nos rins ou no fígado."
     ],
     "bf": "Só uma quantidade muito pequena passa para o leite materno, mas os fabricantes desaconselham o uso. Pergunte ao seu médico.",
     "ix": [

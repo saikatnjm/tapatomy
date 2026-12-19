@@ -156,7 +156,8 @@
       "Rabeprazole veya başka bir PPI'ya alerjiniz var.",
       "Atazanavir (HIV ilacı) kullanıyorsunuz.",
       "Yutma güçlüğünüz, kanlı kusmanız, siyah dışkınız veya istemeden kilo kaybınız varsa önce doktorunuza söyleyin.",
-      "Kemikleriniz zayıfsa (osteoporoz) veya magnezyumunuz düşükse doktorunuza söyleyin."
+      "Kemikleriniz zayıfsa (osteoporoz) veya magnezyumunuz düşükse doktorunuza söyleyin.",
+      "Emziriyorsunuz: üreticinin prospektüsünde kullanılmaması gerektiği yazar."
     ],
     "bf": "Güvenlik bilgisi bulunmadığı için üreticiler emzirirken kullanılmamasını önerir. Doktorunuza sorun; başka bir asit ilacı seçilebilir.",
     "ix": [
@@ -575,7 +576,9 @@
     "avoid": [
       "Miyasteni gravisiniz var (kas güçsüzlüğü hastalığı).",
       "Bağırsağınız tıkalı veya çok şişmiş (megakolon).",
-      "Hızlı kalp atışınız (taşikardi) veya bir kalp sorununuz varsa önce doktorunuza söyleyin."
+      "Hızlı kalp atışınız (taşikardi) veya bir kalp sorununuz varsa önce doktorunuza söyleyin.",
+      "Dar açılı glokomunuz var (bir tür göz tansiyonu): kullanmayın.",
+      "İdrar yapmakta zorlanıyorsunuz veya prostatınız büyümüş: önce doktorunuza söyleyin"
     ],
     "bf": "Tabletlerden kana çok az geçer, bu yüzden süte az geçmesi beklenir. Veriler sınırlıdır, bu yüzden doktorunuza sorun.",
     "ix": [

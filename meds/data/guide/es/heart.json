@@ -201,7 +201,8 @@
       "Toma de sacubitrilo con valsartán: debe haber una separación de 36 horas",
       "Estrechamiento de las arterias de los dos riñones (estenosis de la arteria renal)",
       "Diabetes o enfermedad de los riñones si además toma aliskireno",
-      "Vómitos, diarrea o deshidratación: consulte antes a su médico"
+      "Vómitos, diarrea o deshidratación: consulte antes a su médico",
+      "Embarazo o planes de embarazo: avise a su médico de inmediato"
     ],
     "bf": "No hay información sobre el ramipril durante la lactancia. Los médicos suelen preferir un inhibidor de la ECA con más datos, como el enalapril; consulte a su médico.",
     "ix": [
@@ -246,7 +247,8 @@
       "Pulso muy lento o ciertos bloqueos del ritmo del corazón (bloqueo cardíaco, síndrome del seno enfermo)",
       "Insuficiencia cardíaca que ha empeorado de repente",
       "Presión arterial muy baja o problemas graves de circulación en las piernas",
-      "Diabetes o psoriasis: avise antes a su médico"
+      "Diabetes o psoriasis: avise antes a su médico",
+      "Asma grave: no lo tome; con asma más leve o EPOC, avise antes a su médico"
     ],
     "bf": "Hay poca información sobre el bisoprolol en la leche materna. Consulte a su médico; puede preferirse otro betabloqueante.",
     "ix": [
@@ -288,7 +290,8 @@
       "Pulso muy lento o ciertos bloqueos del ritmo del corazón (bloqueo cardíaco, síndrome del seno enfermo)",
       "Insuficiencia cardíaca que no está controlada",
       "Presión arterial muy baja o problemas graves de circulación en las piernas",
-      "Diabetes o enfermedad de los riñones: avise antes a su médico"
+      "Diabetes o enfermedad de los riñones: avise antes a su médico",
+      "Asma o antecedentes de silbidos al respirar: normalmente no se usa"
     ],
     "bf": "El atenolol pasa a la leche materna más que algunos otros betabloqueantes, y se ha visto latido lento en bebés. Los médicos a menudo eligen otro; consulte a su médico.",
     "ix": [
@@ -326,7 +329,8 @@
       "Pulso muy lento o ciertos bloqueos del ritmo del corazón (bloqueo cardíaco, síndrome del seno enfermo)",
       "Insuficiencia cardíaca que no está controlada",
       "Presión arterial muy baja o problemas graves de circulación en las piernas",
-      "Diabetes: avise antes a su médico"
+      "Diabetes: avise antes a su médico",
+      "Asma grave: no lo tome; con asma más leve o EPOC, avise antes a su médico"
     ],
     "bf": "Solo pasan pequeñas cantidades a la leche materna, y en general se considera aceptable. Consulte a su médico y vigile si el bebé tiene un sueño inusual o come mal.",
     "ix": [
@@ -419,7 +423,8 @@
       "Insuficiencia cardíaca que ha empeorado de repente y necesita atención en el hospital",
       "Presión arterial muy baja",
       "Enfermedad del hígado (normalmente se evita)",
-      "Diabetes o psoriasis: avise antes a su médico"
+      "Diabetes o psoriasis: avise antes a su médico",
+      "Asma o antecedentes de silbidos al respirar (broncoespasmo): no lo tome"
     ],
     "bf": "No hay buena información sobre el carvedilol en la leche materna, por lo que normalmente no se recomienda. Consulte a su médico.",
     "ix": [

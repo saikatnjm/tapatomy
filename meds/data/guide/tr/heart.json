@@ -201,7 +201,8 @@
       "Sakubitril ile valsartan kullanımı: aralarında 36 saat olmalıdır",
       "Her iki böbreğe giden atardamarların daralması (renal arter stenozu)",
       "Diyabetiniz veya böbrek hastalığınız var ve aynı zamanda aliskiren kullanıyorsunuz",
-      "Kusma, ishal veya susuzluk: önce doktorunuza sorun"
+      "Kusma, ishal veya susuzluk: önce doktorunuza sorun",
+      "Gebelik veya gebelik planı: hemen doktorunuza söyleyin"
     ],
     "bf": "Ramiprilin emzirmedeki kullanımına dair bilgi yoktur. Doktorlar genellikle enalapril gibi daha çok verisi olan bir ADE inhibitörünü tercih eder; doktorunuza sorun.",
     "ix": [
@@ -246,7 +247,8 @@
       "Çok yavaş nabız veya belirli kalp ritmi blokları (kalp bloğu, hasta sinüs sendromu)",
       "Birden kötüleşen kalp yetmezliği",
       "Çok düşük tansiyon veya bacaklarda ağır dolaşım sorunları",
-      "Diyabet veya sedef hastalığı: önce doktorunuza söyleyin"
+      "Diyabet veya sedef hastalığı: önce doktorunuza söyleyin",
+      "Ağır astım: kullanmayın; daha hafif astım veya KOAH varsa önce doktorunuza söyleyin"
     ],
     "bf": "Bisoprololün anne sütündeki durumuna dair bilgi azdır. Doktorunuza sorun; başka bir beta bloker tercih edilebilir.",
     "ix": [
@@ -288,7 +290,8 @@
       "Çok yavaş nabız veya belirli kalp ritmi blokları (kalp bloğu, hasta sinüs sendromu)",
       "Kontrol altında olmayan kalp yetmezliği",
       "Çok düşük tansiyon veya bacaklarda ağır dolaşım sorunları",
-      "Diyabet veya böbrek hastalığı: önce doktorunuza söyleyin"
+      "Diyabet veya böbrek hastalığı: önce doktorunuza söyleyin",
+      "Astım veya geçmişte hırıltılı solunum: genellikle kullanılmaz"
     ],
     "bf": "Atenolol, bazı diğer beta blokerlerden daha fazla anne sütüne geçer ve bebeklerde yavaş kalp atışı görülmüştür. Doktorlar çoğu zaman başka birini seçer; doktorunuza sorun.",
     "ix": [
@@ -326,7 +329,8 @@
       "Çok yavaş nabız veya belirli kalp ritmi blokları (kalp bloğu, hasta sinüs sendromu)",
       "Kontrol altında olmayan kalp yetmezliği",
       "Çok düşük tansiyon veya bacaklarda ağır dolaşım sorunları",
-      "Diyabet: önce doktorunuza söyleyin"
+      "Diyabet: önce doktorunuza söyleyin",
+      "Ağır astım: kullanmayın; daha hafif astım veya KOAH varsa önce doktorunuza söyleyin"
     ],
     "bf": "Anne sütüne yalnızca az miktarda geçer ve genellikle kabul edilebilir sayılır. Doktorunuza sorun ve bebeği alışılmadık uyku hali veya zayıf beslenme açısından izleyin.",
     "ix": [
@@ -419,7 +423,8 @@
       "Birden kötüleşen ve hastane bakımı gerektiren kalp yetmezliği",
       "Çok düşük tansiyon",
       "Karaciğer hastalığı (genellikle kullanılmaz)",
-      "Diyabet veya sedef hastalığı: önce doktorunuza söyleyin"
+      "Diyabet veya sedef hastalığı: önce doktorunuza söyleyin",
+      "Astım veya geçmişte hırıltılı solunum (bronkospazm): kullanmayın"
     ],
     "bf": "Karvedilolün anne sütündeki durumuna dair iyi bilgi yoktur, bu yüzden genellikle önerilmez. Doktorunuza sorun.",
     "ix": [

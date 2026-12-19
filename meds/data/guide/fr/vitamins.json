@@ -236,8 +236,9 @@
     ],
     "avoid": [
       "Vous vous êtes déjà évanoui(e) ou vous avez des vertiges en vous levant (tension artérielle basse)",
-      "Vous avez une maladie grave des reins",
-      "Vous êtes allergique à la tamsulosine"
+      "Vous avez une maladie grave des reins : prévenez d'abord votre médecin",
+      "Vous êtes allergique à la tamsulosine",
+      "Vous avez une maladie grave du foie : ne le prenez pas"
     ],
     "bf": "Elle n'est pas utilisée chez les femmes ; cela ne s'applique donc pas.",
     "ix": [

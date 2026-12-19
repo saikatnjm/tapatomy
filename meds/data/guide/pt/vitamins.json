@@ -236,8 +236,9 @@
     ],
     "avoid": [
       "Você já desmaiou ou fica tonto ao se levantar (pressão baixa)",
-      "Você tem doença grave nos rins",
-      "Você tem alergia à tansulosina"
+      "Você tem doença grave nos rins: avise antes o seu médico",
+      "Você tem alergia à tansulosina",
+      "Você tem doença grave no fígado: não tome"
     ],
     "bf": "Não é usada em mulheres, por isso não se aplica.",
     "ix": [

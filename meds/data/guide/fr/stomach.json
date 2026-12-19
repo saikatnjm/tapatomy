@@ -144,7 +144,8 @@
       "Vous êtes allergique au rabéprazole ou à un autre IPP.",
       "Vous prenez de l'atazanavir (médicament contre le VIH).",
       "Prévenez d'abord votre médecin si vous avez du mal à avaler, si vous vomissez du sang, si vous avez des selles noires ou si vous perdez du poids sans le vouloir.",
-      "Prévenez votre médecin si vous avez des os fragiles (ostéoporose) ou un taux de magnésium bas."
+      "Prévenez votre médecin si vous avez des os fragiles (ostéoporose) ou un taux de magnésium bas.",
+      "Vous allaitez : la notice du fabricant indique de ne pas le prendre."
     ],
     "bf": "Les fabricants déconseillent de l'utiliser pendant l'allaitement, faute d'informations sur sa sécurité. Demandez conseil à votre médecin ; un autre médicament contre l'acidité peut être choisi.",
     "ix": [
@@ -515,7 +516,9 @@
     "avoid": [
       "Vous avez une myasthénie (une maladie qui cause une faiblesse des muscles).",
       "Vous avez une obstruction de l'intestin ou un intestin très dilaté (mégacôlon).",
-      "Prévenez d'abord votre médecin si vous avez des battements du cœur rapides (tachycardie) ou un problème de cœur."
+      "Prévenez d'abord votre médecin si vous avez des battements du cœur rapides (tachycardie) ou un problème de cœur.",
+      "Vous avez un glaucome à angle fermé (un type de pression élevée dans l'œil) : ne le prenez pas.",
+      "Vous avez du mal à uriner ou une prostate augmentée de volume : prévenez d'abord votre médecin"
     ],
     "bf": "Très peu passe dans le sang à partir des comprimés ; on ne s'attend donc pas à ce qu'il passe beaucoup dans le lait. Les données sont limitées, demandez donc conseil à votre médecin.",
     "ix": [

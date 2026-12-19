@@ -109,7 +109,7 @@
     ],
     "avoid": [
       "Mide ülseriniz veya mide kanamanız var ya da geçmişte oldu.",
-      "Aspirin veya başka bir NSAİİ size hiç alerji ya da astım atağı yaptı.",
+      "Aspirin veya başka bir NSAİİ size daha önce alerji ya da astım atağı yaptı.",
       "Ağır kalp yetmezliğiniz, böbrek veya karaciğer hastalığınız var.",
       "Yüksek tansiyonunuz veya kalp hastalığınız var.",
       "Vücudunuzda su kaybı var, örneğin kusma veya ishal nedeniyle."
@@ -159,7 +159,7 @@
     ],
     "avoid": [
       "Mide ülseriniz veya mide kanamanız var ya da geçmişte oldu.",
-      "Aspirin veya başka bir NSAİİ size hiç alerji ya da astım atağı yaptı.",
+      "Aspirin veya başka bir NSAİİ size daha önce alerji ya da astım atağı yaptı.",
       "Ağır kalp yetmezliğiniz, böbrek veya karaciğer hastalığınız var.",
       "Yüksek tansiyonunuz, kalp hastalığınız var veya inme geçirdiniz.",
       "Bağırsak iltihabınız var (ülseratif kolit veya Crohn hastalığı)."
@@ -209,7 +209,7 @@
     ],
     "avoid": [
       "Mide ülseriniz veya mide kanamanız var ya da geçmişte oldu.",
-      "Aspirin veya başka bir NSAİİ size hiç alerji ya da astım atağı yaptı.",
+      "Aspirin veya başka bir NSAİİ size daha önce alerji ya da astım atağı yaptı.",
       "Ağır böbrek veya karaciğer hastalığınız var.",
       "Yüksek tansiyonunuz, yüksek kolesterolünüz veya diyabetiniz var ya da sigara içiyorsunuz: kalp riskiniz daha yüksek olabilir.",
       "Bağırsak iltihabınız var (ülseratif kolit veya Crohn hastalığı).",
@@ -259,8 +259,8 @@
     ],
     "avoid": [
       "Mide ülseriniz veya mide kanamanız var ya da geçmişte oldu.",
-      "Aspirin veya başka bir NSAİİ size hiç alerji ya da astım atağı yaptı.",
-      "Ağır böbrek veya karaciğer hastalığınız var.",
+      "Aspirin veya başka bir NSAİİ size daha önce alerji ya da astım atağı yaptı.",
+      "Ağır böbrek veya karaciğer hastalığınız var. Karaciğer hastalığı daha hafifse genellikle daha düşük bir başlangıç dozu (günde 100 mg) önerilir.",
       "Yüksek tansiyonunuz, yüksek kolesterolünüz veya diyabetiniz var ya da sigara içiyorsunuz: kalp riskiniz daha yüksek olabilir.",
       "Bağırsak iltihabınız var (ülseratif kolit veya Crohn hastalığı).",
       "Kalp hastalığınız, kalp yetmezliğiniz, bacaklarda dolaşım bozukluğunuz var veya inme geçirdiniz."
@@ -310,9 +310,10 @@
     "avoid": [
       "Mide ülseriniz veya mide kanamanız var ya da geçmişte oldu.",
       "Bağırsak iltihabınız var (ülseratif kolit veya Crohn hastalığı).",
-      "Aspirin veya başka bir NSAİİ size hiç alerji ya da astım atağı yaptı.",
+      "Aspirin veya başka bir NSAİİ size daha önce alerji ya da astım atağı yaptı.",
       "Kalp hastalığınız, kalp yetmezliğiniz veya yüksek tansiyonunuz var.",
-      "Epilepsiniz (nöbet) var."
+      "Epilepsiniz (nöbet) var.",
+      "Ağır böbrek veya karaciğer hastalığınız var."
     ],
     "bf": "Anne sütüne yalnızca az miktarda geçer, ancak üreticiler kullanılmamasını önerir. Doktorunuza sorun; çoğu zaman ibuprofen tercih edilir.",
     "ix": [
@@ -360,7 +361,7 @@
     "avoid": [
       "Mide ülseriniz veya mide kanamanız var ya da geçmişte oldu.",
       "Kanama probleminiz var veya geçmişte beyinde kanama geçirdiniz.",
-      "Aspirin veya başka bir NSAİİ size hiç alerji ya da astım atağı yaptı.",
+      "Astımınız var veya daha önce oldu, ya da aspirin veya başka bir NSAİİ size daha önce alerji yaptı.",
       "Kalp yetmezliğiniz var.",
       "Vücudunuzda su kaybı var, örneğin kusma veya ishal nedeniyle.",
       "Orta veya ağır böbrek hastalığınız var."
@@ -371,7 +372,8 @@
       "Kan sulandırıcılar (varfarin, heparin): birlikte alınmamalıdır; ciddi kanama riski.",
       "Klopidogrel: kanama riski artar; önce doktorunuza sorun.",
       "Tansiyon ve idrar söktürücü ilaçlar (ramipril, losartan, furosemid): böbrekler zarar görebilir.",
-      "Steroid tabletler (prednizolon) veya antidepresanlar (SSRI): mide kanaması riski artar."
+      "Steroid tabletler (prednizolon) veya antidepresanlar (SSRI): mide kanaması riski artar.",
+      "Lityum, probenesid veya pentoksifilin: birlikte alınmamalıdır."
     ],
     "missed": null,
     "store": null,
@@ -412,7 +414,7 @@
       "İyi kontrol edilemeyen yüksek tansiyonunuz var.",
       "Kalp hastalığınız, kalp yetmezliğiniz, bacaklarda dolaşım bozukluğunuz var veya inme geçirdiniz.",
       "Aktif bir mide ülseriniz veya mide kanamanız var.",
-      "Aspirin veya başka bir NSAİİ size hiç alerji ya da astım atağı yaptı.",
+      "Aspirin veya başka bir NSAİİ size daha önce alerji ya da astım atağı yaptı.",
       "Bağırsak iltihabınız var (ülseratif kolit veya Crohn hastalığı).",
       "Ağır böbrek veya karaciğer hastalığınız var."
     ],
@@ -460,9 +462,10 @@
     "avoid": [
       "Kalp hastalığınız, kalp yetmezliğiniz, bacaklarda dolaşım bozukluğunuz var veya inme geçirdiniz.",
       "Aktif bir mide ülseriniz veya mide kanamanız var.",
-      "Aspirin veya başka bir NSAİİ size hiç alerji ya da astım atağı yaptı.",
+      "Aspirin veya başka bir NSAİİ size daha önce alerji ya da astım atağı yaptı.",
       "Bağırsak iltihabınız var (ülseratif kolit veya Crohn hastalığı).",
-      "Yüksek tansiyonunuz var."
+      "Yüksek tansiyonunuz var.",
+      "Ağır böbrek veya karaciğer hastalığınız var."
     ],
     "bf": "Anne sütüne yalnızca çok az miktarda geçer, ancak üreticiler kullanılmamasını önerir. Doktorunuza sorun.",
     "ix": [
@@ -559,7 +562,7 @@
     "avoid": [
       "Mide ülseriniz veya mide kanamanız var ya da geçmişte oldu.",
       "Hemofili gibi bir kanama hastalığınız var.",
-      "Aspirin veya başka bir NSAİİ size hiç alerji ya da astım atağı yaptı.",
+      "Aspirin veya başka bir NSAİİ size daha önce alerji ya da astım atağı yaptı.",
       "Gutunuz var: aspirin bazı kişilerde gutu kötüleştirebilir.",
       "Kontrol altında olmayan çok yüksek tansiyonunuz var."
     ],

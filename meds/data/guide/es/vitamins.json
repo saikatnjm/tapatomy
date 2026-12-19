@@ -236,8 +236,9 @@
     ],
     "avoid": [
       "Se ha desmayado antes o se marea al ponerse de pie (presión arterial baja)",
-      "Tiene una enfermedad grave de los riñones",
-      "Es alérgico a la tamsulosina"
+      "Tiene una enfermedad grave de riñón: avise antes a su médico",
+      "Es alérgico a la tamsulosina",
+      "Tiene una enfermedad grave de hígado: no lo tome"
     ],
     "bf": "No se usa en mujeres, por lo que esto no se aplica.",
     "ix": [
