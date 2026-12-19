@@ -11,7 +11,7 @@ export default {
   regionLabel: "Région du corps",
   loadingLayer: "Chargement…",
   topicsNav: "Sujets cliniques et d'examen",
-  topicsShort: "Sujets",
+  topicsShort: "Sujets", calcShort: "Calculateurs",
   popular: "Sujets populaires",
   levelSimple: "Simple", levelDoctor: "Médecin",
   searchSimple: "Rechercher : collarbone, heart, knee…",

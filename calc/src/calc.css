@@ -1,0 +1,100 @@
+/* Tapatomy Calculators. Same palette and theme keys as Tapatomy (System default, Dark, Light). */
+:root {
+  --bg: #f4f1ec; --panel: #fff; --text: #1b2430; --muted: #5b6676; --line: rgba(0, 0, 0, .12);
+  --accent: #0d9488; --accent-ink: #fff; --ok: #15803d; --warn: #b45309; --bad: #dc2626; --info: #2563eb;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0f1720; --panel: #16202b; --text: #e6edf3; --muted: #93a1b2; --line: rgba(255, 255, 255, .12);
+  --accent: #2dd4bf; --accent-ink: #062a26; --ok: #4ade80; --warn: #fbbf24; --bad: #f87171; --info: #60a5fa;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="system"] {
+    --bg: #0f1720; --panel: #16202b; --text: #e6edf3; --muted: #93a1b2; --line: rgba(255, 255, 255, .12);
+    --accent: #2dd4bf; --accent-ink: #062a26; --ok: #4ade80; --warn: #fbbf24; --bad: #f87171; --info: #60a5fa;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", "Noto Sans Bengali", "Hind Siliguri", sans-serif; }
+a { color: var(--accent); }
+button, input, select { font: inherit; color: inherit; }
+.muted { color: var(--muted); }
+.small { font-size: 13px; }
+
+.top { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-bottom: 1px solid var(--line); background: var(--bg); }
+.brand { font-weight: 800; color: var(--text); text-decoration: none; display: flex; align-items: center; gap: 6px; }
+.brand .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+.crumb { text-decoration: none; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.spacer { flex: 1; }
+.chip { border: 1px solid var(--line); background: var(--panel); border-radius: 999px; padding: 4px 12px; font-size: 14px; cursor: pointer; }
+
+.wrap { max-width: 920px; margin: 0 auto; padding: 16px 14px 32px; }
+h1 { font-size: 1.5rem; line-height: 1.25; margin: 8px 0 4px; }
+h2 { font-size: 1.05rem; margin: 18px 0 8px; }
+.lead { margin: 0 0 14px; }
+
+.search { width: 100%; padding: 11px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); margin-bottom: 6px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; }
+.card { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 12px; background: var(--panel); border: 1px solid var(--line); color: var(--text); text-decoration: none; }
+.card:hover, .card:focus-visible { border-color: var(--accent); }
+
+.work { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+@media (max-width: 720px) { .work { grid-template-columns: 1fr; } .result { position: static !important; } }
+.form { display: flex; flex-direction: column; gap: 10px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+.form > .chip { align-self: flex-start; }
+.field { display: flex; flex-direction: column; gap: 4px; }
+.field label { font-weight: 600; font-size: 14px; }
+.field input, .field select { width: 100%; padding: 9px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); min-height: 42px; }
+.num { display: flex; gap: 6px; align-items: center; }
+.num input { flex: 1; }
+.num .unit { flex: 0 0 auto; width: auto; min-width: 64px; }
+.num span.unit { min-width: 0; font-size: 14px; }
+.warn-msg { color: var(--warn); min-height: 0; }
+.warn-msg:empty { display: none; }
+.check { display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line); cursor: pointer; }
+.check input { margin-top: 4px; width: 18px; height: 18px; accent-color: var(--accent); flex: 0 0 auto; }
+.check span:first-of-type { flex: 1; }
+.check .pts { color: var(--muted); font-variant-numeric: tabular-nums; }
+.check:has(input:checked) { border-color: var(--accent); }
+
+.result { position: sticky; top: 64px; background: var(--panel); border: 1px solid var(--line); border-left: 6px solid var(--line); border-radius: 14px; padding: 14px; }
+.result h2 { margin: 0 0 4px; }
+.big { font-size: 2.2rem; font-weight: 800; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.big .unit { font-size: 1rem; font-weight: 500; }
+.band { font-weight: 700; margin: 6px 0; }
+.extra { padding-left: 18px; margin: 6px 0; font-size: 14px; }
+.copy { margin-top: 6px; }
+.lvl-ok { border-left-color: var(--ok); } .lvl-ok .band { color: var(--ok); }
+.lvl-warn { border-left-color: var(--warn); } .lvl-warn .band { color: var(--warn); }
+.lvl-bad { border-left-color: var(--bad); } .lvl-bad .band { color: var(--bad); }
+.lvl-info { border-left-color: var(--info); }
+
+.ztab { width: 100%; border-collapse: collapse; font-size: 14px; }
+.ztab th { text-align: left; font-weight: 600; padding: 6px 4px; }
+.ztab td { padding: 6px 4px; }
+.ztab tr { border-top: 1px solid var(--line); }
+.ztab .z { font-weight: 800; font-variant-numeric: tabular-nums; }
+.ztab tr.lvl-ok td:last-child { color: var(--ok); } .ztab tr.lvl-warn td:last-child { color: var(--warn); font-weight: 700; } .ztab tr.lvl-bad td:last-child { color: var(--bad); font-weight: 700; }
+li.lvl-bad { color: var(--bad); font-weight: 600; } li.lvl-warn { color: var(--warn); font-weight: 600; } li.lvl-ok { color: var(--ok); }
+.fig { margin: 10px 0 0; }
+.chart { width: 100%; height: auto; }
+.chart .grid { stroke: var(--line); }
+.chart .ax { font-size: 9px; fill: var(--muted); }
+.chart .sd { fill: none; stroke-width: 1.4; }
+.chart .sd0 { stroke: var(--ok); stroke-width: 2; }
+.chart .sd-2, .chart .sd2 { stroke: var(--warn); }
+.chart .sd-3, .chart .sd3 { stroke: var(--bad); }
+.chart .me { fill: var(--accent); stroke: var(--panel); stroke-width: 2; }
+
+.refs details { margin-top: 18px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
+.refs summary { cursor: pointer; font-weight: 600; }
+.formula { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; white-space: pre-wrap; }
+.refs ol { padding-left: 20px; }
+.refs li { margin-bottom: 6px; }
+
+.foot { border-top: 1px solid var(--line); padding: 14px; text-align: center; }
+.foot p { margin: 4px auto; max-width: 720px; }
+.foot .links { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+noscript, .static { display: block; }

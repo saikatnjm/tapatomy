@@ -10,6 +10,7 @@
 import * as esbuild from "esbuild";
 import fs from "node:fs";
 import zlib from "node:zlib";
+import { execFileSync } from "node:child_process";
 import crypto from "node:crypto";
 
 const SITE = "https://tapatomy.pages.dev";
@@ -19,6 +20,9 @@ const pkg = JSON.parse(fs.readFileSync("package.json", "utf8"));
 
 fs.rmSync("dist", { recursive: true, force: true });
 fs.cpSync("public", "dist", { recursive: true });
+// clinical calculators (calc/, own build) served at /calc/
+execFileSync(process.execPath, ["calc/build.mjs"], { stdio: "inherit" });
+fs.cpSync("calc/dist/calc", "dist/calc", { recursive: true });
 
 // corrections to the exported 3D data (wrong regions, nerve supply, names): content/data-fixes.json
 {
@@ -151,6 +155,7 @@ function buildPages() {
   const tlink = (t) => `<a class="tchip" href="/${t.slug}/">${esc(t.h1)}</a>`;
 
   const urls = [`${SITE}/`, `${SITE}/a/`, `${SITE}/topics/`];
+  for (const u of fs.readFileSync("calc/dist/calc/urls.txt", "utf8").split("\n").filter(Boolean)) urls.push(`${SITE}${u}`);
   // ---- one page per structure ----
   for (const s of list) {
     const d = defs[s.id];
@@ -305,7 +310,7 @@ function versionData() {
 
 function stampServiceWorker(v) {
   // Core = what the first screen needs. Other layers (organs, brain, skin) and definitions are cached when first used.
-  const core = ["/", "/app.js", "/style.css", "/icon.svg", "/manifest.webmanifest", "/data/body.json", "/data/topics.json",
+  const core = ["/", "/app.js", "/style.css", "/icon.svg", "/manifest.webmanifest", "/data/body.json", "/data/topics.json", "/calc/", "/calc/calc.js", "/calc/calc.css",
     `/data/mesh-bone.${v}.bin`, `/data/mesh-muscle.${v}.bin`, `/data/mesh-artery.${v}.bin`, `/data/mesh-vein.${v}.bin`, `/data/tube.${v}.bin`];
   // hash every built file: any content change (e.g. a corrected topic page) gives a new version and update prompt
   const h = crypto.createHash("sha256");

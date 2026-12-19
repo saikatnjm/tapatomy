@@ -11,7 +11,7 @@ export default {
   regionLabel: "Vücut bölgesi",
   loadingLayer: "Yükleniyor…",
   topicsNav: "Klinik ve sınav konuları",
-  topicsShort: "Konular",
+  topicsShort: "Konular", calcShort: "Hesaplayıcılar",
   popular: "Popüler konular",
   levelSimple: "Basit", levelDoctor: "Hekim",
   searchSimple: "Ara: collarbone, heart, knee…",
