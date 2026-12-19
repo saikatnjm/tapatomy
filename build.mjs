@@ -35,6 +35,12 @@ fs.cpSync("ecg/dist/ecg", "dist/ecg", { recursive: true });
 // medicine strip scanner (meds/, own build; OCR is lazy-loaded from /meds/ocr/) served at /meds/
 execFileSync(process.execPath, ["meds/build.mjs"], { stdio: "inherit" });
 fs.cpSync("meds/dist/meds", "dist/meds", { recursive: true });
+// children's vaccine schedule (vaccines/, own build) served at /vaccines/ (Bangla) and /vaccines/<lang>/
+execFileSync(process.execPath, ["vaccines/build.mjs"], { stdio: "inherit" });
+fs.cpSync("vaccines/dist/vaccines", "dist/vaccines", { recursive: true });
+// wound area + burn %TBSA (wound/, own build) served at /wound/
+execFileSync(process.execPath, ["wound/build.mjs"], { stdio: "inherit" });
+fs.cpSync("wound/dist/wound", "dist/wound", { recursive: true });
 
 /** Everyday names: content/lay-names.json plus the female structures' entries in content/female.json. */
 function layNames() {
@@ -180,6 +186,8 @@ function buildPages() {
   for (const u of fs.readFileSync("scan/dist/scan/urls.txt", "utf8").split("\n").filter(Boolean)) urls.push(`${SITE}${u}`);
   for (const u of fs.readFileSync("ecg/dist/ecg/urls.txt", "utf8").split("\n").filter(Boolean)) urls.push(`${SITE}${u}`);
   for (const u of fs.readFileSync("meds/dist/meds/urls.txt", "utf8").split("\n").filter(Boolean)) urls.push(`${SITE}${u}`);
+  for (const f of ["vaccines/dist/vaccines/urls.txt", "wound/dist/wound/urls.txt"])
+    for (const u of fs.readFileSync(f, "utf8").split("\n").filter(Boolean)) urls.push(u.startsWith("http") ? u : `${SITE}${u}`);
   // ---- one page per structure ----
   for (const s of list) {
     const d = defs[s.id];
@@ -331,6 +339,8 @@ function buildPages() {
 <li>Topics and plain-language texts: written for Tapatomy and fact-checked, CC BY-SA 4.0.</li>
 <li>ECG trainer: ${ext("https://physionet.org/content/ludb/1.0.1/", "LUDB")} (Kalyakulina et al., IEEE Access 2020) via PhysioNet, ${ext("https://opendatacommons.org/licenses/by/1-0/", "ODC-By 1.0")}.</li>
 <li>Medicine scanner cards: written for Tapatomy and fact-checked, CC BY 4.0. Generic names only; no brand list is used.</li>
+<li>Vaccine schedule: Bangladesh EPI as reported to the ${ext("https://immunizationdata.who.int/global/wiise-detail-page/vaccination-schedule-for-bangladesh?ISO_3_CODE=BGD&TARGETPOP_GENERAL=", "WHO Immunization Data portal")}, ${ext("https://www.who.int/bangladesh/about-us/publications/i/item/bangladesh-epi-factsheet-2024", "WHO Bangladesh EPI factsheet 2024")}, the DGHS typhoid-vaccine directive of July 2026 (${ext("https://www.dhakatribune.com/bangladesh/health/415247/govt-to-add-typhoid-vaccine-to-epi-from-1-august", "news report")}), ${ext("https://www.gavi.org/vaccineswork/national-hpv-vaccine-programme-goes-routine-bangladesh-can-boast-93-coverage-rate", "Gavi")} (HPV) and ${ext("https://www.who.int/publications/m/item/table-1-who-recommendations-for-routine-immunization", "WHO routine immunization tables")}.</li>
+<li>Wound and burn measure: Lund and Browder chart (Lund and Browder, Surg Gynecol Obstet 1944), American Burn Association referral guidelines, Rogers et al. 2010 (${ext("https://pubmed.ncbi.nlm.nih.gov/20663440", "length × width overestimate")}); coin sizes from the ${ext("https://www.ecb.europa.eu/euro/coins/common/html/index.en.html", "ECB")}, ${ext("https://www.usmint.gov/learn/coins-and-medals/circulating-coins/coin-specifications", "US Mint")} and ${ext("https://www.royalmint.com/discover/uk-coins/coin-design-and-specifications/ten-pence-coin/", "Royal Mint")}; taka coins from coin catalogues.</li>
 <li>Software: three.js, meshoptimizer, fflate, dicom-parser (MIT) and Tesseract.js (Apache-2.0).</li>
 </ul></section>
 <section><h2>Open source</h2><p>Tapatomy's code is free under the MIT licence. Anyone can read it, reuse it or help improve it on ${ext("https://github.com/saikatnjm/tapatomy", "GitHub")}. ${ext("https://github.com/saikatnjm/tapatomy", "⭐ Star the project")} if it helps you.</p>
@@ -358,7 +368,7 @@ function versionData() {
 
 function stampServiceWorker(v) {
   // Core = what the first screen needs. Other layers (organs, brain, skin) and definitions are cached when first used.
-  const core = ["/", "/app.js", "/style.css", "/palette.css", "/icon.svg", "/icon-192.png", "/manifest.webmanifest", "/data/body.json", "/data/topics.json", "/calc/", "/calc/calc.js", "/calc/calc.css", "/repos/", "/repos/repos.js", "/repos/repos.css", "/repos/repos.json", "/scan/", "/scan/scan.js", "/scan/scan.css", "/ecg/", "/ecg/ecg.js", "/ecg/photo.js", "/ecg/ecg.css", "/ecg/data/index.json", "/meds/", "/meds/meds.js", "/meds/meds.css", "/meds/data/drugs.json",
+  const core = ["/", "/app.js", "/style.css", "/palette.css", "/icon.svg", "/icon-192.png", "/manifest.webmanifest", "/data/body.json", "/data/topics.json", "/calc/", "/calc/calc.js", "/calc/calc.css", "/repos/", "/repos/repos.js", "/repos/repos.css", "/repos/repos.json", "/scan/", "/scan/scan.js", "/scan/scan.css", "/ecg/", "/ecg/ecg.js", "/ecg/photo.js", "/ecg/ecg.css", "/ecg/data/index.json", "/meds/", "/meds/meds.js", "/meds/meds.css", "/meds/data/drugs.json", "/vaccines/", "/vaccines/vaccines.js", "/vaccines/vaccines.css", "/wound/", "/wound/wound.js", "/wound/wound.css",
     `/data/mesh-bone.${v}.bin`, `/data/mesh-muscle.${v}.bin`, `/data/mesh-artery.${v}.bin`, `/data/mesh-vein.${v}.bin`, `/data/tube.${v}.bin`];
   // hash every built file: any content change (e.g. a corrected topic page) gives a new version and update prompt
   const h = crypto.createHash("sha256");

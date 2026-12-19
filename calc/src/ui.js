@@ -170,6 +170,9 @@ function refsBlock(c) {
 
 function calcPage(c) {
   const vals = {};
+  // numbers passed in the link (e.g. /calc/parkland/?tbsa=23.6 from the burn tool) fill matching fields
+  for (const [k, val] of new URLSearchParams(location.search))
+    if (c.inputs.some((i) => i.id === k && i.type === "num") && /^\d+(\.\d+)?$/.test(val)) vals[`${k}__raw`] = val;
   const out = h("section", { class: "result", "aria-live": "polite" });
   const update = () => {
     const { v, missing, bad } = readValues(c, vals);
