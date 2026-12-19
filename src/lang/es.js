@@ -65,7 +65,7 @@ export default {
   reset: "Restablecer vista",
   partOf: "Parte de",
   menuQuality: "Calidad", quality: { auto: "Automática", light: "Ligera (más rápida)", standard: "Estándar", high: "Alto detalle", ultra: "Detalle ultra" }, qualityNote: "El detalle realista se descarga una vez y luego funciona sin conexión.",
-  theme: { system: "Sistema", dark: "Oscuro", light: "Claro" }, menuColor: "Color", accents: { sunflower: "Girasol", cherry: "Cereza", blush: "Rosa", peach: "Melocotón", mocha: "Moca", lavender: "Lavanda", iris: "Iris", graphite: "Grafito" },
+  theme: { system: "Sistema", dark: "Oscuro", light: "Claro" }, menuColor: "Color", menuCountry: "País", countryAny: "Elige tu país", countrySet: "Los formatos de las herramientas siguen ahora este país", accents: { sunflower: "Girasol", cherry: "Cereza", blush: "Rosa", peach: "Melocotón", mocha: "Moca", lavender: "Lavanda", iris: "Iris", graphite: "Grafito" },
   lang: "Español",
   coffee: "Invítame un café",
   notMedical: "Solo para aprender. No sirve para diagnóstico.",

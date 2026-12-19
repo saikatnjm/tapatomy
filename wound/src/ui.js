@@ -4,7 +4,8 @@
 // build.mjs pre-renders /wound/ for search engines; this script replaces it with the live tool.
 import { measure, cleanStroke, mmPerPxFromCircle, mmPerPxFromLine, pctChange, toCSV, dist, polygonArea } from "./geom.js";
 import { grow, outlineFromMask } from "./edge.js";
-import { COINS, coinById } from "./coins.js";
+import { coinsFor, myCoins, coinById } from "./coins.js";
+import { getCountry } from "../../shared/country.js";
 import { REGIONS, AGES, regionPct, totalTbsa, handsFromAreas, tbsaFromHands, handPct, nextFraction } from "./burn.js";
 import { LANGS, UI, REGION_NAMES, CSV_HEAD, tr } from "./strings.js";
 import { printSignature } from "../../src/signature.js";
@@ -53,7 +54,9 @@ let work = null; // small copy for the magic edge: { w, h, k, data }
 const MAX_SIDE = 2400, WORK_SIDE = 900;
 const view = { s: 1, ox: 0, oy: 0 }; // screen = image × s + o (CSS px)
 const savedRef = JSON.parse(localStorage.getItem("woundRef") || "null") || {};
-const ref = { kind: savedRef.kind || "bdt2", mm: savedRef.mm || 10, c: null, r: 0, a: null, b: null };
+// default reference: a coin from the visitor's country if we list one, else a ruler (works everywhere)
+const defRef = () => myCoins(getCountry())[0]?.id || "ruler";
+const ref = { kind: savedRef.kind || defRef(), mm: savedRef.mm || 10, c: null, r: 0, a: null, b: null };
 let outline = [], handOutline = [], burnOutline = [];
 const undoStack = [];
 let mode = "draw"; // draw | points | magic
@@ -598,7 +601,7 @@ function refSelect() {
     localStorage.setItem("woundRef", JSON.stringify({ kind: ref.kind, mm: ref.mm }));
     updateDock(); draw();
   } },
-  h("optgroup", { label: T(UI.coins) }, COINS.map((c) => h("option", { value: c.id, selected: ref.kind === c.id }, `${c.flag} ${T(c.name)} · ${n2(c.d)} mm`))),
+  h("optgroup", { label: T(UI.coins) }, coinsFor(getCountry()).map((c) => h("option", { value: c.id, selected: ref.kind === c.id }, `${c.flag} ${T(c.name)} · ${n2(c.d)} mm`))),
   h("optgroup", { label: T(UI.other) },
     h("option", { value: "ruler", selected: ref.kind === "ruler" }, `📏 ${T(UI.ruler)}`),
     h("option", { value: "circle", selected: ref.kind === "circle" }, `⭕ ${T(UI.customCircle)}`)));

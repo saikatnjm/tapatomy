@@ -4,6 +4,7 @@ import { CALCS, CATS, localToday } from "./calcs.js";
 import { LANGS, UI, GROWTH_UI as G, translate } from "./strings.js";
 import { GROWTH_META, growth, classify, muac, percentile, daysBetween, lmsAt } from "./growth.js";
 import { printSignature } from "../../src/signature.js";
+import { getCountry, usesSI } from "../../shared/country.js";
 
 const ALL = [...CALCS, GROWTH_META];
 const $ = (s, el = document) => el.querySelector(s);
@@ -120,7 +121,12 @@ function field(c, i, vals, onChange) {
   }
   // number with optional unit selector
   const units = i.units;
-  if (units && vals[`${i.id}__u`] == null) vals[`${i.id}__u`] = 0;
+  if (units && vals[`${i.id}__u`] == null) {
+    // default unit by country: SI (mmol/L, µmol/L, g/L) where labs report in SI, US BUN in the US, else the first (mg/dL)
+    const c = getCountry();
+    const k = usesSI(c) ? units.findIndex((u) => /mol\/L|g\/L/.test(u.u) && !/mg\/dL|g\/dL/.test(u.u)) : c === "US" ? units.findIndex((u) => /BUN/.test(u.u)) : -1;
+    vals[`${i.id}__u`] = k > 0 ? k : 0;
+  }
   const inp = h("input", { id, type: "text", inputmode: "decimal", autocomplete: "off", placeholder: i.def != null ? toBn(i.def) : "", value: vals[`${i.id}__raw`] ?? "",
     oninput: (e) => { vals[`${i.id}__raw`] = e.target.value; onChange(); } });
   const unit = units

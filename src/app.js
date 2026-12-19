@@ -3,6 +3,7 @@ import { loadManifest, loadLayer, loadTubes, loadDefs, tierBytes } from "./data.
 import { t, getLang, setLang, loadLang, langReady } from "./i18n.js";
 import { makeRound, layersFor, bestKey, toSpotter, getMissed, noteResult, makeReview, SECONDS, TRIES, ROUND, EXAM_N, EXAM_SECONDS } from "./quiz.js";
 import { printSignature } from "./signature.js";
+import { getCountry, setCountry, countryList, flag } from "../shared/country.js";
 
 printSignature();
 
@@ -91,7 +92,22 @@ function labelMenu() {
   $("qual-wrap").dataset.label = s.menuQuality;
   $("btn-sex").dataset.label = s.menuBody;
   $("accent-wrap").dataset.label = s.menuColor;
+  $("country-wrap").dataset.label = s.menuCountry;
 }
+
+// ---------- country: picks local formats in the tools (vaccine schedule, coins, lab units); language stays separate
+function renderCountry() {
+  const c = getCountry(), sel = $("sel-country");
+  sel.replaceChildren(...countryList(getLang()).map(({ code, name }) => {
+    const o = document.createElement("option");
+    o.value = code; o.textContent = `${flag(code)} ${name}`; o.selected = code === c;
+    return o;
+  }));
+  if (!c) { const o = new Option(`🌐 ${t().countryAny}`, "", true, true); sel.prepend(o); }
+  $("country-flag").textContent = flag(c);
+  sel.setAttribute("aria-label", t().menuCountry);
+}
+$("sel-country").onchange = (e) => { setCountry(e.target.value); renderCountry(); toast(t().countrySet); };
 
 // ---------- body: male / female (female organs: HuBMAP HRA, added on the same skeleton and muscles) ----------
 let sex = localStorage.getItem("sex") === "f" ? "f" : "m";
@@ -255,6 +271,7 @@ function applyLang() {
   labelMenu();
   renderSex();
   renderQuality();
+  renderCountry();
   applyTheme();
   renderLayers();
   renderTopics();

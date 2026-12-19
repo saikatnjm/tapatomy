@@ -65,7 +65,7 @@ export default {
   reset: "Сбросить вид",
   partOf: "Часть",
   menuQuality: "Качество", quality: { auto: "Авто", light: "Лёгкое (быстрее всего)", standard: "Стандартное", high: "Высокая детализация", ultra: "Ультра детализация" }, qualityNote: "Детализация загружается один раз и потом работает офлайн.",
-  theme: { system: "Системная", dark: "Тёмная", light: "Светлая" }, menuColor: "Цвет", accents: { sunflower: "Подсолнух", cherry: "Вишня", blush: "Розовый", peach: "Персик", mocha: "Мокко", lavender: "Лаванда", iris: "Ирис", graphite: "Графит" },
+  theme: { system: "Системная", dark: "Тёмная", light: "Светлая" }, menuColor: "Цвет", menuCountry: "Страна", countryAny: "Выберите страну", countrySet: "Форматы в инструментах теперь для этой страны", accents: { sunflower: "Подсолнух", cherry: "Вишня", blush: "Розовый", peach: "Персик", mocha: "Мокко", lavender: "Лаванда", iris: "Ирис", graphite: "Графит" },
   lang: "Русский",
   coffee: "Угостить кофе",
   notMedical: "Только для обучения. Не для диагностики.",

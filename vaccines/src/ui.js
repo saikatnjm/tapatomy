@@ -4,6 +4,7 @@
 import { SCHED, VACCINES, TD, REFS, plan, nextTd, ageParts, catchUp, addAge, SCHEDULE_CHECKED } from "./schedule.js";
 import { LANGS, UI, VISIT, VACCINE, DISEASE, SIDE, tr } from "./strings.js";
 import { makeIcs } from "./ics.js";
+import { getCountry } from "../../shared/country.js";
 import { printSignature } from "../../src/signature.js";
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -54,8 +55,9 @@ const todayISO = () => { const d = new Date(); return `${d.getFullYear()}-${Stri
 
 // ---------- saved data (this device only)
 const KEY = "vaccines";
-const inBD = () => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone === "Asia/Dhaka"; } catch { return false; } };
-const fresh = () => ({ kids: [], active: 0, td: ["", "", "", "", ""], sched: inBD() || lang === "bn" ? "bd" : "who" });
+// national schedule for the visitor's country (menu setting, else detected); WHO's where we have none yet
+const national = () => Object.keys(SCHED).find((k) => SCHED[k].cc && SCHED[k].cc === getCountry()) || (lang === "bn" && !getCountry() ? "bd" : "");
+const fresh = () => ({ kids: [], active: 0, td: ["", "", "", "", ""], sched: national() || "who" });
 const load = () => { try { return Object.assign(fresh(), JSON.parse(localStorage.getItem(KEY) || "{}")); } catch { return fresh(); } };
 let D = load();
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(D)); } catch { /* private mode: keeps working for this visit */ } };
@@ -96,7 +98,7 @@ function footer() {
       h("a", { href: "https://buymeacoffee.com/njmsaikat" }, "☕ Buy me a coffee")));
 }
 const schedSwitch = (onchange) => h("div", { class: "seg", role: "radiogroup", "aria-label": T(UI.schedule) },
-  ["bd", "who"].map((s) => h("button", { type: "button", role: "radio", "aria-checked": String(D.sched === s), class: D.sched === s ? "on" : "", onclick: () => { D.sched = s; save(); onchange?.(); render(); } }, T(UI.sched[s]))));
+  [...new Set([national() || "bd", D.sched, "who"])].filter((s) => SCHED[s]).map((s) => h("button", { type: "button", role: "radio", "aria-checked": String(D.sched === s), class: D.sched === s ? "on" : "", onclick: () => { D.sched = s; save(); onchange?.(); render(); } }, T(UI.sched[s]))));
 
 // ---------- child view
 function birthForm(main, existing) {

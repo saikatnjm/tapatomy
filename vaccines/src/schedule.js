@@ -41,6 +41,7 @@ export const VACCINES = {
 // Visits. age: { d | w | m | y } from birth; until: end of the recommended window (overdue only after it).
 export const SCHED = {
   bd: {
+    cc: "BD", // national schedule for this country (shared/country.js code)
     ref: ["whoBgd", "whoFact", "tcv"],
     visits: [
       { id: "birth", age: { d: 0 }, doses: [["bcg", 0]] },

@@ -65,7 +65,7 @@ export default {
   reset: "Görünümü sıfırla",
   partOf: "Bağlı olduğu yapı",
   menuQuality: "Kalite", quality: { auto: "Otomatik", light: "Hafif (en hızlı)", standard: "Standart", high: "Yüksek detay", ultra: "Ultra detay" }, qualityNote: "Gerçekçi detay bir kez indirilir, sonra çevrimdışı da çalışır.",
-  theme: { system: "Sistem", dark: "Koyu", light: "Açık" }, menuColor: "Renk", accents: { sunflower: "Ayçiçeği", cherry: "Kiraz", blush: "Pembe", peach: "Şeftali", mocha: "Moka", lavender: "Lavanta", iris: "İris", graphite: "Grafit" },
+  theme: { system: "Sistem", dark: "Koyu", light: "Açık" }, menuColor: "Renk", menuCountry: "Ülke", countryAny: "Ülkenizi seçin", countrySet: "Araçlardaki biçimler artık bu ülkeye göre", accents: { sunflower: "Ayçiçeği", cherry: "Kiraz", blush: "Pembe", peach: "Şeftali", mocha: "Moka", lavender: "Lavanta", iris: "İris", graphite: "Grafit" },
   lang: "Türkçe",
   coffee: "Bana bir kahve ısmarla",
   notMedical: "Yalnızca öğrenme amaçlıdır. Tanı için değildir.",
