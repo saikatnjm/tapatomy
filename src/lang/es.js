@@ -65,7 +65,7 @@ export default {
   reset: "Restablecer vista",
   partOf: "Parte de",
   menuQuality: "Calidad", quality: { auto: "Automática", light: "Ligera (más rápida)", standard: "Estándar", high: "Alto detalle", ultra: "Detalle ultra" }, qualityNote: "El detalle realista se descarga una vez y luego funciona sin conexión.",
-  theme: { system: "Sistema", dark: "Oscuro", light: "Claro" },
+  theme: { system: "Sistema", dark: "Oscuro", light: "Claro" }, menuColor: "Color", accents: { iris: "Iris", rose: "Rosa", orchid: "Orquídea", saffron: "Azafrán", moss: "Musgo" },
   lang: "Español",
   star: "Estrella en GitHub",
   coffee: "Invítame un café",

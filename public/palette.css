@@ -1,0 +1,33 @@
+/* Tapatomy colour themes, shared by the 3D app, topic pages, calculators and repos.
+   Load after the page's own stylesheet. html[data-accent] picks the colour (saved in localStorage "accent");
+   html[data-theme] picks System / Dark / Light as before. Each accent has a light-mode and a dark-mode shade,
+   both checked for readable text (accent-ink on accent >= 4.5:1). */
+:root {
+  --a-l: #5b4cf0; --a-d: #a99dff; --i-l: #fff; --i-d: #17123d;            /* Iris (default) */
+  --accent: var(--a-l); --accent-ink: var(--i-l);
+  --bg: color-mix(in srgb, var(--a-l) 5%, #f7f6f3);
+  --scene: color-mix(in srgb, var(--a-l) 8%, #eeecef);
+  --glow: color-mix(in srgb, var(--a-l) 16%, transparent);
+  --panel: color-mix(in srgb, color-mix(in srgb, var(--a-l) 3%, #fff) 92%, transparent);
+}
+:root[data-accent="rose"] { --a-l: #c81b62; --a-d: #ff8ab8; --i-l: #fff; --i-d: #3b0a20; }
+:root[data-accent="orchid"] { --a-l: #9b36d1; --a-d: #d6a0ff; --i-l: #fff; --i-d: #2a0b3d; }
+:root[data-accent="saffron"] { --a-l: #a84d08; --a-d: #fbbf24; --i-l: #fff; --i-d: #2b1a02; }
+:root[data-accent="moss"] { --a-l: #46710d; --a-d: #a3e635; --i-l: #fff; --i-d: #1a2b05; }
+
+:root[data-theme="dark"] {
+  --accent: var(--a-d); --accent-ink: var(--i-d);
+  --bg: color-mix(in srgb, var(--a-d) 5%, #0d1015);
+  --scene: color-mix(in srgb, var(--a-d) 7%, #10131a);
+  --glow: color-mix(in srgb, var(--a-d) 14%, transparent);
+  --panel: color-mix(in srgb, color-mix(in srgb, var(--a-d) 5%, #181b22) 92%, transparent);
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="system"] {
+    --accent: var(--a-d); --accent-ink: var(--i-d);
+    --bg: color-mix(in srgb, var(--a-d) 5%, #0d1015);
+    --scene: color-mix(in srgb, var(--a-d) 7%, #10131a);
+    --glow: color-mix(in srgb, var(--a-d) 14%, transparent);
+    --panel: color-mix(in srgb, color-mix(in srgb, var(--a-d) 5%, #181b22) 92%, transparent);
+  }
+}

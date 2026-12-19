@@ -65,7 +65,7 @@ export default {
   reset: "Görünümü sıfırla",
   partOf: "Bağlı olduğu yapı",
   menuQuality: "Kalite", quality: { auto: "Otomatik", light: "Hafif (en hızlı)", standard: "Standart", high: "Yüksek detay", ultra: "Ultra detay" }, qualityNote: "Gerçekçi detay bir kez indirilir, sonra çevrimdışı da çalışır.",
-  theme: { system: "Sistem", dark: "Koyu", light: "Açık" },
+  theme: { system: "Sistem", dark: "Koyu", light: "Açık" }, menuColor: "Renk", accents: { iris: "İris", rose: "Gül", orchid: "Orkide", saffron: "Safran", moss: "Yosun" },
   lang: "Türkçe",
   star: "GitHub'da yıldız ver",
   coffee: "Bana bir kahve ısmarla",

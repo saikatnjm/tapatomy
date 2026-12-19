@@ -65,7 +65,7 @@ export default {
   reset: "Réinitialiser la vue",
   partOf: "Fait partie de",
   menuQuality: "Qualité", quality: { auto: "Auto", light: "Légère (plus rapide)", standard: "Standard", high: "Haute définition", ultra: "Ultra détaillée" }, qualityNote: "Les détails réalistes se téléchargent une fois, puis fonctionnent hors ligne.",
-  theme: { system: "Système", dark: "Sombre", light: "Clair" },
+  theme: { system: "Système", dark: "Sombre", light: "Clair" }, menuColor: "Couleur", accents: { iris: "Iris", rose: "Rose", orchid: "Orchidée", saffron: "Safran", moss: "Mousse" },
   lang: "Français",
   star: "Étoile sur GitHub",
   coffee: "Offre-moi un café",

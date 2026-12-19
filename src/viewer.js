@@ -88,7 +88,7 @@ function merge(geos) {
 export class Viewer {
   constructor(canvas) {
     this.canvas = canvas;
-    this.renderer = new WebGLRenderer({ canvas, antialias: devicePixelRatio < 2, powerPreference: "low-power" });
+    this.renderer = new WebGLRenderer({ canvas, alpha: true, antialias: devicePixelRatio < 2, powerPreference: "low-power" });
     this.renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
     this.scene = new Scene();
     this.camera = new PerspectiveCamera(35, 1, 0.005, 30);
@@ -132,8 +132,8 @@ export class Viewer {
     this.renderer.setAnimationLoop(() => this.frame());
   }
 
-  setBackground(css) {
-    this.scene.background = new Color(css);
+  /** The canvas is transparent: the page's CSS paints the themed background behind the body. */
+  setBackground() {
     this.dirty = true;
   }
 

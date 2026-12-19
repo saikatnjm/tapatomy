@@ -10,10 +10,11 @@
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/palette.css">
 <!--HEAD-->
 <script>
   // Apply the saved theme before first paint (System is the default).
-  (function () { var t = localStorage.getItem("theme") || "system"; document.documentElement.dataset.theme = t;
+  (function () { var t = localStorage.getItem("theme") || "system"; document.documentElement.dataset.theme = t; var a=localStorage.getItem("accent");if(a)document.documentElement.dataset.accent=a;
     if (localStorage.getItem("level") === "simple") document.documentElement.classList.add("simple"); })();
 </script>
 </head>
@@ -24,15 +25,18 @@
     <button role="tab" id="tab-explore" aria-selected="true" data-i18n="explore">Explore</button>
     <button role="tab" id="tab-quiz" aria-selected="false" tabindex="-1" data-i18n="quiz">Show me</button>
   </nav>
-  <button id="btn-more" class="chip more-btn" aria-label="Menu" aria-expanded="false" aria-controls="tools">⋯</button>
+  <button id="btn-more" class="chip more-btn" aria-label="Menu" aria-expanded="false" aria-controls="tools"><i class="ic ic-menu"></i></button>
   <div class="tools" id="tools">
     <button id="btn-level" class="chip level"></button>
     <a id="lnk-topics" class="chip" href="/topics/" data-i18n="topicsShort">Topics</a>
     <a id="lnk-calc" class="chip" href="/calc/" data-i18n="calcShort">Calculators</a>
     <a id="lnk-repos" class="chip" href="/repos/" data-i18n="reposShort">Open repos</a>
-    <label id="lang-wrap" class="chip lang-wrap"><span class="sr-only">Language</span><select id="btn-lang"><option value="en" lang="en">English</option><option value="bn" lang="bn">বাংলা</option><option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option><option value="fr" lang="fr">Français</option><option value="ru" lang="ru">Русский</option><option value="tr" lang="tr">Türkçe</option></select></label>
-    <label id="qual-wrap" class="chip lang-wrap"><span class="sr-only" data-i18n="menuQuality">Quality</span><select id="sel-quality"></select></label>
-    <button id="btn-theme" class="chip" aria-label="Theme">◐</button>
+    <label id="lang-wrap" class="chip lang-wrap"><i class="ic ic-globe"></i><span class="sr-only">Language</span><select id="btn-lang"><option value="en" lang="en">English</option><option value="bn" lang="bn">বাংলা</option><option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option><option value="fr" lang="fr">Français</option><option value="ru" lang="ru">Русский</option><option value="tr" lang="tr">Türkçe</option></select></label>
+    <label id="qual-wrap" class="chip lang-wrap"><i class="ic ic-spark"></i><span class="sr-only" data-i18n="menuQuality">Quality</span><select id="sel-quality"></select></label>
+    <button id="btn-theme" class="chip" aria-label="Theme"><i class="ic ic-system"></i></button>
+    <div id="accent-wrap" class="chip swatches" role="radiogroup" aria-label="Colour">
+      <button role="radio" data-a="iris" style="--sw:#5b4cf0"></button><button role="radio" data-a="rose" style="--sw:#d61f69"></button><button role="radio" data-a="orchid" style="--sw:#9b36d1"></button><button role="radio" data-a="saffron" style="--sw:#d97706"></button><button role="radio" data-a="moss" style="--sw:#65a30d"></button>
+    </div>
   </div>
 </header>
 
@@ -48,7 +52,7 @@
       <ul id="results" class="results" role="listbox" hidden></ul>
     </div>
     <select id="region" class="region" aria-label="Body region"></select>
-    <button id="btn-reset" class="fab" aria-label="Reset view" title="Reset view">⟲</button>
+    <button id="btn-reset" class="fab" aria-label="Reset view" title="Reset view"><i class="ic ic-reset"></i></button>
   </section>
 
   <section id="quiz-ui" hidden>

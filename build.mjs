@@ -259,7 +259,7 @@ function buildPages() {
   const page = (title, desc, canon, h1, intro, body) => `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${canon}"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
-<script>(function(){var t=localStorage.getItem("theme")||"system";document.documentElement.dataset.theme=t;})();</script></head>
+<script>(function(){var t=localStorage.getItem("theme")||"system";document.documentElement.dataset.theme=t;var a=localStorage.getItem("accent");if(a)document.documentElement.dataset.accent=a;})();</script></head>
 <body class="index"><header class="top"><a class="brand" href="/"><span class="dot"></span>Tapatomy</a><nav class="toplinks"><a href="/topics/">Topics</a><a href="/a/">All structures</a></nav></header>
 <main class="index-main"><h1>${h1}</h1><p class="muted">${intro}</p>${body}</main>${FOOT}</body></html>`;
 
@@ -314,7 +314,7 @@ function versionData() {
 
 function stampServiceWorker(v) {
   // Core = what the first screen needs. Other layers (organs, brain, skin) and definitions are cached when first used.
-  const core = ["/", "/app.js", "/style.css", "/icon.svg", "/manifest.webmanifest", "/data/body.json", "/data/topics.json", "/calc/", "/calc/calc.js", "/calc/calc.css", "/repos/", "/repos/repos.js", "/repos/repos.css", "/repos/repos.json",
+  const core = ["/", "/app.js", "/style.css", "/palette.css", "/icon.svg", "/manifest.webmanifest", "/data/body.json", "/data/topics.json", "/calc/", "/calc/calc.js", "/calc/calc.css", "/repos/", "/repos/repos.js", "/repos/repos.css", "/repos/repos.json",
     `/data/mesh-bone.${v}.bin`, `/data/mesh-muscle.${v}.bin`, `/data/mesh-artery.${v}.bin`, `/data/mesh-vein.${v}.bin`, `/data/tube.${v}.bin`];
   // hash every built file: any content change (e.g. a corrected topic page) gives a new version and update prompt
   const h = crypto.createHash("sha256");

@@ -65,7 +65,7 @@ export default {
   reset: "Сбросить вид",
   partOf: "Часть",
   menuQuality: "Качество", quality: { auto: "Авто", light: "Лёгкое (быстрее всего)", standard: "Стандартное", high: "Высокая детализация", ultra: "Ультра детализация" }, qualityNote: "Детализация загружается один раз и потом работает офлайн.",
-  theme: { system: "Системная", dark: "Тёмная", light: "Светлая" },
+  theme: { system: "Системная", dark: "Тёмная", light: "Светлая" }, menuColor: "Цвет", accents: { iris: "Ирис", rose: "Роза", orchid: "Орхидея", saffron: "Шафран", moss: "Мох" },
   lang: "Русский",
   star: "Звезда на GitHub",
   coffee: "Угостить кофе",

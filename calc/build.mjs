@@ -43,8 +43,9 @@ function page({ url, title, desc, calcId, body }) {
 <meta name="theme-color" content="#0f1720">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
-<script>document.documentElement.dataset.theme = localStorage.getItem("theme") || "system";</script>
+<script>document.documentElement.dataset.theme = localStorage.getItem("theme") || "system";var a=localStorage.getItem("accent");if(a)document.documentElement.dataset.accent=a;</script>
 <link rel="stylesheet" href="/calc/calc.css">
+<link rel="stylesheet" href="/palette.css">
 <script type="module" src="/calc/calc.js"></script>
 </head>
 <body${calcId ? ` data-calc="${esc(calcId)}"` : ""}>

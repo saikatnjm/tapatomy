@@ -20,12 +20,42 @@ let lastExploreLayers = null;
 // ---------- theme ----------
 const THEMES = ["system", "dark", "light"];
 function applyTheme() {
-  const css = getComputedStyle(document.documentElement).getPropertyValue("--scene").trim();
-  viewer.setBackground(css || "#ece7df");
+  viewer.setBackground();
   const th = document.documentElement.dataset.theme;
-  $("btn-theme").textContent = matchMedia("(max-width: 1100px)").matches ? `${{ system: "◐", dark: "☾", light: "☀" }[th]} ${t().theme[th]}` : { system: "◐", dark: "☾", light: "☀" }[th];
-  $("btn-theme").title = t().theme[document.documentElement.dataset.theme];
+  const b = $("btn-theme");
+  b.innerHTML = `<i class="ic ic-${th}"></i>` + (matchMedia("(max-width: 1100px)").matches ? `<span>${t().theme[th]}</span>` : "");
+  b.title = t().theme[th];
+  applyAccent();
 }
+// ---------- colour (accent) ----------
+const ACCENTS = ["iris", "rose", "orchid", "saffron", "moss"];
+function applyAccent() {
+  const cur = ACCENTS.includes(document.documentElement.dataset.accent) ? document.documentElement.dataset.accent : "iris";
+  const names = t().accents || {};
+  for (const sw of $("accent-wrap").querySelectorAll("[data-a]")) {
+    sw.setAttribute("aria-checked", String(sw.dataset.a === cur));
+    sw.setAttribute("aria-label", names[sw.dataset.a] || sw.dataset.a);
+    sw.title = names[sw.dataset.a] || sw.dataset.a;
+    sw.tabIndex = sw.dataset.a === cur ? 0 : -1;
+  }
+  $("accent-wrap").setAttribute("aria-label", t().menuColor || "Colour");
+}
+$("accent-wrap").addEventListener("click", (e) => {
+  const sw = e.target.closest("[data-a]");
+  if (!sw) return;
+  e.stopPropagation();
+  if (sw.dataset.a === "iris") { delete document.documentElement.dataset.accent; localStorage.removeItem("accent"); }
+  else { document.documentElement.dataset.accent = sw.dataset.a; localStorage.setItem("accent", sw.dataset.a); }
+  applyAccent();
+});
+$("accent-wrap").addEventListener("keydown", (e) => {
+  const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+  if (!d) return;
+  e.preventDefault();
+  const list = [...$("accent-wrap").querySelectorAll("[data-a]")];
+  const i = (list.indexOf(document.activeElement) + d + list.length) % list.length;
+  list[i].click(); list[i].focus();
+});
 $("btn-theme").onclick = () => {
   const cur = document.documentElement.dataset.theme;
   const next = THEMES[(THEMES.indexOf(cur) + 1) % THEMES.length];
@@ -46,7 +76,7 @@ $("btn-more").onclick = (e) => {
   const open = $("tools").classList.toggle("open");
   $("btn-more").setAttribute("aria-expanded", String(open));
 };
-document.addEventListener("click", (e) => { if (!e.target.closest("#tools")) closeMenu(); });
+document.addEventListener("click", (e) => { if (!e.composedPath().includes($("tools"))) closeMenu(); });
 addEventListener("keydown", (e) => {
   if (e.key !== "Escape" || !$("tools").classList.contains("open")) return;
   closeMenu();
@@ -59,6 +89,7 @@ function labelMenu() {
   $("lang-wrap").dataset.label = s.menuLang;
   $("btn-theme").dataset.label = s.menuTheme;
   $("qual-wrap").dataset.label = s.menuQuality;
+  $("accent-wrap").dataset.label = s.menuColor;
 }
 
 // ---------- quality (the user chooses; Auto picks by device) ----------
@@ -396,6 +427,8 @@ $("btn-isolate").onclick = () => {
   showInfo(viewer.selected);
 };
 $("btn-reset").onclick = () => {
+  const ic = $("btn-reset").firstElementChild;
+  ic.classList.remove("turn"); void ic.offsetWidth; ic.classList.add("turn");
   viewer.isolated = null;
   leaveTopic();
   viewer.select(null);
