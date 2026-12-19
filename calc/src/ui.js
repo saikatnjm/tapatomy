@@ -1,6 +1,7 @@
 // Tapatomy Calculators: renders the list page and each calculator page.
 // Pages are pre-rendered by build.mjs (title, formula, references for search engines); this script adds the live form.
-import { CALCS, CATS } from "./calcs.js";
+import { CALCS, CATS, localToday } from "./calcs.js";
+import { LANGS, UI, GROWTH_UI as G, translate } from "./strings.js";
 import { GROWTH_META, growth, classify, muac, percentile, daysBetween, lmsAt } from "./growth.js";
 import { printSignature } from "../../src/signature.js";
 
@@ -18,26 +19,21 @@ const h = (tag, attrs = {}, ...kids) => {
   return el;
 };
 
-// ---------- language (shares Tapatomy's "lang" key: bn → Bangla, anything else → English)
-let lang = localStorage.getItem("lang") === "bn" ? "bn" : "en";
-const L = (o) => (o == null ? "" : typeof o === "string" ? o : o[lang] ?? o.en);
-const UI = {
-  calcs: { en: "Calculators", bn: "ক্যালকুলেটর" },
-  search: { en: "Search calculators…", bn: "ক্যালকুলেটর খুঁজুন…" },
-  all: { en: "All calculators", bn: "সব ক্যালকুলেটর" },
-  result: { en: "Result", bn: "ফলাফল" },
-  fill: { en: "Fill in the fields to see the result.", bn: "ফলাফল দেখতে ঘরগুলো পূরণ করুন।" },
-  how: { en: "How it's calculated", bn: "কীভাবে হিসাব হয়" },
-  refs: { en: "References", bn: "রেফারেন্স" },
-  reset: { en: "Clear", bn: "মুছুন" },
-  optional: { en: "optional", bn: "ঐচ্ছিক" },
-  disclaimer: { en: "Educational aid for health professionals. Check every result against your own clinical judgement and local guidelines.", bn: "স্বাস্থ্যকর্মীদের শেখার সহায়িকা। প্রতিটি ফলাফল নিজের ক্লিনিক্যাল বিবেচনা ও স্থানীয় গাইডলাইনের সাথে মিলিয়ে নিন।" },
-  none: { en: "No calculator found.", bn: "কোনো ক্যালকুলেটর পাওয়া যায়নি।" },
-  offline: { en: "Works offline after the first visit. Nothing you type leaves your phone.", bn: "একবার খোলার পর ইন্টারনেট ছাড়াও চলে। আপনি যা লেখেন তা ফোনের বাইরে যায় না।" },
-  range: { en: "Outside the expected range", bn: "স্বাভাবিক সীমার বাইরে" },
-  copy: { en: "Copy result", bn: "ফলাফল কপি" },
-  copied: { en: "Copied", bn: "কপি হয়েছে" },
+// ---------- language (shares Tapatomy's "lang" key and its 7 languages; en/bn are built in, the rest load on demand)
+const pickLang = () => {
+  const saved = localStorage.getItem("lang");
+  if (LANGS[saved]) return saved;
+  for (const l of navigator.languages || [navigator.language || ""]) { const c = String(l).toLowerCase().slice(0, 2); if (LANGS[c]) return c; }
+  return "en";
 };
+let lang = pickLang();
+let DICT = {};
+const L = (o) => (o == null ? "" : typeof o === "string" ? o : lang === "en" || lang === "bn" ? o[lang] ?? o.en : translate(o, DICT));
+async function loadLang(l) {
+  DICT = {};
+  if (l === "en" || l === "bn") return;
+  try { const r = await fetch(`/calc/lang/${l}.json`); if (r.ok) DICT = await r.json(); } catch { /* offline and not cached: English */ }
+}
 const BN_DIGITS = "০১২৩৪৫৬৭৮৯";
 const toBn = (s) => (lang === "bn" ? String(s).replace(/[0-9]/g, (d) => BN_DIGITS[d]) : String(s));
 const parseNum = (s) => {
@@ -59,11 +55,12 @@ function applyTheme(tn) {
 // ---------- shell
 function header(back) {
   return h("header", { class: "top" },
-    h("a", { class: "brand", href: "/", "aria-label": "Tapatomy home" }, h("span", { class: "dot" }), "Tapatomy"),
+    h("a", { class: "brand", href: "/", "aria-label": "Tapatomy home" }, h("span", { class: "dot" }), h("span", { class: "name" }, "Tapatomy")),
     h("a", { class: "crumb", href: "/calc/" }, back ? "← " + L(UI.all) : L(UI.calcs)),
     h("span", { class: "spacer" }),
-    h("button", { class: "chip", id: "btn-lang", onclick: () => { lang = lang === "bn" ? "en" : "bn"; localStorage.setItem("lang", lang); render(); } }, lang === "bn" ? "English" : "বাংলা"),
-    h("button", { class: "chip", id: "btn-theme", "aria-label": "Theme", onclick: () => {
+    h("select", { class: "chip", id: "sel-lang", "aria-label": L(UI.language), onchange: async (e) => { lang = e.target.value; localStorage.setItem("lang", lang); await loadLang(lang); render(); } },
+      Object.entries(LANGS).map(([k, name]) => h("option", { value: k, selected: k === lang }, name))),
+    h("button", { class: "chip", id: "btn-theme", "aria-label": L(UI.theme), onclick: () => {
       const cur = localStorage.getItem("theme") || "system";
       const next = THEMES[(THEMES.indexOf(cur) + 1) % THEMES.length];
       localStorage.setItem("theme", next); applyTheme(next);
@@ -73,9 +70,10 @@ function header(back) {
 function footer() {
   return h("footer", { class: "foot" },
     h("p", { class: "muted small" }, L(UI.disclaimer), " ", L(UI.offline)),
+    lang !== "en" && lang !== "bn" ? h("p", { class: "muted small" }, L(UI.machine)) : null,
     h("p", { class: "links small" },
       h("a", { href: "/" }, "Tapatomy 3D"),
-      h("a", { href: "/topics/" }, lang === "bn" ? "টপিক" : "Topics"),
+      h("a", { href: "/topics/" }, L(UI.topics)),
       h("a", { href: "https://github.com/saikatnjm/tapatomy" }, "⭐ Star on GitHub"),
       h("a", { href: "https://buymeacoffee.com/njmsaikat" }, "☕ Buy me a coffee")));
 }
@@ -89,7 +87,7 @@ function listPage() {
     box.replaceChildren();
     let n = 0;
     for (const [cat, name] of Object.entries(CATS)) {
-      const items = ALL.filter((c) => c.cat === cat && (!term || [c.title.en, c.title.bn, c.desc.en, c.desc.bn, c.id].join(" ").toLowerCase().includes(term)));
+      const items = ALL.filter((c) => c.cat === cat && (!term || [c.title.en, c.title.bn, c.desc.en, c.desc.bn, L(c.title), L(c.desc), c.id].join(" ").toLowerCase().includes(term)));
       if (!items.length) continue;
       n += items.length;
       box.append(h("section", { class: "cat" }, h("h2", {}, L(name)),
@@ -99,8 +97,8 @@ function listPage() {
   };
   q.addEventListener("input", draw);
   draw();
-  return [h("h1", {}, lang === "bn" ? "ক্লিনিক্যাল ক্যালকুলেটর" : "Clinical calculators"),
-    h("p", { class: "muted lead" }, lang === "bn" ? `${toBn(ALL.length)}টি ক্যালকুলেটর, প্রতিটির সাথে মূল সূত্র ও রেফারেন্স।` : `${ALL.length} calculators, each with its formula and original reference.`),
+  return [h("h1", {}, L(UI.title)),
+    h("p", { class: "muted lead" }, toBn(L(UI.count(ALL.length)))),
     q, box];
 }
 
@@ -126,14 +124,14 @@ function field(c, i, vals, onChange) {
   const inp = h("input", { id, type: "text", inputmode: "decimal", autocomplete: "off", placeholder: i.def != null ? toBn(i.def) : "", value: vals[`${i.id}__raw`] ?? "",
     oninput: (e) => { vals[`${i.id}__raw`] = e.target.value; onChange(); } });
   const unit = units
-    ? h("select", { class: "unit", "aria-label": "Unit", onchange: (e) => { vals[`${i.id}__u`] = +e.target.value; onChange(); } }, units.map((u, k) => h("option", { value: k, selected: vals[`${i.id}__u`] === k }, u.u)))
+    ? h("select", { class: "unit", "aria-label": L(UI.unit), onchange: (e) => { vals[`${i.id}__u`] = +e.target.value; onChange(); } }, units.map((u, k) => h("option", { value: k, selected: vals[`${i.id}__u`] === k }, u.u)))
     : h("span", { class: "unit muted" }, L(i.unit));
   return h("div", { class: "field" }, label, h("div", { class: "num" }, inp, unit), h("span", { class: "warn-msg small", id: `${id}-w` }));
 }
 
 function readValues(c, vals) {
   const v = {};
-  let missing = false;
+  let missing = false, bad = false;
   for (const i of c.inputs) {
     if (i.type === "chk") v[i.id] = !!vals[i.id];
     else if (i.type === "sel") v[i.id] = vals[i.id] ?? i.options[0].v;
@@ -144,12 +142,14 @@ function readValues(c, vals) {
       const w = document.getElementById(`f-${i.id}-w`);
       if (i.units) x = x * i.units[vals[`${i.id}__u`] ?? 0].f;
       const canonMin = i.min, canonMax = i.max;
-      if (w) w.textContent = !Number.isNaN(x) && (x < canonMin || x > canonMax) ? L(UI.range) : "";
+      const out = !Number.isNaN(x) && (x < canonMin || x > canonMax);
+      if (out) bad = true;
+      if (w) w.textContent = out ? L(UI.range) : "";
       if (Number.isNaN(x) && !i.optional) missing = true;
       v[i.id] = x;
     }
   }
-  return { v, missing };
+  return { v, missing, bad };
 }
 
 function resultCard(res) {
@@ -172,9 +172,11 @@ function calcPage(c) {
   const vals = {};
   const out = h("section", { class: "result", "aria-live": "polite" });
   const update = () => {
-    const { v, missing } = readValues(c, vals);
+    const { v, missing, bad } = readValues(c, vals);
     out.className = "result";
     if (missing) { out.replaceChildren(h("p", { class: "muted" }, L(UI.fill))); return; }
+    const problem = bad ? UI.fixInput : c.check?.(v);
+    if (problem) { out.classList.add("lvl-warn"); out.replaceChildren(h("p", {}, L(problem))); return; }
     let res;
     try { res = c.calc(v); } catch { res = null; }
     if (!res || (typeof res.value === "number" && !Number.isFinite(res.value))) {
@@ -200,12 +202,7 @@ async function tables() {
   if (!TABLES) TABLES = await fetch("/calc/who-growth.json").then((r) => r.json());
   return TABLES;
 }
-const IND = {
-  waz: { en: "Weight-for-age", bn: "বয়স অনুযায়ী ওজন" },
-  haz: { en: "Length/height-for-age", bn: "বয়স অনুযায়ী দৈর্ঘ্য/উচ্চতা" },
-  whz: { en: "Weight-for-length/height", bn: "দৈর্ঘ্য/উচ্চতা অনুযায়ী ওজন" },
-  baz: { en: "BMI-for-age", bn: "বয়স অনুযায়ী BMI" },
-};
+const IND = G;
 
 function growthChart(W, sex, ageDays, wt) {
   // weight-for-age curves −3, −2, 0, +2, +3 SD with the child's point
@@ -221,16 +218,16 @@ function growthChart(W, sex, ageDays, wt) {
   const svg = (tag, a) => { const e = document.createElementNS("http://www.w3.org/2000/svg", tag); for (const [k, v] of Object.entries(a)) e.setAttribute(k, v); return e; };
   const root = svg("svg", { viewBox: "0 0 345 215", class: "chart", role: "img", "aria-label": L(IND.waz) });
   for (let w = 0; w <= maxW; w += maxW > 20 ? 5 : 2) { root.append(svg("line", { x1: 34, x2: 334, y1: Y(w), y2: Y(w), class: "grid" })); const tx = svg("text", { x: 28, y: Y(w) + 3, class: "ax", "text-anchor": "end" }); tx.textContent = toBn(w); root.append(tx); }
-  for (let y = 0; y <= maxD / 365; y++) { const tx = svg("text", { x: X(y * 365), y: 205, class: "ax", "text-anchor": "middle" }); tx.textContent = toBn(y) + (lang === "bn" ? " বছর" : "y"); root.append(tx); }
+  for (let y = 0; y <= maxD / 365; y++) { const tx = svg("text", { x: X(y * 365), y: 205, class: "ax", "text-anchor": "middle" }); tx.textContent = toBn(L(G.years(y))); root.append(tx); }
   for (const { z, pts } of lines) root.append(svg("polyline", { points: pts.map(([d, w]) => `${X(d).toFixed(1)},${Y(w).toFixed(1)}`).join(" "), class: `sd sd${z}` }));
   if (wt) root.append(svg("circle", { cx: X(ageDays), cy: Y(wt), r: 5, class: "me" }));
-  const cap = h("p", { class: "small muted" }, (lang === "bn" ? "বয়স অনুযায়ী ওজন (কেজি)। লাইন: −৩, −২, ০ (মধ্যমা), +২, +৩ SD। " : "Weight-for-age (kg). Lines: −3, −2, 0 (median), +2, +3 SD. ") + (sex === "m" ? (lang === "bn" ? "ছেলে" : "Boys") : lang === "bn" ? "মেয়ে" : "Girls"));
+  const cap = h("p", { class: "small muted" }, L(G.caption) + " " + L(sex === "m" ? G.boys : G.girls));
   return h("figure", { class: "fig" }, root, cap);
 }
 
 function growthPage() {
   const c = GROWTH_META;
-  const today = new Date().toISOString().slice(0, 10);
+  const today = localToday();
   const vals = { sex: "m", visit: today, measured: "lying", oed: false };
   const out = h("section", { class: "result", "aria-live": "polite" });
   const update = async () => {
@@ -239,19 +236,21 @@ function growthPage() {
     const wt = parseNum(vals.wt), ht = parseNum(vals.ht), mu = parseNum(vals.muac);
     out.className = "result";
     if (!(ageDays >= 0)) { out.replaceChildren(h("p", { class: "muted" }, L(UI.fill))); return; }
-    if (ageDays > 1826) { out.replaceChildren(h("p", { class: "muted" }, lang === "bn" ? "এই হিসাব ০–৫ বছরের শিশুদের জন্য (WHO Child Growth Standards)।" : "This calculator covers 0–5 years (WHO Child Growth Standards).")); return; }
+    if (ageDays > 1826) { out.replaceChildren(h("p", { class: "muted" }, L(G.over5))); return; }
     const g = growth(W, { sex: vals.sex, ageDays, wt, ht, measured: vals.measured });
     const months = Math.floor(ageDays / 30.4375);
-    const ageTxt = lang === "bn" ? `বয়স: ${toBn(Math.floor(months / 12))} বছর ${toBn(months % 12)} মাস (${toBn(ageDays)} দিন)` : `Age: ${Math.floor(months / 12)} y ${months % 12} m (${ageDays} days)`;
+    const ageTxt = toBn(L(G.age(Math.floor(months / 12), months % 12, ageDays)));
     const rows = ["waz", "haz", "whz", "baz"].filter((k) => g[k] != null).map((k) => {
-      const [band, lvl] = classify(k, g[k]);
-      return h("tr", { class: `lvl-${lvl}` }, h("th", {}, L(IND[k])), h("td", { class: "z" }, fmt(g[k], 2)), h("td", { class: "small muted" }, fmt(percentile(g[k]), 1) + (lang === "bn" ? " পার্সেন্টাইল" : " pct")), h("td", {}, L(band)));
+      const LIM = { waz: [-6, 5], haz: [-6, 6], whz: [-5, 5], baz: [-5, 5] }[k]; // WHO Anthro flags
+      const [band, lvl] = g[k] < LIM[0] || g[k] > LIM[1] ? [G.implausible, "bad"] : classify(k, g[k]);
+      return h("tr", { class: `lvl-${lvl}` }, h("th", {}, L(IND[k])), h("td", { class: "z" }, fmt(g[k], 2)), h("td", { class: "small muted" }, fmt(percentile(g[k]), 1) + " " + L(G.pct)), h("td", {}, L(band)));
     });
     const notes = [];
-    if (vals.oed) notes.push(h("li", { class: "lvl-bad" }, lang === "bn" ? "দুই পায়ে পিটিং ইডিমা = মারাত্মক তীব্র অপুষ্টি (SAM), z-স্কোর যা-ই হোক। ওজনভিত্তিক z-স্কোর ভুল দেখাতে পারে।" : "Bilateral pitting oedema = severe acute malnutrition (SAM) regardless of z-scores. Weight-based z-scores are unreliable."));
+    if (ageDays < 731) notes.push(h("li", { class: "small muted" }, L(G.preterm)));
+    if (vals.oed) notes.push(h("li", { class: "lvl-bad" }, L(G.oedemaSam)));
     if (!Number.isNaN(mu)) { const [b, lv] = muac(mu, ageDays / 30.4375); notes.push(h("li", { class: `lvl-${lv}` }, "MUAC: ", L(b))); }
-    if (vals.measured === "standing" && ageDays < 731) notes.push(h("li", { class: "small muted" }, lang === "bn" ? "২ বছরের কম, দাঁড়িয়ে মাপা: +০.৭ সেমি যোগ করা হয়েছে।" : "Under 2 years measured standing: 0.7 cm added."));
-    if (vals.measured === "lying" && ageDays >= 731) notes.push(h("li", { class: "small muted" }, lang === "bn" ? "২ বছর বা বেশি, শুইয়ে মাপা: ০.৭ সেমি বাদ দেওয়া হয়েছে।" : "2 years or older measured lying: 0.7 cm subtracted."));
+    if (vals.measured === "standing" && ageDays < 731) notes.push(h("li", { class: "small muted" }, L(G.addStand)));
+    if (vals.measured === "lying" && ageDays >= 731) notes.push(h("li", { class: "small muted" }, L(G.subLying)));
     out.replaceChildren(
       h("h2", { class: "small muted" }, L(UI.result)), h("p", {}, ageTxt),
       rows.length ? h("table", { class: "ztab" }, h("tbody", {}, rows)) : h("p", { class: "muted" }, L(UI.fill)),
@@ -261,17 +260,17 @@ function growthPage() {
   const F = (id, label, attrs = {}, unit) => h("div", { class: "field" }, h("label", { for: `g-${id}` }, L(label)),
     h("div", { class: "num" }, h("input", { id: `g-${id}`, type: "text", inputmode: "decimal", autocomplete: "off", oninput: (e) => { vals[id] = e.target.value; update(); }, ...attrs }), unit ? h("span", { class: "unit muted" }, L(unit)) : null));
   const S = (id, label, options) => h("div", { class: "field" }, h("label", { for: `g-${id}` }, L(label)),
-    h("select", { id: `g-${id}`, onchange: (e) => { vals[id] = e.target.value; update(); } }, options.map(([v, en, bn]) => h("option", { value: v, selected: vals[id] === v }, lang === "bn" ? bn : en))));
+    h("select", { id: `g-${id}`, onchange: (e) => { vals[id] = e.target.value; update(); } }, options.map(([v, label]) => h("option", { value: v, selected: vals[id] === v }, L(label)))));
   const D = (id, label) => h("div", { class: "field" }, h("label", { for: `g-${id}` }, L(label)), h("input", { id: `g-${id}`, type: "date", value: vals[id] || "", max: today, oninput: (e) => { vals[id] = e.target.value; update(); } }));
   const form = h("form", { class: "form", onsubmit: (e) => e.preventDefault() },
-    S("sex", { en: "Sex", bn: "লিঙ্গ" }, [["m", "Boy", "ছেলে"], ["f", "Girl", "মেয়ে"]]),
-    D("dob", { en: "Date of birth", bn: "জন্ম তারিখ" }),
-    D("visit", { en: "Date measured", bn: "মাপার তারিখ" }),
-    F("wt", { en: "Weight", bn: "ওজন" }, {}, { en: "kg", bn: "কেজি" }),
-    F("ht", { en: "Length / height", bn: "দৈর্ঘ্য / উচ্চতা" }, {}, { en: "cm", bn: "সেমি" }),
-    S("measured", { en: "Measured", bn: "কীভাবে মাপা" }, [["lying", "Lying down (length)", "শুইয়ে (দৈর্ঘ্য)"], ["standing", "Standing (height)", "দাঁড়িয়ে (উচ্চতা)"]]),
-    F("muac", { en: "MUAC (optional)", bn: "MUAC (ঐচ্ছিক)" }, {}, { en: "mm", bn: "মিমি" }),
-    h("label", { class: "check" }, h("input", { type: "checkbox", onchange: (e) => { vals.oed = e.target.checked; update(); } }), h("span", {}, lang === "bn" ? "দুই পায়ে পিটিং ইডিমা আছে" : "Bilateral pitting oedema")));
+    S("sex", G.sex, [["m", G.boy], ["f", G.girl]]),
+    D("dob", G.dob),
+    D("visit", G.visit),
+    F("wt", G.wt, {}, G.kg),
+    F("ht", G.ht, {}, G.cm),
+    S("measured", G.measured, [["lying", G.lying], ["standing", G.standing]]),
+    F("muac", G.muac, {}, G.mm),
+    h("label", { class: "check" }, h("input", { type: "checkbox", onchange: (e) => { vals.oed = e.target.checked; update(); } }), h("span", {}, L(G.oedema))));
   update();
   return [h("h1", {}, L(c.title)), h("p", { class: "muted lead" }, L(c.desc)), h("div", { class: "work" }, form, out), refsBlock(c)];
 }
@@ -287,5 +286,5 @@ function render() {
   if (c) document.title = `${L(c.title)} · Tapatomy`;
 }
 
-render();
+loadLang(lang).then(render);
 printSignature();

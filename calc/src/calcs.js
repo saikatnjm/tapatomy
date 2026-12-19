@@ -95,9 +95,11 @@ export function hollidaySegar(wt) {
 }
 
 const DAY = 86400000;
+/** Today as YYYY-MM-DD in the user's own time zone (not UTC: Bangladesh is UTC+6). */
+export const localToday = () => { const d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); };
 export function pregnancyDates(lmpISO, cycle = 28, todayISO) {
   const lmp = new Date(lmpISO + "T00:00:00Z");
-  const today = todayISO ? new Date(todayISO + "T00:00:00Z") : new Date(new Date().toISOString().slice(0, 10) + "T00:00:00Z");
+  const today = new Date((todayISO || localToday()) + "T00:00:00Z");
   const edd = new Date(lmp.getTime() + (280 + (cycle - 28)) * DAY);
   const gaDays = Math.round((today - lmp) / DAY) - (cycle - 28);
   return { edd: edd.toISOString().slice(0, 10), gaWeeks: Math.floor(gaDays / 7), gaDays: gaDays % 7, totalDays: gaDays };
@@ -142,6 +144,7 @@ export const CALCS = [
     title: t("Mean Arterial Pressure (MAP)", "মিন আর্টেরিয়াল প্রেশার (MAP)"),
     desc: t("Average pressure driving blood to the organs.", "অঙ্গগুলোতে রক্ত পৌঁছানোর গড় চাপ।"),
     inputs: [num("sbp", t("Systolic BP", "সিস্টোলিক প্রেশার"), t("mmHg", "mmHg"), 40, 300), num("dbp", t("Diastolic BP", "ডায়াস্টোলিক প্রেশার"), t("mmHg", "mmHg"), 20, 200)],
+    check: (v) => (v.sbp <= v.dbp ? t("Systolic must be higher than diastolic. Check the values.", "সিস্টোলিক ডায়াস্টোলিকের চেয়ে বেশি হতে হবে। মানগুলো দেখে নিন।") : null),
     calc(v) {
       const x = v.dbp + (v.sbp - v.dbp) / 3;
       return r(x, "mmHg", 0, x < 65 ? t("Below 65 mmHg: the usual minimum target in septic shock", "৬৫ mmHg-এর নিচে: সেপটিক শকে সাধারণ ন্যূনতম লক্ষ্যের নিচে") : t("Estimated MAP", "আনুমানিক MAP"), x < 65 ? "bad" : "ok");
@@ -158,8 +161,8 @@ export const CALCS = [
       const q = qtc(v.qt, v.hr);
       const lim = v.sex === "f" ? 460 : 450;
       const x = q.fridericia;
-      const band = x >= 500 ? t("≥500 ms: high risk of torsades", "≥৫০০ ms: টর্সাডের উচ্চ ঝুঁকি") : x >= lim ? t(`Prolonged (≥ ${lim} ms)`, `দীর্ঘ (≥ ${lim} ms)`) : t("Within normal limit", "স্বাভাবিক সীমায়");
-      return r(x, "ms (Fridericia)", 0, band, x >= 500 ? "bad" : x >= lim ? "warn" : "ok", [t(`Bazett: ${Math.round(q.bazett)} ms`, `বাজেট: ${Math.round(q.bazett)} ms`)]);
+      const band = x >= 500 ? t("≥500 ms: high risk of torsades", "≥৫০০ ms: টর্সাডের উচ্চ ঝুঁকি") : x >= lim ? t(`Prolonged (≥ ${lim} ms)`, `দীর্ঘ (≥ ${lim} ms)`) : t("Not prolonged", "দীর্ঘ নয়");
+      return r(x, "ms (Fridericia)", 0, band, x >= 500 ? "bad" : x >= lim ? "warn" : "ok", [t(`Bazett: ${Math.round(q.bazett)} ms`, `বাজেট: ${Math.round(q.bazett)} ms`), t("Unreliable with a wide QRS (bundle branch block, paced rhythm) or atrial fibrillation. This does not assess a short QT.", "QRS চওড়া হলে (বান্ডল ব্রাঞ্চ ব্লক, পেসড রিদম) বা অ্যাট্রিয়াল ফিব্রিলেশনে নির্ভরযোগ্য নয়। ছোট QT এখানে যাচাই হয় না।")]);
     },
     formula: "RR = 60 ÷ HR (s). Fridericia: QT ÷ ∛RR. Bazett: QT ÷ √RR. Bazett over-corrects at high heart rates.",
     refs: [
@@ -177,7 +180,7 @@ export const CALCS = [
     calc(v) {
       const x = Math.round(ckdEpi2021(v.scr, v.age, v.sex));
       const g = x >= 90 ? ["G1", t("Normal or high", "স্বাভাবিক বা বেশি"), "ok"] : x >= 60 ? ["G2", t("Mildly decreased", "সামান্য কম"), "ok"] : x >= 45 ? ["G3a", t("Mildly to moderately decreased", "সামান্য থেকে মাঝারি কম"), "warn"] : x >= 30 ? ["G3b", t("Moderately to severely decreased", "মাঝারি থেকে বেশ কম"), "warn"] : x >= 15 ? ["G4", t("Severely decreased", "অনেক কম"), "bad"] : ["G5", t("Kidney failure", "কিডনি বিকল"), "bad"];
-      return r(x, "mL/min/1.73 m²", 0, t(`${g[0]}: ${g[1].en}`, `${g[0]}: ${g[1].bn}`), g[2], x >= 60 ? [t("A G1–G2 result counts as CKD only with other kidney damage markers (e.g. albuminuria).", "G1–G2 হলে অন্য কিডনি-ক্ষতির চিহ্ন (যেমন অ্যালবুমিনুরিয়া) থাকলে তবেই CKD বলা যায়।")] : undefined);
+      return r(x, "mL/min/1.73 m²", 0, t(`${g[0]}: ${g[1].en}`, `${g[0]}: ${g[1].bn}`), g[2], [x >= 60 ? t("A G1–G2 result counts as CKD only with other kidney damage markers (e.g. albuminuria).", "G1–G2 হলে অন্য কিডনি-ক্ষতির চিহ্ন (যেমন অ্যালবুমিনুরিয়া) থাকলে তবেই CKD বলা যায়।") : t("CKD needs the abnormality for more than 3 months (KDIGO 2024). One low result is not a diagnosis.", "CKD বলতে অস্বাভাবিকতা ৩ মাসের বেশি থাকতে হয় (KDIGO ২০২৪)। একবারের কম ফলাফলে রোগ নির্ণয় হয় না।"), t("Needs a stable creatinine: not valid in acute kidney injury or while creatinine is changing.", "ক্রিয়েটিনিন স্থির থাকতে হবে: হঠাৎ কিডনি বিকল (AKI) বা ক্রিয়েটিনিন বদলাতে থাকলে এই হিসাব খাটে না।")]);
     },
     formula: "eGFR = 142 × min(Scr/κ, 1)^α × max(Scr/κ, 1)^−1.200 × 0.9938^age × 1.012 [female]; κ = 0.7 (F) / 0.9 (M); α = −0.241 (F) / −0.302 (M); Scr in mg/dL",
     refs: [REF.inker, REF.kdigo],
@@ -189,7 +192,7 @@ export const CALCS = [
     inputs: [ageIn(), wtIn, num("scr", t("Serum creatinine", "সিরাম ক্রিয়েটিনিন"), null, 0.1, 30, { units: CREAT }), sexSel],
     calc(v) {
       const x = cockcroftGault(v.age, v.wt, v.scr, v.sex);
-      return r(x, "mL/min", 0, x < 30 ? t("Below 30 mL/min: many drugs need dose change", "৩০-এর নিচে: অনেক ওষুধের ডোজ বদলাতে হয়") : x < 60 ? t("30–59 mL/min: check renal dosing", "৩০–৫৯: কিডনি অনুযায়ী ডোজ দেখে নিন") : t("60 mL/min or more", "৬০ বা তার বেশি"), x < 30 ? "bad" : x < 60 ? "warn" : "ok", [t("Uses actual body weight. In obesity many references use ideal or adjusted weight.", "এখানে আসল ওজন ধরা হয়েছে। স্থূলতায় অনেক রেফারেন্স আদর্শ বা অ্যাডজাস্টেড ওজন নেয়।")]);
+      return r(x, "mL/min", 0, x < 30 ? t("Below 30 mL/min: many drugs need dose change", "৩০-এর নিচে: অনেক ওষুধের ডোজ বদলাতে হয়") : x < 60 ? t("30–59 mL/min: check renal dosing", "৩০–৫৯: কিডনি অনুযায়ী ডোজ দেখে নিন") : t("60 mL/min or more", "৬০ বা তার বেশি"), x < 30 ? "bad" : x < 60 ? "warn" : "ok", [t("Uses actual body weight. In obesity many references use ideal or adjusted weight.", "এখানে আসল ওজন ধরা হয়েছে। স্থূলতায় অনেক রেফারেন্স আদর্শ বা অ্যাডজাস্টেড ওজন নেয়।"), t("Needs a stable creatinine: not valid in acute kidney injury or while creatinine is changing.", "ক্রিয়েটিনিন স্থির থাকতে হবে: হঠাৎ কিডনি বিকল (AKI) বা ক্রিয়েটিনিন বদলাতে থাকলে এই হিসাব খাটে না।")]);
     },
     formula: "CrCl = (140 − age) × weight (kg) ÷ (72 × Scr mg/dL) × 0.85 if female",
     refs: [{ text: "Cockcroft DW, Gault MH. Prediction of creatinine clearance from serum creatinine. Nephron 1976;16:31–41.", url: "https://doi.org/10.1159/000180580" }],
@@ -201,7 +204,7 @@ export const CALCS = [
     inputs: [num("ht", t("Height", "উচ্চতা"), t("cm", "সেমি"), 40, 200), num("scr", t("Serum creatinine", "সিরাম ক্রিয়েটিনিন"), null, 0.05, 20, { units: CREAT })],
     calc(v) {
       const x = schwartzBedside(v.ht, v.scr);
-      return r(x, "mL/min/1.73 m²", 0, x < 60 ? t("Below 60: reduced", "৬০-এর নিচে: কম") : x < 90 ? t("60–89: mildly reduced", "৬০–৮৯: সামান্য কম") : t("90 or more", "৯০ বা তার বেশি"), x < 60 ? "bad" : x < 90 ? "warn" : "ok");
+      return r(x, "mL/min/1.73 m²", 0, x < 60 ? t("Below 60: reduced", "৬০-এর নিচে: কম") : x < 90 ? t("60–89: mildly reduced", "৬০–৮৯: সামান্য কম") : t("90 or more", "৯০ বা তার বেশি"), x < 60 ? "bad" : x < 90 ? "warn" : "ok", [t("Under 2 years, normal GFR is lower and these bands do not apply.", "২ বছরের কম বয়সে স্বাভাবিক GFR কম থাকে, তাই এই ভাগগুলো খাটে না।"), t("Needs a stable creatinine: not valid in acute kidney injury or while creatinine is changing.", "ক্রিয়েটিনিন স্থির থাকতে হবে: হঠাৎ কিডনি বিকল (AKI) বা ক্রিয়েটিনিন বদলাতে থাকলে এই হিসাব খাটে না।")]);
     },
     formula: "eGFR = 0.413 × height (cm) ÷ Scr (mg/dL)",
     refs: [{ text: "Schwartz GJ et al. New equations to estimate GFR in children with CKD. J Am Soc Nephrol 2009;20:629–37.", url: "https://doi.org/10.1681/ASN.2008030287" }],
@@ -259,7 +262,7 @@ export const CALCS = [
     calc(v) {
       const { total: x, anyThree } = news2(v);
       const band = x >= 7 ? t("7 or more: HIGH. Emergency response, continuous monitoring.", "৭ বা বেশি: উচ্চ ঝুঁকি। জরুরি সাড়া, সবসময় মনিটর।") : x >= 5 ? t("5–6: MEDIUM. Urgent response by a clinician.", "৫–৬: মাঝারি ঝুঁকি। দ্রুত ডাক্তারের দেখা দরকার।") : anyThree ? t("Score 3 in one parameter: LOW–MEDIUM. Urgent ward-based response.", "কোনো একটিতে ৩: নিম্ন-মাঝারি ঝুঁকি। ওয়ার্ডে দ্রুত দেখা দরকার।") : x >= 1 ? t("1–4: LOW. Ward-based response; observations at least every 4–6 hours.", "১–৪: নিম্ন ঝুঁকি। ওয়ার্ডে দেখা; অন্তত ৪–৬ ঘণ্টা পর পর ভাইটাল।") : t("0: LOW. Routine monitoring, at least every 12 hours.", "০: নিম্ন ঝুঁকি। নিয়মিত মনিটর, অন্তত ১২ ঘণ্টা পর পর।");
-      return r(x, "", 0, band, x >= 7 ? "bad" : x >= 5 || anyThree ? "warn" : "ok");
+      return r(x, "", 0, band, x >= 7 ? "bad" : x >= 5 || anyThree ? "warn" : "ok", [...(x >= 5 ? [t("A score of 5 or more: think sepsis (RCP 2017).", "স্কোর ৫ বা বেশি: সেপসিস ভাবুন (RCP ২০১৭)।")] : []), t("Not for under-16s or pregnancy.", "১৬ বছরের কম বয়সী ও গর্ভবতীদের জন্য নয়।")]);
     },
     formula: "Sum of 7 parameter scores (RCP NEWS2 chart). Use SpO₂ scale 2 only for patients with a prescribed target of 88–92%.",
     refs: [{ text: "Royal College of Physicians. National Early Warning Score (NEWS) 2: Standardising the assessment of acute-illness severity in the NHS. London: RCP, 2017.", url: "https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/" }],
@@ -283,7 +286,7 @@ export const CALCS = [
         ? (x === 0 ? t("0: low risk, usually home treatment", "০: কম ঝুঁকি, সাধারণত বাড়িতে চিকিৎসা") : x <= 2 ? t("1–2: increased risk, consider hospital referral", "১–২: ঝুঁকি বেশি, হাসপাতালে পাঠানো বিবেচনা করুন") : t("3–4: high risk, urgent hospital admission", "৩–৪: উচ্চ ঝুঁকি, দ্রুত হাসপাতালে ভর্তি"))
         : (x <= 1 ? t("0–1: low severity, consider home treatment", "০–১: কম তীব্রতা, বাড়িতে চিকিৎসা বিবেচনা করুন") : x === 2 ? t("2: moderate, consider hospital treatment", "২: মাঝারি, হাসপাতালে চিকিৎসা বিবেচনা করুন") : t("3–5: severe, hospital; assess for ICU (especially 4–5)", "৩–৫: গুরুতর, হাসপাতালে; ICU বিবেচনা (বিশেষ করে ৪–৫)"));
       const lvl = crb ? (x === 0 ? "ok" : x <= 2 ? "warn" : "bad") : x <= 1 ? "ok" : x === 2 ? "warn" : "bad";
-      return r(x, crb ? "/ 4 (CRB-65)" : "/ 5", 0, band, lvl, [t(`${name}. Urea point = urea > 7 mmol/L (BUN > 19 mg/dL).`, `${name}। ইউরিয়া পয়েন্ট = ইউরিয়া > ৭ mmol/L (BUN > ১৯ mg/dL)।`)]);
+      return r(x, crb ? "/ 4 (CRB-65)" : "/ 5", 0, band, lvl, [t(`${name}. Urea point = urea > 7 mmol/L (urea > 42 mg/dL, BUN > 19.6 mg/dL).`, `${name}। ইউরিয়া পয়েন্ট = ইউরিয়া > ৭ mmol/L (ইউরিয়া > ৪২ mg/dL, BUN > ১৯.৬ mg/dL)।`)]);
     },
     formula: "1 point each: Confusion, Urea > 7 mmol/L, RR ≥ 30, SBP < 90 or DBP ≤ 60, age ≥ 65.",
     refs: [
@@ -310,7 +313,7 @@ export const CALCS = [
       const x = sum(v, this.inputs);
       const nonSex = x - (v.fem ? 1 : 0);
       const band = nonSex >= 2 ? t("Oral anticoagulation recommended (unless contraindicated)", "মুখে খাওয়ার অ্যান্টিকোয়াগুলেন্ট সুপারিশ করা হয় (নিষেধ না থাকলে)") : nonSex === 1 ? t("Oral anticoagulation should be considered", "অ্যান্টিকোয়াগুলেন্ট বিবেচনা করা উচিত") : t("Low risk: anticoagulation not indicated on this score", "কম ঝুঁকি: এই স্কোরে অ্যান্টিকোয়াগুলেন্ট লাগে না");
-      return r(x, "/ 9", 0, band, nonSex >= 2 ? "bad" : nonSex === 1 ? "warn" : "ok", [t(`CHA₂DS₂-VA (without sex, ESC 2024): ${nonSex}. ESC 2024 uses this score; female sex is a risk modifier, not a point.`, `CHA₂DS₂-VA (লিঙ্গ ছাড়া, ESC ২০২৪): ${nonSex}। ESC ২০২৪ এই স্কোরটিই ব্যবহার করে।`), t("Not for AF with moderate–severe mitral stenosis or a mechanical valve (anticoagulate with warfarin regardless of score). Hypertrophic cardiomyopathy and cardiac amyloidosis: anticoagulate regardless of score (ESC 2024).", "মাঝারি–তীব্র মাইট্রাল স্টেনোসিস (যেমন রিউম্যাটিক) বা মেকানিক্যাল ভালভে এই স্কোর খাটে না — স্কোর যা-ই হোক ওয়ারফারিন লাগে। হাইপারট্রফিক কার্ডিওমায়োপ্যাথি ও কার্ডিয়াক অ্যামাইলয়ডোসিসেও স্কোর ছাড়াই অ্যান্টিকোয়াগুলেশন (ESC ২০২৪)।")]);
+      return r(x, "/ 9", 0, band, nonSex >= 2 ? "bad" : nonSex === 1 ? "warn" : "ok", [t(`CHA₂DS₂-VA (without sex, ESC 2024): ${nonSex}. ESC 2024 uses this score; female sex is a risk modifier, not a point.`, `CHA₂DS₂-VA (লিঙ্গ ছাড়া, ESC ২০২৪): ${nonSex}। ESC ২০২৪ এই স্কোরটিই ব্যবহার করে; নারী লিঙ্গ ঝুঁকি-পরিবর্তক, আলাদা পয়েন্ট নয়।`), t("Not for AF with moderate–severe mitral stenosis or a mechanical valve (anticoagulate with warfarin regardless of score). Hypertrophic cardiomyopathy and cardiac amyloidosis: anticoagulate regardless of score (ESC 2024).", "মাঝারি–তীব্র মাইট্রাল স্টেনোসিস (যেমন রিউম্যাটিক) বা মেকানিক্যাল ভালভে এই স্কোর খাটে না — স্কোর যা-ই হোক ওয়ারফারিন লাগে। হাইপারট্রফিক কার্ডিওমায়োপ্যাথি ও কার্ডিয়াক অ্যামাইলয়ডোসিসেও স্কোর ছাড়াই অ্যান্টিকোয়াগুলেশন (ESC ২০২৪)।")]);
     },
     formula: "C 1, H 1, A₂ (≥75) 2, D 1, S₂ (stroke/TIA/TE) 2, V 1, A (65–74) 1, Sc (female) 1. Advice above follows ESC 2024 thresholds on CHA₂DS₂-VA (≥2 recommend, 1 consider).",
     refs: [
@@ -404,7 +407,7 @@ export const CALCS = [
     ],
     calc(v) {
       const x = sum(v, this.inputs);
-      return r(x, "/ 15", 0, x <= 6 ? t("Class A (5–6): well-compensated", "ক্লাস A (৫–৬): ভালোভাবে সামলানো") : x <= 9 ? t("Class B (7–9): significant functional compromise", "ক্লাস B (৭–৯): কাজ অনেকটা কমে গেছে") : t("Class C (10–15): decompensated", "ক্লাস C (১০–১৫): ডিকম্পেনসেটেড"), x <= 6 ? "ok" : x <= 9 ? "warn" : "bad");
+      return r(x, "/ 15", 0, x <= 6 ? t("Class A (5–6): well-compensated", "ক্লাস A (৫–৬): ভালোভাবে সামলানো") : x <= 9 ? t("Class B (7–9): significant functional compromise", "ক্লাস B (৭–৯): কাজ অনেকটা কমে গেছে") : t("Class C (10–15): decompensated", "ক্লাস C (১০–১৫): ডিকম্পেনসেটেড"), x <= 6 ? "ok" : x <= 9 ? "warn" : "bad", [t("In primary biliary cholangitis (PBC) or primary sclerosing cholangitis (PSC), bilirubin bands are < 4, 4–10 and > 10 mg/dL.", "প্রাইমারি বিলিয়ারি কোলাঞ্জাইটিস (PBC) বা প্রাইমারি স্ক্লেরোজিং কোলাঞ্জাইটিসে (PSC) বিলিরুবিনের ভাগ < ৪, ৪–১০ ও > ১০ mg/dL।")]);
     },
     formula: "5 items × 1–3 points. A 5–6, B 7–9, C 10–15.",
     refs: [{ text: "Pugh RNH et al. Transection of the oesophagus for bleeding oesophageal varices. Br J Surg 1973;60:646–9.", url: "https://doi.org/10.1002/bjs.1800600817" }],
@@ -422,7 +425,7 @@ export const CALCS = [
     ],
     calc(v) {
       const x = meldNa(v.bili, v.inr, v.cr, v.na, v.dial === "yes");
-      return r(x, "/ 40", 0, x >= 30 ? t("≥30: very high short-term mortality", "≥৩০: স্বল্পমেয়াদি মৃত্যুঝুঁকি খুব বেশি") : x >= 20 ? t("20–29: high", "২০–২৯: বেশি") : x >= 10 ? t("10–19: moderate", "১০–১৯: মাঝারি") : t("<10: lower", "<১০: কম"), x >= 20 ? "bad" : x >= 10 ? "warn" : "ok", [t("US transplant allocation switched to MELD 3.0 in 2023. This is the classic MELD-Na.", "২০২৩ থেকে যুক্তরাষ্ট্রে ট্রান্সপ্লান্টে MELD 3.0 ব্যবহার হয়। এটি পুরনো MELD-Na।")]);
+      return r(x, "/ 40", 0, x >= 30 ? t("≥30: very high short-term mortality", "≥৩০: স্বল্পমেয়াদি মৃত্যুঝুঁকি খুব বেশি") : x >= 20 ? t("20–29: high", "২০–২৯: বেশি") : x >= 10 ? t("10–19: moderate", "১০–১৯: মাঝারি") : t("<10: lower", "<১০: কম"), x >= 20 ? "bad" : x >= 10 ? "warn" : "ok", [t("US transplant allocation switched to MELD 3.0 in 2023. This is the classic MELD-Na.", "২০২৩ থেকে যুক্তরাষ্ট্রে ট্রান্সপ্লান্টে MELD 3.0 ব্যবহার হয়। এটি পুরনো MELD-Na।"), t("For age 12 and over. Under 12, PELD is used.", "১২ বছর বা তার বেশি বয়সের জন্য। ১২-র কম হলে PELD ব্যবহার হয়।")]);
     },
     formula: "MELD(i) = 0.957·ln(Cr) + 0.378·ln(bili) + 1.120·ln(INR) + 0.643, rounded to 0.1, × 10 (values < 1 set to 1; Cr max 4, or 4 on dialysis). If MELD(i) > 11: MELD-Na = MELD(i) + 1.32·(137 − Na) − 0.033·MELD(i)·(137 − Na), Na limited to 125–137.",
     refs: [
@@ -439,7 +442,7 @@ export const CALCS = [
     inputs: [num("ca", t("Total calcium", "মোট ক্যালসিয়াম"), null, 1, 20, { units: CA, step: 0.01 }), num("alb", t("Albumin", "অ্যালবুমিন"), null, 0.5, 6, { units: ALB, step: 0.1 })],
     calc(v) {
       const x = v.ca + 0.8 * (4 - v.alb);
-      return r(x, "mg/dL", 2, x < 8.5 ? t("Low (usual range ~8.5–10.5 mg/dL)", "কম (সাধারণ সীমা ~৮.৫–১০.৫ mg/dL)") : x > 10.5 ? t("High (usual range ~8.5–10.5 mg/dL)", "বেশি (সাধারণ সীমা ~৮.৫–১০.৫ mg/dL)") : t("Within usual range", "সাধারণ সীমার মধ্যে"), x < 8.5 || x > 10.5 ? "warn" : "ok", [t(`= ${(x / 4.008).toFixed(2)} mmol/L. Measure ionised calcium if it matters (critically ill, CKD).`, `= ${(x / 4.008).toFixed(2)} mmol/L। গুরুত্বপূর্ণ হলে আয়নাইজড ক্যালসিয়াম মাপুন।`)]);
+      return r(x, "mg/dL", 2, x < 8.5 ? t("Low (usual range ~8.5–10.5 mg/dL)", "কম (সাধারণ সীমা ~৮.৫–১০.৫ mg/dL)") : x > 10.5 ? t("High (usual range ~8.5–10.5 mg/dL)", "বেশি (সাধারণ সীমা ~৮.৫–১০.৫ mg/dL)") : t("Within usual range", "সাধারণ সীমার মধ্যে"), x < 8.5 || x > 10.5 ? "warn" : "ok", [t(`= ${(x / 4.008).toFixed(2)} mmol/L. Measure ionised calcium if it matters (critically ill, CKD).`, `= ${(x / 4.008).toFixed(2)} mmol/L। গুরুত্বপূর্ণ হলে (গুরুতর অসুস্থ, CKD) আয়নাইজড ক্যালসিয়াম মাপুন।`)]);
     },
     formula: "Corrected Ca (mg/dL) = measured Ca + 0.8 × (4.0 − albumin g/dL). SI: Ca (mmol/L) + 0.02 × (40 − albumin g/L).",
     refs: [{ text: "Formula modified from Payne RB et al. Interpretation of serum calcium in patients with abnormal serum proteins. BMJ 1973;4:643–6 (original factor 1.0 mg/dL per g/dL; 0.8 is the widely used later convention).", url: "https://doi.org/10.1136/bmj.4.5893.643" }],
@@ -506,13 +509,14 @@ export const CALCS = [
     calc(v) {
       const { day, hr } = hollidaySegar(v.wt);
       const ex = [];
-      if (v.wt > 40) ex.push(t(`Adults: NICE suggests 25–30 mL/kg/day (${Math.round(25 * v.wt)}–${Math.round(30 * v.wt)} mL/day); rarely more than 2,500 mL/day (men) or 2,000 mL/day (women). The 4-2-1 rule overestimates in adults.`, `প্রাপ্তবয়স্ক: NICE অনুযায়ী ২৫–৩০ mL/কেজি/দিন (${Math.round(25 * v.wt)}–${Math.round(30 * v.wt)} mL/দিন); সাধারণত দিনে ২,৫০০ mL (পুরুষ) বা ২,০০০ mL (নারী)-এর বেশি নয়। বড়দের ক্ষেত্রে ৪-২-১ নিয়ম বেশি দেখায়।`));
+      if (v.wt > 40) ex.push(t(`If this is an adult: NICE CG174 suggests 25–30 mL/kg/day (${Math.round(25 * v.wt)}–${Math.round(30 * v.wt)} mL/day); the 4-2-1 rule overestimates in adults.`, `প্রাপ্তবয়স্ক হলে: NICE CG174 অনুযায়ী ২৫–৩০ mL/কেজি/দিন (${Math.round(25 * v.wt)}–${Math.round(30 * v.wt)} mL/দিন); বড়দের ক্ষেত্রে ৪-২-১ নিয়ম বেশি দেখায়।`), t("Children and young people: NICE NG29 rarely gives more than 2,500 mL/day (males) or 2,000 mL/day (females).", "শিশু ও কিশোর: NICE NG29 অনুযায়ী সাধারণত দিনে ২,৫০০ mL (ছেলে) বা ২,০০০ mL (মেয়ে)-এর বেশি নয়।"));
       return r(hr, t("mL/hour", "mL/ঘণ্টা"), 0, t(`${Math.round(day)} mL per 24 hours`, `২৪ ঘণ্টায় ${Math.round(day)} mL`), v.wt > 40 ? "warn" : "info", [...ex, t("Not for newborns under 28 days (they need day-of-life rates). ", "২৮ দিনের কম নবজাতকের জন্য নয় (তাদের জন্মের দিন অনুযায়ী হিসাব)। "), t("Use isotonic fluid (e.g. 0.9% saline with dextrose or balanced solution) for maintenance in children (AAP 2018, NICE NG29). Adjust for deficit, losses, renal/heart disease, and neonates.", "শিশুদের মেইনটেন্যান্সে আইসোটোনিক ফ্লুইড দিন (AAP ২০১৮, NICE NG29)। ঘাটতি, ক্ষতি, কিডনি/হার্টের রোগ ও নবজাতকের জন্য আলাদা হিসাব।")]);
     },
     formula: "Per day: 100 mL/kg for the first 10 kg + 50 mL/kg for the next 10 kg + 20 mL/kg above 20 kg. Per hour: 4 / 2 / 1 mL/kg.",
     refs: [
       { text: "Holliday MA, Segar WE. The maintenance need for water in parenteral fluid therapy. Pediatrics 1957;19:823–32.", url: "https://pubmed.ncbi.nlm.nih.gov/13431307/" },
       { text: "NICE guideline CG174. Intravenous fluid therapy in adults in hospital (2013, updated 2017).", url: "https://www.nice.org.uk/guidance/cg174" },
+      { text: "NICE guideline NG29. Intravenous fluid therapy in children and young people in hospital (2015, updated 2020).", url: "https://www.nice.org.uk/guidance/ng29" },
       { text: "Feld LG et al. Clinical Practice Guideline: Maintenance Intravenous Fluids in Children. Pediatrics 2018;142:e20183083.", url: "https://doi.org/10.1542/peds.2018-3083" },
     ],
   },
@@ -527,7 +531,7 @@ export const CALCS = [
       const first = total / 2;
       const left8 = Math.max(8 - since, 0);
       const rate1 = left8 >= 2 ? first / left8 : null;
-      const ex = [t(`First half: ${Math.round(first)} mL by hour 8 after the burn${rate1 ? ` (≈ ${Math.round(rate1)} mL/h now, minus any fluid already given)` : ""}. Second half over the next 16 h (≈ ${Math.round(first / 16)} mL/h).`, `প্রথম অর্ধেক: পোড়ার ৮ ঘণ্টার মধ্যে ${Math.round(first)} mL${rate1 ? ` (এখন ≈ ${Math.round(rate1)} mL/ঘণ্টা, আগে যা দেওয়া হয়েছে তা বাদ দিয়ে)` : ""}। বাকি অর্ধেক পরের ১৬ ঘণ্টায় (≈ ${Math.round(first / 16)} mL/ঘণ্টা)।`), t("Ringer's lactate. Titrate to urine output (adults 0.5 mL/kg/h). Many centres now start at 2 mL/kg/%TBSA in adults (ABA).", "রিঙ্গার্স ল্যাকটেট। প্রস্রাবের পরিমাণ দেখে ঠিক করুন (বড়দের ০.৫ mL/কেজি/ঘণ্টা)। অনেক কেন্দ্র এখন বড়দের ২ mL/কেজি/%TBSA দিয়ে শুরু করে (ABA)।")];
+      const ex = [t(`First half: ${Math.round(first)} mL by hour 8 after the burn${rate1 ? ` (≈ ${Math.round(rate1)} mL/h now, minus any fluid already given)` : ""}. Second half over the next 16 h (≈ ${Math.round(first / 16)} mL/h).`, `প্রথম অর্ধেক: পোড়ার ৮ ঘণ্টার মধ্যে ${Math.round(first)} mL${rate1 ? ` (এখন ≈ ${Math.round(rate1)} mL/ঘণ্টা, আগে যা দেওয়া হয়েছে তা বাদ দিয়ে)` : ""}। বাকি অর্ধেক পরের ১৬ ঘণ্টায় (≈ ${Math.round(first / 16)} mL/ঘণ্টা)।`), t("Ringer's lactate. Titrate to urine output (adults 0.5 mL/kg/h). Many centres now start at 2 mL/kg/%TBSA in adults (ATLS 10th edition; ABA ABLS). High-voltage electrical burns: start at 4 mL/kg/%TBSA.", "রিঙ্গার্স ল্যাকটেট। প্রস্রাবের পরিমাণ দেখে ঠিক করুন (বড়দের ০.৫ mL/কেজি/ঘণ্টা)। অনেক কেন্দ্র এখন বড়দের ২ mL/কেজি/%TBSA দিয়ে শুরু করে (ATLS ১০ম সংস্করণ; ABA ABLS)। হাই-ভোল্টেজ বৈদ্যুতিক পোড়ায় ৪ mL/কেজি/%TBSA দিয়ে শুরু।")];
       if (since > 6) ex.unshift(t("Late presentation: do not try to 'catch up' the first-half volume quickly. Subtract fluid already given, titrate to urine output and haemodynamics, and get burns specialist advice.", "দেরিতে আসা রোগী: প্রথম অর্ধেকের ঘাটতি তাড়াহুড়ো করে পূরণ করবেন না। আগে দেওয়া ফ্লুইড বাদ দিন, প্রস্রাব ও রক্তচাপ দেখে ঠিক করুন, বার্ন বিশেষজ্ঞের পরামর্শ নিন।"));
       ex.push(t("Children: ABA starts at 3 mL/kg/%TBSA; add maintenance fluid with dextrose; urine target 1 mL/kg/h under 30 kg.", "শিশু: ABA অনুযায়ী ৩ mL/কেজি/%TBSA দিয়ে শুরু; সাথে ডেক্সট্রোজসহ মেইনটেন্যান্স ফ্লুইড; ৩০ কেজির নিচে প্রস্রাবের লক্ষ্য ১ mL/কেজি/ঘণ্টা।"));
       if (v.tbsa < 20) ex.unshift(t("Formal resuscitation is usually for ≥ 20% TBSA in adults (≥ 10–15% in children).", "সাধারণত বড়দের ≥ ২০% (শিশুদের ≥ ১০–১৫%) পোড়ায় ফর্মাল রিসাসিটেশন লাগে।"));
@@ -537,6 +541,7 @@ export const CALCS = [
     refs: [
       { text: "Baxter CR, Shires T. Physiological response to crystalloid resuscitation of severe burns. Ann N Y Acad Sci 1968;150:874–94.", url: "https://doi.org/10.1111/j.1749-6632.1968.tb14738.x" },
       { text: "Pham TN, Cancio LC, Gibran NS. American Burn Association practice guidelines: burn shock resuscitation. J Burn Care Res 2008;29:257–66.", url: "https://doi.org/10.1097/BCR.0b013e31815f3876" },
+      { text: "American College of Surgeons. Advanced Trauma Life Support (ATLS), 10th edition, 2018: thermal injuries (2 mL/kg/%TBSA in adults, 3 in children, 4 for electrical burns).", url: "" },
     ],
   },
 
@@ -549,6 +554,7 @@ export const CALCS = [
     calc(v) {
       const p = pregnancyDates(v.lmp, v.cycle || 28);
       if (p.totalDays < 0) return r(NaN, "", 0, t("Too early to date: the LMP date (adjusted for cycle length) is after today. Check the date.", "এখনো হিসাবের সময় হয়নি: চক্র অনুযায়ী ঠিক করা LMP আজকের পরে পড়ছে। তারিখটি দেখে নিন।"), "bad");
+      if (p.gaWeeks >= 44) return r(NaN, "", 0, t("More than 44 weeks since the LMP: check the date.", "LMP থেকে ৪৪ সপ্তাহের বেশি: তারিখটি দেখে নিন।"), "bad");
       const tri = p.gaWeeks < 14 ? t("1st trimester", "প্রথম ত্রৈমাসিক") : p.gaWeeks < 28 ? t("2nd trimester", "দ্বিতীয় ত্রৈমাসিক") : t("3rd trimester", "তৃতীয় ত্রৈমাসিক");
       return r(`${p.gaWeeks}w ${p.gaDays}d`, "", 0, tri, p.gaWeeks >= 42 ? "bad" : p.gaWeeks >= 41 ? "warn" : "info", [t(`Estimated due date: ${p.edd}`, `সম্ভাব্য ডেলিভারির তারিখ: ${p.edd}`), t("A first-trimester ultrasound (CRL) is more accurate; redate if it differs by more than 5–7 days (ACOG).", "প্রথম ত্রৈমাসিকের আল্ট্রাসাউন্ড (CRL) বেশি নির্ভুল; ৫–৭ দিনের বেশি পার্থক্য হলে তারিখ বদলান (ACOG)।")]);
     },

@@ -1,0 +1,1534 @@
+{
+ "{0} · {1}/min or more": {
+  "en": "2 · 100/min or more",
+  "bn": "২ · ১০০/মিনিট বা বেশি"
+ },
+ "{0} · Abnormal flexion": {
+  "en": "3 · Abnormal flexion",
+  "bn": "৩ · অস্বাভাবিক ফ্লেক্সন"
+ },
+ "{0} · Absent": {
+  "en": "0 · Absent",
+  "bn": "০ · নেই"
+ },
+ "{0} · Active motion": {
+  "en": "2 · Active motion",
+  "bn": "২ · সক্রিয়ভাবে নড়ে"
+ },
+ "{0} · Below {1}/min": {
+  "en": "1 · Below 100/min",
+  "bn": "১ · ১০০/মিনিটের নিচে"
+ },
+ "{0} · Blue or pale all over": {
+  "en": "0 · Blue or pale all over",
+  "bn": "০ · পুরো শরীর নীল বা ফ্যাকাশে"
+ },
+ "{0} · Confused": {
+  "en": "4 · Confused",
+  "bn": "৪ · এলোমেলো"
+ },
+ "{0} · Cry, cough or sneeze": {
+  "en": "2 · Cry, cough or sneeze",
+  "bn": "২ · কাঁদে, কাশে বা হাঁচি দেয়"
+ },
+ "{0} · Extension": {
+  "en": "2 · Extension",
+  "bn": "২ · এক্সটেনশন"
+ },
+ "{0} · Good, crying": {
+  "en": "2 · Good, crying",
+  "bn": "২ · ভালো, জোরে কাঁদে"
+ },
+ "{0} · Grimace": {
+  "en": "1 · Grimace",
+  "bn": "১ · মুখ কুঁচকায়"
+ },
+ "{0} · Limp": {
+  "en": "0 · Limp",
+  "bn": "০ · নিস্তেজ"
+ },
+ "{0} · Localising": {
+  "en": "5 · Localising",
+  "bn": "৫ · ব্যথার জায়গায় হাত নেয়"
+ },
+ "{0} · No response": {
+  "en": "0 · No response",
+  "bn": "০ · কোনো সাড়া নেই"
+ },
+ "{0} · None": {
+  "en": "1 · None",
+  "bn": "১ · একেবারে না"
+ },
+ "{0} · Normal flexion": {
+  "en": "4 · Normal flexion",
+  "bn": "৪ · স্বাভাবিক ফ্লেক্সন"
+ },
+ "{0} · Obeys commands": {
+  "en": "6 · Obeys commands",
+  "bn": "৬ · কথামতো নড়ে"
+ },
+ "{0} · Orientated": {
+  "en": "5 · Orientated",
+  "bn": "৫ · সব ঠিকঠাক বলে"
+ },
+ "{0} · Pink all over": {
+  "en": "2 · Pink all over",
+  "bn": "২ · পুরো শরীর গোলাপি"
+ },
+ "{0} · Pink body, blue hands/feet": {
+  "en": "1 · Pink body, blue hands/feet",
+  "bn": "১ · শরীর গোলাপি, হাত-পা নীল"
+ },
+ "{0} · Slow, irregular, weak cry": {
+  "en": "1 · Slow, irregular, weak cry",
+  "bn": "১ · ধীর, অনিয়মিত, দুর্বল কান্না"
+ },
+ "{0} · Some flexion": {
+  "en": "1 · Some flexion",
+  "bn": "১ · একটু ভাঁজ করে"
+ },
+ "{0} · Sounds": {
+  "en": "2 · Sounds",
+  "bn": "২ · শুধু আওয়াজ"
+ },
+ "{0} · Spontaneous": {
+  "en": "4 · Spontaneous",
+  "bn": "৪ · নিজে থেকে"
+ },
+ "{0} · To pressure": {
+  "en": "2 · To pressure",
+  "bn": "২ · চাপ দিলে"
+ },
+ "{0} · To sound": {
+  "en": "3 · To sound",
+  "bn": "৩ · ডাকলে"
+ },
+ "{0} · Words": {
+  "en": "3 · Words",
+  "bn": "৩ · শুধু শব্দ"
+ },
+ "{0} calculators, each with its formula and original reference.": {
+  "en": "1 calculators, each with its formula and original reference.",
+  "bn": "1টি ক্যালকুলেটর, প্রতিটির সাথে মূল সূত্র ও রেফারেন্স।"
+ },
+ "{0} drops/mL": {
+  "en": "15 drops/mL",
+  "bn": "১৫ ফোঁটা/mL"
+ },
+ "{0} drops/mL (micro / paediatric)": {
+  "en": "60 drops/mL (micro / paediatric)",
+  "bn": "৬০ ফোঁটা/mL (মাইক্রো / শিশুদের)"
+ },
+ "{0} drops/mL (standard adult set)": {
+  "en": "20 drops/mL (standard adult set)",
+  "bn": "২০ ফোঁটা/mL (সাধারণ বড়দের সেট)"
+ },
+ "{0} mL per {1} hours": {
+  "en": "2879 mL per 24 hours",
+  "bn": "২৪ ঘণ্টায় 2879 mL"
+ },
+ "{0} mL/hour": {
+  "en": "537.6 mL/hour",
+  "bn": "ঘণ্টায় 537.6 mL"
+ },
+ "{0} mL/min or more": {
+  "en": "60 mL/min or more",
+  "bn": "৬০ বা তার বেশি"
+ },
+ "{0} or more": {
+  "en": "90 or more",
+  "bn": "৯০ বা তার বেশি"
+ },
+ "{0} or more: HIGH. Emergency response, continuous monitoring.": {
+  "en": "7 or more: HIGH. Emergency response, continuous monitoring.",
+  "bn": "৭ বা বেশি: উচ্চ ঝুঁকি। জরুরি সাড়া, সবসময় মনিটর।"
+ },
+ "{0} or older": {
+  "en": "75 or older",
+  "bn": "৭৫ বা বেশি"
+ },
+ "{0} years or older measured lying: {1} cm subtracted.": {
+  "en": "2 years or older measured lying: 0.7 cm subtracted.",
+  "bn": "২ বছর বা বেশি, শুইয়ে মাপা: ০.৭ সেমি বাদ দেওয়া হয়েছে।"
+ },
+ "{0}–{1} g/dL ({2}–{3} g/L)": {
+  "en": "2.8–3.5 g/dL (28–35 g/L)",
+  "bn": "২.৮–৩.৫ g/dL"
+ },
+ "{0}–{1} mg/dL ({2}–{3} µmol/L)": {
+  "en": "2–3 mg/dL (34–50 µmol/L)",
+  "bn": "২–৩ mg/dL (৩৪–৫০ µmol/L)"
+ },
+ "{0}–{1} mL/min: check renal dosing": {
+  "en": "30–59 mL/min: check renal dosing",
+  "bn": "৩০–৫৯: কিডনি অনুযায়ী ডোজ দেখে নিন"
+ },
+ "{0}–{1} mm: moderate acute malnutrition (MAM)": {
+  "en": "115–124 mm: moderate acute malnutrition (MAM)",
+  "bn": "১১৫–১২৪ মিমি: মাঝারি তীব্র অপুষ্টি (MAM)"
+ },
+ "{0}–{1}: high": {
+  "en": "20–29: high",
+  "bn": "২০–২৯: বেশি"
+ },
+ "{0}–{1}: high risk, urgent hospital admission": {
+  "en": "3–4: high risk, urgent hospital admission",
+  "bn": "৩–৪: উচ্চ ঝুঁকি, দ্রুত হাসপাতালে ভর্তি"
+ },
+ "{0}–{1}: increased risk, consider hospital referral": {
+  "en": "1–2: increased risk, consider hospital referral",
+  "bn": "১–২: ঝুঁকি বেশি, হাসপাতালে পাঠানো বিবেচনা করুন"
+ },
+ "{0}–{1}: low": {
+  "en": "0–3: low",
+  "bn": "০–৩: কম"
+ },
+ "{0}–{1}: low severity, consider home treatment": {
+  "en": "0–1: low severity, consider home treatment",
+  "bn": "০–১: কম তীব্রতা, বাড়িতে চিকিৎসা বিবেচনা করুন"
+ },
+ "{0}–{1}: lower bleeding risk": {
+  "en": "0–2: lower bleeding risk",
+  "bn": "০–২: রক্তপাতের ঝুঁকি কম"
+ },
+ "{0}–{1}: MEDIUM. Urgent response by a clinician.": {
+  "en": "5–6: MEDIUM. Urgent response by a clinician.",
+  "bn": "৫–৬: মাঝারি ঝুঁকি। দ্রুত ডাক্তারের দেখা দরকার।"
+ },
+ "{0}–{1}: mild": {
+  "en": "13–15: mild",
+  "bn": "১৩–১৫: হালকা"
+ },
+ "{0}–{1}: mildly reduced": {
+  "en": "60–89: mildly reduced",
+  "bn": "৬০–৮৯: সামান্য কম"
+ },
+ "{0}–{1}: moderate": {
+  "en": "9–12: moderate",
+  "bn": "৯–১২: মাঝারি"
+ },
+ "{0}–{1}: moderately abnormal": {
+  "en": "4–6: moderately abnormal",
+  "bn": "৪–৬: মাঝারি অস্বাভাবিক"
+ },
+ "{0}–{1}: reassuring": {
+  "en": "7–10: reassuring",
+  "bn": "৭–১০: আশ্বস্তকর"
+ },
+ "{0}–{1}: severe, hospital; assess for ICU (especially {2}–{3})": {
+  "en": "3–5: severe, hospital; assess for ICU (especially 4–5)",
+  "bn": "৩–৫: গুরুতর, হাসপাতালে; ICU বিবেচনা (বিশেষ করে ৪–৫)"
+ },
+ "{0}: low risk, usually home treatment": {
+  "en": "0: low risk, usually home treatment",
+  "bn": "০: কম ঝুঁকি, সাধারণত বাড়িতে চিকিৎসা"
+ },
+ "{0}: moderate, consider hospital treatment": {
+  "en": "2: moderate, consider hospital treatment",
+  "bn": "২: মাঝারি, হাসপাতালে চিকিৎসা বিবেচনা করুন"
+ },
+ "{0}y": {
+  "en": "1y",
+  "bn": "1 বছর"
+ },
+ "/min": {
+  "en": "/min",
+  "bn": "/মিনিট"
+ },
+ "% TBSA": {
+  "en": "% TBSA",
+  "bn": "% TBSA"
+ },
+ "°C": {
+  "en": "°C",
+  "bn": "°C"
+ },
+ "< {0} g/dL (< {1} g/L)": {
+  "en": "< 2.8 g/dL (< 28 g/L)",
+  "bn": "< ২.৮ g/dL"
+ },
+ "< {0} mg/dL (< {1} µmol/L)": {
+  "en": "< 2 mg/dL (< 34 µmol/L)",
+  "bn": "< ২ mg/dL (< ৩৪ µmol/L)"
+ },
+ "< {0} mm: severe acute malnutrition (SAM)": {
+  "en": "< 115 mm: severe acute malnutrition (SAM)",
+  "bn": "< ১১৫ মিমি: মারাত্মক তীব্র অপুষ্টি (SAM)"
+ },
+ "<{0}: does not rule out sepsis": {
+  "en": "<2: does not rule out sepsis",
+  "bn": "<২: তবু সেপসিস বাদ দেওয়া যায় না"
+ },
+ "<{0}: DVT unlikely. D-dimer; if positive, ultrasound.": {
+  "en": "<2: DVT unlikely. D-dimer; if positive, ultrasound.",
+  "bn": "<২: DVT-এর সম্ভাবনা কম। ডি-ডাইমার; পজিটিভ হলে আল্ট্রাসাউন্ড।"
+ },
+ "<{0}: lower": {
+  "en": "<10: lower",
+  "bn": "<১০: কম"
+ },
+ "= -{0} mmol/L. Measure ionised calcium if it matters (critically ill, CKD).": {
+  "en": "= -0.11 mmol/L. Measure ionised calcium if it matters (critically ill, CKD).",
+  "bn": "= -0.11 mmol/L। গুরুত্বপূর্ণ হলে (গুরুতর অসুস্থ, CKD) আয়নাইজড ক্যালসিয়াম মাপুন।"
+ },
+ "= {0} mmol/L. Measure ionised calcium if it matters (critically ill, CKD).": {
+  "en": "= 0.82 mmol/L. Measure ionised calcium if it matters (critically ill, CKD).",
+  "bn": "= 0.82 mmol/L। গুরুত্বপূর্ণ হলে (গুরুতর অসুস্থ, CKD) আয়নাইজড ক্যালসিয়াম মাপুন।"
+ },
+ "> {0} g/dL (> {1} g/L)": {
+  "en": "> 3.5 g/dL (> 35 g/L)",
+  "bn": "> ৩.৫ g/dL"
+ },
+ "> {0} mg/dL (> {1} µmol/L)": {
+  "en": "> 3 mg/dL (> 50 µmol/L)",
+  "bn": "> ৩ mg/dL (> ৫০ µmol/L)"
+ },
+ ">{0}: PE likely. CT pulmonary angiogram.": {
+  "en": ">4: PE likely. CT pulmonary angiogram.",
+  "bn": ">৪: PE সম্ভাব্য। CT পালমোনারি অ্যাঞ্জিওগ্রাম।"
+ },
+ "≤{0}: PE unlikely. D-dimer; if positive, CTPA.": {
+  "en": "≤4: PE unlikely. D-dimer; if positive, CTPA.",
+  "bn": "≤৪: PE-এর সম্ভাবনা কম। ডি-ডাইমার; পজিটিভ হলে CTPA।"
+ },
+ "≤{0}: severe (coma; protect the airway)": {
+  "en": "≤8: severe (coma; protect the airway)",
+  "bn": "≤৮: গুরুতর (কোমা; শ্বাসনালী রক্ষা করুন)"
+ },
+ "≥ {0} mm: no acute malnutrition by MUAC": {
+  "en": "≥ 125 mm: no acute malnutrition by MUAC",
+  "bn": "≥ ১২৫ মিমি: MUAC অনুযায়ী SAM বা MAM নেই"
+ },
+ "≥{0} ms: high risk of torsades": {
+  "en": "≥500 ms: high risk of torsades",
+  "bn": "≥৫০০ ms: টর্সাডের উচ্চ ঝুঁকি"
+ },
+ "≥{0}: DVT likely. Proximal leg ultrasound.": {
+  "en": "≥2: DVT likely. Proximal leg ultrasound.",
+  "bn": "≥২: DVT সম্ভাব্য। পায়ের আল্ট্রাসাউন্ড।"
+ },
+ "≥{0}: high bleeding risk. Correct modifiable factors, review more often.": {
+  "en": "≥3: high bleeding risk. Correct modifiable factors, review more often.",
+  "bn": "≥৩: রক্তপাতের উচ্চ ঝুঁকি। বদলানো যায় এমন কারণ ঠিক করুন, ঘন ঘন দেখুন।"
+ },
+ "≥{0}: higher risk of poor outcome. Assess for organ dysfunction (full SOFA).": {
+  "en": "≥2: higher risk of poor outcome. Assess for organ dysfunction (full SOFA).",
+  "bn": "≥২: খারাপ পরিণতির ঝুঁকি বেশি। অঙ্গ বিকলতা দেখুন (পূর্ণ SOFA)।"
+ },
+ "≥{0}: very high short-term mortality": {
+  "en": "≥30: very high short-term mortality",
+  "bn": "≥৩০: স্বল্পমেয়াদি মৃত্যুঝুঁকি খুব বেশি"
+ },
+ "A G{0}–G{1} result counts as CKD only with other kidney damage markers (e.g. albuminuria).": {
+  "en": "A G1–G2 result counts as CKD only with other kidney damage markers (e.g. albuminuria).",
+  "bn": "G1–G2 হলে অন্য কিডনি-ক্ষতির চিহ্ন (যেমন অ্যালবুমিনুরিয়া) থাকলে তবেই CKD বলা যায়।"
+ },
+ "A score of {0} or more: think sepsis (RCP {1}).": {
+  "en": "A score of 5 or more: think sepsis (RCP 2017).",
+  "bn": "স্কোর ৫ বা বেশি: সেপসিস ভাবুন (RCP ২০১৭)।"
+ },
+ "Abnormal liver function (cirrhosis, or bilirubin > {0}× normal together with AST/ALT/ALP > {1}× normal)": {
+  "en": "Abnormal liver function (cirrhosis, or bilirubin > 2× normal together with AST/ALT/ALP > 3× normal)",
+  "bn": "লিভারের সমস্যা (সিরোসিস, বা বিলিরুবিন > ২× এবং সাথে AST/ALT/ALP > ৩×)"
+ },
+ "Abnormal renal function (dialysis, transplant, Cr ≥ {0} mg/dL / {1} µmol/L)": {
+  "en": "Abnormal renal function (dialysis, transplant, Cr ≥ 2.26 mg/dL / 200 µmol/L)",
+  "bn": "কিডনির সমস্যা (ডায়ালাইসিস, ট্রান্সপ্লান্ট, Cr ≥ ২.২৬ mg/dL)"
+ },
+ "Active cancer (treatment within {0} months or palliative)": {
+  "en": "Active cancer (treatment within 6 months or palliative)",
+  "bn": "সক্রিয় ক্যানসার (৬ মাসের মধ্যে চিকিৎসা বা প্যালিয়েটিভ)"
+ },
+ "Activity (muscle tone)": {
+  "en": "Activity (muscle tone)",
+  "bn": "নড়াচড়া (পেশির টান)"
+ },
+ "Adjusts total calcium when albumin is low.": {
+  "en": "Adjusts total calcium when albumin is low.",
+  "bn": "অ্যালবুমিন কম থাকলে মোট ক্যালসিয়াম ঠিক করে।"
+ },
+ "Age": {
+  "en": "Age",
+  "bn": "বয়স"
+ },
+ "Age ≥ {0}": {
+  "en": "Age ≥ 65",
+  "bn": "বয়স ≥ ৬৫"
+ },
+ "Age: {0} y {1} m ({2} days)": {
+  "en": "Age: 1 y 2 m (3 days)",
+  "bn": "বয়স: 1 বছর 2 মাস (3 দিন)"
+ },
+ "Air or oxygen?": {
+  "en": "Air or oxygen?",
+  "bn": "বাতাস না অক্সিজেন?"
+ },
+ "Albumin": {
+  "en": "Albumin",
+  "bn": "অ্যালবুমিন"
+ },
+ "Albumin (optional)": {
+  "en": "Albumin (optional)",
+  "bn": "অ্যালবুমিন (ঐচ্ছিক)"
+ },
+ "Alcohol ≥ {0} drinks/week": {
+  "en": "Alcohol ≥ 8 drinks/week",
+  "bn": "সপ্তাহে ≥ ৮ ড্রিংক অ্যালকোহল"
+ },
+ "Alert": {
+  "en": "Alert",
+  "bn": "সজাগ"
+ },
+ "All calculators": {
+  "en": "All calculators",
+  "bn": "সব ক্যালকুলেটর"
+ },
+ "Altered mentation (GCS < {0})": {
+  "en": "Altered mentation (GCS < 15)",
+  "bn": "মানসিক অবস্থা বদলেছে (GCS < ১৫)"
+ },
+ "Alternative diagnosis at least as likely as DVT (−{0})": {
+  "en": "Alternative diagnosis at least as likely as DVT (−2)",
+  "bn": "DVT-এর মতোই সম্ভাব্য অন্য রোগ (−২)"
+ },
+ "Anion gap (with albumin correction)": {
+  "en": "Anion gap (with albumin correction)",
+  "bn": "অ্যানায়ন গ্যাপ (অ্যালবুমিন কারেকশন সহ)"
+ },
+ "APGAR score": {
+  "en": "APGAR score",
+  "bn": "অ্যাপগার স্কোর"
+ },
+ "Appearance (colour)": {
+  "en": "Appearance (colour)",
+  "bn": "গায়ের রং"
+ },
+ "Ascites": {
+  "en": "Ascites",
+  "bn": "অ্যাসাইটিস (পেটে পানি)"
+ },
+ "Asian cut-off: high risk (≥{0})": {
+  "en": "Asian cut-off: high risk (≥27.5)",
+  "bn": "এশীয় কাট-অফ: উচ্চ ঝুঁকি (≥২৭.৫)"
+ },
+ "Asian cut-off: increased risk (≥{0})": {
+  "en": "Asian cut-off: increased risk (≥23)",
+  "bn": "এশীয় কাট-অফ: ঝুঁকি বেশি (≥২৩)"
+ },
+ "Atrial fibrillation: who needs an anticoagulant.": {
+  "en": "Atrial fibrillation: who needs an anticoagulant.",
+  "bn": "অ্যাট্রিয়াল ফিব্রিলেশন: কার অ্যান্টিকোয়াগুলেন্ট লাগবে।"
+ },
+ "Average pressure driving blood to the organs.": {
+  "en": "Average pressure driving blood to the organs.",
+  "bn": "অঙ্গগুলোতে রক্ত পৌঁছানোর গড় চাপ।"
+ },
+ "Bazett: {0} ms": {
+  "en": "Bazett: 346 ms",
+  "bn": "বাজেট: 346 ms"
+ },
+ "beats/min": {
+  "en": "beats/min",
+  "bn": "বিট/মিনিট"
+ },
+ "Bedridden ≥ {0} days or major surgery within {1} weeks": {
+  "en": "Bedridden ≥ 3 days or major surgery within 12 weeks",
+  "bn": "≥ ৩ দিন শয্যাশায়ী বা ১২ সপ্তাহের মধ্যে বড় অপারেশন"
+ },
+ "Below {0} mL/min: many drugs need dose change": {
+  "en": "Below 30 mL/min: many drugs need dose change",
+  "bn": "৩০-এর নিচে: অনেক ওষুধের ডোজ বদলাতে হয়"
+ },
+ "Below {0} mmHg: the usual minimum target in septic shock": {
+  "en": "Below 65 mmHg: the usual minimum target in septic shock",
+  "bn": "৬৫ mmHg-এর নিচে: সেপটিক শকে সাধারণ ন্যূনতম লক্ষ্যের নিচে"
+ },
+ "Below {0}: reduced": {
+  "en": "Below 60: reduced",
+  "bn": "৬০-এর নিচে: কম"
+ },
+ "below the Asian action point ({0})": {
+  "en": "below the Asian action point (23)",
+  "bn": "এশীয় অ্যাকশন পয়েন্ট (২৩)-এর নিচে"
+ },
+ "Bicarbonate": {
+  "en": "Bicarbonate",
+  "bn": "বাইকার্বনেট"
+ },
+ "Bilateral pitting oedema": {
+  "en": "Bilateral pitting oedema",
+  "bn": "দুই পায়ে পিটিং ইডিমা আছে"
+ },
+ "Bilateral pitting oedema = severe acute malnutrition (SAM) regardless of z-scores. Weight-based z-scores are unreliable.": {
+  "en": "Bilateral pitting oedema = severe acute malnutrition (SAM) regardless of z-scores. Weight-based z-scores are unreliable.",
+  "bn": "দুই পায়ে পিটিং ইডিমা = মারাত্মক তীব্র অপুষ্টি (SAM), z-স্কোর যা-ই হোক। ওজনভিত্তিক z-স্কোর ভুল দেখাতে পারে।"
+ },
+ "Bilirubin": {
+  "en": "Bilirubin",
+  "bn": "বিলিরুবিন"
+ },
+ "Bleeding history or predisposition (e.g. anaemia)": {
+  "en": "Bleeding history or predisposition (e.g. anaemia)",
+  "bn": "আগে রক্তপাত বা প্রবণতা (যেমন রক্তস্বল্পতা)"
+ },
+ "BMI (Body Mass Index)": {
+  "en": "BMI (Body Mass Index)",
+  "bn": "বিএমআই (বডি মাস ইনডেক্স)"
+ },
+ "BMI-for-age": {
+  "en": "BMI-for-age",
+  "bn": "বয়স অনুযায়ী BMI"
+ },
+ "Body size & vitals": {
+  "en": "Body size & vitals",
+  "bn": "শরীরের মাপ ও ভাইটালস"
+ },
+ "Body surface area": {
+  "en": "Body surface area",
+  "bn": "শরীরের উপরিতলের ক্ষেত্রফল"
+ },
+ "Body Surface Area (Mosteller)": {
+  "en": "Body Surface Area (Mosteller)",
+  "bn": "বডি সারফেস এরিয়া (মস্টেলার)"
+ },
+ "Born preterm? Use corrected age (age minus weeks born early) until about {0} months.": {
+  "en": "Born preterm? Use corrected age (age minus weeks born early) until about 24 months.",
+  "bn": "সময়ের আগে জন্ম? প্রায় ২৪ মাস পর্যন্ত সংশোধিত বয়স (বয়স থেকে যত সপ্তাহ আগে জন্ম তা বাদ) ব্যবহার করুন।"
+ },
+ "Boy": {
+  "en": "Boy",
+  "bn": "ছেলে"
+ },
+ "Boys": {
+  "en": "Boys",
+  "bn": "ছেলে"
+ },
+ "Burn area (partial + full thickness)": {
+  "en": "Burn area (partial + full thickness)",
+  "bn": "পোড়ার এলাকা (পার্শিয়াল + ফুল থিকনেস)"
+ },
+ "Burns fluid (Parkland)": {
+  "en": "Burns fluid (Parkland)",
+  "bn": "পোড়া রোগীর ফ্লুইড (পার্কল্যান্ড)"
+ },
+ "Calculators": {
+  "en": "Calculators",
+  "bn": "ক্যালকুলেটর"
+ },
+ "Calf swelling ≥ {0} cm more than the other leg": {
+  "en": "Calf swelling ≥ 3 cm more than the other leg",
+  "bn": "অন্য পায়ের চেয়ে কাফ ≥ ৩ সেমি বেশি ফোলা"
+ },
+ "CHA₂DS₂-VA (without sex, ESC {0}): {1}. ESC {2} uses this score; female sex is a risk modifier, not a point.": {
+  "en": "CHA₂DS₂-VA (without sex, ESC 2024): 1. ESC 2024 uses this score; female sex is a risk modifier, not a point.",
+  "bn": "CHA₂DS₂-VA (লিঙ্গ ছাড়া, ESC ২০২৪): 1। ESC ২০২৪ এই স্কোরটিই ব্যবহার করে; নারী লিঙ্গ ঝুঁকি-পরিবর্তক, আলাদা পয়েন্ট নয়।"
+ },
+ "CHA₂DS₂-VASc (stroke risk in AF)": {
+  "en": "CHA₂DS₂-VASc (stroke risk in AF)",
+  "bn": "CHA₂DS₂-VASc (AF-এ স্ট্রোকের ঝুঁকি)"
+ },
+ "Check the drop factor printed on your giving-set packet.": {
+  "en": "Check the drop factor printed on your giving-set packet.",
+  "bn": "স্যালাইন সেটের প্যাকেটে লেখা ড্রপ ফ্যাক্টর মিলিয়ে নিন।"
+ },
+ "Check the highlighted value: it is outside the range this calculator accepts.": {
+  "en": "Check the highlighted value: it is outside the range this calculator accepts.",
+  "bn": "চিহ্নিত মানটি দেখুন: এটি এই ক্যালকুলেটরের গ্রহণযোগ্য সীমার বাইরে।"
+ },
+ "Child eGFR (bedside Schwartz)": {
+  "en": "Child eGFR (bedside Schwartz)",
+  "bn": "শিশুর eGFR (বেডসাইড শোয়ার্জ)"
+ },
+ "Child growth": {
+  "en": "Child growth",
+  "bn": "শিশুর বৃদ্ধি"
+ },
+ "Child growth z-scores (WHO, {0}–{1} years)": {
+  "en": "Child growth z-scores (WHO, 0–5 years)",
+  "bn": "শিশুর বৃদ্ধি z-স্কোর (WHO, ০–৫ বছর)"
+ },
+ "Child-Pugh score": {
+  "en": "Child-Pugh score",
+  "bn": "চাইল্ড-পিউ স্কোর"
+ },
+ "Children {0}–{1} years, enzymatic creatinine.": {
+  "en": "Children 1–16 years, enzymatic creatinine.",
+  "bn": "১–১৬ বছরের শিশু, এনজাইমেটিক ক্রিয়েটিনিন।"
+ },
+ "Children and young people: NICE NG{0} rarely gives more than {1} mL/day (males) or {2} mL/day (females).": {
+  "en": "Children and young people: NICE NG29 rarely gives more than 2,500 mL/day (males) or 2,000 mL/day (females).",
+  "bn": "শিশু ও কিশোর: NICE NG29 অনুযায়ী সাধারণত দিনে ২,৫০০ mL (ছেলে) বা ২,০০০ mL (মেয়ে)-এর বেশি নয়।"
+ },
+ "Children: ABA starts at {0} mL/kg/%TBSA; add maintenance fluid with dextrose; urine target {1} mL/kg/h under {2} kg.": {
+  "en": "Children: ABA starts at 3 mL/kg/%TBSA; add maintenance fluid with dextrose; urine target 1 mL/kg/h under 30 kg.",
+  "bn": "শিশু: ABA অনুযায়ী ৩ mL/কেজি/%TBSA দিয়ে শুরু; সাথে ডেক্সট্রোজসহ মেইনটেন্যান্স ফ্লুইড; ৩০ কেজির নিচে প্রস্রাবের লক্ষ্য ১ mL/কেজি/ঘণ্টা।"
+ },
+ "Chloride": {
+  "en": "Chloride",
+  "bn": "ক্লোরাইড"
+ },
+ "CKD needs the abnormality for more than {0} months (KDIGO {1}). One low result is not a diagnosis.": {
+  "en": "CKD needs the abnormality for more than 3 months (KDIGO 2024). One low result is not a diagnosis.",
+  "bn": "CKD বলতে অস্বাভাবিকতা ৩ মাসের বেশি থাকতে হয় (KDIGO ২০২৪)। একবারের কম ফলাফলে রোগ নির্ণয় হয় না।"
+ },
+ "Class A ({0}–{1}): well-compensated": {
+  "en": "Class A (5–6): well-compensated",
+  "bn": "ক্লাস A (৫–৬): ভালোভাবে সামলানো"
+ },
+ "Class B ({0}–{1}): significant functional compromise": {
+  "en": "Class B (7–9): significant functional compromise",
+  "bn": "ক্লাস B (৭–৯): কাজ অনেকটা কমে গেছে"
+ },
+ "Class C ({0}–{1}): decompensated": {
+  "en": "Class C (10–15): decompensated",
+  "bn": "ক্লাস C (১০–১৫): ডিকম্পেনসেটেড"
+ },
+ "Clear": {
+  "en": "Clear",
+  "bn": "মুছুন"
+ },
+ "Clinical calculators": {
+  "en": "Clinical calculators",
+  "bn": "ক্লিনিক্যাল ক্যালকুলেটর"
+ },
+ "Clinical signs of DVT": {
+  "en": "Clinical signs of DVT",
+  "bn": "DVT-এর লক্ষণ"
+ },
+ "cm": {
+  "en": "cm",
+  "bn": "সেমি"
+ },
+ "Collateral superficial veins (non-varicose)": {
+  "en": "Collateral superficial veins (non-varicose)",
+  "bn": "পাশের উপরের শিরা ফুলে ওঠা (ভেরিকোস নয়)"
+ },
+ "Community-acquired pneumonia: where to treat.": {
+  "en": "Community-acquired pneumonia: where to treat.",
+  "bn": "কমিউনিটি থেকে হওয়া নিউমোনিয়া: কোথায় চিকিৎসা করবেন।"
+ },
+ "Confusion (new)": {
+  "en": "Confusion (new)",
+  "bn": "নতুন বিভ্রান্তি"
+ },
+ "Congestive heart failure / LV dysfunction": {
+  "en": "Congestive heart failure / LV dysfunction",
+  "bn": "হার্ট ফেইলিওর / LV দুর্বলতা"
+ },
+ "Consciousness": {
+  "en": "Consciousness",
+  "bn": "চেতনা"
+ },
+ "Copied": {
+  "en": "Copied",
+  "bn": "কপি হয়েছে"
+ },
+ "Copy result": {
+  "en": "Copy result",
+  "bn": "ফলাফল কপি"
+ },
+ "Corrected calcium (for albumin)": {
+  "en": "Corrected calcium (for albumin)",
+  "bn": "কারেক্টেড ক্যালসিয়াম (অ্যালবুমিন অনুযায়ী)"
+ },
+ "Corrected sodium (hyperglycaemia)": {
+  "en": "Corrected sodium (hyperglycaemia)",
+  "bn": "কারেক্টেড সোডিয়াম (হাইপারগ্লাইসেমিয়ায়)"
+ },
+ "Corrects the QT interval for heart rate (Bazett and Fridericia).": {
+  "en": "Corrects the QT interval for heart rate (Bazett and Fridericia).",
+  "bn": "হার্ট রেট অনুযায়ী QT ইন্টারভাল ঠিক করে (বাজেট ও ফ্রিডেরিসিয়া)।"
+ },
+ "CRB-{0}. Urea point = urea > {1} mmol/L (urea > {2} mg/dL, BUN > {3} mg/dL).": {
+  "en": "CRB-65. Urea point = urea > 7 mmol/L (urea > 42 mg/dL, BUN > 19.6 mg/dL).",
+  "bn": "CRB-65। ইউরিয়া পয়েন্ট = ইউরিয়া > ৭ mmol/L (ইউরিয়া > ৪২ mg/dL, BUN > ১৯.৬ mg/dL)।"
+ },
+ "Creatinine": {
+  "en": "Creatinine",
+  "bn": "ক্রিয়েটিনিন"
+ },
+ "Creatinine clearance (Cockcroft-Gault)": {
+  "en": "Creatinine clearance (Cockcroft-Gault)",
+  "bn": "ক্রিয়েটিনিন ক্লিয়ারেন্স (ককক্রফট-গল্ট)"
+ },
+ "CURB-{0} (pneumonia severity)": {
+  "en": "CURB-65 (pneumonia severity)",
+  "bn": "CURB-65 (নিউমোনিয়ার তীব্রতা)"
+ },
+ "CURB-{0}. Urea point = urea > {1} mmol/L (urea > {2} mg/dL, BUN > {3} mg/dL).": {
+  "en": "CURB-65. Urea point = urea > 7 mmol/L (urea > 42 mg/dL, BUN > 19.6 mg/dL).",
+  "bn": "CURB-65। ইউরিয়া পয়েন্ট = ইউরিয়া > ৭ mmol/L (ইউরিয়া > ৪২ mg/dL, BUN > ১৯.৬ mg/dL)।"
+ },
+ "Daily and hourly maintenance volume by weight.": {
+  "en": "Daily and hourly maintenance volume by weight.",
+  "bn": "ওজন অনুযায়ী দিনে ও ঘণ্টায় মেইনটেন্যান্স পরিমাণ।"
+ },
+ "Date measured": {
+  "en": "Date measured",
+  "bn": "মাপার তারিখ"
+ },
+ "Date of birth": {
+  "en": "Date of birth",
+  "bn": "জন্ম তারিখ"
+ },
+ "days": {
+  "en": "days",
+  "bn": "দিন"
+ },
+ "Detects a deteriorating adult patient from routine vital signs.": {
+  "en": "Detects a deteriorating adult patient from routine vital signs.",
+  "bn": "সাধারণ ভাইটাল সাইন দেখে প্রাপ্তবয়স্ক রোগীর অবস্থা খারাপ হচ্ছে কিনা ধরে।"
+ },
+ "Diabetes": {
+  "en": "Diabetes",
+  "bn": "ডায়াবেটিস"
+ },
+ "Dialysis ≥ {0}× in the last week (or CVVHD ≥ {1} h)?": {
+  "en": "Dialysis ≥ 2× in the last week (or CVVHD ≥ 24 h)?",
+  "bn": "গত সপ্তাহে ≥ ২ বার ডায়ালাইসিস (বা CVVHD ≥ ২৪ ঘণ্টা)?"
+ },
+ "Diastolic BP": {
+  "en": "Diastolic BP",
+  "bn": "ডায়াস্টোলিক প্রেশার"
+ },
+ "Do not wait for the {0}-minute APGAR to start resuscitation.": {
+  "en": "Do not wait for the 1-minute APGAR to start resuscitation.",
+  "bn": "রিসাসিটেশন শুরু করতে ১ মিনিটের অ্যাপগারের জন্য অপেক্ষা করবেন না।"
+ },
+ "Drip set (drop factor)": {
+  "en": "Drip set (drop factor)",
+  "bn": "ড্রিপ সেট (ড্রপ ফ্যাক্টর)"
+ },
+ "Drops per minute and mL per hour.": {
+  "en": "Drops per minute and mL per hour.",
+  "bn": "মিনিটে কত ফোঁটা এবং ঘণ্টায় কত mL।"
+ },
+ "drops/min": {
+  "en": "drops/min",
+  "bn": "ফোঁটা/মিনিট"
+ },
+ "Drugs: antiplatelet or NSAID": {
+  "en": "Drugs: antiplatelet or NSAID",
+  "bn": "ওষুধ: অ্যান্টিপ্লেটলেট বা NSAID"
+ },
+ "Due date & gestational age (from LMP)": {
+  "en": "Due date & gestational age (from LMP)",
+  "bn": "ডেলিভারির সম্ভাব্য তারিখ ও গর্ভকাল (LMP থেকে)"
+ },
+ "E{0} V{1} M{2}. Always report the three parts, not just the total.": {
+  "en": "E4 V5 M4. Always report the three parts, not just the total.",
+  "bn": "E4 V5 M4। শুধু মোট নয়, তিনটি অংশই লিখুন।"
+ },
+ "Educational aid for health professionals. Check every result against your own clinical judgement and local guidelines.": {
+  "en": "Educational aid for health professionals. Check every result against your own clinical judgement and local guidelines.",
+  "bn": "স্বাস্থ্যকর্মীদের শেখার সহায়িকা। প্রতিটি ফলাফল নিজের ক্লিনিক্যাল বিবেচনা ও স্থানীয় গাইডলাইনের সাথে মিলিয়ে নিন।"
+ },
+ "eGFR (CKD-EPI {0})": {
+  "en": "eGFR (CKD-EPI 2021)",
+  "bn": "eGFR (CKD-EPI 2021)"
+ },
+ "Elderly (> {0} years)": {
+  "en": "Elderly (> 65 years)",
+  "bn": "বয়স > ৬৫"
+ },
+ "Emergency & critical care": {
+  "en": "Emergency & critical care",
+  "bn": "ইমার্জেন্সি ও ক্রিটিক্যাল কেয়ার"
+ },
+ "End-stage liver disease severity ({0}-day mortality).": {
+  "en": "End-stage liver disease severity (90-day mortality).",
+  "bn": "শেষ পর্যায়ের লিভার রোগের তীব্রতা (৯০ দিনের মৃত্যুঝুঁকি)।"
+ },
+ "Entire leg swollen": {
+  "en": "Entire leg swollen",
+  "bn": "পুরো পা ফোলা"
+ },
+ "Estimated MAP": {
+  "en": "Estimated MAP",
+  "bn": "আনুমানিক MAP"
+ },
+ "Eye opening": {
+  "en": "Eye opening",
+  "bn": "চোখ খোলা"
+ },
+ "Female": {
+  "en": "Female",
+  "bn": "নারী"
+ },
+ "Female sex": {
+  "en": "Female sex",
+  "bn": "নারী"
+ },
+ "Fill in the fields to see the result.": {
+  "en": "Fill in the fields to see the result.",
+  "bn": "ফলাফল দেখতে ঘরগুলো পূরণ করুন।"
+ },
+ "First day of last menstrual period": {
+  "en": "First day of last menstrual period",
+  "bn": "শেষ মাসিকের প্রথম দিন"
+ },
+ "First half: {0} mL by hour {1} after the burn (≈ {2} mL/h now, minus any fluid already given). Second half over the next {3} h (≈ {4} mL/h).": {
+  "en": "First half: 1 mL by hour 8 after the burn (≈ 0 mL/h now, minus any fluid already given). Second half over the next 16 h (≈ 0 mL/h).",
+  "bn": "প্রথম অর্ধেক: পোড়ার ৮ ঘণ্টার মধ্যে 1 mL (এখন ≈ 0 mL/ঘণ্টা, আগে যা দেওয়া হয়েছে তা বাদ দিয়ে)। বাকি অর্ধেক পরের ১৬ ঘণ্টায় (≈ 0 mL/ঘণ্টা)।"
+ },
+ "First half: {0} mL by hour {1} after the burn. Second half over the next {2} h (≈ {3} mL/h).": {
+  "en": "First half: 45447 mL by hour 8 after the burn. Second half over the next 16 h (≈ 2840 mL/h).",
+  "bn": "প্রথম অর্ধেক: পোড়ার ৮ ঘণ্টার মধ্যে 45447 mL। বাকি অর্ধেক পরের ১৬ ঘণ্টায় (≈ 2840 mL/ঘণ্টা)।"
+ },
+ "First-{0}-hour crystalloid estimate for burns.": {
+  "en": "First-24-hour crystalloid estimate for burns.",
+  "bn": "পোড়ার প্রথম ২৪ ঘণ্টার ফ্লুইডের (রিঙ্গার্স ল্যাকটেট) আনুমানিক হিসাব।"
+ },
+ "Flags bleeding risk factors to fix. Not a reason by itself to stop anticoagulation.": {
+  "en": "Flags bleeding risk factors to fix. Not a reason by itself to stop anticoagulation.",
+  "bn": "কোন রক্তপাতের ঝুঁকি ঠিক করা যায় তা দেখায়। শুধু এ কারণে অ্যান্টিকোয়াগুলেন্ট বন্ধ নয়।"
+ },
+ "Fluids & drips": {
+  "en": "Fluids & drips",
+  "bn": "ফ্লুইড ও ড্রিপ"
+ },
+ "For age {0} and over. Under {1}, PELD is used.": {
+  "en": "For age 12 and over. Under 12, PELD is used.",
+  "bn": "১২ বছর বা তার বেশি বয়সের জন্য। ১২-র কম হলে PELD ব্যবহার হয়।"
+ },
+ "For metabolic acidosis work-up.": {
+  "en": "For metabolic acidosis work-up.",
+  "bn": "মেটাবলিক অ্যাসিডোসিস খোঁজার জন্য।"
+ },
+ "Formal resuscitation is usually for ≥ {0}% TBSA in adults (≥ {1}–{2}% in children).": {
+  "en": "Formal resuscitation is usually for ≥ 20% TBSA in adults (≥ 10–15% in children).",
+  "bn": "সাধারণত বড়দের ≥ ২০% (শিশুদের ≥ ১০–১৫%) পোড়ায় ফর্মাল রিসাসিটেশন লাগে।"
+ },
+ "G{0}: Kidney failure": {
+  "en": "G5: Kidney failure",
+  "bn": "G5: কিডনি বিকল"
+ },
+ "G{0}: Mildly decreased": {
+  "en": "G2: Mildly decreased",
+  "bn": "G2: সামান্য কম"
+ },
+ "G{0}: Normal or high": {
+  "en": "G1: Normal or high",
+  "bn": "G1: স্বাভাবিক বা বেশি"
+ },
+ "G{0}: Severely decreased": {
+  "en": "G4: Severely decreased",
+  "bn": "G4: অনেক কম"
+ },
+ "G{0}a: Mildly to moderately decreased": {
+  "en": "G3a: Mildly to moderately decreased",
+  "bn": "G3a: সামান্য থেকে মাঝারি কম"
+ },
+ "G{0}b: Moderately to severely decreased": {
+  "en": "G3b: Moderately to severely decreased",
+  "bn": "G3b: মাঝারি থেকে বেশ কম"
+ },
+ "Girl": {
+  "en": "Girl",
+  "bn": "মেয়ে"
+ },
+ "Girls": {
+  "en": "Girls",
+  "bn": "মেয়ে"
+ },
+ "Glasgow Coma Scale (GCS)": {
+  "en": "Glasgow Coma Scale (GCS)",
+  "bn": "গ্লাসগো কোমা স্কেল (GCS)"
+ },
+ "Glucose": {
+  "en": "Glucose",
+  "bn": "গ্লুকোজ"
+ },
+ "Grade {0}–{1} (or controlled)": {
+  "en": "Grade 1–2 (or controlled)",
+  "bn": "গ্রেড ১–২ (বা নিয়ন্ত্রিত)"
+ },
+ "Grade {0}–{1} (or refractory)": {
+  "en": "Grade 3–4 (or refractory)",
+  "bn": "গ্রেড ৩–৪ (বা নিয়ন্ত্রণহীন)"
+ },
+ "Grimace (reflex irritability)": {
+  "en": "Grimace (reflex irritability)",
+  "bn": "মুখ ভেংচি (রিফ্লেক্স)"
+ },
+ "Haemoptysis": {
+  "en": "Haemoptysis",
+  "bn": "কাশির সাথে রক্ত"
+ },
+ "HAS-BLED (bleeding risk on anticoagulation)": {
+  "en": "HAS-BLED (bleeding risk on anticoagulation)",
+  "bn": "HAS-BLED (অ্যান্টিকোয়াগুলেন্টে রক্তপাতের ঝুঁকি)"
+ },
+ "Heart & clots": {
+  "en": "Heart & clots",
+  "bn": "হার্ট ও রক্ত জমাট"
+ },
+ "Heart rate": {
+  "en": "Heart rate",
+  "bn": "হার্ট রেট"
+ },
+ "Heart rate > {0}/min": {
+  "en": "Heart rate > 100/min",
+  "bn": "হার্ট রেট > ১০০/মিনিট"
+ },
+ "Height": {
+  "en": "Height",
+  "bn": "উচ্চতা"
+ },
+ "Hepatic encephalopathy": {
+  "en": "Hepatic encephalopathy",
+  "bn": "হেপাটিক এনকেফালোপ্যাথি"
+ },
+ "High (usual range ~{0}–{1} mg/dL)": {
+  "en": "High (usual range ~8.5–10.5 mg/dL)",
+  "bn": "বেশি (সাধারণ সীমা ~৮.৫–১০.৫ mg/dL)"
+ },
+ "High corrected sodium": {
+  "en": "High corrected sodium",
+  "bn": "কারেক্টেড সোডিয়াম বেশি"
+ },
+ "hours": {
+  "en": "hours",
+  "bn": "ঘণ্টা"
+ },
+ "Hours since the burn": {
+  "en": "Hours since the burn",
+  "bn": "পোড়ার পর কত ঘণ্টা"
+ },
+ "How it's calculated": {
+  "en": "How it's calculated",
+  "bn": "কীভাবে হিসাব হয়"
+ },
+ "Hypertension": {
+  "en": "Hypertension",
+  "bn": "উচ্চ রক্তচাপ"
+ },
+ "If this is an adult: NICE CG{0} suggests {1}–{2} mL/kg/day ({3}–{4} mL/day); the {5}-{6}-{7} rule overestimates in adults.": {
+  "en": "If this is an adult: NICE CG174 suggests 25–30 mL/kg/day (2224–2669 mL/day); the 4-2-1 rule overestimates in adults.",
+  "bn": "প্রাপ্তবয়স্ক হলে: NICE CG174 অনুযায়ী ২৫–৩০ mL/কেজি/দিন (2224–2669 mL/দিন); বড়দের ক্ষেত্রে ৪-২-১ নিয়ম বেশি দেখায়।"
+ },
+ "Immobilised ≥ {0} days or surgery within {1} weeks": {
+  "en": "Immobilised ≥ 3 days or surgery within 4 weeks",
+  "bn": "≥ ৩ দিন নড়াচড়াহীন বা ৪ সপ্তাহের মধ্যে অপারেশন"
+ },
+ "Implausible: check the measurement": {
+  "en": "Implausible: check the measurement",
+  "bn": "অসম্ভাব্য মান: মাপটি আবার দেখুন"
+ },
+ "In primary biliary cholangitis (PBC) or primary sclerosing cholangitis (PSC), bilirubin bands are < {0}, {1}–{2} and > {3} mg/dL.": {
+  "en": "In primary biliary cholangitis (PBC) or primary sclerosing cholangitis (PSC), bilirubin bands are < 4, 4–10 and > 10 mg/dL.",
+  "bn": "প্রাইমারি বিলিয়ারি কোলাঞ্জাইটিস (PBC) বা প্রাইমারি স্ক্লেরোজিং কোলাঞ্জাইটিসে (PSC) বিলিরুবিনের ভাগ < ৪, ৪–১০ ও > ১০ mg/dL।"
+ },
+ "INR": {
+  "en": "INR",
+  "bn": "INR"
+ },
+ "IV drip rate": {
+  "en": "IV drip rate",
+  "bn": "আইভি ড্রিপ রেট"
+ },
+ "Katz factor {0}: {1} mmol/L": {
+  "en": "Katz factor 1.6: 137.3 mmol/L",
+  "bn": "কাটজ ফ্যাক্টর ১.৬: 137.3 mmol/L"
+ },
+ "kg": {
+  "en": "kg",
+  "bn": "কেজি"
+ },
+ "Kidney": {
+  "en": "Kidney",
+  "bn": "কিডনি"
+ },
+ "Kidney function from serum creatinine, adults. Race-free equation.": {
+  "en": "Kidney function from serum creatinine, adults. Race-free equation.",
+  "bn": "সিরাম ক্রিয়েটিনিন থেকে কিডনির কাজ, প্রাপ্তবয়স্কদের জন্য। জাতিভেদহীন সূত্র।"
+ },
+ "Lab corrections": {
+  "en": "Lab corrections",
+  "bn": "ল্যাব কারেকশন"
+ },
+ "Labile INR (time in range < {0}%; only if on warfarin)": {
+  "en": "Labile INR (time in range < 60%; only if on warfarin)",
+  "bn": "অস্থির INR (TTR < ৬০%; শুধু ওয়ারফারিনে থাকলে)"
+ },
+ "Language": {
+  "en": "Language",
+  "bn": "ভাষা"
+ },
+ "Late presentation: do not try to 'catch up' the first-half volume quickly. Subtract fluid already given, titrate to urine output and haemodynamics, and get burns specialist advice.": {
+  "en": "Late presentation: do not try to 'catch up' the first-half volume quickly. Subtract fluid already given, titrate to urine output and haemodynamics, and get burns specialist advice.",
+  "bn": "দেরিতে আসা রোগী: প্রথম অর্ধেকের ঘাটতি তাড়াহুড়ো করে পূরণ করবেন না। আগে দেওয়া ফ্লুইড বাদ দিন, প্রস্রাব ও রক্তচাপ দেখে ঠিক করুন, বার্ন বিশেষজ্ঞের পরামর্শ নিন।"
+ },
+ "Length / height": {
+  "en": "Length / height",
+  "bn": "দৈর্ঘ্য / উচ্চতা"
+ },
+ "Length/height-for-age": {
+  "en": "Length/height-for-age",
+  "bn": "বয়স অনুযায়ী দৈর্ঘ্য/উচ্চতা"
+ },
+ "Level of consciousness: eyes, verbal, motor.": {
+  "en": "Level of consciousness: eyes, verbal, motor.",
+  "bn": "জ্ঞানের মাত্রা: চোখ, কথা, নড়াচড়া।"
+ },
+ "Liver": {
+  "en": "Liver",
+  "bn": "লিভার"
+ },
+ "Localised tenderness along deep veins": {
+  "en": "Localised tenderness along deep veins",
+  "bn": "গভীর শিরা বরাবর চাপ দিলে ব্যথা"
+ },
+ "Low (usual range ~{0}–{1} mg/dL)": {
+  "en": "Low (usual range ~8.5–10.5 mg/dL)",
+  "bn": "কম (সাধারণ সীমা ~৮.৫–১০.৫ mg/dL)"
+ },
+ "Low corrected sodium": {
+  "en": "Low corrected sodium",
+  "bn": "কারেক্টেড সোডিয়াম কম"
+ },
+ "Low risk: anticoagulation not indicated on this score": {
+  "en": "Low risk: anticoagulation not indicated on this score",
+  "bn": "কম ঝুঁকি: এই স্কোরে অ্যান্টিকোয়াগুলেন্ট লাগে না"
+ },
+ "Lying down (length)": {
+  "en": "Lying down (length)",
+  "bn": "শুইয়ে (দৈর্ঘ্য)"
+ },
+ "Machine translation, checked for medical terms. The English text is the reference.": {
+  "en": "Machine translation, checked for medical terms. The English text is the reference.",
+  "bn": ""
+ },
+ "Maintenance fluids (Holliday-Segar, {0}-{1}-{2})": {
+  "en": "Maintenance fluids (Holliday-Segar, 4-2-1)",
+  "bn": "মেইনটেন্যান্স ফ্লুইড (হলিডে-সেগার, ৪-২-১)"
+ },
+ "Male": {
+  "en": "Male",
+  "bn": "পুরুষ"
+ },
+ "Malignancy (treatment within {0} months or palliative)": {
+  "en": "Malignancy (treatment within 6 months or palliative)",
+  "bn": "ক্যানসার (৬ মাসের মধ্যে চিকিৎসা বা প্যালিয়েটিভ)"
+ },
+ "Mean Arterial Pressure (MAP)": {
+  "en": "Mean Arterial Pressure (MAP)",
+  "bn": "মিন আর্টেরিয়াল প্রেশার (MAP)"
+ },
+ "Measured": {
+  "en": "Measured",
+  "bn": "কীভাবে মাপা"
+ },
+ "Measured sodium": {
+  "en": "Measured sodium",
+  "bn": "মাপা সোডিয়াম"
+ },
+ "MELD-Na": {
+  "en": "MELD-Na",
+  "bn": "MELD-Na"
+ },
+ "Mild / controlled with diuretics": {
+  "en": "Mild / controlled with diuretics",
+  "bn": "হালকা / ডাইইউরেটিকে নিয়ন্ত্রিত"
+ },
+ "mL": {
+  "en": "mL",
+  "bn": "mL"
+ },
+ "mL in {0} h": {
+  "en": "mL in 24 h",
+  "bn": "mL ২৪ ঘণ্টায়"
+ },
+ "mL/hour": {
+  "en": "mL/hour",
+  "bn": "mL/ঘণ্টা"
+ },
+ "mm": {
+  "en": "mm",
+  "bn": "মিমি"
+ },
+ "mmHg": {
+  "en": "mmHg",
+  "bn": "mmHg"
+ },
+ "mmol/L": {
+  "en": "mmol/L",
+  "bn": "mmol/L"
+ },
+ "Moderate–severe / refractory": {
+  "en": "Moderate–severe / refractory",
+  "bn": "মাঝারি–তীব্র / নিয়ন্ত্রণহীন"
+ },
+ "More than {0} weeks since the LMP: check the date.": {
+  "en": "More than 44 weeks since the LMP: check the date.",
+  "bn": "LMP থেকে ৪৪ সপ্তাহের বেশি: তারিখটি দেখে নিন।"
+ },
+ "Motor response": {
+  "en": "Motor response",
+  "bn": "নড়াচড়া"
+ },
+ "ms": {
+  "en": "ms",
+  "bn": "ms"
+ },
+ "MUAC (optional)": {
+  "en": "MUAC (optional)",
+  "bn": "MUAC (ঐচ্ছিক)"
+ },
+ "MUAC cut-offs apply to children {0}–{1} months": {
+  "en": "MUAC cut-offs apply to children 6–59 months",
+  "bn": "MUAC কাট-অফ ৬–৫৯ মাসের শিশুদের জন্য"
+ },
+ "Naegele's rule with cycle-length adjustment.": {
+  "en": "Naegele's rule with cycle-length adjustment.",
+  "bn": "নেগেলের নিয়ম, মাসিক চক্রের দৈর্ঘ্য অনুযায়ী।"
+ },
+ "Needs a stable creatinine: not valid in acute kidney injury or while creatinine is changing.": {
+  "en": "Needs a stable creatinine: not valid in acute kidney injury or while creatinine is changing.",
+  "bn": "ক্রিয়েটিনিন স্থির থাকতে হবে: হঠাৎ কিডনি বিকল (AKI) বা ক্রিয়েটিনিন বদলাতে থাকলে এই হিসাব খাটে না।"
+ },
+ "New confusion, or responds to Voice / Pain / Unresponsive": {
+  "en": "New confusion, or responds to Voice / Pain / Unresponsive",
+  "bn": "নতুন বিভ্রান্তি, বা শুধু ডাকে / ব্যথায় সাড়া / সাড়া নেই"
+ },
+ "Newborn condition at {0} and {1} minutes.": {
+  "en": "Newborn condition at 1 and 5 minutes.",
+  "bn": "জন্মের ১ ও ৫ মিনিটে নবজাতকের অবস্থা।"
+ },
+ "NEWS{0} (National Early Warning Score {1})": {
+  "en": "NEWS2 (National Early Warning Score 2)",
+  "bn": "NEWS2 (ন্যাশনাল আর্লি ওয়ার্নিং স্কোর ২)"
+ },
+ "No": {
+  "en": "No",
+  "bn": "না"
+ },
+ "No calculator found.": {
+  "en": "No calculator found.",
+  "bn": "কোনো ক্যালকুলেটর পাওয়া যায়নি।"
+ },
+ "None": {
+  "en": "None",
+  "bn": "নেই"
+ },
+ "Normal": {
+  "en": "Normal",
+  "bn": "স্বাভাবিক"
+ },
+ "Normal corrected sodium ({0}–{1})": {
+  "en": "Normal corrected sodium (135–145)",
+  "bn": "কারেক্টেড সোডিয়াম স্বাভাবিক (১৩৫–১৪৫)"
+ },
+ "Normal range": {
+  "en": "Normal range",
+  "bn": "স্বাভাবিক"
+ },
+ "Not for AF with moderate–severe mitral stenosis or a mechanical valve (anticoagulate with warfarin regardless of score). Hypertrophic cardiomyopathy and cardiac amyloidosis: anticoagulate regardless of score (ESC {0}).": {
+  "en": "Not for AF with moderate–severe mitral stenosis or a mechanical valve (anticoagulate with warfarin regardless of score). Hypertrophic cardiomyopathy and cardiac amyloidosis: anticoagulate regardless of score (ESC 2024).",
+  "bn": "মাঝারি–তীব্র মাইট্রাল স্টেনোসিস (যেমন রিউম্যাটিক) বা মেকানিক্যাল ভালভে এই স্কোর খাটে না — স্কোর যা-ই হোক ওয়ারফারিন লাগে। হাইপারট্রফিক কার্ডিওমায়োপ্যাথি ও কার্ডিয়াক অ্যামাইলয়ডোসিসেও স্কোর ছাড়াই অ্যান্টিকোয়াগুলেশন (ESC ২০২৪)।"
+ },
+ "Not for newborns under {0} days (they need day-of-life rates). ": {
+  "en": "Not for newborns under 28 days (they need day-of-life rates). ",
+  "bn": "২৮ দিনের কম নবজাতকের জন্য নয় (তাদের জন্মের দিন অনুযায়ী হিসাব)। "
+ },
+ "Not for under-{0}s or pregnancy.": {
+  "en": "Not for under-16s or pregnancy.",
+  "bn": "১৬ বছরের কম বয়সী ও গর্ভবতীদের জন্য নয়।"
+ },
+ "Not prolonged": {
+  "en": "Not prolonged",
+  "bn": "দীর্ঘ নয়"
+ },
+ "Not raised (typical range about {0}–{1} without K⁺; lab-specific)": {
+  "en": "Not raised (typical range about 8–12 without K⁺; lab-specific)",
+  "bn": "বেশি নয় (K⁺ ছাড়া সাধারণত ৮–১২; ল্যাব অনুযায়ী ভিন্ন)"
+ },
+ "Obese": {
+  "en": "Obese",
+  "bn": "স্থূলতা"
+ },
+ "On oxygen": {
+  "en": "On oxygen",
+  "bn": "অক্সিজেনে"
+ },
+ "optional": {
+  "en": "optional",
+  "bn": "ঐচ্ছিক"
+ },
+ "Oral anticoagulation recommended (unless contraindicated)": {
+  "en": "Oral anticoagulation recommended (unless contraindicated)",
+  "bn": "মুখে খাওয়ার অ্যান্টিকোয়াগুলেন্ট সুপারিশ করা হয় (নিষেধ না থাকলে)"
+ },
+ "Oral anticoagulation should be considered": {
+  "en": "Oral anticoagulation should be considered",
+  "bn": "অ্যান্টিকোয়াগুলেন্ট বিবেচনা করা উচিত"
+ },
+ "Outside the expected range. Check the value.": {
+  "en": "Outside the expected range. Check the value.",
+  "bn": "প্রত্যাশিত সীমার বাইরে। মানটি আবার দেখুন।"
+ },
+ "Over how many hours": {
+  "en": "Over how many hours",
+  "bn": "কত ঘণ্টায়"
+ },
+ "Overweight": {
+  "en": "Overweight",
+  "bn": "অতিরিক্ত ওজন"
+ },
+ "Overweight (pre-obese)": {
+  "en": "Overweight (pre-obese)",
+  "bn": "অতিরিক্ত ওজন"
+ },
+ "Paralysis, paresis or recent plaster cast of the leg": {
+  "en": "Paralysis, paresis or recent plaster cast of the leg",
+  "bn": "পা অবশ/দুর্বল বা সম্প্রতি প্লাস্টার"
+ },
+ "pct": {
+  "en": "pct",
+  "bn": "পার্সেন্টাইল"
+ },
+ "PE is the most likely diagnosis": {
+  "en": "PE is the most likely diagnosis",
+  "bn": "PE-ই সবচেয়ে সম্ভাব্য রোগ"
+ },
+ "Pitting oedema confined to the symptomatic leg": {
+  "en": "Pitting oedema confined to the symptomatic leg",
+  "bn": "শুধু আক্রান্ত পায়ে পিটিং ইডিমা"
+ },
+ "Possible growth problem: check weight-for-length/height": {
+  "en": "Possible growth problem: check weight-for-length/height",
+  "bn": "বৃদ্ধির সমস্যা থাকতে পারে: উচ্চতা অনুযায়ী ওজন দেখুন"
+ },
+ "Possible risk of overweight": {
+  "en": "Possible risk of overweight",
+  "bn": "অতিরিক্ত ওজনের ঝুঁকি থাকতে পারে"
+ },
+ "Pre-test probability of deep vein thrombosis.": {
+  "en": "Pre-test probability of deep vein thrombosis.",
+  "bn": "ডিপ ভেইন থ্রম্বোসিসের সম্ভাবনা।"
+ },
+ "Pre-test probability of pulmonary embolism.": {
+  "en": "Pre-test probability of pulmonary embolism.",
+  "bn": "পালমোনারি এমবোলিজমের সম্ভাবনা।"
+ },
+ "Pregnancy & newborn": {
+  "en": "Pregnancy & newborn",
+  "bn": "গর্ভাবস্থা ও নবজাতক"
+ },
+ "Previous DVT or PE": {
+  "en": "Previous DVT or PE",
+  "bn": "আগে DVT বা PE"
+ },
+ "Previously documented DVT": {
+  "en": "Previously documented DVT",
+  "bn": "আগে DVT হয়েছিল"
+ },
+ "Prior stroke / TIA / thromboembolism": {
+  "en": "Prior stroke / TIA / thromboembolism",
+  "bn": "আগে স্ট্রোক / TIA / থ্রম্বোএমবোলিজম"
+ },
+ "Prolonged (≥ {0} ms)": {
+  "en": "Prolonged (≥ 460 ms)",
+  "bn": "দীর্ঘ (≥ 460 ms)"
+ },
+ "Pulse": {
+  "en": "Pulse",
+  "bn": "পালস"
+ },
+ "qSOFA": {
+  "en": "qSOFA",
+  "bn": "qSOFA"
+ },
+ "QT interval": {
+  "en": "QT interval",
+  "bn": "QT ইন্টারভাল"
+ },
+ "QTc (corrected QT)": {
+  "en": "QTc (corrected QT)",
+  "bn": "QTc (কারেক্টেড QT)"
+ },
+ "Quick bedside flag for poor outcome in suspected infection.": {
+  "en": "Quick bedside flag for poor outcome in suspected infection.",
+  "bn": "সংক্রমণ সন্দেহ হলে খারাপ পরিণতির ঝুঁকি দ্রুত দেখার উপায়।"
+ },
+ "Raised: consider a high anion gap acidosis (check your lab's reference range)": {
+  "en": "Raised: consider a high anion gap acidosis (check your lab's reference range)",
+  "bn": "বেশি: হাই অ্যানায়ন গ্যাপ অ্যাসিডোসিস ভাবুন (নিজের ল্যাবের রেফারেন্স দেখুন)"
+ },
+ "References": {
+  "en": "References",
+  "bn": "রেফারেন্স"
+ },
+ "Respiration": {
+  "en": "Respiration",
+  "bn": "শ্বাস"
+ },
+ "Respiratory rate": {
+  "en": "Respiratory rate",
+  "bn": "শ্বাসের হার"
+ },
+ "Respiratory rate ≥ {0}/min": {
+  "en": "Respiratory rate ≥ 22/min",
+  "bn": "শ্বাসের হার ≥ ২২/মিনিট"
+ },
+ "Result": {
+  "en": "Result",
+  "bn": "ফলাফল"
+ },
+ "Ringer's lactate. Titrate to urine output (adults {0} mL/kg/h). Many centres now start at {1} mL/kg/%TBSA in adults (ATLS {2}th edition; ABA ABLS). High-voltage electrical burns: start at {3} mL/kg/%TBSA.": {
+  "en": "Ringer's lactate. Titrate to urine output (adults 0.5 mL/kg/h). Many centres now start at 2 mL/kg/%TBSA in adults (ATLS 10th edition; ABA ABLS). High-voltage electrical burns: start at 4 mL/kg/%TBSA.",
+  "bn": "রিঙ্গার্স ল্যাকটেট। প্রস্রাবের পরিমাণ দেখে ঠিক করুন (বড়দের ০.৫ mL/কেজি/ঘণ্টা)। অনেক কেন্দ্র এখন বড়দের ২ mL/কেজি/%TBSA দিয়ে শুরু করে (ATLS ১০ম সংস্করণ; ABA ABLS)। হাই-ভোল্টেজ বৈদ্যুতিক পোড়ায় ৪ mL/কেজি/%TBSA দিয়ে শুরু।"
+ },
+ "Room air": {
+  "en": "Room air",
+  "bn": "সাধারণ বাতাস"
+ },
+ "SBP < {0} or DBP ≤ {1} mmHg": {
+  "en": "SBP < 90 or DBP ≤ 60 mmHg",
+  "bn": "সিস্টোলিক < ৯০ বা ডায়াস্টোলিক ≤ ৬০ mmHg"
+ },
+ "Scale {0} (most patients)": {
+  "en": "Scale 1 (most patients)",
+  "bn": "স্কেল ১ (বেশিরভাগ রোগী)"
+ },
+ "Scale {0} (target {1}–{2}%, e.g. hypercapnic COPD)": {
+  "en": "Scale 2 (target 88–92%, e.g. hypercapnic COPD)",
+  "bn": "স্কেল ২ (লক্ষ্য ৮৮–৯২%, যেমন হাইপারক্যাপনিক COPD)"
+ },
+ "Score {0} in one parameter: LOW–MEDIUM. Urgent ward-based response.": {
+  "en": "Score 3 in one parameter: LOW–MEDIUM. Urgent ward-based response.",
+  "bn": "কোনো একটিতে ৩: নিম্ন-মাঝারি ঝুঁকি। ওয়ার্ডে দ্রুত দেখা দরকার।"
+ },
+ "Search calculators…": {
+  "en": "Search calculators…",
+  "bn": "ক্যালকুলেটর খুঁজুন…"
+ },
+ "Serum creatinine": {
+  "en": "Serum creatinine",
+  "bn": "সিরাম ক্রিয়েটিনিন"
+ },
+ "Severe wasting (SAM)": {
+  "en": "Severe wasting (SAM)",
+  "bn": "মারাত্মক কৃশতা (মারাত্মক তীব্র অপুষ্টি, SAM)"
+ },
+ "Severely stunted": {
+  "en": "Severely stunted",
+  "bn": "তীব্র খর্বতা"
+ },
+ "Severely underweight": {
+  "en": "Severely underweight",
+  "bn": "তীব্র কম ওজন"
+ },
+ "Severely wasted": {
+  "en": "Severely wasted",
+  "bn": "মারাত্মক কৃশ"
+ },
+ "Severity of chronic liver disease / cirrhosis.": {
+  "en": "Severity of chronic liver disease / cirrhosis.",
+  "bn": "দীর্ঘমেয়াদি লিভার রোগ / সিরোসিসের তীব্রতা।"
+ },
+ "Sex": {
+  "en": "Sex",
+  "bn": "লিঙ্গ"
+ },
+ "Sodium": {
+  "en": "Sodium",
+  "bn": "সোডিয়াম"
+ },
+ "SpO₂": {
+  "en": "SpO₂",
+  "bn": "SpO₂"
+ },
+ "SpO₂ scale": {
+  "en": "SpO₂ scale",
+  "bn": "SpO₂ স্কেল"
+ },
+ "Standing (height)": {
+  "en": "Standing (height)",
+  "bn": "দাঁড়িয়ে (উচ্চতা)"
+ },
+ "Starting estimate only": {
+  "en": "Starting estimate only",
+  "bn": "শুধু শুরুর আনুমানিক হিসাব"
+ },
+ "Still used for many drug-dose adjustments.": {
+  "en": "Still used for many drug-dose adjustments.",
+  "bn": "অনেক ওষুধের ডোজ ঠিক করতে এখনো এটাই ব্যবহার হয়।"
+ },
+ "Stroke history": {
+  "en": "Stroke history",
+  "bn": "আগে স্ট্রোক"
+ },
+ "Stunted": {
+  "en": "Stunted",
+  "bn": "খর্বতা (বয়সের তুলনায় খাটো)"
+ },
+ "Surviving Sepsis {0} advises against using qSOFA alone as a screening tool.": {
+  "en": "Surviving Sepsis 2021 advises against using qSOFA alone as a screening tool.",
+  "bn": "সারভাইভিং সেপসিস ২০২১: শুধু qSOFA দিয়ে স্ক্রিনিং না করার পরামর্শ।"
+ },
+ "Systolic BP": {
+  "en": "Systolic BP",
+  "bn": "সিস্টোলিক প্রেশার"
+ },
+ "Systolic BP ≤ {0} mmHg": {
+  "en": "Systolic BP ≤ 100 mmHg",
+  "bn": "সিস্টোলিক প্রেশার ≤ ১০০ mmHg"
+ },
+ "Temperature": {
+  "en": "Temperature",
+  "bn": "তাপমাত্রা"
+ },
+ "Theme": {
+  "en": "Theme",
+  "bn": "থিম"
+ },
+ "This calculator covers {0}–{1} years (WHO Child Growth Standards).": {
+  "en": "This calculator covers 0–5 years (WHO Child Growth Standards).",
+  "bn": "এই হিসাব ০–৫ বছরের শিশুদের জন্য (WHO Child Growth Standards)।"
+ },
+ "Topics": {
+  "en": "Topics",
+  "bn": "টপিক"
+ },
+ "Total calcium": {
+  "en": "Total calcium",
+  "bn": "মোট ক্যালসিয়াম"
+ },
+ "True sodium when blood glucose is very high (DKA/HHS).": {
+  "en": "True sodium when blood glucose is very high (DKA/HHS).",
+  "bn": "রক্তে গ্লুকোজ খুব বেশি হলে আসল সোডিয়াম (DKA/HHS)।"
+ },
+ "Uncontrolled hypertension (SBP > {0})": {
+  "en": "Uncontrolled hypertension (SBP > 160)",
+  "bn": "অনিয়ন্ত্রিত উচ্চ রক্তচাপ (সিস্টোলিক > ১৬০)"
+ },
+ "Uncorrected gap: -{0} mmol/L": {
+  "en": "Uncorrected gap: -27.5 mmol/L",
+  "bn": "কারেকশন ছাড়া: -27.5 mmol/L"
+ },
+ "Uncorrected gap: {0} mmol/L": {
+  "en": "Uncorrected gap: 68.3 mmol/L",
+  "bn": "কারেকশন ছাড়া: 68.3 mmol/L"
+ },
+ "Under {0}": {
+  "en": "Under 65",
+  "bn": "৬৫-এর নিচে"
+ },
+ "Under {0} years measured standing: {1} cm added.": {
+  "en": "Under 2 years measured standing: 0.7 cm added.",
+  "bn": "২ বছরের কম, দাঁড়িয়ে মাপা: +০.৭ সেমি যোগ করা হয়েছে।"
+ },
+ "Under {0} years, normal GFR is lower and these bands do not apply.": {
+  "en": "Under 2 years, normal GFR is lower and these bands do not apply.",
+  "bn": "২ বছরের কম বয়সে স্বাভাবিক GFR কম থাকে, তাই এই ভাগগুলো খাটে না।"
+ },
+ "Underweight": {
+  "en": "Underweight",
+  "bn": "কম ওজন"
+ },
+ "Unit": {
+  "en": "Unit",
+  "bn": "একক"
+ },
+ "Unreliable with a wide QRS (bundle branch block, paced rhythm) or atrial fibrillation. This does not assess a short QT.": {
+  "en": "Unreliable with a wide QRS (bundle branch block, paced rhythm) or atrial fibrillation. This does not assess a short QT.",
+  "bn": "QRS চওড়া হলে (বান্ডল ব্রাঞ্চ ব্লক, পেসড রিদম) বা অ্যাট্রিয়াল ফিব্রিলেশনে নির্ভরযোগ্য নয়। ছোট QT এখানে যাচাই হয় না।"
+ },
+ "Urea / BUN (leave blank if not done = CRB-{0})": {
+  "en": "Urea / BUN (leave blank if not done = CRB-65)",
+  "bn": "ইউরিয়া / BUN (না করা হলে ফাঁকা রাখুন = CRB-65)"
+ },
+ "US transplant allocation switched to MELD {0} in {1}. This is the classic MELD-Na.": {
+  "en": "US transplant allocation switched to MELD 3.0 in 2023. This is the classic MELD-Na.",
+  "bn": "২০২৩ থেকে যুক্তরাষ্ট্রে ট্রান্সপ্লান্টে MELD 3.0 ব্যবহার হয়। এটি পুরনো MELD-Na।"
+ },
+ "Use isotonic fluid (e.g. {0}% saline with dextrose or balanced solution) for maintenance in children (AAP {1}, NICE NG{2}). Adjust for deficit, losses, renal/heart disease, and neonates.": {
+  "en": "Use isotonic fluid (e.g. 0.9% saline with dextrose or balanced solution) for maintenance in children (AAP 2018, NICE NG29). Adjust for deficit, losses, renal/heart disease, and neonates.",
+  "bn": "শিশুদের মেইনটেন্যান্সে আইসোটোনিক ফ্লুইড দিন (AAP ২০১৮, NICE NG29)। ঘাটতি, ক্ষতি, কিডনি/হার্টের রোগ ও নবজাতকের জন্য আলাদা হিসাব।"
+ },
+ "Used for chemotherapy and some drug doses.": {
+  "en": "Used for chemotherapy and some drug doses.",
+  "bn": "কেমোথেরাপি ও কিছু ওষুধের ডোজে লাগে।"
+ },
+ "Uses actual body weight. In obesity many references use ideal or adjusted weight.": {
+  "en": "Uses actual body weight. In obesity many references use ideal or adjusted weight.",
+  "bn": "এখানে আসল ওজন ধরা হয়েছে। স্থূলতায় অনেক রেফারেন্স আদর্শ বা অ্যাডজাস্টেড ওজন নেয়।"
+ },
+ "Usual cycle length": {
+  "en": "Usual cycle length",
+  "bn": "সাধারণ চক্রের দৈর্ঘ্য"
+ },
+ "Vascular disease (MI, PAD, aortic plaque)": {
+  "en": "Vascular disease (MI, PAD, aortic plaque)",
+  "bn": "রক্তনালীর রোগ (MI, PAD, অ্যাওর্টিক প্লাক)"
+ },
+ "Verbal response": {
+  "en": "Verbal response",
+  "bn": "কথার উত্তর"
+ },
+ "Very tall (rarely a problem; check for endocrine causes)": {
+  "en": "Very tall (rarely a problem; check for endocrine causes)",
+  "bn": "অনেক লম্বা (সাধারণত সমস্যা নয়; হরমোনের কারণ দেখুন)"
+ },
+ "Volume to give": {
+  "en": "Volume to give",
+  "bn": "কত দিতে হবে"
+ },
+ "Wasted": {
+  "en": "Wasted",
+  "bn": "কৃশ"
+ },
+ "Wasting (MAM)": {
+  "en": "Wasting (MAM)",
+  "bn": "কৃশতা (মাঝারি তীব্র অপুষ্টি, MAM)"
+ },
+ "Weight": {
+  "en": "Weight",
+  "bn": "ওজন"
+ },
+ "Weight for height, with WHO and Asian cut-offs.": {
+  "en": "Weight for height, with WHO and Asian cut-offs.",
+  "bn": "উচ্চতা অনুযায়ী ওজন ঠিক আছে কিনা, WHO ও এশীয় কাট-অফ সহ।"
+ },
+ "Weight-for-age": {
+  "en": "Weight-for-age",
+  "bn": "বয়স অনুযায়ী ওজন"
+ },
+ "Weight-for-age (kg). Lines: −{0}, −{1}, {2} (median), +{3}, +{4} SD.": {
+  "en": "Weight-for-age (kg). Lines: −3, −2, 0 (median), +2, +3 SD.",
+  "bn": "বয়স অনুযায়ী ওজন (কেজি)। লাইন: −৩, −২, ০ (মধ্যমা), +২, +৩ SD।"
+ },
+ "Weight-for-length/height": {
+  "en": "Weight-for-length/height",
+  "bn": "দৈর্ঘ্য/উচ্চতা অনুযায়ী ওজন"
+ },
+ "Weight, length/height and BMI against the WHO standards, with MUAC.": {
+  "en": "Weight, length/height and BMI against the WHO standards, with MUAC.",
+  "bn": "ওজন, দৈর্ঘ্য/উচ্চতা ও BMI WHO মানদণ্ডের সাথে তুলনা, MUAC সহ।"
+ },
+ "Wells score for DVT": {
+  "en": "Wells score for DVT",
+  "bn": "DVT-এর জন্য ওয়েলস স্কোর"
+ },
+ "Wells score for PE": {
+  "en": "Wells score for PE",
+  "bn": "PE-এর জন্য ওয়েলস স্কোর"
+ },
+ "Within usual range": {
+  "en": "Within usual range",
+  "bn": "সাধারণ সীমার মধ্যে"
+ },
+ "Works offline after the first visit. Nothing you type leaves your phone.": {
+  "en": "Works offline after the first visit. Nothing you type leaves your phone.",
+  "bn": "একবার খোলার পর ইন্টারনেট ছাড়াও চলে। আপনি যা লেখেন তা ফোনের বাইরে যায় না।"
+ },
+ "years": {
+  "en": "years",
+  "bn": "বছর"
+ },
+ "Yes": {
+  "en": "Yes",
+  "bn": "হ্যাঁ"
+ }
+}

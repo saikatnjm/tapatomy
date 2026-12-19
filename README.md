@@ -37,6 +37,7 @@ node tools/pack_body.mjs out public/data content/defs-fixes.json
 
 - `content/topics-*.json` (except `topics-plain.json`): 81 topic pages (written for this project and fact-checked against StatPearls/NCBI, TeachMeAnatomy, Kenhub and Radiopaedia). Structure names must match the 3D model; the build warns about any that don't.
 
+- `calc/`: 26 clinical calculators served at `/calc/`, with their own build and tests (`node --test calc/test/calcs.test.mjs`). English and Bangla text is inline in `calc/src/`; the other five languages are in `calc/i18n/<lang>.json`, keyed by the English text with numbers replaced by `{0}`, `{1}`… After changing any calculator text run `node calc/tools/strings.mjs` (writes `calc/i18n/keys.json`), translate the new keys, then `node calc/tools/strings.mjs --check`.
 - `content/data-fixes.json`: corrections to the exported 3D data, applied by `build.mjs` to `dist/data/body.json`: wrong body regions, nerve supply (all 139 muscles checked against Gray's, Snell and BD Chaurasia; 50 corrected), misleading names, and definitions to drop (`"def": null`).
 - Quiz: "Find it" (tap), "Name it" (spotter, 4 choices) and "Exam" (20 stations, 60 s each, marks only at the end). Wrong choices never include a parent or branch of the right nerve.
 

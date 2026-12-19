@@ -23,6 +23,10 @@ await esbuild.build({
 });
 fs.copyFileSync(path.join(ROOT, "src/calc.css"), path.join(OUT, "calc.css"));
 fs.copyFileSync(path.join(ROOT, "data/who-growth.json"), path.join(OUT, "who-growth.json"));
+// other-language dictionaries (en and bn are built into calc.js), minified
+fs.mkdirSync(path.join(OUT, "lang"), { recursive: true });
+for (const f of fs.readdirSync(path.join(ROOT, "i18n")).filter((f) => /^[a-z]{2}\.json$/.test(f)))
+  fs.writeFileSync(path.join(OUT, "lang", f), JSON.stringify(JSON.parse(fs.readFileSync(path.join(ROOT, "i18n", f), "utf8"))));
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 function page({ url, title, desc, calcId, body }) {
@@ -55,19 +59,19 @@ ${body}
 const refsHtml = (c) => `<h2>How it's calculated</h2><p class="formula">${esc(c.formula)}</p><h2>References</h2><ol>${c.refs.map((r) => `<li>${esc(r.text)}${r.url ? ` <a href="${esc(r.url)}">${esc(r.url)}</a>` : ""}</li>`).join("")}</ol>`;
 
 // list page
-const listBody = `<h1>Clinical calculators</h1><p>Free offline clinical calculators in English and Bangla (বাংলা). Each one shows its formula and original reference.</p>
+const listBody = `<h1>Clinical calculators</h1><p>Free offline clinical calculators in English, Bangla (বাংলা), Spanish, Portuguese, French, Russian and Turkish. Each one shows its formula and original reference.</p>
 ${Object.entries(CATS).map(([cat, name]) => {
   const items = ALL.filter((c) => c.cat === cat);
   return items.length ? `<h2>${esc(name.en)} · ${esc(name.bn)}</h2><ul>${items.map((c) => `<li><a href="/calc/${c.id}/">${esc(c.title.en)}</a> — ${esc(c.desc.en)}</li>`).join("")}</ul>` : "";
 }).join("\n")}`;
-fs.writeFileSync(path.join(OUT, "index.html"), page({ url: "/calc/", title: "Clinical calculators (eGFR, GCS, NEWS2, CURB-65, CHA₂DS₂-VASc, WHO growth) · Tapatomy", desc: `${ALL.length} free offline clinical calculators in English and Bangla with formulas and original references: eGFR, GCS, NEWS2, CURB-65, CHA₂DS₂-VASc, MELD-Na, WHO child growth z-scores and more.`, body: listBody }));
+fs.writeFileSync(path.join(OUT, "index.html"), page({ url: "/calc/", title: "Clinical calculators (eGFR, GCS, NEWS2, CURB-65, CHA₂DS₂-VASc, WHO growth) · Tapatomy", desc: `${ALL.length} free offline clinical calculators in 7 languages with formulas and original references: eGFR, GCS, NEWS2, CURB-65, CHA₂DS₂-VASc, MELD-Na, WHO child growth z-scores and more.`, body: listBody }));
 
 for (const c of ALL) {
   const dir = path.join(OUT, c.id);
   fs.mkdirSync(dir, { recursive: true });
   const title = `${c.title.en} calculator · ${c.title.bn} · Tapatomy`;
   const body = `<p><a href="/calc/">← All calculators</a></p><h1>${esc(c.title.en)}</h1><p lang="bn">${esc(c.title.bn)}</p><p>${esc(c.desc.en)}</p><p lang="bn">${esc(c.desc.bn)}</p>${refsHtml(c)}<noscript><p>Turn on JavaScript to use the calculator.</p></noscript>`;
-  fs.writeFileSync(path.join(dir, "index.html"), page({ url: `/calc/${c.id}/`, title, desc: `${c.desc.en} Free, offline, English and Bangla, with formula and references.`, calcId: c.id, body }));
+  fs.writeFileSync(path.join(dir, "index.html"), page({ url: `/calc/${c.id}/`, title, desc: `${c.desc.en} Free, offline, in 7 languages, with formula and references.`, calcId: c.id, body }));
 }
 fs.writeFileSync(path.join(OUT, "urls.txt"), ["/calc/", ...ALL.map((c) => `/calc/${c.id}/`)].join("\n") + "\n");
 console.log(`calc: ${ALL.length} calculators → ${path.relative(process.cwd(), OUT)}`);

@@ -1,66 +1,82 @@
 [
-  {
-    "version": "0.3.0",
-    "date": "2026-12-19",
-    "notes": {
-      "en": [
-        "The whole human body: over 1,350 structures, including organs, brain, eye and ear",
-        "Pick a body region: head & neck, thorax, abdomen & pelvis, upper or lower limb",
-        "81 clinical and exam topics in 3D: wrist drop, brachial plexus, cranial nerves, liver segments, skull foramina, dural sinuses, larynx, kidney, thyroid, IM injection sites and more",
-        "Simple or Doctor: everyday words and plain explanations for everyone, full medical terms for students",
-        "New \"Name it\" spotter quiz, like the practical exam, plus a round of your own past mistakes",
-        "New timed spotter exam: 20 stations, one minute each, marks at the end, tap any answer to see it again in 3D",
-        "New clinical calculators (26): eGFR, GCS, NEWS2, CURB-65, child fluids, WHO child growth and more, in English and Bangla",
-        "Corrected 3D data: right body region and nerve supply for every muscle, checked against anatomy textbooks",
-        "Search finds topics too",
-        "Lighter: parts of the body load only when you need them"
-      ],
-      "bn": [
-        "পুরো মানবদেহ: ১৩৫০টার বেশি অংশ, অঙ্গ, মস্তিষ্ক, চোখ আর কান সহ",
-        "শরীরের অংশ বেছে নাও: মাথা ও গলা, বুক, পেট ও পেলভিস, হাত বা পা",
-        "৮১টা ক্লিনিক্যাল আর পরীক্ষার টপিক 3D-তে: wrist drop, brachial plexus, cranial nerves, liver segment, kidney, thyroid, IM injection site আর আরও অনেক",
-        "সহজ বা ডাক্তার মোড: সবার জন্য সহজ ভাষা, শিক্ষার্থীদের জন্য পুরো মেডিকেল শব্দ",
-        "নতুন \"নাম বলো\" স্পটার কুইজ, প্র্যাকটিক্যাল পরীক্ষার মতো, আর নিজের ভুলগুলো আবার অনুশীলন",
-        "নতুন টাইমড স্পটার পরীক্ষা: ২০টা স্টেশন, প্রতিটা ১ মিনিট, শেষে নম্বর, যেকোনো উত্তরে ট্যাপ করে 3D-তে আবার দেখো",
-        "নতুন ক্লিনিক্যাল ক্যালকুলেটর (২৬টা): eGFR, GCS, NEWS2, CURB-65, শিশুর ফ্লুইড, WHO শিশু বৃদ্ধি আর আরও, ইংরেজি আর বাংলায়",
-        "3D ডেটা ঠিক করা হয়েছে: প্রতিটা মাসলের সঠিক অঞ্চল আর নার্ভ সাপ্লাই, অ্যানাটমি বই মিলিয়ে দেখা",
-        "সার্চে টপিকও পাওয়া যায়",
-        "আরও হালকা: যেটুকু দরকার শুধু সেটুকুই লোড হয়"
-      ]
-    }
-  },
-  {
-    "version": "0.2.0",
-    "date": "2026-12-19",
-    "notes": {
-      "en": [
-        "Nerve supply for 48 arm muscles",
-        "Short definitions for every structure",
-        "Nerve-supply questions and hard mode",
-        "Works offline after the first visit",
-        "A page for every structure, plus an index of all 228",
-        "Hover to name a part (desktop)"
-      ],
-      "bn": [
-        "৪৮টা পেশির নার্ভ সাপ্লাই",
-        "প্রতিটা অংশের ছোট বর্ণনা",
-        "নার্ভ সাপ্লাই প্রশ্ন আর হার্ড মোড",
-        "প্রথমবারের পর অফলাইনেও চলে",
-        "প্রতিটা অংশের আলাদা পেজ, আর ২২৮টার তালিকা",
-        "মাউস রাখলেই নাম দেখায় (কম্পিউটারে)"
-      ]
-    }
-  },
-  {
-    "version": "0.1.0",
-    "date": "2026-12-18",
-    "notes": {
-      "en": [
-        "First version: 3D right arm, layers, tap to name, Show me quiz"
-      ],
-      "bn": [
-        "প্রথম ভার্সন: 3D ডান হাত, স্তর, ট্যাপ করে নাম, দেখাও কুইজ"
-      ]
-    }
+ {
+  "version": "0.3.1",
+  "date": "2026-12-19",
+  "notes": {
+   "en": [
+    "Calculators now in all 7 languages: English, Bangla, Spanish, Portuguese, French, Russian and Turkish",
+    "Safer calculators after a medical review: impossible values are refused, and eGFR, QTc, NEWS2, MELD-Na, Child-Pugh and child growth show the caveats doctors need",
+    "Pregnancy and child ages now use your local date"
+   ],
+   "bn": [
+    "ক্যালকুলেটর এখন ৭টি ভাষায়: ইংরেজি, বাংলা, স্প্যানিশ, পর্তুগিজ, ফরাসি, রুশ ও তুর্কি",
+    "চিকিৎসা-রিভিউয়ের পর আরও নিরাপদ: অসম্ভব মান নেয় না, আর eGFR, QTc, NEWS2, MELD-Na, চাইল্ড-পিউ ও শিশুর বৃদ্ধিতে দরকারি সতর্কতা দেখায়",
+    "গর্ভকাল ও শিশুর বয়স এখন আপনার নিজের সময় অনুযায়ী হিসাব হয়"
+   ]
   }
+ },
+ {
+  "version": "0.3.0",
+  "date": "2026-12-19",
+  "notes": {
+   "en": [
+    "The whole human body: over 1,350 structures, including organs, brain, eye and ear",
+    "Pick a body region: head & neck, thorax, abdomen & pelvis, upper or lower limb",
+    "81 clinical and exam topics in 3D: wrist drop, brachial plexus, cranial nerves, liver segments, skull foramina, dural sinuses, larynx, kidney, thyroid, IM injection sites and more",
+    "Simple or Doctor: everyday words and plain explanations for everyone, full medical terms for students",
+    "New \"Name it\" spotter quiz, like the practical exam, plus a round of your own past mistakes",
+    "New timed spotter exam: 20 stations, one minute each, marks at the end, tap any answer to see it again in 3D",
+    "New clinical calculators (26): eGFR, GCS, NEWS2, CURB-65, child fluids, WHO child growth and more, in English and Bangla",
+    "Corrected 3D data: right body region and nerve supply for every muscle, checked against anatomy textbooks",
+    "Search finds topics too",
+    "Lighter: parts of the body load only when you need them"
+   ],
+   "bn": [
+    "পুরো মানবদেহ: ১৩৫০টার বেশি অংশ, অঙ্গ, মস্তিষ্ক, চোখ আর কান সহ",
+    "শরীরের অংশ বেছে নাও: মাথা ও গলা, বুক, পেট ও পেলভিস, হাত বা পা",
+    "৮১টা ক্লিনিক্যাল আর পরীক্ষার টপিক 3D-তে: wrist drop, brachial plexus, cranial nerves, liver segment, kidney, thyroid, IM injection site আর আরও অনেক",
+    "সহজ বা ডাক্তার মোড: সবার জন্য সহজ ভাষা, শিক্ষার্থীদের জন্য পুরো মেডিকেল শব্দ",
+    "নতুন \"নাম বলো\" স্পটার কুইজ, প্র্যাকটিক্যাল পরীক্ষার মতো, আর নিজের ভুলগুলো আবার অনুশীলন",
+    "নতুন টাইমড স্পটার পরীক্ষা: ২০টা স্টেশন, প্রতিটা ১ মিনিট, শেষে নম্বর, যেকোনো উত্তরে ট্যাপ করে 3D-তে আবার দেখো",
+    "নতুন ক্লিনিক্যাল ক্যালকুলেটর (২৬টা): eGFR, GCS, NEWS2, CURB-65, শিশুর ফ্লুইড, WHO শিশু বৃদ্ধি আর আরও, ইংরেজি আর বাংলায়",
+    "3D ডেটা ঠিক করা হয়েছে: প্রতিটা মাসলের সঠিক অঞ্চল আর নার্ভ সাপ্লাই, অ্যানাটমি বই মিলিয়ে দেখা",
+    "সার্চে টপিকও পাওয়া যায়",
+    "আরও হালকা: যেটুকু দরকার শুধু সেটুকুই লোড হয়"
+   ]
+  }
+ },
+ {
+  "version": "0.2.0",
+  "date": "2026-12-19",
+  "notes": {
+   "en": [
+    "Nerve supply for 48 arm muscles",
+    "Short definitions for every structure",
+    "Nerve-supply questions and hard mode",
+    "Works offline after the first visit",
+    "A page for every structure, plus an index of all 228",
+    "Hover to name a part (desktop)"
+   ],
+   "bn": [
+    "৪৮টা পেশির নার্ভ সাপ্লাই",
+    "প্রতিটা অংশের ছোট বর্ণনা",
+    "নার্ভ সাপ্লাই প্রশ্ন আর হার্ড মোড",
+    "প্রথমবারের পর অফলাইনেও চলে",
+    "প্রতিটা অংশের আলাদা পেজ, আর ২২৮টার তালিকা",
+    "মাউস রাখলেই নাম দেখায় (কম্পিউটারে)"
+   ]
+  }
+ },
+ {
+  "version": "0.1.0",
+  "date": "2026-12-18",
+  "notes": {
+   "en": [
+    "First version: 3D right arm, layers, tap to name, Show me quiz"
+   ],
+   "bn": [
+    "প্রথম ভার্সন: 3D ডান হাত, স্তর, ট্যাপ করে নাম, দেখাও কুইজ"
+   ]
+  }
+ }
 ]

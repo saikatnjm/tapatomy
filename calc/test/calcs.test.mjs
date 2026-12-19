@@ -4,7 +4,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { CALCS, ckdEpi2021, cockcroftGault, schwartzBedside, mosteller, bmi, meldNa, news2, qtc, hollidaySegar, pregnancyDates } from "../src/calcs.js";
+import { CALCS, ckdEpi2021, cockcroftGault, schwartzBedside, mosteller, bmi, meldNa, news2, qtc, hollidaySegar, pregnancyDates, localToday } from "../src/calcs.js";
 import { growth, percentile, muac } from "../src/growth.js";
 const W = JSON.parse(fs.readFileSync(new URL("../data/who-growth.json", import.meta.url), "utf8"));
 
@@ -175,4 +175,28 @@ test("review fixes (Fable fact-check 2026-12-19)", () => {
   assert.equal(C.curb65.calc({ urea: 45 * units[0].f }).value, 1);
   // CHA2DS2-VASc always shows the valve caveat
   assert.ok(C.chadsvasc.calc({ age: "<65" }).extra.some((x) => /mitral stenosis/.test(x.en)));
+});
+
+test("fact-check fixes: input checks and caveats", () => {
+  const byId = Object.fromEntries(CALCS.map((c) => [c.id, c]));
+  // MAP refuses systolic ≤ diastolic
+  assert.ok(byId.map.check({ sbp: 60, dbp: 90 }));
+  assert.equal(byId.map.check({ sbp: 120, dbp: 80 }), null);
+  // EDD refuses an LMP more than 44 weeks ago
+  const old = new Date(Date.now() - 400 * 864e5).toISOString().slice(0, 10);
+  assert.ok(Number.isNaN(byId.edd.calc({ lmp: old, cycle: 28 }).value));
+  // local date is a plain YYYY-MM-DD
+  assert.match(localToday(), /^\d{4}-\d{2}-\d{2}$/);
+  // eGFR below 60 carries the 3-month and stable-creatinine notes
+  const e = byId.egfr.calc({ scr: 2, age: 60, sex: "m" });
+  assert.equal(e.extra.length, 2);
+  assert.match(e.extra[0].en, /3 months/);
+  // every input has a range, so the UI can block impossible values
+  for (const c of CALCS) for (const i of c.inputs) if (i.type === "num") assert.ok(i.min < i.max, `${c.id}.${i.id}`);
+});
+
+test("every other-language file covers every text, with the same number placeholders", async () => {
+  const { execFileSync } = await import("node:child_process");
+  const { fileURLToPath } = await import("node:url");
+  execFileSync(process.execPath, [fileURLToPath(new URL("../tools/strings.mjs", import.meta.url)), "--check"], { stdio: "pipe" });
 });
