@@ -10,7 +10,6 @@ import { encodeLead } from "../src/codec.js";
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const SRC = process.argv[2];
-if (!SRC || !fs.existsSync(path.join(SRC, "ludb.csv"))) { console.error("usage: node ecg/tools/import-ludb.mjs <LUDB folder>"); process.exit(1); }
 const LEADS = ["i", "ii", "iii", "avr", "avl", "avf", "v1", "v2", "v3", "v4", "v5", "v6"];
 
 /** Header: per-signal gain and baseline (ADC units per mV, ADC value of 0 mV). */
@@ -27,13 +26,18 @@ function readHeader(id) {
   return { nsig, fs: fs_, n, sigs };
 }
 
-/** Format 16: little-endian int16, signals interleaved. Returns µV per lead. */
+/**
+ * Format 16: little-endian int16, signals interleaved. Returns raw counts minus baseline, per lead.
+ * The header gives every lead its own gain (equal to that lead's peak-to-peak count), which would scale each lead
+ * to exactly 1 mV. The raw counts share one scale (III = II − I to within 1 count in all 200 records), so we keep
+ * them and treat 1000 counts as about 1 mV: the absolute unit is not documented, heights are approximate.
+ */
 function readSignals(id, hd) {
   const buf = fs.readFileSync(path.join(SRC, "data", `${id}.dat`));
   const out = hd.sigs.map(() => new Int16Array(hd.n));
   for (let t = 0; t < hd.n; t++) for (let s = 0; s < hd.nsig; s++) {
     const adc = buf.readInt16LE((t * hd.nsig + s) * 2);
-    out[s][t] = Math.round(((adc - hd.sigs[s].baseline) / hd.sigs[s].gain) * 1000);
+    out[s][t] = adc - hd.sigs[s].baseline;
   }
   return out;
 }
@@ -117,6 +121,7 @@ function parseCsv(text) {
 const COLS = { conduction: "Conduction abnormalities", ectopic: "Extrasystolies", hypertrophy: "Hypertrophies", pacing: "Cardiac pacing", ischemia: "Ischemia", repol: "Non-specific repolarization abnormalities", other: "Other states" };
 
 if (process.argv[1] && import.meta.url.endsWith(path.basename(process.argv[1]))) {
+  if (!SRC || !fs.existsSync(path.join(SRC, "ludb.csv"))) { console.error("usage: node ecg/tools/import-ludb.mjs <LUDB folder>"); process.exit(1); }
   const rows = parseCsv(fs.readFileSync(path.join(SRC, "ludb.csv"), "utf8"));
   fs.rmSync(path.join(ROOT, "data"), { recursive: true, force: true });
   fs.mkdirSync(path.join(ROOT, "data", "rec"), { recursive: true });
@@ -132,7 +137,7 @@ if (process.argv[1] && import.meta.url.endsWith(path.basename(process.argv[1])))
       const f = path.join(SRC, "data", `${id}.${lead}`);
       marks[lead] = fs.existsSync(f) ? waves(readAnnotations(f)) : [];
     }
-    // 5 µV steps = 0.05 mm at 10 mm/mV: invisible on paper, and it halves the size
+    // 5-count steps (about 5 µV = 0.05 mm at 10 mm/mV): invisible on paper, and it halves the size
     const UNIT = 5;
     const rec = { id, fs: hd.fs, n: hd.n, unit: UNIT, leads: LEADS, sig: sig.map((s) => encodeLead(s.map((v) => Math.round(v / UNIT)))), marks };
     const json = JSON.stringify(rec);

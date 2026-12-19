@@ -11,7 +11,7 @@ const CONDUCTION = {
 };
 const HYPER = {
   "left ventricular hypertrophy": "lvh", "right ventricular hypertrophy": "rvh", "left atrial hypertrophy": "lae", "right atrial hypertrophy": "rae",
-  "right atrial overload": "rae", "left ventricular overload": "lvo", "left atrial overload": "lao",
+  "right atrial overload": "rao", "left ventricular overload": "lvo", "left atrial overload": "lao",
 };
 
 /** One LUDB index entry → { rhythm: [keys], findings: [keys] } (findings sorted, no duplicates). */
@@ -20,7 +20,9 @@ export function labelKeys(e) {
   const f = new Set();
   for (const s of e.conduction || []) { const k = CONDUCTION[s.toLowerCase()]; if (k) f.add(k); }
   for (const s of e.ectopic || []) { if (/^ventricular extrasystole/i.test(s)) f.add("pvc"); else if (/^atrial extrasystole/i.test(s)) f.add("pac"); }
-  if ((e.pacing || []).length) f.add("paced");
+  // "Pacemaker presence, undefined" only says a device is there, not that this strip is paced
+  for (const s of e.pacing || []) f.add(/pacing|p-synchrony/i.test(s) ? "paced" : "pm");
+  if (f.has("paced")) f.delete("pm");
   for (const s of e.ischemia || []) {
     if (/^stemi/i.test(s)) f.add("stemi");
     else if (/^ischemia/i.test(s)) f.add("isch");
@@ -41,7 +43,8 @@ export const FILTERS = ["sr", "sb", "st", "sa", "af", "afl", "avb1", "avb3", "rb
 export const has = (e, key) => { const k = labelKeys(e); return k.rhythm.includes(key) || k.findings.includes(key); };
 
 // Quiz: rhythm questions use these rhythms; finding questions use findings that are clear on a 10 s ECG.
-export const QUIZ_RHYTHMS = ["sr", "sb", "st", "sa", "af", "afl"];
+// no "st": LUDB labels sinus tachycardia from 90/min (Russian convention), the page teaches above 100/min
+export const QUIZ_RHYTHMS = ["sr", "sb", "sa", "af", "afl"];
 export const QUIZ_FINDINGS = ["avb1", "avb3", "rbbb", "lbbb", "lafb", "pvc", "paced", "stemi"];
 
 /**

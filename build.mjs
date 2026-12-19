@@ -29,6 +29,9 @@ fs.cpSync("repos/dist/repos", "dist/repos", { recursive: true });
 // private DICOM scan viewer (scan/, own build) served at /scan/
 execFileSync(process.execPath, ["scan/build.mjs"], { stdio: "inherit" });
 fs.cpSync("scan/dist/scan", "dist/scan", { recursive: true });
+// ECG trainer (ecg/, own build, 200 LUDB records) served at /ecg/
+execFileSync(process.execPath, ["ecg/build.mjs"], { stdio: "inherit" });
+fs.cpSync("ecg/dist/ecg", "dist/ecg", { recursive: true });
 
 // corrections to the exported 3D data (wrong regions, nerve supply, names): content/data-fixes.json
 {
@@ -164,6 +167,7 @@ function buildPages() {
   for (const u of fs.readFileSync("calc/dist/calc/urls.txt", "utf8").split("\n").filter(Boolean)) urls.push(`${SITE}${u}`);
   for (const u of fs.readFileSync("repos/dist/repos/urls.txt", "utf8").split("\n").filter(Boolean)) urls.push(`${SITE}${u}`);
   for (const u of fs.readFileSync("scan/dist/scan/urls.txt", "utf8").split("\n").filter(Boolean)) urls.push(`${SITE}${u}`);
+  for (const u of fs.readFileSync("ecg/dist/ecg/urls.txt", "utf8").split("\n").filter(Boolean)) urls.push(`${SITE}${u}`);
   // ---- one page per structure ----
   for (const s of list) {
     const d = defs[s.id];
@@ -318,7 +322,7 @@ function versionData() {
 
 function stampServiceWorker(v) {
   // Core = what the first screen needs. Other layers (organs, brain, skin) and definitions are cached when first used.
-  const core = ["/", "/app.js", "/style.css", "/palette.css", "/icon.svg", "/icon-192.png", "/manifest.webmanifest", "/data/body.json", "/data/topics.json", "/calc/", "/calc/calc.js", "/calc/calc.css", "/repos/", "/repos/repos.js", "/repos/repos.css", "/repos/repos.json", "/scan/", "/scan/scan.js", "/scan/scan.css",
+  const core = ["/", "/app.js", "/style.css", "/palette.css", "/icon.svg", "/icon-192.png", "/manifest.webmanifest", "/data/body.json", "/data/topics.json", "/calc/", "/calc/calc.js", "/calc/calc.css", "/repos/", "/repos/repos.js", "/repos/repos.css", "/repos/repos.json", "/scan/", "/scan/scan.js", "/scan/scan.css", "/ecg/", "/ecg/ecg.js", "/ecg/ecg.css", "/ecg/data/index.json",
     `/data/mesh-bone.${v}.bin`, `/data/mesh-muscle.${v}.bin`, `/data/mesh-artery.${v}.bin`, `/data/mesh-vein.${v}.bin`, `/data/tube.${v}.bin`];
   // hash every built file: any content change (e.g. a corrected topic page) gives a new version and update prompt
   const h = crypto.createHash("sha256");

@@ -11,7 +11,7 @@ export default {
   regionLabel: "Vücut bölgesi",
   loadingLayer: "Yükleniyor…",
   topicsNav: "Klinik ve sınav konuları",
-  topicsShort: "Konular", calcShort: "Hesaplayıcılar", reposShort: "Depolar", scanShort: "Görüntü görüntüleyici", installMsg: "Tapatomy'yi yükleyin: çevrimdışı çalışır, uygulama gibi açılır", installGo: "Yükle", installIos: "Yüklemek için: Paylaş'a, ardından «Ana Ekrana Ekle»ye dokunun", menuInstall: "Uygulamayı yükle",
+  topicsShort: "Konular", calcShort: "Hesaplayıcılar", reposShort: "Depolar", scanShort: "Görüntü görüntüleyici", ecgShort: "EKG eğitimi", installMsg: "Tapatomy'yi yükleyin: çevrimdışı çalışır, uygulama gibi açılır", installGo: "Yükle", installIos: "Yüklemek için: Paylaş'a, ardından «Ana Ekrana Ekle»ye dokunun", menuInstall: "Uygulamayı yükle",
   popular: "Popüler konular",
   levelSimple: "Basit", levelDoctor: "Hekim",
   searchSimple: "Ara: collarbone, heart, knee…",

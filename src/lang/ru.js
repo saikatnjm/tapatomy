@@ -11,7 +11,7 @@ export default {
   regionLabel: "Область тела",
   loadingLayer: "Загрузка…",
   topicsNav: "Клинические и экзаменационные темы",
-  topicsShort: "Темы", calcShort: "Калькуляторы", reposShort: "Репозитории", scanShort: "Просмотр снимков", installMsg: "Установите Tapatomy: работает офлайн и открывается как приложение", installGo: "Установить", installIos: "Чтобы установить: нажмите «Поделиться», затем «На экран „Домой“»", menuInstall: "Установить приложение",
+  topicsShort: "Темы", calcShort: "Калькуляторы", reposShort: "Репозитории", scanShort: "Просмотр снимков", ecgShort: "Тренажёр ЭКГ", installMsg: "Установите Tapatomy: работает офлайн и открывается как приложение", installGo: "Установить", installIos: "Чтобы установить: нажмите «Поделиться», затем «На экран „Домой“»", menuInstall: "Установить приложение",
   popular: "Популярные темы",
   levelSimple: "Просто", levelDoctor: "Врач",
   searchSimple: "Поиск: collarbone, heart, knee…",

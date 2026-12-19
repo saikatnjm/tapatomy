@@ -11,7 +11,7 @@ export default {
   regionLabel: "Región del cuerpo",
   loadingLayer: "Cargando…",
   topicsNav: "Temas clínicos y de examen",
-  topicsShort: "Temas", calcShort: "Calculadoras", reposShort: "Repositorios", scanShort: "Visor de imágenes", installMsg: "Instala Tapatomy: funciona sin conexión y se abre como una app", installGo: "Instalar", installIos: "Para instalar: toca Compartir y luego «Añadir a pantalla de inicio»", menuInstall: "Instalar app",
+  topicsShort: "Temas", calcShort: "Calculadoras", reposShort: "Repositorios", scanShort: "Visor de imágenes", ecgShort: "Entrenador de ECG", installMsg: "Instala Tapatomy: funciona sin conexión y se abre como una app", installGo: "Instalar", installIos: "Para instalar: toca Compartir y luego «Añadir a pantalla de inicio»", menuInstall: "Instalar app",
   popular: "Temas populares",
   levelSimple: "Sencillo", levelDoctor: "Médico",
   searchSimple: "Buscar: collarbone, heart, knee…",
