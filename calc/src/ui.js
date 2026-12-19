@@ -74,7 +74,7 @@ function footer() {
     h("p", { class: "links small" },
       h("a", { href: "/" }, "Tapatomy 3D"),
       h("a", { href: "/topics/" }, L(UI.topics)),
-      h("a", { href: "https://github.com/saikatnjm/tapatomy" }, "⭐ Star on GitHub"),
+      h("a", { href: "/about/" }, L(UI.about)),
       h("a", { href: "https://buymeacoffee.com/njmsaikat" }, "☕ Buy me a coffee")));
 }
 

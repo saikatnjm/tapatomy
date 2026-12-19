@@ -1,0 +1,24 @@
+name: Medical content error
+description: A wrong name, nerve supply, position, definition or topic text
+labels: ["content"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Page or structure
+      placeholder: https://tapatomy.pages.dev/a/median-nerve/
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong, and what is correct?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Textbook and page, or a link (StatPearls, Radiopaedia, Kenhub, TeachMeAnatomy, NHS...)
+    validations:
+      required: true

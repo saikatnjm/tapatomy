@@ -91,7 +91,7 @@ const COLOR = { skin: "#d9a58a", muscle: "#c0544b", organ: "#c98a6b", brain: "#e
 const REGION = { head_neck: "Head & neck", thorax: "Thorax", abdomen_pelvis: "Abdomen & pelvis", upper_limb: "Upper limb", lower_limb: "Lower limb" };
 const KIND = { injury: "Nerve injury", procedure: "Procedure anatomy", region: "Region & contents", list: "Exam list" };
 const KIND_PLURAL = { injury: "Nerve injuries", procedure: "Procedure anatomy", region: "Regions, spaces & systems", list: "Exam lists" };
-const FOOT = `<footer class="foot"><span class="muted small">For learning only. Not for diagnosis. · 3D data: Z-Anatomy (CC BY-SA 4.0), BodyParts3D © DBCLS (CC BY 4.0) · Text: Wikipedia (CC BY-SA 3.0) · Female organs: HuBMAP HRA (CC BY 4.0)</span><span class="links"><a href="/topics/">Topics</a><a href="/a/">All structures</a><a href="https://github.com/saikatnjm/tapatomy">⭐ Star on GitHub</a><a href="https://buymeacoffee.com/njmsaikat">☕ Buy me a coffee</a></span></footer>`;
+const FOOT = `<footer class="foot"><span class="muted small">For learning only. Not for diagnosis.</span><span class="links"><a href="/topics/">Topics</a><a href="/a/">All structures</a><a href="/about/">About</a><a href="https://buymeacoffee.com/njmsaikat">☕ Buy me a coffee</a></span></footer>`;
 
 function titleFor(s) {
   const what = {
@@ -309,6 +309,29 @@ function buildPages() {
     `${SITE}/topics/`, "Clinical & exam topics in 3D",
     "Each topic opens the 3D body with the right structures lit up: the injured nerve, the paralysed muscles, the contents of a space. Short notes, mnemonics and the questions examiners ask.",
     kinds.join("")));
+
+  // ---- /about/: everything about the project (credits, licences, open source) lives here, not on the main screen ----
+  const ext = (href, text) => `<a href="${href}" target="_blank" rel="noopener">${text}</a>`;
+  fs.mkdirSync("dist/about", { recursive: true });
+  fs.writeFileSync("dist/about/index.html", page(
+    "About Tapatomy: free open-source 3D anatomy, credits and licences",
+    "Tapatomy is a free, open-source 3D anatomy atlas for students, doctors and everyone. Where the 3D models and texts come from, and their licences.",
+    `${SITE}/about/`, "About Tapatomy",
+    "A free, light 3D atlas of the whole human body for medical students, doctors and everyone curious. It works on any phone, offline after the first visit, with no account and no ads.",
+    `<section><h2>For learning only</h2><p>Tapatomy is a study aid. It is not for diagnosis or treatment. If something looks wrong, please ${ext("https://github.com/saikatnjm/tapatomy/issues/new?template=content-error.yml", "tell us")} and every report is checked against a textbook source.</p></section>
+<section><h2>The body models</h2><p>The skeleton, muscles, organs, brain, vessels, nerves and skin are the ${ext("https://github.com/Z-Anatomy/Models-of-human-anatomy", "Z-Anatomy")} model of an adult man. The female body adds breasts, uterus, cervix, uterine tubes, ovaries and bladder from the ${ext("https://humanatlas.io", "HuBMAP Human Reference Atlas")}, fitted to the same skeleton; its bones, muscles, nerves and vessels stay those of the male model.</p></section>
+<section><h2>Credits and licences</h2><ul>
+<li>3D anatomy: ${ext("https://github.com/Z-Anatomy/Models-of-human-anatomy", "Z-Anatomy")}, ${ext("https://creativecommons.org/licenses/by-sa/4.0/", "CC BY-SA 4.0")}, based on ${ext("https://dbarchive.biosciencedbc.jp/en/bodyparts3d/", "BodyParts3D")} © DBCLS, ${ext("https://creativecommons.org/licenses/by/4.0/", "CC BY 4.0")}. Tapatomy's processed 3D data is shared under CC BY-SA 4.0.</li>
+<li>Female organs: ${ext("https://humanatlas.io", "HuBMAP Human Reference Atlas")} (NIH Common Fund HuBMAP), ${ext("https://creativecommons.org/licenses/by/4.0/", "CC BY 4.0")}.</li>
+<li>Definitions: Wikipedia via Z-Anatomy, ${ext("https://creativecommons.org/licenses/by-sa/3.0/", "CC BY-SA 3.0")}; each structure page links to its article.</li>
+<li>Topics and plain-language texts: written for Tapatomy and fact-checked, CC BY-SA 4.0.</li>
+<li>ECG trainer: ${ext("https://physionet.org/content/ludb/1.0.1/", "LUDB")} (Kalyakulina et al., IEEE Access 2020) via PhysioNet, ${ext("https://opendatacommons.org/licenses/by/1-0/", "ODC-By 1.0")}.</li>
+<li>Software: three.js, meshoptimizer, fflate, dicom-parser (MIT) and Tesseract.js (Apache-2.0).</li>
+</ul></section>
+<section><h2>Open source</h2><p>Tapatomy's code is free under the MIT licence. Anyone can read it, reuse it or help improve it on ${ext("https://github.com/saikatnjm/tapatomy", "GitHub")}. ${ext("https://github.com/saikatnjm/tapatomy", "⭐ Star the project")} if it helps you.</p>
+<p>For developers: <a href="/repos/">Open medical repos</a>, free medical code and data projects checked for reuse.</p></section>
+<section><h2>Support</h2><p>Tapatomy is free and has no ads. If you want to help keep it running: ${ext("https://buymeacoffee.com/njmsaikat", "☕ Buy me a coffee")}.</p></section>`));
+  urls.push(`${SITE}/about/`);
 
   fs.writeFileSync("dist/index.html", tpl.replace("<!--HEAD-->", `<link rel="canonical" href="${SITE}/">`));
   const today = new Date().toISOString().slice(0, 10);

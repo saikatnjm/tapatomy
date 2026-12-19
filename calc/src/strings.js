@@ -34,6 +34,7 @@ export const UI = {
   copy: { en: "Copy result", bn: "ফলাফল কপি" },
   copied: { en: "Copied", bn: "কপি হয়েছে" },
   topics: { en: "Topics", bn: "টপিক" },
+  about: { en: "About", bn: "পরিচিতি" },
   language: { en: "Language", bn: "ভাষা" },
   unit: { en: "Unit", bn: "একক" },
   theme: { en: "Theme", bn: "থিম" },

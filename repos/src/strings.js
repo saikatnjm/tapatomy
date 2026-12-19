@@ -104,6 +104,7 @@ export const UI = {
   usedBy: { en: "Used in Tapatomy", bn: "Tapatomy-তে ব্যবহার", es: "Uso en Tapatomy", pt: "Uso no Tapatomy", fr: "Utilisation dans Tapatomy", ru: "Использование в Tapatomy", tr: "Tapatomy'de kullanımı" },
   openFeature: { en: "Open", bn: "খোলো", es: "Abrir", pt: "Abrir", fr: "Ouvrir", ru: "Открыть", tr: "Aç" },
   topics: { en: "Topics", bn: "টপিক", es: "Temas", pt: "Temas", fr: "Thèmes", ru: "Темы", tr: "Konular" },
+  about: { en: "About", bn: "পরিচিতি", es: "Acerca de", pt: "Sobre", fr: "À propos", ru: "О проекте", tr: "Hakkında" },
   calcs: { en: "Calculators", bn: "ক্যালকুলেটর", es: "Calculadoras", pt: "Calculadoras", fr: "Calculateurs", ru: "Калькуляторы", tr: "Hesaplayıcılar" },
   language: { en: "Language", bn: "ভাষা", es: "Idioma", pt: "Idioma", fr: "Langue", ru: "Язык", tr: "Dil" },
   theme: { en: "Theme", bn: "থিম", es: "Tema visual", pt: "Tema visual", fr: "Thème visuel", ru: "Оформление", tr: "Tema" },

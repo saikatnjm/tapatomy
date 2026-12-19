@@ -1,0 +1,10 @@
+name: Idea
+description: Suggest a feature, topic or structure
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help, and who is it for?
+    validations:
+      required: true

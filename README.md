@@ -1,5 +1,9 @@
 # Tapatomy
 
+[![Code: MIT](https://img.shields.io/badge/code-MIT-blue)](LICENSE) [![Data: CC BY-SA 4.0](https://img.shields.io/badge/3D%20data-CC%20BY--SA%204.0-lightgrey)](CREDITS.md) [![Live](https://img.shields.io/badge/live-tapatomy.pages.dev-f5c518)](https://tapatomy.pages.dev)
+
+**Live: [tapatomy.pages.dev](https://tapatomy.pages.dev)** · [Credits](CREDITS.md) · [Contributing](CONTRIBUTING.md) · [Report a medical mistake](https://github.com/saikatnjm/tapatomy/issues/new?template=content-error.yml)
+
 Free, very light, interactive 3D anatomy of the **whole human body** in the browser. Peel it layer by layer (skin, muscles, organs, brain & senses, arteries, veins, nerves, bones), pick a region, tap any structure to see its name, nerve supply and a short definition. **Topics** show clinical and exam anatomy on the 3D body: nerve injuries (the injured nerve in teal, the paralysed muscles in red), regions and their contents, exam lists, and procedure anatomy. Test yourself with **Show me**, a viva-style quiz with a daily challenge and hard mode. English and Bangla UI.
 
 ## How light it is
@@ -56,13 +60,15 @@ node tools/pack_body.mjs out public/data content/defs-fixes.json
 - `/a/<slug>/` (e.g. `/a/median-nerve/`): one indexable page per structure, generated at build time with its title, description, nerve supply, definition and related links already in the HTML. The 3D app then takes over on the same page. `/a/` lists all structures; `sitemap.xml` and `robots.txt` are generated too.
 - `/#daily` starts today's challenge (the same questions for everyone on the same UTC day).
 - **Offline**: a service worker caches the app and first-screen data on the first visit; other layers are cached the first time they are used.
-- **Updates are the user's choice**: a new version waits until the user taps **Update now** in the prompt, which shows the notes from `public/changelog.json`. "Check for updates" in the footer looks on demand. Nothing updates by itself. Add a changelog entry and bump `package.json` for each release.
+- **Updates are the user's choice**: a new version waits until the user taps **Update now** in the prompt, which shows the notes from `public/changelog.json`. "Check for updates" in the menu looks on demand. Nothing updates by itself. Add a changelog entry and bump `package.json` for each release.
 - `npm run build -- --preview` serves the production build on :5178 to test this.
 
-## Licences
+## Open source, credits and licences
 
-- **3D data** (`public/data/`): derived from [Z-Anatomy](https://github.com/Z-Anatomy/Models-of-human-anatomy) (CC BY-SA 4.0), which is based on [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/) © The Database Center for Life Science (CC BY 4.0). The derived data in this repo is shared under **CC BY-SA 4.0**.
-- **Definitions** (`defs.json.gz`): from Wikipedia via Z-Anatomy (CC BY-SA 3.0), each linked to its source article.
-- **Code**: MIT.
+- **Code**: [MIT](LICENSE).
+- **3D data** (`public/data/`): derived from [Z-Anatomy](https://github.com/Z-Anatomy/Models-of-human-anatomy) (CC BY-SA 4.0), based on [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/) © DBCLS (CC BY 4.0); female organs from the [HuBMAP Human Reference Atlas](https://humanatlas.io) (CC BY 4.0). The processed data is shared under **CC BY-SA 4.0**.
+- **Texts**: definitions from Wikipedia via Z-Anatomy (CC BY-SA 3.0); topics and plain-language texts written for Tapatomy (CC BY-SA 4.0).
+- Full list with datasets and libraries: [CREDITS.md](CREDITS.md). On the website, credits live on the About page (`/about/`) so the main screen stays clean.
+- Help is welcome: see [CONTRIBUTING.md](CONTRIBUTING.md), the [Code of Conduct](CODE_OF_CONDUCT.md) and [SECURITY.md](SECURITY.md).
 
 For learning only. Not for diagnosis.

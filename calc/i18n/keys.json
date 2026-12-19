@@ -335,6 +335,10 @@
   "en": "Abnormal renal function (dialysis, transplant, Cr ≥ 2.26 mg/dL / 200 µmol/L)",
   "bn": "কিডনির সমস্যা (ডায়ালাইসিস, ট্রান্সপ্লান্ট, Cr ≥ ২.২৬ mg/dL)"
  },
+ "About": {
+  "en": "About",
+  "bn": "পরিচিতি"
+ },
  "Active cancer (treatment within {0} months or palliative)": {
   "en": "Active cancer (treatment within 6 months or palliative)",
   "bn": "সক্রিয় ক্যানসার (৬ মাসের মধ্যে চিকিৎসা বা প্যালিয়েটিভ)"

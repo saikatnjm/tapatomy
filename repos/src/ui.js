@@ -80,7 +80,7 @@ function footer() {
       h("a", { href: "/" }, "Tapatomy 3D"),
       h("a", { href: "/topics/" }, T(UI.topics)),
       h("a", { href: "/calc/" }, T(UI.calcs)),
-      h("a", { href: "https://github.com/saikatnjm/tapatomy" }, "⭐ Star on GitHub"),
+      h("a", { href: "/about/" }, T(UI.about)),
       h("a", { href: "https://buymeacoffee.com/njmsaikat" }, "☕ Buy me a coffee")));
 }
 
