@@ -1,0 +1,40 @@
+[
+  {
+    "repo": "Z-Anatomy/Models-of-human-anatomy",
+    "feature": { "en": "3D body", "bn": "৩ডি শরীর" },
+    "url": "/",
+    "what": { "en": "The whole-body 3D models, layers and structure names (CC BY-SA 4.0). Tapatomy's derived 3D data is shared under the same licence.", "bn": "পুরো শরীরের ৩ডি মডেল, লেয়ার আর অংশের নাম (CC BY-SA 4.0)। Tapatomy-র বানানো ৩ডি ডেটাও একই লাইসেন্সে শেয়ার করা।" }
+  },
+  {
+    "repo": "Kevin-Mattheus-Moerman/BodyParts3D",
+    "feature": { "en": "3D body", "bn": "৩ডি শরীর" },
+    "url": "/",
+    "what": { "en": "Mirror of BodyParts3D © DBCLS (CC BY 4.0), the meshes Z-Anatomy is built on.", "bn": "BodyParts3D © DBCLS (CC BY 4.0)-এর কপি; Z-Anatomy এই মেশগুলোর ওপর বানানো।" }
+  },
+  {
+    "repo": "WorldHealthOrganization/anthro",
+    "feature": { "en": "Child growth calculator", "bn": "শিশুর বৃদ্ধি ক্যালকুলেটর" },
+    "url": "/calc/growth/",
+    "what": { "en": "The daily WHO Child Growth Standards tables (LMS values) for weight, length/height and BMI z-scores. The repo's code is GPL-3.0; the tables are WHO's published standards.", "bn": "ওজন, দৈর্ঘ্য/উচ্চতা আর BMI z-score-এর জন্য WHO চাইল্ড গ্রোথ স্ট্যান্ডার্ডের দৈনিক টেবিল (LMS)। রিপোর কোড GPL-3.0; টেবিলগুলো WHO-র প্রকাশিত স্ট্যান্ডার্ড।" }
+  },
+  {
+    "repo": "cornerstonejs/dicomParser",
+    "feature": { "en": "Scan viewer", "bn": "স্ক্যান ভিউয়ার" },
+    "url": "/scan/",
+    "what": { "en": "Reads the DICOM files from a hospital CD, in the browser (MIT).", "bn": "হাসপাতালের সিডির DICOM ফাইল ব্রাউজারেই পড়ে (MIT)।" },
+    "add": {
+      "cat": "imaging",
+      "about": "Lightweight JavaScript DICOM parser for browsers and Node (used by Cornerstone and OHIF)",
+      "lic": "MIT",
+      "reuse": "OK",
+      "note": "MIT (LICENSE file, © Chris Hafey)",
+      "format": "JavaScript library (npm dicom-parser)"
+    }
+  },
+  {
+    "repo": "OHIF/Viewers",
+    "feature": { "en": "Scan viewer", "bn": "স্ক্যান ভিউয়ার" },
+    "url": "/scan/",
+    "what": { "en": "The model for how a web DICOM viewer should work (no code copied).", "bn": "ওয়েব DICOM ভিউয়ার কেমন হওয়া উচিত তার আদর্শ (কোড কপি করা হয়নি)।" }
+  }
+]

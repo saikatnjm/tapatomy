@@ -106,3 +106,15 @@ test("distance uses pixel spacing", () => {
   assert.equal(distanceMm(h, { x: 0, y: 0 }, { x: 30, y: 40 }), 25);
   assert.equal(distanceMm(items.find((x) => x.h.series.modality === "US").h, { x: 0, y: 0 }, { x: 1, y: 1 }), null);
 });
+
+test("bare implicit-VR dataset without preamble (old CDs) still opens", () => {
+  const els = [["00080060", Buffer.from("CT")], ["00280002", u16(1)], ["00280004", Buffer.from("MONOCHROME2 ")], ["00280010", u16(4)], ["00280011", u16(4)],
+    ["00280100", u16(16)], ["00280101", u16(16)], ["00280103", u16(0)], ["7FE00010", Buffer.from(new Uint16Array(16).map((_, i) => i * 10).buffer)]];
+  const buf = Buffer.concat(els.map(([t, v]) => { const hd = Buffer.alloc(8); hd.writeUInt16LE(parseInt(t.slice(0, 4), 16), 0); hd.writeUInt16LE(parseInt(t.slice(4), 16), 2); hd.writeUInt32LE(v.length, 4); return Buffer.concat([hd, v]); }));
+  const h = readHeader(new Uint8Array(buf));
+  assert.ok(h);
+  assert.equal(h.series.modality, "CT");
+  assert.equal(framePixels(h).data[15], 150);
+  assert.equal(readHeader(new Uint8Array(Buffer.alloc(400, 7))), null); // random bytes are not an image
+});
+function u16(v) { const b = Buffer.alloc(2); b.writeUInt16LE(v); return b; }

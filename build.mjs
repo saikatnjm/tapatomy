@@ -26,6 +26,9 @@ fs.cpSync("calc/dist/calc", "dist/calc", { recursive: true });
 // open medical repos directory (repos/, own build) served at /repos/
 execFileSync(process.execPath, ["repos/build.mjs"], { stdio: "inherit" });
 fs.cpSync("repos/dist/repos", "dist/repos", { recursive: true });
+// private DICOM scan viewer (scan/, own build) served at /scan/
+execFileSync(process.execPath, ["scan/build.mjs"], { stdio: "inherit" });
+fs.cpSync("scan/dist/scan", "dist/scan", { recursive: true });
 
 // corrections to the exported 3D data (wrong regions, nerve supply, names): content/data-fixes.json
 {
@@ -160,6 +163,7 @@ function buildPages() {
   const urls = [`${SITE}/`, `${SITE}/a/`, `${SITE}/topics/`];
   for (const u of fs.readFileSync("calc/dist/calc/urls.txt", "utf8").split("\n").filter(Boolean)) urls.push(`${SITE}${u}`);
   for (const u of fs.readFileSync("repos/dist/repos/urls.txt", "utf8").split("\n").filter(Boolean)) urls.push(`${SITE}${u}`);
+  for (const u of fs.readFileSync("scan/dist/scan/urls.txt", "utf8").split("\n").filter(Boolean)) urls.push(`${SITE}${u}`);
   // ---- one page per structure ----
   for (const s of list) {
     const d = defs[s.id];
@@ -314,7 +318,7 @@ function versionData() {
 
 function stampServiceWorker(v) {
   // Core = what the first screen needs. Other layers (organs, brain, skin) and definitions are cached when first used.
-  const core = ["/", "/app.js", "/style.css", "/palette.css", "/icon.svg", "/manifest.webmanifest", "/data/body.json", "/data/topics.json", "/calc/", "/calc/calc.js", "/calc/calc.css", "/repos/", "/repos/repos.js", "/repos/repos.css", "/repos/repos.json",
+  const core = ["/", "/app.js", "/style.css", "/palette.css", "/icon.svg", "/manifest.webmanifest", "/data/body.json", "/data/topics.json", "/calc/", "/calc/calc.js", "/calc/calc.css", "/repos/", "/repos/repos.js", "/repos/repos.css", "/repos/repos.json", "/scan/", "/scan/scan.js", "/scan/scan.css",
     `/data/mesh-bone.${v}.bin`, `/data/mesh-muscle.${v}.bin`, `/data/mesh-artery.${v}.bin`, `/data/mesh-vein.${v}.bin`, `/data/tube.${v}.bin`];
   // hash every built file: any content change (e.g. a corrected topic page) gives a new version and update prompt
   const h = crypto.createHash("sha256");

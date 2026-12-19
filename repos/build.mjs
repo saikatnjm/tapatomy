@@ -97,11 +97,12 @@ for (const r of REPOS) {
 <h1>${esc(owner)}/${esc(name)}</h1>
 <p>${esc(r.about)}</p>
 <p><a href="https://github.com/${esc(r.repo)}" rel="noopener">${esc(UI.open.en)}</a></p>
+${r.used ? `<h2>${esc(UI.usedBy.en)}</h2><ul>${r.used.map((u) => `<li><a href="${esc(u.url)}">${esc(u.feature.en)}</a> — ${esc(u.what.en)}</li>`).join("")}</ul>` : ""}
 <h2>${esc(UI.reuse.en)}</h2>
 <p><b>${esc(reuse.label.en)}</b> — ${esc(reuse.means.en)}</p>
 ${r.note ? `<p>${esc(UI.note.en)}: ${esc(r.note)}</p>` : ""}
 <table>
-<tr><td>${esc(UI.stars.en)}</td><td>${r.stars}</td></tr>
+${r.stars ? `<tr><td>${esc(UI.stars.en)}</td><td>${r.stars}</td></tr>` : ""}
 <tr><td>${esc(UI.updated.en)}</td><td>${esc(r.pushed)}</td></tr>
 <tr><td>${esc(UI.licence.en)}</td><td>${esc(r.lic)}</td></tr>
 ${r.format ? `<tr><td>${esc(UI.format.en)}</td><td>${esc(r.format)}</td></tr>` : ""}
@@ -114,7 +115,7 @@ ${same.length ? `<h2>${esc(UI.more.en)}</h2><ul>${same.map((x) => `<li><a href="
   const url = `/repos/r/${r.id}/`;
   fs.writeFileSync(path.join(dir, "index.html"), page({
     url, title: `${r.repo}: ${r.about.slice(0, 70)} · Tapatomy`,
-    desc: `${r.about} Licence: ${r.lic} (${reuse.label.en}). ${r.stars} GitHub stars.`.slice(0, 300),
+    desc: `${r.about} Licence: ${r.lic} (${reuse.label.en}).${r.stars ? ` ${r.stars} GitHub stars.` : ""}${r.used ? ` Used in Tapatomy: ${r.used.map((u) => u.feature.en).join(", ")}.` : ""}`.slice(0, 300),
     data: { page: "repo", repo: r.id }, body,
     jsonld: { "@context": "https://schema.org", "@type": "SoftwareSourceCode", name: r.repo, description: r.about, codeRepository: `https://github.com/${r.repo}`,
       ...(r.lic && !["none", "NOASSERTION"].includes(r.lic) ? { license: `https://spdx.org/licenses/${r.lic}.html` } : {}), url: SITE + url },

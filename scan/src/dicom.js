@@ -41,8 +41,11 @@ export const dicomDate = (s) => (/^\d{8}$/.test(s || "") ? `${s.slice(0, 4)}-${s
  */
 export function readHeader(bytes, { untilPixels = false } = {}) {
   let ds;
+  // old CDs sometimes hold bare datasets without the 128-byte preamble and "DICM": read those as implicit little endian
+  const part10 = bytes.length > 132 && bytes[128] === 68 && bytes[129] === 73 && bytes[130] === 67 && bytes[131] === 77;
+  const opts = { ...(untilPixels ? { untilTag: "x7fe00010" } : {}), ...(part10 ? {} : { TransferSyntaxUID: TS.IMPLICIT_LE }) };
   try {
-    ds = dicomParser.parseDicom(bytes, untilPixels ? { untilTag: "x7fe00010" } : undefined);
+    ds = dicomParser.parseDicom(bytes, opts);
   } catch (e) {
     // a cut-off header still gives us what came before the cut
     if (e && e.dataSet && untilPixels) ds = e.dataSet;
@@ -51,6 +54,8 @@ export function readHeader(bytes, { untilPixels = false } = {}) {
   if (str(ds, "x00020002") === DICOMDIR_CLASS || str(ds, "x00080016") === DICOMDIR_CLASS) return null;
   const rows = us(ds, "x00280010"), cols = us(ds, "x00280011");
   if (!rows || !cols) return null; // not an image (structured report, presentation state…)
+  if (!part10 && !ds.elements.x7fe00010 && !untilPixels) return null;
+  if (!part10 && !ds.elements.x00080060 && !ds.elements.x00080016) return null; // random bytes that happened to parse
   const ipp = nums(ds, "x00200032");
   const iop = nums(ds, "x00200037");
   const ps = nums(ds, "x00280030");

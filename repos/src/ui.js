@@ -85,7 +85,7 @@ function footer() {
 }
 
 // ---------- directory (landing) page. Filters live in the URL so a filtered view can be shared.
-const state = { q: "", cat: "", reuse: "", sort: "stars", live: false };
+const state = { q: "", cat: "", reuse: "", sort: "stars", live: false, used: false };
 function readQuery() {
   const p = new URLSearchParams(location.search);
   state.q = p.get("q") || "";
@@ -93,6 +93,7 @@ function readQuery() {
   state.reuse = REUSE[p.get("reuse")] ? p.get("reuse") : "";
   state.sort = ["stars", "recent", "name"].includes(p.get("sort")) ? p.get("sort") : "stars";
   state.live = p.get("live") === "1";
+  state.used = p.get("used") === "1";
 }
 function writeQuery() {
   const p = new URLSearchParams();
@@ -101,6 +102,7 @@ function writeQuery() {
   if (state.reuse) p.set("reuse", state.reuse);
   if (state.sort !== "stars") p.set("sort", state.sort);
   if (state.live) p.set("live", "1");
+  if (state.used) p.set("used", "1");
   const qs = p.toString();
   history.replaceState(null, "", location.pathname + (qs ? "?" + qs : ""));
 }
@@ -108,7 +110,7 @@ const haystack = (r) => `${r.repo} ${r.about} ${r.format} ${r.lic} ${r.note} ${C
 function filtered() {
   const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
   const out = REPOS.filter((r) => (!state.cat || r.cat === state.cat) && (!state.reuse || r.reuse === state.reuse) &&
-    (!state.live || !r.archived) && words.every((w) => r._hay.includes(w)));
+    (!state.live || !r.archived) && (!state.used || r.used) && words.every((w) => r._hay.includes(w)));
   if (state.sort === "recent") out.sort((a, b) => b.pushed.localeCompare(a.pushed));
   else if (state.sort === "name") out.sort((a, b) => a.repo.localeCompare(b.repo));
   else if (words.length) {
@@ -123,7 +125,7 @@ function card(r) {
   return h("a", { class: "card repo", href: repoUrl(r) },
     h("span", { class: "rname" }, h("span", { class: "owner" }, owner + "/"), h("b", {}, name)),
     h("span", { class: "about", lang: "en" }, r.about),
-    h("span", { class: "meta" }, badge(r), h("span", { class: "muted" }, `★ ${num(r.stars)}`), h("span", { class: "muted" }, CATS[r.cat].icon + " " + T(CATS[r.cat])),
+    h("span", { class: "meta" }, badge(r), r.used ? h("span", { class: "badge used" }, "✓ " + T(UI.usedBadge)) : null, r.stars ? h("span", { class: "muted" }, `★ ${num(r.stars)}`) : null, h("span", { class: "muted" }, CATS[r.cat].icon + " " + T(CATS[r.cat])),
       r.archived ? h("span", { class: "badge info" }, "archived") : null));
 }
 
@@ -150,6 +152,13 @@ function renderHome(main) {
         h("div", {}, h("b", {}, num(REPOS.length)), h("span", {}, T(UI.statRepos))),
         h("div", {}, h("b", {}, num(cats.length)), h("span", {}, T(UI.statCats))),
         h("div", {}, h("b", {}, num(free)), h("span", {}, T(UI.statFree))))),
+    REPOS.some((r) => r.used) ? h("section", { class: "used-box" },
+      h("h2", {}, "🤝 " + T(UI.usedTitle)),
+      h("p", { class: "muted small" }, T(UI.usedLead)),
+      h("div", { class: "cards" }, REPOS.filter((r) => r.used).map((r) => h("div", { class: "card used-card" },
+        h("a", { class: "rname", href: repoUrl(r) }, h("span", { class: "owner" }, r.repo.split("/")[0] + "/"), h("b", {}, r.repo.split("/")[1])),
+        h("span", { class: "meta" }, badge(r)),
+        r.used.map((u) => h("span", { class: "small" }, "→ ", h("a", { href: u.url }, T(u.feature)), ": ", T(u.what))))))) : null,
     h("h2", {}, T(UI.browse)),
     h("div", { class: "tiles" }, cats.map((k) => h("button", { class: "tile", "data-cat": k, onclick: () => {
       state.cat = state.cat === k ? "" : k; catSel.value = state.cat; update(); $("#find").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -163,6 +172,7 @@ function renderHome(main) {
         reuseSel,
         h("select", { class: "chip", "aria-label": "Sort", onchange: (e) => { state.sort = e.target.value; update(); } },
           [["stars", UI.sortStars], ["recent", UI.sortRecent], ["name", UI.sortName]].map(([v, l]) => h("option", { value: v, selected: v === state.sort }, T(l)))),
+        h("label", { class: "chip check" }, h("input", { type: "checkbox", checked: state.used, onchange: (e) => { state.used = e.target.checked; update(); } }), "✓ " + T(UI.usedFilter)),
         h("label", { class: "chip check" }, h("input", { type: "checkbox", checked: state.live, onchange: (e) => { state.live = e.target.checked; update(); } }), T(UI.hideArchived))),
       count),
     list);
@@ -190,14 +200,17 @@ function renderRepo(main, r) {
       h("p", { class: "lead", lang: "en" }, r.about),
       h("div", { class: "meta" }, badge(r), r.archived ? h("span", { class: "badge info" }, T(UI.archived)) : null),
       h("div", { class: "actions" }, h("a", { class: "btn", href: gh, rel: "noopener" }, T(UI.open) + " ↗"), copyBtn),
+      r.used ? h("section", { class: "used-box" },
+        h("h2", {}, "🤝 " + T(UI.usedBy)),
+        h("ul", {}, r.used.map((u) => h("li", {}, h("b", {}, T(u.feature)), " — ", T(u.what), " ", h("a", { href: u.url }, T(UI.openFeature) + " →"))))) : null,
       h("section", { class: `reuse-box ${REUSE[r.reuse].tone}` },
         h("h2", {}, T(UI.reuse)),
         h("p", {}, h("b", {}, T(REUSE[r.reuse].label)), " — ", T(REUSE[r.reuse].means)),
         r.note ? h("p", { class: "small" }, h("b", {}, T(UI.note) + ": "), h("span", { lang: "en" }, r.note)) : null),
       h("dl", { class: "facts" },
         fact(UI.topic, T(CATS[r.cat])),
-        fact(UI.stars, num(r.stars)),
-        fact(UI.updated, date(r.pushed)),
+        r.stars ? fact(UI.stars, num(r.stars)) : null,
+        r.pushed ? fact(UI.updated, date(r.pushed)) : null,
         fact(UI.licence, r.lic),
         r.format ? fact(UI.format, h("span", { lang: "en" }, r.format)) : null,
         r.mb ? fact(UI.size, `${num(r.mb)} MB`) : null)),

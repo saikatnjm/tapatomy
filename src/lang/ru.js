@@ -11,7 +11,7 @@ export default {
   regionLabel: "Область тела",
   loadingLayer: "Загрузка…",
   topicsNav: "Клинические и экзаменационные темы",
-  topicsShort: "Темы", calcShort: "Калькуляторы", reposShort: "Репозитории",
+  topicsShort: "Темы", calcShort: "Калькуляторы", reposShort: "Репозитории", scanShort: "Просмотр снимков",
   popular: "Популярные темы",
   levelSimple: "Просто", levelDoctor: "Врач",
   searchSimple: "Поиск: collarbone, heart, knee…",

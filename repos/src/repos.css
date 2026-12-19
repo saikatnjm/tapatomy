@@ -92,3 +92,10 @@ button.badge { cursor: pointer; }
 .facts dt { color: var(--muted); } .facts dd { margin: 0; overflow-wrap: anywhere; }
 @media (max-width: 480px) { .facts { grid-template-columns: 1fr; gap: 0; } .facts dd { margin-bottom: 8px; } }
 .static table { border-collapse: collapse; } .static td { padding: 2px 8px; }
+
+/* repos Tapatomy itself uses */
+.badge.used { color: var(--accent); }
+.used-box { margin: 16px 0; padding: 4px 16px 12px; border-radius: 14px; border: 1px solid var(--accent); background: color-mix(in srgb, var(--accent) 7%, var(--panel)); }
+.used-box h2 { margin-top: 12px; }
+.used-box ul { padding-left: 20px; margin: 6px 0; } .used-box li { margin: 4px 0; }
+.used-card { gap: 4px; }

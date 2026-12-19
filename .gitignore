@@ -2,3 +2,4 @@ node_modules/
 dist/
 *.blend
 out/
+scan/test/fixtures/

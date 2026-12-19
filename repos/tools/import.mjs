@@ -70,6 +70,21 @@ for (const f of ["repos.csv", "repos-more.csv"]) {
   }
   console.log(`${f}: ${n} repos`);
 }
+// Tapatomy features built on these repos (repos/data/used.json): credited on each repo's page.
+// A repo Tapatomy uses that is not in the list yet comes in from the entry's "add" block.
+const used = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "used.json"), "utf8"));
+for (const u of used) {
+  let r = out.find((x) => x.repo.toLowerCase() === u.repo.toLowerCase());
+  if (!r) {
+    if (!u.add) throw new Error(`used.json: ${u.repo} is not in the list and has no "add" block`);
+    if (!CATS[u.add.cat] || !REUSE.has(u.add.reuse)) throw new Error(`used.json: bad cat/reuse for ${u.repo}`);
+    r = { id: u.repo.replace("/", "--").toLowerCase(), repo: u.repo, cat: u.add.cat, stars: u.add.stars || 0, pushed: u.add.pushed || "", lic: u.add.lic, reuse: u.add.reuse,
+      note: u.add.note || "", about: u.add.about, format: u.add.format || "", mb: 0, archived: false };
+    out.push(r);
+    seen.add(u.repo.toLowerCase());
+  }
+  (r.used ||= []).push({ feature: u.feature, url: u.url, what: u.what });
+}
 out.sort((a, b) => b.stars - a.stars);
 fs.writeFileSync(path.join(ROOT, "data", "repos.json"), JSON.stringify(out, null, 0) + "\n");
-console.log(`repos.json: ${out.length} repos`);
+console.log(`repos.json: ${out.length} repos, ${out.filter((r) => r.used).length} used in Tapatomy`);
