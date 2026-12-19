@@ -45,17 +45,33 @@ export async function loadManifest(base) {
   return man;
 }
 
-/** Decode one layer's meshes into s.meshes; returns the structures that got geometry. */
-export async function loadLayer(base, man, layer) {
+const binCache = new Map();
+function layerBin(base, man, name) {
+  const url = `${base}/mesh-${name}.${man.v}.bin`;
+  if (!binCache.has(url)) binCache.set(url, fetchBytes(url).catch((e) => { binCache.delete(url); throw e; }));
+  return binCache.get(url);
+}
+/** Download size in bytes of a quality tier ("h" | "u") for the given layers (for the settings screen). */
+export const tierBytes = (man, tier, layers) => layers.reduce((n, l) => n + ((man.tiers && man.tiers[tier] && man.tiers[tier][l]) || 0), 0);
+
+/**
+ * Decode one layer's meshes into s.meshes; returns the structures that got geometry.
+ * tier: null for the light base set, "h" (high) or "u" (ultra). Parts with no finer version use the base.
+ */
+export async function loadLayer(base, man, layer, tier = null) {
   if (!man.files.includes(layer)) return [];
-  const bin = await fetchBytes(`${base}/mesh-${layer}.${man.v}.bin`);
+  const useTier = tier && man.tiers && man.tiers[tier] && man.tiers[tier][layer];
+  const [baseBin, tierBin] = await Promise.all([layerBin(base, man, layer), useTier ? layerBin(base, man, `${layer}-${tier}`) : null]);
   const { lo, span } = man;
   const sx = span[0] / 65535, sy = span[1] / 65535, sz = span[2] / 65535;
   const got = [];
   for (const s of man.structures) {
     if (s.layer !== layer) continue;
-    for (const p of s.parts) {
-      if (p.kind !== "mesh") continue;
+    s.meshes = [];
+    for (const p0 of s.parts) {
+      if (p0.kind !== "mesh") continue;
+      const fine = useTier && p0[tier];
+      const p = fine || p0, bin = fine ? tierBin : baseBin;
       const [voff, vcount, vlen] = p.v;
       const [ioff, icount, ilen] = p.i;
       const vraw = new Uint8Array(vcount * 8);

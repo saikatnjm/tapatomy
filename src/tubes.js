@@ -2,9 +2,36 @@
 // Uses parallel-transport frames so the tube does not twist.
 import { BufferGeometry, BufferAttribute, Vector3 } from "three";
 
-const SEG = 6; // radial segments: enough to look round, cheap on phones
+/** Catmull-Rom subdivision of a centre-line: `sub` extra points between each pair (smoother curves). */
+function smooth(points, radius, sub) {
+  const n = points.length / 3;
+  if (sub < 1 || n < 3) return [points, radius];
+  const m = (n - 1) * (sub + 1) + 1;
+  const P = new Float32Array(m * 3), R = new Float32Array(m);
+  const at = (i, k) => points[Math.min(n - 1, Math.max(0, i)) * 3 + k];
+  let o = 0;
+  for (let i = 0; i < n - 1; i++) {
+    for (let s = 0; s <= sub; s++) {
+      const t = s / (sub + 1), t2 = t * t, t3 = t2 * t;
+      for (let k = 0; k < 3; k++) {
+        const p0 = at(i - 1, k), p1 = at(i, k), p2 = at(i + 1, k), p3 = at(i + 2, k);
+        P[o * 3 + k] = 0.5 * (2 * p1 + (-p0 + p2) * t + (2 * p0 - 5 * p1 + 4 * p2 - p3) * t2 + (-p0 + 3 * p1 - 3 * p2 + p3) * t3);
+      }
+      R[o++] = radius[i] + (radius[i + 1] - radius[i]) * t;
+    }
+  }
+  P.set(points.subarray((n - 1) * 3), o * 3);
+  R[o] = radius[n - 1];
+  return [P, R];
+}
 
-export function tubeGeometry(points, radius, minRadius = 0) {
+/**
+ * Tube around a polyline. seg: radial segments (6 is enough on phones); sub: smoothing points
+ * added between centre-line points (0 = as stored).
+ */
+export function tubeGeometry(points0, radius0, minRadius = 0, seg = 6, sub = 0) {
+  const SEG = seg;
+  const [points, radius] = smooth(points0, radius0, sub);
   const n = points.length / 3;
   const P = [];
   for (let i = 0; i < n; i++) P.push(new Vector3(points[i * 3], points[i * 3 + 1], points[i * 3 + 2]));

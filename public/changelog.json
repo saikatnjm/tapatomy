@@ -4,14 +4,20 @@
   "date": "2026-12-19",
   "notes": {
    "en": [
+    "Choose your quality in the menu: Light, Standard, High or Ultra detail, with realistic tissue materials and smoother nerves and vessels (Auto picks for your device)",
+    "New: Open medical repos, 219 free medical code and data projects checked for reuse",
     "Calculators now in all 7 languages: English, Bangla, Spanish, Portuguese, French, Russian and Turkish",
     "Safer calculators after a medical review: impossible values are refused, and eGFR, QTc, NEWS2, MELD-Na, Child-Pugh and child growth show the caveats doctors need",
-    "Pregnancy and child ages now use your local date"
+    "Pregnancy and child ages now use your local date",
+    "The whole body now fits the screen on tablets, and the menu no longer overflows"
    ],
    "bn": [
+    "মেনু থেকে মান বেছে নিন: হালকা, স্ট্যান্ডার্ড, হাই বা আল্ট্রা ডিটেইল, বাস্তবসম্মত টিস্যু ও আরও মসৃণ নার্ভ-রক্তনালী (অটো আপনার ডিভাইস দেখে বেছে নেয়)",
+    "নতুন: ওপেন মেডিকেল রিপো, পুনর্ব্যবহার যাচাই করা ২১৯টি ফ্রি মেডিকেল কোড ও ডেটা প্রজেক্ট",
     "ক্যালকুলেটর এখন ৭টি ভাষায়: ইংরেজি, বাংলা, স্প্যানিশ, পর্তুগিজ, ফরাসি, রুশ ও তুর্কি",
     "চিকিৎসা-রিভিউয়ের পর আরও নিরাপদ: অসম্ভব মান নেয় না, আর eGFR, QTc, NEWS2, MELD-Na, চাইল্ড-পিউ ও শিশুর বৃদ্ধিতে দরকারি সতর্কতা দেখায়",
-    "গর্ভকাল ও শিশুর বয়স এখন আপনার নিজের সময় অনুযায়ী হিসাব হয়"
+    "গর্ভকাল ও শিশুর বয়স এখন আপনার নিজের সময় অনুযায়ী হিসাব হয়",
+    "ট্যাবলেটেও পুরো শরীর স্ক্রিনে আঁটে, মেনুও আর বাইরে যায় না"
    ]
   }
  },

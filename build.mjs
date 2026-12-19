@@ -23,6 +23,9 @@ fs.cpSync("public", "dist", { recursive: true });
 // clinical calculators (calc/, own build) served at /calc/
 execFileSync(process.execPath, ["calc/build.mjs"], { stdio: "inherit" });
 fs.cpSync("calc/dist/calc", "dist/calc", { recursive: true });
+// open medical repos directory (repos/, own build) served at /repos/
+execFileSync(process.execPath, ["repos/build.mjs"], { stdio: "inherit" });
+fs.cpSync("repos/dist/repos", "dist/repos", { recursive: true });
 
 // corrections to the exported 3D data (wrong regions, nerve supply, names): content/data-fixes.json
 {
@@ -156,6 +159,7 @@ function buildPages() {
 
   const urls = [`${SITE}/`, `${SITE}/a/`, `${SITE}/topics/`];
   for (const u of fs.readFileSync("calc/dist/calc/urls.txt", "utf8").split("\n").filter(Boolean)) urls.push(`${SITE}${u}`);
+  for (const u of fs.readFileSync("repos/dist/repos/urls.txt", "utf8").split("\n").filter(Boolean)) urls.push(`${SITE}${u}`);
   // ---- one page per structure ----
   for (const s of list) {
     const d = defs[s.id];
@@ -302,7 +306,7 @@ function versionData() {
   const man = JSON.parse(fs.readFileSync("dist/data/body.json", "utf8"));
   const v = man.v;
   for (const f of fs.readdirSync("dist/data")) {
-    const m = f.match(/^(mesh-[a-z]+|tube|defs)(\.bin|\.json\.gz)$/);
+    const m = f.match(/^(mesh-[a-z]+(?:-[hu])?|tube|defs)(\.bin|\.json\.gz)$/);
     if (m) fs.renameSync(`dist/data/${f}`, `dist/data/${m[1]}.${v}${m[2]}`);
   }
   return v;
@@ -310,7 +314,7 @@ function versionData() {
 
 function stampServiceWorker(v) {
   // Core = what the first screen needs. Other layers (organs, brain, skin) and definitions are cached when first used.
-  const core = ["/", "/app.js", "/style.css", "/icon.svg", "/manifest.webmanifest", "/data/body.json", "/data/topics.json", "/calc/", "/calc/calc.js", "/calc/calc.css",
+  const core = ["/", "/app.js", "/style.css", "/icon.svg", "/manifest.webmanifest", "/data/body.json", "/data/topics.json", "/calc/", "/calc/calc.js", "/calc/calc.css", "/repos/", "/repos/repos.js", "/repos/repos.css", "/repos/repos.json",
     `/data/mesh-bone.${v}.bin`, `/data/mesh-muscle.${v}.bin`, `/data/mesh-artery.${v}.bin`, `/data/mesh-vein.${v}.bin`, `/data/tube.${v}.bin`];
   // hash every built file: any content change (e.g. a corrected topic page) gives a new version and update prompt
   const h = crypto.createHash("sha256");
@@ -326,8 +330,26 @@ function stampServiceWorker(v) {
   return version;
 }
 
+/** Every built page loads /analytics.js (Cloudflare Web Analytics, plus Google Analytics after consent; off on localhost). */
+function addAnalytics() {
+  const tag = '<script defer src="/analytics.js"></script>';
+  let n = 0;
+  const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).forEach((e) => {
+    const f = `${d}/${e.name}`;
+    if (e.isDirectory()) return walk(f);
+    if (!f.endsWith(".html")) return;
+    const html = fs.readFileSync(f, "utf8");
+    if (html.includes(tag) || !html.includes("</head>")) return;
+    fs.writeFileSync(f, html.replace("</head>", () => `${tag}\n</head>`));
+    n++;
+  });
+  walk("dist");
+  return n;
+}
+
 const pages = buildPages();
 const dataV = versionData();
+console.log(`analytics tag on ${addAnalytics()} pages`);
 if (serve) {
   fs.rmSync("dist/sw.js");
   const ctx = await esbuild.context(options);

@@ -4,10 +4,34 @@
 // per-instance colour and visibility give highlight, quiz marks, isolate and layer modes.
 import {
   WebGLRenderer, Scene, PerspectiveCamera, HemisphereLight, DirectionalLight, Mesh, Group, BatchedMesh,
-  BufferGeometry, BufferAttribute, MeshPhongMaterial, Raycaster, Vector2, Vector3, Box3, Sphere, Color, Matrix4,
+  BufferGeometry, BufferAttribute, MeshPhongMaterial, MeshPhysicalMaterial, PMREMGenerator, NeutralToneMapping, NoToneMapping, Raycaster, Vector2, Vector3, Box3, Sphere, Color, Matrix4,
 } from "three";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
+import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { tubeGeometry } from "./tubes.js";
+
+/**
+ * Quality levels the user picks (Settings). tier: which mesh files (null = the light base set,
+ * "h" high, "u" ultra); pbr: physically based tissue materials with soft studio light;
+ * seg/sub: tube roundness and smoothing for nerves and vessels; dpr: max pixel ratio.
+ */
+export const QUALITY = {
+  light: { tier: null, pbr: false, seg: 6, sub: 0, dpr: 1.5 },
+  standard: { tier: null, pbr: true, seg: 8, sub: 1, dpr: 2 },
+  high: { tier: "h", pbr: true, seg: 10, sub: 2, dpr: 2 },
+  ultra: { tier: "u", pbr: true, seg: 14, sub: 3, dpr: 2.5 },
+};
+/** Tissue look for the realistic materials: roughness, sheen (soft fibres), clearcoat (wet surfaces). */
+const TISSUE = {
+  bone: { roughness: 0.72, clearcoat: 0.05, sheen: 0 },
+  muscle: { roughness: 0.5, clearcoat: 0.15, sheen: 0.5, sheenRoughness: 0.45 },
+  organ: { roughness: 0.38, clearcoat: 0.45, clearcoatRoughness: 0.35, sheen: 0.2 },
+  brain: { roughness: 0.45, clearcoat: 0.35, clearcoatRoughness: 0.4, sheen: 0.25 },
+  skin: { roughness: 0.6, clearcoat: 0.05, sheen: 0.6, sheenRoughness: 0.6 },
+  artery: { roughness: 0.35, clearcoat: 0.5, clearcoatRoughness: 0.3, sheen: 0 },
+  vein: { roughness: 0.35, clearcoat: 0.5, clearcoatRoughness: 0.3, sheen: 0 },
+  nerve: { roughness: 0.5, clearcoat: 0.25, sheen: 0.4, sheenRoughness: 0.5 },
+};
 
 export const LAYERS = ["skin", "muscle", "organ", "brain", "artery", "vein", "nerve", "bone"];
 export const COLORS = {
@@ -65,7 +89,7 @@ export class Viewer {
   constructor(canvas) {
     this.canvas = canvas;
     this.renderer = new WebGLRenderer({ canvas, antialias: devicePixelRatio < 2, powerPreference: "low-power" });
-    this.renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    this.renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
     this.scene = new Scene();
     this.camera = new PerspectiveCamera(35, 1, 0.005, 30);
     this.controls = new OrbitControls(this.camera, canvas);
@@ -73,14 +97,16 @@ export class Viewer {
     this.controls.dampingFactor = 0.12;
     this.controls.minDistance = 0.04;
     this.controls.maxDistance = 6;
-    this.scene.add(new HemisphereLight(0xffffff, 0x445566, 1.6));
-    const key = new DirectionalLight(0xffffff, 1.4);
-    key.position.set(1, 2, 2);
-    this.camera.add(key);
+    this.hemi = new HemisphereLight(0xffffff, 0x445566, 1.6);
+    this.scene.add(this.hemi);
+    this.key = new DirectionalLight(0xffffff, 1.4);
+    this.key.position.set(1, 2, 2);
+    this.camera.add(this.key);
     this.scene.add(this.camera);
 
-    this.solidMat = new MeshPhongMaterial({ color: 0xffffff, shininess: 22 });
-    this.ghostMat = new MeshPhongMaterial({ color: 0xffffff, transparent: true, opacity: 0.12, depthWrite: false });
+    this.quality = QUALITY.light;
+    this.mats = {};
+    this._makeMaterials();
     this.xrayMat = new MeshPhongMaterial({ color: 0x18c29c, emissive: 0x18c29c, emissiveIntensity: 0.6,
       transparent: true, opacity: 0.9, depthTest: false, depthWrite: false });
     this.xray = new Group();
@@ -123,15 +149,15 @@ export class Viewer {
       for (const mirror of s.mirror ? [false, true] : [false]) {
         const geos = src.map((x) =>
           kind === "mesh" ? meshGeometry(x, mirror)
-            : tubeGeometry(mirror ? mirrorPoints(x.points) : x.points, x.radius, MIN_TUBE_R[layer] || 0.0006));
+            : tubeGeometry(mirror ? mirrorPoints(x.points) : x.points, x.radius, MIN_TUBE_R[layer] || 0.0006, this.quality.seg, this.quality.sub));
         items.push({ s, geo: merge(geos), mirror });
       }
     }
     if (!items.length) return;
     let nv = 0, ni = 0;
     for (const it of items) { nv += it.geo.attributes.position.count; ni += it.geo.index.count; }
-    const solid = new BatchedMesh(items.length, nv, ni, this.solidMat);
-    const ghost = new BatchedMesh(items.length, nv, ni, this.ghostMat);
+    const solid = new BatchedMesh(items.length, nv, ni, this.mats[layer].solid);
+    const ghost = new BatchedMesh(items.length, nv, ni, this.mats[layer].ghost);
     ghost.renderOrder = 2;
     const batch = { layer, kind, solid, ghost, sidOf: [] };
     const color = new Color(COLORS[layer]);
@@ -161,19 +187,75 @@ export class Viewer {
     this.paint();
   }
 
-  /** Bounding sphere of everything loaded (or of one region). */
+  /** Remove the batches of one layer and kind (before re-adding it at another quality). */
+  removeBatches(layer, kind) {
+    const gone = this.batches.filter((b) => b.layer === layer && b.kind === kind);
+    if (!gone.length) return;
+    for (const b of gone) {
+      this.scene.remove(b.solid, b.ghost);
+      b.solid.dispose(); b.ghost.dispose();
+    }
+    this.batches = this.batches.filter((b) => !gone.includes(b));
+    for (const e of this.byId.values()) e.slots = e.slots.filter((sl) => !gone.includes(sl.batch));
+    this.dirty = true;
+  }
+
+  /** One solid + one see-through material per layer, Phong (light) or physically based (realistic). */
+  _makeMaterials() {
+    const pbr = this.quality.pbr;
+    for (const l of LAYERS) {
+      const old = this.mats[l];
+      const solid = pbr ? new MeshPhysicalMaterial({ color: 0xffffff, metalness: 0, ...TISSUE[l], sheenColor: 0xffffff })
+        : new MeshPhongMaterial({ color: 0xffffff, shininess: 22 });
+      const ghost = pbr ? new MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.4, transparent: true, opacity: 0.12, depthWrite: false })
+        : new MeshPhongMaterial({ color: 0xffffff, transparent: true, opacity: 0.12, depthWrite: false });
+      this.mats[l] = { solid, ghost };
+      if (old) { old.solid.dispose(); old.ghost.dispose(); }
+    }
+    for (const b of this.batches || []) { b.solid.material = this.mats[b.layer].solid; b.ghost.material = this.mats[b.layer].ghost; }
+  }
+
+  /** Switch quality (materials, light, pixel ratio). Mesh tiers and tubes are swapped by the app. */
+  setQuality(name) {
+    const q = QUALITY[name] || QUALITY.light;
+    const pbrChanged = q.pbr !== this.quality.pbr;
+    this.quality = q;
+    if (q.pbr && !this.envMap) {
+      const pm = new PMREMGenerator(this.renderer);
+      this.envMap = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+      pm.dispose();
+    }
+    this.scene.environment = q.pbr ? this.envMap : null;
+    this.scene.environmentIntensity = 0.55;
+    this.renderer.toneMapping = q.pbr ? NeutralToneMapping : NoToneMapping;
+    this.hemi.intensity = q.pbr ? 0.9 : 1.6;
+    this.key.intensity = q.pbr ? 1.6 : 1.4;
+    if (pbrChanged) this._makeMaterials();
+    this.renderer.setPixelRatio(Math.min(devicePixelRatio, q.dpr));
+    this.resize();
+    this.dirty = true;
+  }
+
+  /** Bounding box and sphere of everything loaded (or of one region). */
   computeHome(region = null) {
     const all = new Box3();
     for (const e of this.byId.values()) if (!region || e.s.region === region) all.union(e.box);
-    if (!all.isEmpty()) all.getBoundingSphere(this.home);
+    if (!all.isEmpty()) { all.getBoundingSphere(this.home); this.homeBox = all; }
     return this.home;
   }
 
+  /** Front view that fits the whole body (or region) between the search bar and the layer bar, at any screen shape. */
   resetView(animate = true) {
-    const c = this.home.center, r = this.home.radius;
-    const vfov = (this.camera.fov * Math.PI) / 180;
-    const hfov = 2 * Math.atan(Math.tan(vfov / 2) * this.camera.aspect);
-    const dist = (r / Math.sin(Math.min(vfov, hfov) / 2)) * (this.camera.aspect < 1 ? 0.62 : 0.9);
+    const b = this.homeBox;
+    if (!b || b.isEmpty()) return;
+    const size = b.getSize(new Vector3()), c = b.getCenter(new Vector3());
+    const H = this.canvas.clientHeight || 1;
+    const top = Math.min(120, H * 0.16), bottom = Math.min(70, H * 0.1); // overlays: search + region, layer chips
+    const usable = (H - top - bottom) / H;
+    const fit = new Vector3(size.x, size.y / usable, size.z);
+    const dist = this._fitDist(fit, this.camera.aspect, 1.04);
+    const halfH = (dist - size.z / 2) * Math.tan((this.camera.fov * Math.PI) / 360);
+    c.y += ((top - bottom) / H) * halfH; // centre the body in the free space, not the whole canvas
     this.flyTo(c.clone(), c.clone().add(new Vector3(0, 0.05, 1).normalize().multiplyScalar(dist)), animate);
   }
 

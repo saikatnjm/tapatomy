@@ -1,5 +1,5 @@
 import { Viewer, LAYERS } from "./viewer.js";
-import { loadManifest, loadLayer, loadTubes, loadDefs } from "./data.js";
+import { loadManifest, loadLayer, loadTubes, loadDefs, tierBytes } from "./data.js";
 import { t, getLang, setLang, loadLang, langReady } from "./i18n.js";
 import { makeRound, layersFor, bestKey, toSpotter, getMissed, noteResult, makeReview, SECONDS, TRIES, ROUND, EXAM_N, EXAM_SECONDS } from "./quiz.js";
 import { printSignature } from "./signature.js";
@@ -23,7 +23,7 @@ function applyTheme() {
   const css = getComputedStyle(document.documentElement).getPropertyValue("--scene").trim();
   viewer.setBackground(css || "#ece7df");
   const th = document.documentElement.dataset.theme;
-  $("btn-theme").textContent = matchMedia("(max-width: 560px)").matches ? `${{ system: "◐", dark: "☾", light: "☀" }[th]} ${t().theme[th]}` : { system: "◐", dark: "☾", light: "☀" }[th];
+  $("btn-theme").textContent = matchMedia("(max-width: 1100px)").matches ? `${{ system: "◐", dark: "☾", light: "☀" }[th]} ${t().theme[th]}` : { system: "◐", dark: "☾", light: "☀" }[th];
   $("btn-theme").title = t().theme[document.documentElement.dataset.theme];
 }
 $("btn-theme").onclick = () => {
@@ -34,7 +34,7 @@ $("btn-theme").onclick = () => {
   applyTheme();
 };
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change", applyTheme);
-matchMedia("(max-width: 560px)").addEventListener("change", applyTheme);
+matchMedia("(max-width: 1100px)").addEventListener("change", applyTheme);
 
 // ---------- phone menu ----------
 function closeMenu() {
@@ -58,7 +58,66 @@ function labelMenu() {
   $("btn-level").dataset.label = s.menuLevel;
   $("lang-wrap").dataset.label = s.menuLang;
   $("btn-theme").dataset.label = s.menuTheme;
+  $("qual-wrap").dataset.label = s.menuQuality;
 }
+
+// ---------- quality (the user chooses; Auto picks by device) ----------
+const QUALS = ["auto", "light", "standard", "high", "ultra"];
+let qualPick = QUALS.includes(localStorage.getItem("quality")) ? localStorage.getItem("quality") : "auto";
+function autoQuality() {
+  const c = navigator.connection;
+  if (c && (c.saveData || /(^|-)2g$/.test(c.effectiveType || ""))) return "light";
+  const small = matchMedia("(max-width: 760px)").matches || (navigator.deviceMemory && navigator.deviceMemory < 4);
+  return small ? "standard" : "high";
+}
+const quality = () => (qualPick === "auto" ? autoQuality() : qualPick);
+const tierOf = (q) => ({ high: "h", ultra: "u" })[q] || null;
+function renderQuality() {
+  const s = t(), sel = $("sel-quality");
+  const mb = (tier) => {
+    if (!data || !tier) return "";
+    const n = tierBytes(data, tier, data.files);
+    return n ? ` · +${(n / 1048576).toFixed(1)} MB` : "";
+  };
+  sel.replaceChildren(...QUALS.map((q) => {
+    const o = document.createElement("option");
+    o.value = q;
+    o.textContent = q === "auto" ? `${s.quality.auto} (${s.quality[autoQuality()]})` : s.quality[q] + mb(tierOf(q));
+    o.selected = q === qualPick;
+    return o;
+  }));
+  sel.title = s.qualityNote;
+  sel.setAttribute("aria-label", s.menuQuality);
+}
+let qualGen = 0;
+/** Apply the chosen quality: materials at once, then finer meshes / rounder tubes for every loaded layer. */
+async function applyQuality() {
+  const q = quality(), gen = ++qualGen;
+  const prev = viewer.quality;
+  viewer.setQuality(q);
+  if (!data) return;
+  await Promise.all([...loading.values()].map((p) => p.catch(() => {})));
+  if (gen !== qualGen) return;
+  const tier = tierOf(q);
+  for (const l of [...loaded]) {
+    if (!data.files.includes(l) || layerTier.get(l) === tier) continue;
+    try {
+      const got = await loadLayer("/data", data, l, tier);
+      if (gen !== qualGen) return;
+      viewer.removeBatches(l, "mesh");
+      viewer.addBatch(got, "mesh", l);
+      layerTier.set(l, tier);
+    } catch (e) { console.error(e); toast(t().loadFail); break; }
+  }
+  if (tubeList.length && (prev.seg !== viewer.quality.seg || prev.sub !== viewer.quality.sub)) addTubes();
+  viewer.paint();
+}
+$("sel-quality").onchange = (e) => {
+  qualPick = e.target.value;
+  localStorage.setItem("quality", qualPick);
+  renderQuality();
+  applyQuality();
+};
 
 // ---------- Simple / Doctor level ----------
 let lay = {}; // id -> [everyday name, plain sentence]
@@ -115,6 +174,7 @@ function applyLang() {
   $("btn-reset").title = s.reset;
   renderLevel();
   labelMenu();
+  renderQuality();
   applyTheme();
   renderLayers();
   renderTopics();
@@ -956,13 +1016,23 @@ if ($("topic")) {
 // ---------- boot: load in stages so the body appears fast ----------
 const loaded = new Set();
 const loading = new Map();
+const layerTier = new Map(); // layer -> tier its batch was built from
+let tubeList = []; // nerves and vessels (centre-lines kept, so tubes can be rebuilt at another quality)
+function addTubes() {
+  const byLayer = {};
+  for (const s of tubeList) (byLayer[s.layer] ||= []).push(s);
+  for (const [l, list] of Object.entries(byLayer)) { viewer.removeBatches(l, "tube"); viewer.addBatch(list, "tube", l); }
+  return byLayer;
+}
 /** Load one layer (meshes) on demand; returns when its batch is on screen. */
 function ensureLayer(layer) {
   if (!data || loaded.has(layer)) return Promise.resolve();
   if (!loading.has(layer)) {
-    loading.set(layer, loadLayer("/data", data, layer).then((got) => {
+    const tier = tierOf(quality());
+    loading.set(layer, loadLayer("/data", data, layer, tier).then((got) => {
       performance.mark(`decoded:${layer}`);
       viewer.addBatch(got, "mesh", layer);
+      layerTier.set(layer, tier);
       performance.mark(`built:${layer}`);
       loaded.add(layer);
       loading.delete(layer);
@@ -978,11 +1048,13 @@ function ensureLayer(layer) {
   }
   return loading.get(layer);
 }
+viewer.setQuality(quality());
 applyTheme();
 applyLang();
 loadManifest("/data")
   .then(async (m) => {
     data = m;
+    renderQuality();
     for (const s of m.structures) {
       byName.set(s.name, s);
       for (const n of s.nerves || []) (suppliedBy.get(n) || suppliedBy.set(n, []).get(n)).push(s);
@@ -995,11 +1067,9 @@ loadManifest("/data")
     $("loading").hidden = true;
     // 2) muscles, then nerves and vessels (one file)
     await ensureLayer("muscle");
-    const tubes = await loadTubes("/data", m);
+    tubeList = await loadTubes("/data", m);
     performance.mark("decoded:tubes");
-    const byLayer = {};
-    for (const s of tubes) (byLayer[s.layer] ||= []).push(s);
-    for (const [l, list] of Object.entries(byLayer)) viewer.addBatch(list, "tube", l);
+    const byLayer = addTubes();
     performance.mark("built:tubes");
     for (const l of Object.keys(byLayer)) if (!m.files.includes(l)) loaded.add(l);
     // a few large vessels (pulmonary trunk, sinuses...) are meshes, not tubes: small files
