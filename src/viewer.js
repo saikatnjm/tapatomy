@@ -97,6 +97,8 @@ export class Viewer {
     this.controls.dampingFactor = 0.12;
     this.controls.minDistance = 0.04;
     this.controls.maxDistance = 6;
+    // wheel zoom moves the camera inside the event handler, so frame()'s own update() sees no change: redraw on every change
+    this.controls.addEventListener("change", () => { this.dirty = true; });
     this.hemi = new HemisphereLight(0xffffff, 0x445566, 1.6);
     this.scene.add(this.hemi);
     this.key = new DirectionalLight(0xffffff, 1.4);
