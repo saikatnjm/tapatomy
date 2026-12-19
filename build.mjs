@@ -32,6 +32,9 @@ fs.cpSync("scan/dist/scan", "dist/scan", { recursive: true });
 // ECG trainer (ecg/, own build, 200 LUDB records) served at /ecg/
 execFileSync(process.execPath, ["ecg/build.mjs"], { stdio: "inherit" });
 fs.cpSync("ecg/dist/ecg", "dist/ecg", { recursive: true });
+// medicine strip scanner (meds/, own build; OCR is lazy-loaded from /meds/ocr/) served at /meds/
+execFileSync(process.execPath, ["meds/build.mjs"], { stdio: "inherit" });
+fs.cpSync("meds/dist/meds", "dist/meds", { recursive: true });
 
 /** Everyday names: content/lay-names.json plus the female structures' entries in content/female.json. */
 function layNames() {
@@ -176,6 +179,7 @@ function buildPages() {
   for (const u of fs.readFileSync("repos/dist/repos/urls.txt", "utf8").split("\n").filter(Boolean)) urls.push(`${SITE}${u}`);
   for (const u of fs.readFileSync("scan/dist/scan/urls.txt", "utf8").split("\n").filter(Boolean)) urls.push(`${SITE}${u}`);
   for (const u of fs.readFileSync("ecg/dist/ecg/urls.txt", "utf8").split("\n").filter(Boolean)) urls.push(`${SITE}${u}`);
+  for (const u of fs.readFileSync("meds/dist/meds/urls.txt", "utf8").split("\n").filter(Boolean)) urls.push(`${SITE}${u}`);
   // ---- one page per structure ----
   for (const s of list) {
     const d = defs[s.id];
@@ -326,6 +330,7 @@ function buildPages() {
 <li>Definitions: Wikipedia via Z-Anatomy, ${ext("https://creativecommons.org/licenses/by-sa/3.0/", "CC BY-SA 3.0")}; each structure page links to its article.</li>
 <li>Topics and plain-language texts: written for Tapatomy and fact-checked, CC BY-SA 4.0.</li>
 <li>ECG trainer: ${ext("https://physionet.org/content/ludb/1.0.1/", "LUDB")} (Kalyakulina et al., IEEE Access 2020) via PhysioNet, ${ext("https://opendatacommons.org/licenses/by/1-0/", "ODC-By 1.0")}.</li>
+<li>Medicine scanner cards: written for Tapatomy and fact-checked, CC BY 4.0. Generic names only; no brand list is used.</li>
 <li>Software: three.js, meshoptimizer, fflate, dicom-parser (MIT) and Tesseract.js (Apache-2.0).</li>
 </ul></section>
 <section><h2>Open source</h2><p>Tapatomy's code is free under the MIT licence. Anyone can read it, reuse it or help improve it on ${ext("https://github.com/saikatnjm/tapatomy", "GitHub")}. ${ext("https://github.com/saikatnjm/tapatomy", "⭐ Star the project")} if it helps you.</p>
@@ -353,7 +358,7 @@ function versionData() {
 
 function stampServiceWorker(v) {
   // Core = what the first screen needs. Other layers (organs, brain, skin) and definitions are cached when first used.
-  const core = ["/", "/app.js", "/style.css", "/palette.css", "/icon.svg", "/icon-192.png", "/manifest.webmanifest", "/data/body.json", "/data/topics.json", "/calc/", "/calc/calc.js", "/calc/calc.css", "/repos/", "/repos/repos.js", "/repos/repos.css", "/repos/repos.json", "/scan/", "/scan/scan.js", "/scan/scan.css", "/ecg/", "/ecg/ecg.js", "/ecg/ecg.css", "/ecg/data/index.json",
+  const core = ["/", "/app.js", "/style.css", "/palette.css", "/icon.svg", "/icon-192.png", "/manifest.webmanifest", "/data/body.json", "/data/topics.json", "/calc/", "/calc/calc.js", "/calc/calc.css", "/repos/", "/repos/repos.js", "/repos/repos.css", "/repos/repos.json", "/scan/", "/scan/scan.js", "/scan/scan.css", "/ecg/", "/ecg/ecg.js", "/ecg/ecg.css", "/ecg/data/index.json", "/meds/", "/meds/meds.js", "/meds/meds.css", "/meds/data/drugs.json",
     `/data/mesh-bone.${v}.bin`, `/data/mesh-muscle.${v}.bin`, `/data/mesh-artery.${v}.bin`, `/data/mesh-vein.${v}.bin`, `/data/tube.${v}.bin`];
   // hash every built file: any content change (e.g. a corrected topic page) gives a new version and update prompt
   const h = crypto.createHash("sha256");
