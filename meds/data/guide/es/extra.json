@@ -1,0 +1,275 @@
+{
+  "zinc": {
+    "name": "Sulfato de zinc",
+    "what": "Un suplemento mineral. Trata la deficiencia de zinc, y se da a los niños con diarrea junto con suero oral (ORS).",
+    "take": [
+      "Tómelo después de comer para evitar el malestar de estómago.",
+      "Si la tableta es dispersable, disuélvala primero en un poco de agua limpia.",
+      "Sepárelo unas horas del hierro, el calcio y algunos antibióticos.",
+      "A un niño con diarrea, désela con suero oral (ORS), no en lugar del suero oral. Pida a un médico, a un trabajador de salud o a un farmacéutico la dosis para el niño."
+    ],
+    "se": [
+      "Náuseas o vómitos",
+      "Dolor de estómago o indigestión",
+      "Heces blandas",
+      "Dolor de cabeza"
+    ],
+    "serious": [
+      "Signos de una alergia grave: hinchazón de la cara, los labios o la lengua, o dificultad para respirar.",
+      "Un niño con diarrea que no puede beber, tiene mucho sueño, tiene sangre en las heces o está empeorando: consulte a un médico de inmediato."
+    ],
+    "avoid": [
+      "Avise a su médico si tiene una enfermedad de los riñones.",
+      "No tome dosis altas durante meses sin consejo: puede bajar el cobre del cuerpo."
+    ],
+    "bf": "El zinc es una parte normal de la leche materna. Consulte a su médico antes de tomar dosis de tratamiento durante la lactancia.",
+    "ix": [
+      "Antibióticos tetraciclinas o quinolonas (por ejemplo doxiciclina, ciprofloxacino): el zinc impide que actúen bien. Sepárelos unas horas; pregunte a su farmacéutico cuánto tiempo.",
+      "Tabletas de hierro o calcio: reducen la absorción del zinc. Tómelos a otra hora del día."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Por qué se da zinc con suero oral (ORS) para la diarrea en niños?",
+        "a": "El zinc hace que la diarrea sea más corta y más leve. También reduce la probabilidad de diarrea en los 2 a 3 meses siguientes. El suero oral repone el agua perdida; el zinc no."
+      },
+      {
+        "q": "¿El zinc es un antibiótico?",
+        "a": "No. Es un mineral. No mata los gérmenes."
+      }
+    ]
+  },
+  "levonorgestrel": {
+    "name": "Levonorgestrel (píldora de emergencia)",
+    "what": "Una píldora anticonceptiva de emergencia. Ayuda a prevenir el embarazo después de una relación sexual sin protección o cuando se rompe un condón o se olvidan píldoras.",
+    "take": [
+      "Tómela lo antes posible. Cuanto antes la tome, mejor actúa.",
+      "Debe tomarse dentro de las 72 horas posteriores a la relación sexual sin protección.",
+      "Tráguela con agua, con o sin comida. Se puede tomar en cualquier día de su ciclo.",
+      "Use condones hasta su próxima regla. Su próxima regla puede llegar un poco antes o un poco después."
+    ],
+    "se": [
+      "Náuseas",
+      "Dolor en la parte baja del estómago",
+      "Dolor de cabeza, cansancio o mareo",
+      "Sensibilidad en los pechos",
+      "Manchado o un cambio en su próxima regla"
+    ],
+    "serious": [
+      "Dolor intenso en la parte baja del estómago, sobre todo si la regla se retrasa (posible embarazo fuera del útero, embarazo ectópico).",
+      "Signos de una alergia grave: hinchazón de la cara, los labios o la lengua, o dificultad para respirar."
+    ],
+    "avoid": [
+      "Ya está embarazada: no hará efecto.",
+      "Avise al farmacéutico si tiene una enfermedad grave del hígado.",
+      "Avise al farmacéutico si tiene una enfermedad del intestino que impide absorber los medicamentos (por ejemplo, enfermedad de Crohn grave).",
+      "Avise al farmacéutico si ha tenido un embarazo ectópico o una infección de las trompas.",
+      "Si pesa más de 70 kg o tiene un IMC superior a 26, puede hacer menos efecto. Consulte a un farmacéutico o a un médico: puede ser necesaria una dosis doble o un DIU de cobre."
+    ],
+    "bf": "Se puede usar durante la lactancia. Pasa una pequeña cantidad a la leche. El prospecto sugiere dar el pecho justo antes de tomarla y luego esperar 8 horas; consulte a su farmacéutico.",
+    "ix": [
+      "Rifampicina, carbamazepina, fenitoína, algunos medicamentos para el VIH o hierba de San Juan (ahora o en las últimas 4 semanas): la píldora puede no funcionar. Hace falta una dosis doble o un DIU de cobre; consulte a un farmacéutico o a un médico."
+    ],
+    "missed": "La toma una sola vez, así que no hay dosis olvidada. Si vomita dentro de las 3 horas siguientes a tomarla, necesita otra dosis: consulte de inmediato a un farmacéutico o a un médico.",
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es una píldora abortiva?",
+        "a": "No. Actúa sobre todo retrasando la liberación de un óvulo. No interrumpe un embarazo que ya ha comenzado."
+      },
+      {
+        "q": "¿Puedo usarla como mi anticonceptivo habitual?",
+        "a": "No. Es solo para emergencias. Actúa peor que los métodos habituales. Pregunte a un médico o a un trabajador de planificación familiar por un método habitual."
+      }
+    ]
+  },
+  "ethinylestradiol-levonorgestrel": {
+    "name": "Etinilestradiol + levonorgestrel (píldora combinada)",
+    "what": "Una píldora anticonceptiva combinada con dos hormonas. Previene el embarazo cuando se toma todos los días.",
+    "take": [
+      "Tome una píldora a la misma hora todos los días, en el orden que indica el envase.",
+      "Si empieza el primer día de la regla, está protegida de inmediato. Si empieza otro día, use condones durante los primeros 7 días.",
+      "Se puede tomar con o sin comida.",
+      "Si vomita dentro de las 3 horas siguientes a una píldora, tome otra píldora activa. Una diarrea muy fuerte de más de un día cuenta como píldoras olvidadas."
+    ],
+    "se": [
+      "Manchado o sangrado entre reglas en los primeros meses",
+      "Náuseas",
+      "Dolor de cabeza",
+      "Pechos doloridos o sensibles",
+      "Cambios de ánimo",
+      "Cambio de peso"
+    ],
+    "serious": [
+      "Una pierna dolorosa e hinchada, dolor de pecho, falta de aire repentina o tos con sangre (posible coágulo de sangre).",
+      "Un dolor de cabeza intenso y repentino, debilidad en un lado del cuerpo, o dificultad para ver o hablar (posible ictus).",
+      "Piel u ojos amarillos.",
+      "Una primera migraña con luces destellantes o líneas en zigzag (aura)."
+    ],
+    "avoid": [
+      "Cáncer de mama ahora o en el pasado.",
+      "Enfermedad grave del hígado o un tumor del hígado.",
+      "Diabetes con daño en los ojos, los riñones o los nervios.",
+      "Un bebé nacido en las últimas 6 semanas (pregunte por un método más seguro), o una operación grande o mucho tiempo sin poder moverse.",
+      "Sobrepeso importante: pregunte a su médico si esta píldora es adecuada para usted."
+    ],
+    "bf": "No se aconseja en las primeras 6 semanas después del parto si da el pecho. Puede reducir la producción de leche. A menudo es mejor un método solo con progestágeno; consulte a su médico.",
+    "ix": [
+      "Rifampicina, carbamazepina, fenitoína, algunos medicamentos para el VIH o hierba de San Juan: la píldora puede fallar, y hasta 4 semanas después de dejarlos. Pregunte a su médico por otro método.",
+      "Lamotrigina (para la epilepsia): la píldora baja su nivel. Puede que su médico tenga que cambiar la dosis."
+    ],
+    "missed": "Lea el prospecto de su envase y pregunte a un farmacéutico si tiene dudas. Olvidar una píldora de hierro o inactiva (sin hormonas) no importa, pero empezar tarde las píldoras activas del envase siguiente cuenta como píldoras olvidadas. Olvidó 1 píldora activa (o empezó el envase 1 día tarde): tómela en cuanto se acuerde, aunque eso signifique 2 píldoras en un día, y luego siga como de costumbre. Sigue protegida si tomó correctamente las demás píldoras. Olvidó 2 o más píldoras activas (o empezó el envase 2 o más días tarde): tome ahora la última píldora olvidada (deje las anteriores) y siga como de costumbre. Use condones o evite las relaciones sexuales hasta que haya tomado 7 píldoras activas seguidas. Si esto ocurrió en la primera semana del envase y tuvo relaciones sexuales en la semana de descanso (o de las píldoras de hierro o inactivas) o en esa primera semana, puede necesitar anticoncepción de emergencia: consulte a un farmacéutico o a un médico. Si ocurrió en la última semana de píldoras activas, termine las píldoras activas y empiece el envase siguiente al día siguiente, sin descanso y sin píldoras de hierro o inactivas.",
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Los antibióticos impiden que la píldora haga efecto?",
+        "a": "La mayoría de los antibióticos comunes no. La rifampicina y la rifabutina sí. El vómito o una diarrea muy fuerte también pueden impedir que haga efecto."
+      },
+      {
+        "q": "¿Afectará mi posibilidad de tener un bebé más adelante?",
+        "a": "No. Su fertilidad vuelve poco después de dejar la píldora."
+      }
+    ]
+  },
+  "norethisterone": {
+    "name": "Noretisterona",
+    "what": "Un medicamento hormonal (progestágeno). Se usa para retrasar la regla y para tratar las reglas abundantes.",
+    "take": [
+      "Tráguela con agua, con o sin comida.",
+      "Reparta las dosis de manera uniforme a lo largo del día.",
+      "Para retrasar la regla, empiece antes de que le toque. La regla suele llegar unos días después de la última tableta.",
+      "No es un anticonceptivo: use condones si podría quedar embarazada."
+    ],
+    "se": [
+      "Manchado o sangrado",
+      "Dolor de cabeza",
+      "Náuseas",
+      "Pechos doloridos",
+      "Hinchazón o retención de líquido"
+    ],
+    "serious": [
+      "Una pierna dolorosa e hinchada, dolor de pecho o falta de aire repentina (posible coágulo de sangre).",
+      "Un dolor de cabeza intenso y repentino, una migraña por primera vez, o pérdida repentina de la vista.",
+      "Piel u ojos amarillos."
+    ],
+    "avoid": [
+      "Está embarazada o podría estarlo.",
+      "Sangrado de la vagina que un médico no ha revisado.",
+      "Enfermedad grave del hígado, un tumor del hígado, o piel amarilla (ictericia) o picazón intensa en un embarazo anterior.",
+      "Avise a su médico si tiene migraña, epilepsia, diabetes, o problemas del corazón o de los riñones."
+    ],
+    "bf": "Las dosis altas pueden reducir la producción de leche. Consulte a su médico antes de usarla durante la lactancia.",
+    "ix": [
+      "Rifampicina, carbamazepina, fenitoína o hierba de San Juan: pueden hacer que actúe peor. Avise a su médico."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Puedo usarla para retrasar la regla por una boda, un viaje o el Hach?",
+        "a": "Sí, es un uso frecuente. Consulte antes a un médico, sobre todo si quiere retrasarla durante mucho tiempo."
+      },
+      {
+        "q": "¿Evita que quede embarazada?",
+        "a": "No. No es un anticonceptivo. Use condones si podría quedar embarazada."
+      }
+    ]
+  },
+  "nifedipine": {
+    "name": "Nifedipino",
+    "what": "Un medicamento para la presión arterial (bloqueador de los canales de calcio). La forma de acción prolongada trata la presión alta y previene el dolor de pecho de la angina.",
+    "take": [
+      "Trague la tableta entera con agua. No la triture, no la mastique ni la parta.",
+      "Tómela a la misma hora cada día.",
+      "Evite el pomelo y su jugo.",
+      "Levántese despacio si siente mareo. Hable con su médico antes de dejarla."
+    ],
+    "se": [
+      "Dolor de cabeza",
+      "Enrojecimiento o sensación de calor",
+      "Tobillos hinchados",
+      "Mareo",
+      "Estreñimiento",
+      "Sensación de debilidad o malestar"
+    ],
+    "serious": [
+      "Dolor de pecho que empieza o empeora poco después de empezar a tomarla.",
+      "Desmayo o presión arterial muy baja.",
+      "Signos de una alergia grave: hinchazón de la cara, los labios o la lengua, o dificultad para respirar."
+    ],
+    "avoid": [
+      "Un infarto en el último mes, o dolor de pecho que aparece en reposo o que está empeorando (angina inestable).",
+      "Estrechamiento grave de la válvula del corazón (estenosis aórtica) o shock.",
+      "Avise a su médico si tiene insuficiencia cardíaca, una enfermedad del hígado o la presión baja.",
+      "Avise a su médico si ha tenido una obstrucción o un estrechamiento del intestino (algunas tabletas de acción prolongada no son adecuadas)."
+    ],
+    "bf": "Solo pasa una cantidad muy pequeña a la leche materna, y los médicos a menudo la usan durante la lactancia. Avise a su médico.",
+    "ix": [
+      "Rifampicina: hace que el nifedipino deje de actuar. No deben tomarse juntos.",
+      "Carbamazepina o fenitoína: pueden hacer que actúe peor.",
+      "Claritromicina, algunos antimicóticos (por ejemplo itraconazol) o algunos medicamentos para el VIH: pueden subir su nivel y bajar demasiado la presión arterial."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Puedo morder una cápsula o ponérmela debajo de la lengua cuando tengo la presión alta?",
+        "a": "No. Esto puede bajar la presión arterial demasiado rápido y causar un ictus o un infarto. Trague la tableta de acción prolongada solo como se la recetaron. La presión arterial muy alta requiere un médico."
+      },
+      {
+        "q": "Vi la cubierta de una tableta en mis heces. ¿Es un problema?",
+        "a": "Algunas tabletas de acción prolongada dejan una cubierta vacía. Es normal; el medicamento ya se ha liberado."
+      }
+    ]
+  },
+  "mirtazapine": {
+    "name": "Mirtazapina",
+    "what": "Un antidepresivo. Se usa para tratar la depresión.",
+    "take": [
+      "Tómela al acostarse, con agua, con o sin comida.",
+      "Las tabletas bucodispersables se pueden poner sobre la lengua para que se derritan.",
+      "Tarda de 2 a 4 semanas en empezar a hacer efecto. Siga tomándola.",
+      "No la deje de golpe. Hable con su médico antes de suspenderla; la dosis se baja poco a poco."
+    ],
+    "se": [
+      "Sueño",
+      "Más hambre y aumento de peso",
+      "Boca seca",
+      "Dolor de cabeza",
+      "Mareo o cansancio",
+      "Tobillos hinchados"
+    ],
+    "serious": [
+      "Pensamientos de hacerse daño o de quitarse la vida.",
+      "Fiebre, dolor de garganta o llagas en la boca (posible disminución de los glóbulos blancos).",
+      "Fiebre alta, sudoración, temblores, confusión o latidos rápidos (síndrome serotoninérgico).",
+      "Piel u ojos amarillos, una convulsión, o una erupción intensa en la piel con ampollas."
+    ],
+    "avoid": [
+      "Ha tomado un antidepresivo IMAO en las últimas 2 semanas.",
+      "Avise a su médico si tiene epilepsia, una enfermedad del hígado, de los riñones o del corazón, o la presión baja.",
+      "Avise a su médico si tiene diabetes, glaucoma o dificultad para orinar.",
+      "Avise a su médico si ha tenido manía o trastorno bipolar."
+    ],
+    "bf": "Solo pasan pequeñas cantidades a la leche materna, y a veces se usa durante la lactancia. Consulte a su médico y vigile si el bebé tiene un sueño inusual.",
+    "ix": [
+      "Alcohol, pastillas para dormir, benzodiazepinas (por ejemplo clonazepam) o analgésicos potentes: más somnolencia. Evite el alcohol.",
+      "Tramadol, otros antidepresivos o linezolid: riesgo de síndrome serotoninérgico. Avise a su médico de todos sus medicamentos.",
+      "Antidepresivos IMAO: no deben tomarse juntos ni con menos de 2 semanas de diferencia.",
+      "Warfarina: su efecto puede aumentar. Puede ser necesario controlar su INR."
+    ],
+    "missed": "Si olvida la dosis de la noche, sáltela y tome la siguiente dosis a la hora habitual. No tome nunca dos dosis a la vez.",
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es una pastilla para dormir?",
+        "a": "No. Es un antidepresivo. A muchas personas les da sueño, por eso se toma al acostarse. No la use solo para dormir, salvo que un médico se la recete."
+      },
+      {
+        "q": "¿Crea adicción?",
+        "a": "No crea adicción como las pastillas para dormir. Pero dejarla de golpe puede causar mareo, ansiedad o náuseas, por eso la dosis se baja poco a poco."
+      }
+    ]
+  }
+}

@@ -4,6 +4,7 @@ import { LANGS, UI, tr } from "./strings.js";
 import { buildIndex, findMedicines, search, parseStrengths } from "./match.js";
 import { prepare, readText, getWorker } from "./ocr.js";
 import { printSignature } from "../../src/signature.js";
+import { READ_GUIDE, ALL_GUIDES, guideUrl } from "./guide-strings.js";
 
 const $ = (s, el = document) => el.querySelector(s);
 const h = (tag, attrs = {}, ...kids) => {
@@ -179,6 +180,7 @@ function card(d, strengths = [], main = true) {
     h("div", { class: "pair" }, row(T(UI.kidney), h("p", {}, term("ORGAN", d.r))), row(T(UI.liver), h("p", {}, term("ORGAN", d.l)))),
     d.x.length ? row(T(UI.cautions), h("ul", { class: "cautions" }, d.x.map((x) => h("li", {}, term("WARN", x))))) : null,
     row(T(UI.brands), h("p", { class: "muted" }, T(UI.brandsNote))),
+    h("p", { class: "guide-link" }, h("a", { class: "btn", href: guideUrl(lang, d.id) }, "📖 " + T(READ_GUIDE))),
     h("p", { class: "safety" }, "⚠️ " + T(UI.safety)));
 }
 
@@ -280,6 +282,7 @@ function render() {
     ...scanner(),
     fromHash ? null : results(),
     searchBox(),
+    h("p", { class: "guide-all" }, h("a", { href: guideUrl(lang) }, "📖 " + T(ALL_GUIDES))),
     src || result || fromHash ? null : h("p", { class: "muted small" }, "⚠️ " + T(UI.safety)),
     h("details", { class: "more" }, h("summary", {}, "ⓘ " + T(UI.howTitle)),
       h("ol", { class: "how" }, UI.how.map((s) => h("li", {}, T(s)))),

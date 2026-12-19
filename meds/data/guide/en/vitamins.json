@@ -1,0 +1,420 @@
+{
+  "calcium-d3": {
+    "name": "Calcium Carbonate + Vitamin D3",
+    "what": "A calcium and vitamin D supplement for the bones. It is used for bone health in thinning bones (osteoporosis) and when you get too little calcium from food.",
+    "take": [
+      "Take it with or just after a meal; calcium is absorbed better with food.",
+      "Chewable tablets should be chewed; swallow other tablets with a glass of water.",
+      "If you take it twice a day, spread the doses out with different meals.",
+      "Keep it a few hours apart from thyroid tablets, iron and some antibiotics."
+    ],
+    "se": [
+      "Constipation",
+      "Wind or bloating",
+      "Stomach ache",
+      "Feeling sick (nausea)"
+    ],
+    "serious": [
+      "Signs of too much calcium in the blood: great thirst, passing a lot of urine, vomiting, confusion or severe tiredness",
+      "Severe pain in your side or back, or blood in your urine (possible kidney stone)",
+      "Allergic reaction: swelling of the face, lips or throat, or trouble breathing"
+    ],
+    "avoid": [
+      "You have high calcium in your blood or urine",
+      "You have severe kidney disease",
+      "You have sarcoidosis",
+      "You already take another vitamin D or calcium product"
+    ],
+    "bf": "It can be taken while breastfeeding. Vitamin D passes into breast milk, so tell your doctor if your baby is also given vitamin D drops.",
+    "ix": [
+      "Water tablets such as hydrochlorothiazide (thiazide diuretics): blood calcium may get too high; your doctor may check it",
+      "Doxycycline, ciprofloxacin, levofloxacin: calcium blocks their absorption; take them at least 2 hours before calcium",
+      "Levothyroxine: calcium lowers its effect; keep them at least 4 hours apart",
+      "Iron tablets: calcium lowers iron absorption; take them at different times",
+      "Digoxin: high calcium raises the risk of heart rhythm problems; your doctor may check your blood"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Can I take it with a separate vitamin D tablet?",
+        "a": "Only if your doctor says so. This tablet already has vitamin D3, and too much vitamin D raises blood calcium."
+      }
+    ],
+    "rel": ["cholecalciferol", "iron", "antacid"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "cholecalciferol": {
+    "name": "Cholecalciferol (Vitamin D3)",
+    "what": "Vitamin D3. It helps the body take in calcium for strong bones. It is used to prevent and treat low vitamin D (vitamin D deficiency).",
+    "take": [
+      "Take it with a meal; it is absorbed better with food.",
+      "Swallow capsules or tablets whole with water.",
+      "If you take a weekly dose, take it on the same day each week, not more often.",
+      "Do not take other vitamin D products at the same time unless your doctor says so."
+    ],
+    "se": [
+      "Side effects are uncommon at the usual doses",
+      "Itching or skin rash",
+      "Upset stomach, feeling sick or constipation (usually a sign of too much)"
+    ],
+    "serious": [
+      "Signs of too much vitamin D (high blood calcium): great thirst, passing a lot of urine, vomiting, loss of appetite, confusion or muscle weakness",
+      "Severe pain in your side or back, or blood in your urine (possible kidney stone)",
+      "Allergic reaction: swelling of the face, lips or throat, or trouble breathing"
+    ],
+    "avoid": [
+      "You have high calcium in your blood or urine",
+      "You have had kidney stones or have severe kidney disease",
+      "You have sarcoidosis",
+      "You already take calcium with vitamin D or a multivitamin"
+    ],
+    "bf": "It can be taken while breastfeeding at usual doses. Ask your doctor whether your baby also needs vitamin D drops.",
+    "ix": [
+      "Water tablets such as hydrochlorothiazide (thiazide diuretics): blood calcium may get too high; your doctor may check it",
+      "Digoxin: high calcium raises the risk of heart rhythm problems; your doctor may check your blood",
+      "Carbamazepine, phenytoin, phenobarbital and steroids such as prednisolone: they lower vitamin D levels; you may need more, ask your doctor"
+    ],
+    "missed": "If you take it daily, take it when you remember, unless it is nearly time for the next dose. If you take it weekly, take it as soon as you remember, then take the next dose on your usual day; if your usual day is almost here, skip the missed dose. Never take two doses at once.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Do I need a blood test before taking it?",
+        "a": "For a small daily dose, usually not. High weekly doses should be taken only after a blood test and a doctor's advice."
+      },
+      {
+        "q": "Can sunlight replace it?",
+        "a": "Sunlight on the skin makes vitamin D. But if your level is low, your doctor may still advise tablets."
+      }
+    ],
+    "rel": ["calcium-d3", "iron", "folic-acid"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "iron": {
+    "name": "Ferrous Sulfate (Iron)",
+    "what": "An iron supplement. It treats and prevents anaemia caused by low iron, and is often given before and during pregnancy.",
+    "take": [
+      "It works best on an empty stomach. If it upsets your stomach, take it with or after food.",
+      "Swallow the tablet whole with water or a glass of orange juice (vitamin C helps absorption).",
+      "Keep it 2 hours apart from tea, coffee, milk, antacids and calcium.",
+      "Keep taking it for as long as advised; it is usually continued for about 3 months after your blood count is normal, to refill your iron stores."
+    ],
+    "se": [
+      "Feeling sick (nausea) or stomach ache",
+      "Constipation or diarrhoea",
+      "Dark or black stools (this is harmless)",
+      "Heartburn",
+      "Liquid iron can stain the teeth"
+    ],
+    "serious": [
+      "Red blood in your stools or vomit, or black stools with severe stomach pain",
+      "Allergic reaction: swelling of the face, lips or throat, or trouble breathing",
+      "A child has swallowed iron tablets: go to hospital at once, even if the child seems well"
+    ],
+    "avoid": [
+      "Your anaemia is not caused by low iron, for example thalassaemia: extra iron can build up in the body",
+      "You have too much iron in the body (iron overload, haemochromatosis)",
+      "You have frequent blood transfusions",
+      "You have a stomach ulcer or bowel disease (such as ulcerative colitis or Crohn's disease)"
+    ],
+    "bf": "It can usually be taken while breastfeeding.",
+    "ix": [
+      "Doxycycline, ciprofloxacin, levofloxacin: iron blocks their absorption; take them at least 2 hours before iron",
+      "Levothyroxine: iron lowers its effect; keep them at least 4 hours apart",
+      "Antacids, calcium and zinc supplements: they lower iron absorption; keep them 2 hours apart from iron"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Can I take it with folic acid?",
+        "a": "Yes. Iron and folic acid are often given together, especially in pregnancy."
+      },
+      {
+        "q": "How soon will it work?",
+        "a": "Many people feel better within a few weeks. Your doctor may repeat a blood test after about a month to check."
+      }
+    ],
+    "rel": ["folic-acid", "calcium-d3", "cholecalciferol"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  },
+  "folic-acid": {
+    "name": "Folic Acid",
+    "what": "A B vitamin (vitamin B9). It is taken before and in early pregnancy to lower the risk of spine and brain defects in the baby (neural tube defects). It also treats anaemia caused by low folate.",
+    "take": [
+      "Take it with or without food, at the same time each day.",
+      "Swallow the tablet with a glass of water.",
+      "For pregnancy, it is best to start before you try to get pregnant. If you are already pregnant and have not started, start straight away.",
+      "For anaemia, keep taking it for as long as your doctor advises."
+    ],
+    "se": [
+      "Side effects are rare",
+      "Feeling sick (nausea) or loss of appetite",
+      "Wind or bloating"
+    ],
+    "serious": [
+      "Allergic reaction: rash, swelling of the face, lips or throat, or trouble breathing"
+    ],
+    "avoid": [
+      "Your anaemia has not been properly diagnosed yet",
+      "You have low vitamin B12 or pernicious anaemia that is not being treated",
+      "You have cancer: tell your doctor before taking it"
+    ],
+    "bf": "It can usually be taken while breastfeeding.",
+    "ix": [
+      "Phenytoin, phenobarbital, primidone (epilepsy medicines): folic acid can lower their levels; your doctor may check",
+      "Methotrexate: folic acid is often given with it on set days; follow your doctor's schedule exactly"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Who needs a stronger folic acid tablet before pregnancy?",
+        "a": "Women who have diabetes or take epilepsy medicines. Also if you, your partner, a past pregnancy or a close family member has had a neural tube defect. Your doctor will decide."
+      },
+      {
+        "q": "Can I take it with iron?",
+        "a": "Yes. They are often given together."
+      }
+    ],
+    "rel": ["iron", "cholecalciferol", "calcium-d3"],
+    "src": ["bnf", "nhs", "smpc", "who"]
+  },
+  "tranexamic-acid": {
+    "name": "Tranexamic Acid",
+    "what": "An anti-bleeding medicine. It helps blood clots stay in place, and is used for heavy periods and some other bleeding problems.",
+    "take": [
+      "For heavy periods, start when your period starts and take it only on the heavy days.",
+      "Take it with or without food. Swallow the tablet whole with water.",
+      "See your doctor if your periods are not better after 3 cycles."
+    ],
+    "se": [
+      "Feeling sick (nausea)",
+      "Vomiting",
+      "Diarrhoea"
+    ],
+    "serious": [
+      "Painful swelling or redness in one leg (possible blood clot)",
+      "Chest pain or sudden breathlessness",
+      "Face drooping, arm weakness or trouble speaking (possible stroke)",
+      "Changes in your eyesight or colour vision",
+      "Allergic reaction: swelling of the face, lips or throat, or trouble breathing"
+    ],
+    "avoid": [
+      "You have blood in your urine",
+      "You have had fits (seizures)",
+      "You have kidney disease",
+      "You take the combined contraceptive pill"
+    ],
+    "bf": "Only small amounts pass into breast milk. Ask your doctor before using it while breastfeeding.",
+    "ix": [
+      "Combined contraceptive pill or other oestrogen: higher risk of blood clots; tell your doctor"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Will it stop or delay my period?",
+        "a": "No. It only reduces the bleeding. It does not change when your period comes."
+      },
+      {
+        "q": "Is it a hormone or a contraceptive?",
+        "a": "No. It contains no hormones and does not prevent pregnancy."
+      }
+    ],
+    "rel": ["mefenamic-acid", "iron", "naproxen"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "tamsulosin": {
+    "name": "Tamsulosin",
+    "what": "An alpha blocker. It relaxes the muscles in the prostate and bladder neck, making it easier to pass urine when the prostate is enlarged.",
+    "take": [
+      "Take it after the same meal each day.",
+      "Swallow the capsule whole with water. Do not open, crush or chew it.",
+      "Sit or lie down if you feel dizzy, especially after the first doses.",
+      "It can take a few weeks to feel the full benefit."
+    ],
+    "se": [
+      "Dizziness, mainly when you stand up",
+      "Less or no semen when you ejaculate (harmless)"
+    ],
+    "serious": [
+      "Fainting",
+      "Allergic reaction: swelling of the face, lips or throat, or trouble breathing",
+      "A painful erection lasting more than 4 hours (priapism)",
+      "Severe skin rash with blisters or peeling"
+    ],
+    "avoid": [
+      "You have fainted before or get dizzy on standing (low blood pressure)",
+      "You have severe kidney disease",
+      "You are allergic to tamsulosin"
+    ],
+    "bf": "It is not used in women, so this does not apply.",
+    "ix": [
+      "Other alpha blockers such as prazosin or doxazosin: blood pressure can drop too low; do not take together",
+      "Ketoconazole, itraconazole, clarithromycin: they raise tamsulosin levels; ask your doctor",
+      "Sildenafil or tadalafil: dizziness and low blood pressure; ask your doctor"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Will it shrink my prostate?",
+        "a": "No. It relaxes the muscles so urine flows better. It does not shrink the prostate."
+      },
+      {
+        "q": "Can I take it with blood pressure medicines?",
+        "a": "Often yes, but your blood pressure may fall more. Tell your doctor about all your medicines."
+      }
+    ],
+    "rel": [],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "allopurinol": {
+    "name": "Allopurinol",
+    "what": "A medicine that lowers uric acid. It is taken every day to prevent gout attacks.",
+    "take": [
+      "Take it after food with a full glass of water.",
+      "Take it every day, long term. It works slowly over weeks to months.",
+      "It is usually started after an attack has settled. If you are already on it, keep taking it during an attack.",
+      "Talk to your doctor before stopping."
+    ],
+    "se": [
+      "More gout attacks in the first months",
+      "Feeling sick (nausea), vomiting or diarrhoea",
+      "Skin rash: stop taking it and see a doctor straight away"
+    ],
+    "serious": [
+      "Any skin rash, especially with fever, blisters, peeling skin or mouth sores",
+      "Fever with swollen glands",
+      "Yellow eyes or skin",
+      "Unusual bruising or bleeding, sore throat or frequent infections",
+      "Much less urine, or blood in the urine"
+    ],
+    "avoid": [
+      "You had a rash or allergy with allopurinol before",
+      "You have kidney or liver disease",
+      "You take azathioprine or mercaptopurine",
+      "You have a gout attack right now and have not started it yet"
+    ],
+    "bf": "It passes into breast milk. It is not known to harm the baby, but information is limited. Ask your doctor before using it while breastfeeding.",
+    "ix": [
+      "Azathioprine, mercaptopurine: their levels rise to dangerous levels (bone marrow damage); the doctor must greatly lower their dose",
+      "Warfarin: bleeding risk may rise; your INR may need checking",
+      "Amoxicillin or ampicillin: higher chance of skin rash",
+      "Ramipril and similar medicines (ACE inhibitors): higher risk of allergic reactions, mainly with kidney disease"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it a painkiller?",
+        "a": "No. It does not ease the pain of an attack. It lowers uric acid so attacks happen less often."
+      },
+      {
+        "q": "Can I take it with colchicine?",
+        "a": "Yes. Doctors often give colchicine for the first months to prevent attacks while allopurinol starts working."
+      }
+    ],
+    "rel": ["febuxostat", "colchicine"],
+    "src": ["bnf", "nhs", "smpc", "fda"]
+  },
+  "febuxostat": {
+    "name": "Febuxostat",
+    "what": "A medicine that lowers uric acid. It is taken every day to prevent gout attacks.",
+    "take": [
+      "Take it with or without food, at the same time each day.",
+      "Take it every day, long term. It works slowly over weeks to months.",
+      "It is started after an attack has fully settled. Your doctor may give another medicine to prevent attacks in the first months.",
+      "Talk to your doctor before stopping."
+    ],
+    "se": [
+      "More gout attacks in the first months",
+      "Headache",
+      "Diarrhoea or feeling sick",
+      "Skin rash",
+      "Swelling of the ankles or legs",
+      "Changes in liver blood tests"
+    ],
+    "serious": [
+      "Chest pain or sudden breathlessness",
+      "Face drooping, arm weakness or trouble speaking (possible stroke)",
+      "Severe rash with fever, blisters or peeling skin",
+      "Allergic reaction: swelling of the face, lips or throat, or trouble breathing",
+      "Yellow eyes or skin, or dark urine"
+    ],
+    "avoid": [
+      "You take azathioprine or mercaptopurine",
+      "You had a serious allergic reaction to allopurinol",
+      "You have thyroid problems",
+      "You have a gout attack right now and have not started it yet"
+    ],
+    "bf": "There is not enough safety information, so it is usually not used while breastfeeding. Ask your doctor.",
+    "ix": [
+      "Azathioprine, mercaptopurine: their levels rise to dangerous levels (bone marrow damage); usually not taken together"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it better than allopurinol?",
+        "a": "Both lower uric acid. Allopurinol is usually tried first; febuxostat is used when allopurinol is not suitable."
+      },
+      {
+        "q": "Can I take it with colchicine?",
+        "a": "Yes. Doctors often give colchicine for the first months to prevent attacks."
+      }
+    ],
+    "rel": ["allopurinol", "colchicine"],
+    "src": ["bnf", "nhs", "smpc", "fda"]
+  },
+  "colchicine": {
+    "name": "Colchicine",
+    "what": "A gout medicine. It calms the swelling and pain of a gout attack.",
+    "take": [
+      "Start it as soon as an attack begins; it works best early.",
+      "Take it with or without food, with water.",
+      "For an attack, stop when the pain eases or the prescribed course is finished. If diarrhoea or vomiting starts, stop at once and get medical advice.",
+      "Never take more than prescribed; too much is dangerous. Avoid grapefruit juice."
+    ],
+    "se": [
+      "Diarrhoea",
+      "Feeling sick (nausea)",
+      "Vomiting",
+      "Stomach pain"
+    ],
+    "serious": [
+      "Severe or bloody diarrhoea, or vomiting that does not stop",
+      "Muscle pain or weakness",
+      "Unusual bruising or bleeding, sore throat or fever",
+      "Numbness or tingling in the hands or feet",
+      "You took more than prescribed: go to hospital at once, even if you feel well"
+    ],
+    "avoid": [
+      "You have a blood disorder",
+      "You have kidney or liver disease",
+      "You take clarithromycin, erythromycin or some antifungal medicines",
+      "You are elderly or frail: tell your doctor first"
+    ],
+    "bf": "It passes into breast milk. Ask your doctor before using it while breastfeeding.",
+    "ix": [
+      "Clarithromycin, erythromycin: colchicine builds up and can be deadly; avoid together",
+      "Ketoconazole, itraconazole, verapamil, diltiazem, ciclosporin: colchicine levels rise; ask your doctor",
+      "Atorvastatin, rosuvastatin and other statins: higher risk of muscle damage; report muscle pain"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it a painkiller?",
+        "a": "Not a general painkiller. It works only on gout and a few other inflammation problems."
+      },
+      {
+        "q": "Can I take it with paracetamol?",
+        "a": "Yes. There is no known problem taking them together."
+      }
+    ],
+    "rel": ["allopurinol", "febuxostat", "naproxen", "prednisolone"],
+    "src": ["bnf", "nhs", "smpc", "fda"]
+  }
+}

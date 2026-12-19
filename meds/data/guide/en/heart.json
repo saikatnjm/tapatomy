@@ -1,0 +1,730 @@
+{
+  "amlodipine": {
+    "name": "Amlodipine",
+    "what": "A calcium channel blocker that relaxes and widens blood vessels. It treats high blood pressure and prevents angina (chest pain from the heart).",
+    "take": [
+      "Take it once a day, at about the same time each day.",
+      "You can take it with or without food.",
+      "It lowers blood pressure slowly; the full effect can take a few weeks.",
+      "Keep taking it even when you feel well; talk to your doctor before stopping."
+    ],
+    "se": [
+      "Headache",
+      "Swollen ankles or feet",
+      "Feeling hot or red in the face (flushing)",
+      "Dizziness or tiredness",
+      "Feeling your heartbeat (palpitations)",
+      "Stomach pain or feeling sick"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, or trouble breathing (allergy)",
+      "Chest pain that is new, worse or lasts longer than usual",
+      "Fainting or very low blood pressure",
+      "Yellow skin or eyes (liver problem)"
+    ],
+    "avoid": [
+      "Very low blood pressure or shock",
+      "Narrowing of the main heart valve (severe aortic stenosis)",
+      "Chest pain that comes at rest or is getting worse quickly (unstable angina)",
+      "Heart failure after a recent heart attack: tell your doctor first"
+    ],
+    "bf": "It passes into breast milk in small amounts and problems in babies have not been reported. Ask your doctor; it is sometimes used while breastfeeding.",
+    "ix": [
+      "Simvastatin: the simvastatin dose must be kept low (raised risk of muscle damage).",
+      "Clarithromycin and some antifungals (itraconazole, ketoconazole): can raise amlodipine levels and drop blood pressure too far."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Should I take it in the morning or at night?", "a": "Either is fine. Pick one time and keep to it every day." },
+      { "q": "Can I take it with losartan or other pressure medicines?", "a": "Yes, doctors often combine it with other blood pressure medicines. Only take the combination your doctor prescribes." }
+    ],
+    "rel": ["losartan", "telmisartan", "hydrochlorothiazide", "bisoprolol"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  },
+  "losartan": {
+    "name": "Losartan",
+    "what": "An angiotensin receptor blocker (ARB) that relaxes blood vessels. It treats high blood pressure and heart failure, and protects the kidneys in diabetes.",
+    "take": [
+      "Take it once a day, at the same time each day, with or without food.",
+      "The first doses can make you dizzy; stand up slowly.",
+      "Blood pressure falls over 3 to 6 weeks; keep taking it.",
+      "Your doctor may check your kidneys and potassium with blood tests."
+    ],
+    "se": [
+      "Dizziness, especially when standing up",
+      "Tiredness or weakness",
+      "High potassium in the blood (found on blood tests)",
+      "Low blood pressure, feeling faint"
+    ],
+    "serious": [
+      "Swelling of the face, lips, tongue or throat, or trouble breathing",
+      "Fainting",
+      "Very irregular or slow heartbeat, or muscle weakness (possible high potassium)",
+      "Passing much less urine than usual"
+    ],
+    "avoid": [
+      "Pregnancy or planning a pregnancy: tell your doctor at once",
+      "Diabetes or kidney disease while also taking aliskiren",
+      "Narrowing of the arteries to both kidneys (renal artery stenosis)",
+      "Vomiting, diarrhoea or heavy sweating: ask your doctor, as you may need to pause it for a short time"
+    ],
+    "bf": "It is not known if it passes into breast milk. It is usually not recommended; your doctor may choose another medicine, especially for a newborn or premature baby.",
+    "ix": [
+      "Potassium supplements, salt substitutes, spironolactone: potassium can rise too high (hyperkalaemia).",
+      "NSAID painkillers (ibuprofen, diclofenac, naproxen): weaker blood pressure effect and risk of kidney damage.",
+      "Lithium: lithium levels can rise to a toxic level.",
+      "ACE inhibitors (ramipril) or aliskiren together: usually avoided, raised risk of kidney problems and high potassium."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Does it cause a dry cough?", "a": "Cough is much less common than with ACE inhibitors like ramipril. Doctors often switch to it for that reason." }
+    ],
+    "rel": ["telmisartan", "olmesartan", "ramipril", "amlodipine"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "telmisartan": {
+    "name": "Telmisartan",
+    "what": "An angiotensin receptor blocker (ARB) that relaxes blood vessels. It treats high blood pressure and lowers the risk of heart attack and stroke in people at high risk.",
+    "take": [
+      "Take it once a day, at the same time each day, with or without food.",
+      "Swallow the tablet with water.",
+      "The full blood pressure effect usually takes 4 to 8 weeks.",
+      "Stand up slowly if you feel dizzy, especially in the first weeks."
+    ],
+    "se": [
+      "Dizziness",
+      "Back pain or muscle cramps",
+      "Stomach pain, indigestion or diarrhoea",
+      "Low blood pressure, feeling faint",
+      "High potassium in the blood (found on blood tests)"
+    ],
+    "serious": [
+      "Swelling of the face, lips, tongue or throat, or trouble breathing",
+      "Fainting",
+      "Very irregular heartbeat or muscle weakness (possible high potassium)",
+      "Yellow skin or eyes"
+    ],
+    "avoid": [
+      "Pregnancy or planning a pregnancy: tell your doctor at once",
+      "Blocked bile flow (biliary obstruction)",
+      "Diabetes or kidney disease while also taking aliskiren",
+      "Narrowing of the arteries to the kidneys (renal artery stenosis): tell your doctor first"
+    ],
+    "bf": "There is no information on use while breastfeeding, so it is not recommended. Your doctor may choose another medicine.",
+    "ix": [
+      "Potassium supplements, salt substitutes, spironolactone: potassium can rise too high (hyperkalaemia).",
+      "NSAID painkillers (ibuprofen, diclofenac): weaker effect and risk of kidney damage.",
+      "Lithium: lithium levels can rise to a toxic level.",
+      "Digoxin: digoxin levels can rise; your doctor may check them."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Is it the same as losartan?", "a": "It belongs to the same group (ARB) and works the same way. It lasts longer in the body. Do not switch without your doctor." }
+    ],
+    "rel": ["losartan", "olmesartan", "ramipril", "amlodipine"],
+    "src": ["bnf", "smpc", "nhs"]
+  },
+  "olmesartan": {
+    "name": "Olmesartan",
+    "what": "An angiotensin receptor blocker (ARB) that relaxes blood vessels. It is used to treat high blood pressure.",
+    "take": [
+      "Take it once a day, at the same time each day, with or without food.",
+      "Swallow the tablet with water.",
+      "Blood pressure falls over about 2 to 8 weeks; keep taking it.",
+      "Stand up slowly if you feel dizzy."
+    ],
+    "se": [
+      "Dizziness",
+      "Headache",
+      "Tiredness",
+      "Stomach pain, indigestion, diarrhoea or feeling sick",
+      "Back pain",
+      "Swelling of the legs or ankles"
+    ],
+    "serious": [
+      "Severe, long-lasting diarrhoea with weight loss (a rare gut reaction to olmesartan)",
+      "Swelling of the face, lips, tongue or throat, or trouble breathing",
+      "Fainting",
+      "Very irregular heartbeat or muscle weakness (possible high potassium)"
+    ],
+    "avoid": [
+      "Pregnancy or planning a pregnancy: tell your doctor at once",
+      "Blocked bile flow (biliary obstruction)",
+      "Diabetes or kidney disease while also taking aliskiren",
+      "Vomiting, diarrhoea or dehydration: ask your doctor first"
+    ],
+    "bf": "It is not known if it passes into breast milk. It is not recommended while breastfeeding; ask your doctor about another medicine.",
+    "ix": [
+      "Potassium supplements, salt substitutes, spironolactone: potassium can rise too high (hyperkalaemia).",
+      "NSAID painkillers (ibuprofen, diclofenac): weaker effect and risk of kidney damage.",
+      "Lithium: lithium levels can rise to a toxic level."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [],
+    "rel": ["losartan", "telmisartan", "amlodipine"],
+    "src": ["bnf", "smpc", "fda"]
+  },
+  "ramipril": {
+    "name": "Ramipril",
+    "what": "An ACE inhibitor that relaxes blood vessels. It treats high blood pressure and heart failure, and helps prevent heart attack and stroke.",
+    "take": [
+      "Take it once a day, at the same time each day, with or without food.",
+      "The first dose can make you dizzy; your doctor may advise taking it at bedtime.",
+      "Swallow capsules or tablets whole with water.",
+      "Your doctor will check your kidneys and potassium with blood tests."
+    ],
+    "se": [
+      "Dry, tickly cough",
+      "Dizziness or light-headedness",
+      "Headache",
+      "Tiredness",
+      "Stomach upset or diarrhoea",
+      "Rash"
+    ],
+    "serious": [
+      "Swelling of the face, lips, tongue or throat, or trouble breathing (can happen even after months)",
+      "Yellow skin or eyes",
+      "Fever, sore throat or mouth ulcers that do not go away (low white cells)",
+      "Severe stomach pain going to the back (pancreatitis)",
+      "Passing much less urine than usual"
+    ],
+    "avoid": [
+      "Past swelling of the face, lips or throat (angioedema), from any cause",
+      "Taking sacubitril with valsartan: there must be a 36-hour gap",
+      "Narrowing of the arteries to both kidneys (renal artery stenosis)",
+      "Diabetes or kidney disease while also taking aliskiren",
+      "Vomiting, diarrhoea or dehydration: ask your doctor first"
+    ],
+    "bf": "There is no information for ramipril in breastfeeding. Doctors usually prefer an ACE inhibitor with more data, such as enalapril; ask your doctor.",
+    "ix": [
+      "Sacubitril with valsartan: never together (high risk of severe swelling, angioedema).",
+      "Potassium supplements, salt substitutes, spironolactone: potassium can rise too high (hyperkalaemia).",
+      "NSAID painkillers (ibuprofen, diclofenac): weaker effect and risk of kidney damage.",
+      "Lithium: lithium levels can rise to a toxic level.",
+      "ARBs (losartan, telmisartan) together: usually avoided, raised risk of kidney problems."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Will the cough go away with cough syrup?", "a": "Usually not. If the cough troubles you, tell your doctor; they may switch you to an ARB such as losartan." }
+    ],
+    "rel": ["losartan", "telmisartan", "amlodipine"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "bisoprolol": {
+    "name": "Bisoprolol",
+    "what": "A beta blocker that slows the heart and lowers its workload. It treats high blood pressure, angina, heart failure and a fast irregular heartbeat (atrial fibrillation).",
+    "take": [
+      "Take it once a day, usually in the morning, with or without food.",
+      "Swallow the tablet with water; do not chew it.",
+      "In heart failure the dose is raised slowly; you may feel more tired at first.",
+      "Do not stop suddenly; talk to your doctor before stopping."
+    ],
+    "se": [
+      "Tiredness or dizziness",
+      "Headache",
+      "Cold hands or feet",
+      "Feeling sick, diarrhoea or constipation",
+      "Slow pulse"
+    ],
+    "serious": [
+      "Wheezing or breathlessness",
+      "Very slow pulse with fainting or feeling about to faint",
+      "Fast weight gain, more swelling of the legs or more breathless (worsening heart failure)",
+      "Swelling of the face, lips or throat, or trouble breathing (allergy)"
+    ],
+    "avoid": [
+      "Very slow pulse or certain heart-rhythm blocks (heart block, sick sinus syndrome)",
+      "Heart failure that has suddenly got worse",
+      "Very low blood pressure or severe circulation problems in the legs",
+      "Diabetes or psoriasis: tell your doctor first"
+    ],
+    "bf": "There is little information on bisoprolol in breast milk. Ask your doctor; another beta blocker may be preferred.",
+    "ix": [
+      "Verapamil or diltiazem: pulse can become dangerously slow (heart block).",
+      "Amiodarone, digoxin and other heart-rhythm medicines: extra slowing of the pulse.",
+      "Insulin and diabetes tablets: signs of low sugar (shaking, fast heartbeat) may be hidden."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Why must the dose be lowered slowly?", "a": "Stopping suddenly can make chest pain, heart rhythm or blood pressure worse. Your doctor will reduce it over 1 to 2 weeks if needed." }
+    ],
+    "rel": ["metoprolol", "atenolol", "carvedilol"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "atenolol": {
+    "name": "Atenolol",
+    "what": "A beta blocker that slows the heart and lowers its workload. It treats high blood pressure, angina and a fast irregular heartbeat (atrial fibrillation).",
+    "take": [
+      "Take it at the same time each day, with or without food.",
+      "Swallow the tablet with a glass of water.",
+      "Do not stop suddenly; talk to your doctor before stopping."
+    ],
+    "se": [
+      "Tiredness",
+      "Cold hands or feet",
+      "Slow pulse",
+      "Stomach upset, feeling sick or diarrhoea",
+      "Dizziness"
+    ],
+    "serious": [
+      "Wheezing or breathlessness",
+      "Very slow pulse with fainting or feeling about to faint",
+      "Swelling of the legs or more breathless (heart failure getting worse)",
+      "Swelling of the face, lips or throat, or trouble breathing (allergy)"
+    ],
+    "avoid": [
+      "Very slow pulse or certain heart-rhythm blocks (heart block, sick sinus syndrome)",
+      "Heart failure that is not under control",
+      "Very low blood pressure or severe circulation problems in the legs",
+      "Diabetes or kidney disease: tell your doctor first"
+    ],
+    "bf": "Atenolol passes into breast milk more than some other beta blockers, and slow heartbeat has been seen in babies. Doctors often choose another one; ask your doctor.",
+    "ix": [
+      "Verapamil or diltiazem: pulse can become dangerously slow (heart block).",
+      "Amiodarone, digoxin and other heart-rhythm medicines: extra slowing of the pulse.",
+      "Insulin and diabetes tablets: signs of low sugar may be hidden."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [],
+    "rel": ["bisoprolol", "metoprolol", "propranolol"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  },
+  "metoprolol": {
+    "name": "Metoprolol",
+    "what": "A beta blocker that slows the heart and lowers its workload. It treats high blood pressure, angina, a fast irregular heartbeat and heart failure.",
+    "take": [
+      "You can take it with or without food, but take it the same way each day.",
+      "Long-acting (modified-release) tablets: swallow whole; do not crush or chew.",
+      "Do not stop suddenly; talk to your doctor before stopping."
+    ],
+    "se": [
+      "Tiredness",
+      "Dizziness or headache",
+      "Cold hands or feet",
+      "Slow pulse",
+      "Stomach pain, feeling sick, diarrhoea or constipation",
+      "Breathless on effort"
+    ],
+    "serious": [
+      "Wheezing or breathlessness",
+      "Very slow pulse with fainting or feeling about to faint",
+      "Fast weight gain, swelling of the legs or more breathless (heart failure getting worse)",
+      "Swelling of the face, lips or throat, or trouble breathing (allergy)"
+    ],
+    "avoid": [
+      "Very slow pulse or certain heart-rhythm blocks (heart block, sick sinus syndrome)",
+      "Heart failure that is not under control",
+      "Very low blood pressure or severe circulation problems in the legs",
+      "Diabetes: tell your doctor first"
+    ],
+    "bf": "Only small amounts pass into breast milk, and it is generally considered acceptable. Ask your doctor, and watch the baby for unusual sleepiness or poor feeding.",
+    "ix": [
+      "Verapamil or diltiazem: pulse can become dangerously slow (heart block).",
+      "Amiodarone, digoxin and other heart-rhythm medicines: extra slowing of the pulse.",
+      "Fluoxetine and some other antidepressants: can raise metoprolol levels and slow the pulse.",
+      "Insulin and diabetes tablets: signs of low sugar may be hidden."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [],
+    "rel": ["bisoprolol", "atenolol", "carvedilol"],
+    "src": ["bnf", "smpc", "fda", "lactmed"]
+  },
+  "propranolol": {
+    "name": "Propranolol",
+    "what": "A beta blocker that slows the heart. It treats high blood pressure and is also used to prevent migraine, calm the shaking and racing heart of anxiety, and reduce tremor.",
+    "take": [
+      "Take it at the same times each day, with or without food.",
+      "Long-acting capsules: swallow whole; do not crush or chew.",
+      "For migraine prevention it may take a few weeks to work.",
+      "Do not stop suddenly if you take it every day; talk to your doctor before stopping."
+    ],
+    "se": [
+      "Tiredness",
+      "Cold hands or feet",
+      "Trouble sleeping or nightmares",
+      "Feeling sick, diarrhoea or stomach pain",
+      "Slow pulse",
+      "Dizziness"
+    ],
+    "serious": [
+      "Wheezing or breathlessness",
+      "Very slow pulse with fainting or feeling about to faint",
+      "Swelling of the legs or more breathless (heart failure)",
+      "Seeing or hearing things that are not there (hallucinations)",
+      "Swelling of the face, lips or throat, or trouble breathing (allergy)"
+    ],
+    "avoid": [
+      "Asthma or a past history of wheezing: it is usually not used",
+      "Very slow pulse or certain heart-rhythm blocks (heart block)",
+      "Heart failure that is not under control, or very low blood pressure",
+      "Diabetes, especially with frequent low sugars: tell your doctor first",
+      "Low mood or thoughts of self-harm: tell your doctor (overdose is dangerous)"
+    ],
+    "bf": "Only small amounts pass into breast milk, and it is generally considered acceptable. Ask your doctor, and watch the baby for unusual sleepiness or poor feeding.",
+    "ix": [
+      "Verapamil or diltiazem: pulse can become dangerously slow (heart block).",
+      "Insulin and diabetes tablets: signs of low sugar may be hidden.",
+      "Rizatriptan (migraine medicine): levels rise; a lower rizatriptan dose is needed.",
+      "Amiodarone and other heart-rhythm medicines: extra slowing of the pulse."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Is it a sleeping pill or a sedative for anxiety?", "a": "No. It eases the body signs of anxiety, such as shaking and a racing heart. It is not habit-forming." },
+      { "q": "Can I take it with flunarizine for migraine?", "a": "Doctors sometimes use them together. Only do so if your doctor prescribes both." }
+    ],
+    "rel": ["atenolol", "bisoprolol", "flunarizine"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  },
+  "carvedilol": {
+    "name": "Carvedilol",
+    "what": "A beta blocker that also widens blood vessels. It is used mainly for heart failure and also for high blood pressure.",
+    "take": [
+      "Take it with food; this lowers the chance of dizziness.",
+      "The dose is raised slowly over weeks; you may feel more tired at first.",
+      "Weigh yourself regularly if you have heart failure; report sudden weight gain.",
+      "Do not stop suddenly; talk to your doctor before stopping."
+    ],
+    "se": [
+      "Dizziness, especially when standing up",
+      "Tiredness or weakness",
+      "Headache",
+      "Slow pulse",
+      "Feeling sick, diarrhoea or stomach pain",
+      "Swelling of the legs or weight gain from fluid"
+    ],
+    "serious": [
+      "Fainting",
+      "Wheezing or breathlessness",
+      "Fast weight gain, more swelling or more breathless (heart failure getting worse)",
+      "Severe skin rash with blisters or peeling",
+      "Swelling of the face, lips or throat, or trouble breathing (allergy)"
+    ],
+    "avoid": [
+      "Very slow pulse or certain heart-rhythm blocks (heart block, sick sinus syndrome)",
+      "Heart failure that has suddenly got worse and needs hospital care",
+      "Very low blood pressure",
+      "Liver disease (it is usually avoided)",
+      "Diabetes or psoriasis: tell your doctor first"
+    ],
+    "bf": "There is no good information on carvedilol in breast milk, so it is usually not recommended. Ask your doctor.",
+    "ix": [
+      "Verapamil or diltiazem: pulse can become dangerously slow (heart block).",
+      "Digoxin: digoxin levels rise and the pulse can slow more.",
+      "Insulin and diabetes tablets: signs of low sugar may be hidden.",
+      "Ciclosporin: levels rise; blood levels need checking."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [],
+    "rel": ["bisoprolol", "metoprolol", "furosemide", "spironolactone"],
+    "src": ["bnf", "smpc", "fda"]
+  },
+  "hydrochlorothiazide": {
+    "name": "Hydrochlorothiazide",
+    "what": "A water tablet (thiazide diuretic) that helps the kidneys remove extra salt and water. It treats high blood pressure and fluid swelling.",
+    "take": [
+      "Take it in the morning so you are not up at night to pass urine.",
+      "You can take it with or without food.",
+      "Drink normally; do not cut down on water unless your doctor says so.",
+      "Your doctor may check your salts, sugar and uric acid with blood tests."
+    ],
+    "se": [
+      "Passing urine more often",
+      "Dizziness when standing up",
+      "Muscle cramps or weakness (low potassium)",
+      "Higher blood sugar or uric acid",
+      "Feeling sick or stomach upset"
+    ],
+    "serious": [
+      "Sudden eye pain or blurred vision (a type of glaucoma): seek help within hours",
+      "Confusion, severe weakness or severe muscle cramps (very low salts)",
+      "Sudden severe breathlessness",
+      "Swelling of the face, lips or throat, or a severe rash (allergy)"
+    ],
+    "avoid": [
+      "Not passing any urine (anuria)",
+      "Allergy to sulfa (sulfonamide) medicines",
+      "Low potassium or sodium, or high calcium, that is not treated",
+      "Addison's disease, gout or diabetes: tell your doctor first"
+    ],
+    "bf": "Low doses are generally considered acceptable while breastfeeding. Higher doses can reduce milk supply; ask your doctor.",
+    "ix": [
+      "Lithium: lithium levels can rise to a toxic level.",
+      "Digoxin: low potassium makes heart-rhythm problems more likely.",
+      "NSAID painkillers (ibuprofen, diclofenac): weaker effect and risk of kidney damage."
+    ],
+    "missed": "Take it as soon as you remember, unless it is already late afternoon or evening. Then skip it, so you are not up at night, and take the next dose at the usual time. Never take two doses at once.",
+    "store": null,
+    "faq": [
+      { "q": "Will it make me pass urine all day?", "a": "Mostly in the first few hours after the dose. Taking it in the morning helps." }
+    ],
+    "rel": ["furosemide", "amlodipine", "losartan"],
+    "src": ["bnf", "smpc", "fda", "lactmed"]
+  },
+  "furosemide": {
+    "name": "Furosemide",
+    "what": "A strong water tablet (loop diuretic) that makes the kidneys remove extra fluid. It treats fluid swelling (oedema) and fluid build-up in heart failure.",
+    "take": [
+      "Take it in the morning; it starts working within about an hour and lasts about 6 hours.",
+      "If you take a second dose, take it by early afternoon so you are not up at night.",
+      "You can take it with or without food.",
+      "Weigh yourself regularly if your doctor asks; report sudden weight gain or loss."
+    ],
+    "se": [
+      "Passing a lot of urine",
+      "Dizziness or light-headedness, especially when standing",
+      "Thirst or dry mouth",
+      "Muscle cramps (low potassium or sodium)",
+      "Headache"
+    ],
+    "serious": [
+      "Ringing in the ears or hearing loss",
+      "Very dry mouth, very little urine, confusion or fainting (severe dehydration)",
+      "Severe skin rash with blisters or peeling",
+      "Severe stomach pain going to the back (pancreatitis)"
+    ],
+    "avoid": [
+      "Not passing any urine (anuria)",
+      "Severe dehydration or very low sodium or potassium",
+      "Severe liver disease with confusion (hepatic encephalopathy)",
+      "Trouble passing urine from a big prostate, gout or diabetes: tell your doctor first"
+    ],
+    "bf": "Small amounts pass into breast milk. It may reduce milk supply; ask your doctor.",
+    "ix": [
+      "Lithium: lithium levels can rise to a toxic level.",
+      "Gentamicin and similar injected antibiotics: higher risk of ear and kidney damage.",
+      "Digoxin: low potassium makes heart-rhythm problems more likely.",
+      "NSAID painkillers (ibuprofen, diclofenac): weaker effect and risk of kidney damage."
+    ],
+    "missed": "Take it as soon as you remember, if it is still morning or early afternoon. If it is later, skip it so you are not up at night, and take the next dose at the usual time. Never take two doses at once.",
+    "store": null,
+    "faq": [
+      { "q": "Can I use it to lose weight?", "a": "No. It only removes water, not fat. Used without need it can cause dangerous dehydration and salt problems." }
+    ],
+    "rel": ["spironolactone", "hydrochlorothiazide", "carvedilol"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "spironolactone": {
+    "name": "Spironolactone",
+    "what": "A water tablet that keeps potassium in the body (potassium-sparing diuretic). It treats heart failure, fluid swelling and fluid in the belly from liver disease.",
+    "take": [
+      "Take it once a day with food, at the same time each day.",
+      "Do not use salt substitutes or potassium supplements unless your doctor agrees.",
+      "Your doctor will check potassium and kidneys with blood tests, especially at the start."
+    ],
+    "se": [
+      "Breast swelling or tenderness (in men and women)",
+      "Feeling sick or stomach upset",
+      "Dizziness",
+      "Tiredness or leg cramps",
+      "Changes to periods",
+      "High potassium in the blood (found on blood tests)"
+    ],
+    "serious": [
+      "Very irregular or slow heartbeat, muscle weakness or tingling (possible high potassium)",
+      "Confusion or unusual sleepiness, especially with liver disease",
+      "Passing much less urine than usual",
+      "Severe skin rash with blisters or peeling"
+    ],
+    "avoid": [
+      "High potassium in the blood",
+      "Addison's disease",
+      "Not passing any urine (anuria) or severe kidney problems",
+      "Taking eplerenone"
+    ],
+    "bf": "Only small amounts of a breakdown product pass into milk, and it is generally considered acceptable. Ask your doctor.",
+    "ix": [
+      "ACE inhibitors (ramipril) or ARBs (losartan): potassium can rise too high; often used together but blood tests are needed.",
+      "Potassium supplements and salt substitutes: dangerous high potassium.",
+      "Co-trimoxazole (trimethoprim): potassium can rise too high.",
+      "NSAID painkillers (ibuprofen, diclofenac): high potassium and kidney damage risk."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Why are my breasts sore or swollen?", "a": "This is a known effect of spironolactone. Tell your doctor; it usually settles if the dose is lowered or the medicine is changed. Do not stop it on your own." }
+    ],
+    "rel": ["furosemide", "hydrochlorothiazide", "ramipril"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  },
+  "atorvastatin": {
+    "name": "Atorvastatin",
+    "what": "A statin that lowers cholesterol. It helps prevent heart attack and stroke.",
+    "take": [
+      "Take it once a day, at any time, but at the same time each day.",
+      "You can take it with or without food.",
+      "Keep eating healthily and staying active; the medicine works alongside this.",
+      "It is usually taken long term; talk to your doctor before stopping."
+    ],
+    "se": [
+      "Headache",
+      "Muscle or joint aches",
+      "Feeling sick, indigestion, wind, constipation or diarrhoea",
+      "Sore throat or blocked nose",
+      "Slightly higher blood sugar"
+    ],
+    "serious": [
+      "Unexplained muscle pain, tenderness or weakness, especially with fever or dark urine",
+      "Yellow skin or eyes (liver problem)",
+      "Severe stomach pain going to the back (pancreatitis)",
+      "Swelling of the face, lips or throat, or trouble breathing (allergy)"
+    ],
+    "avoid": [
+      "Active liver disease",
+      "Breastfeeding: tell your doctor first",
+      "Drinking a lot of alcohol: tell your doctor",
+      "Underactive thyroid or past muscle problems with a statin: tell your doctor first"
+    ],
+    "bf": "It is not recommended while breastfeeding. Tell your doctor if you are breastfeeding or plan to; they will usually pause it until you stop.",
+    "ix": [
+      "Fusidic acid (tablets or injection): must not be taken together; the statin is paused (risk of serious muscle damage).",
+      "Clarithromycin and some antifungals (itraconazole): raise atorvastatin levels; the statin may be paused.",
+      "Ciclosporin, gemfibrozil and some HIV or hepatitis C medicines: higher risk of muscle damage."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Should I take it at night?", "a": "Atorvastatin works the same at any time of day. Choose a time you will remember." },
+      { "q": "Can I stop once my cholesterol is normal?", "a": "Usually not; cholesterol goes up again after stopping. Talk to your doctor before stopping." }
+    ],
+    "rel": ["rosuvastatin", "aspirin", "clopidogrel"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "rosuvastatin": {
+    "name": "Rosuvastatin",
+    "what": "A statin that lowers cholesterol. It helps prevent heart attack and stroke.",
+    "take": [
+      "Take it once a day, at any time, but at the same time each day.",
+      "You can take it with or without food.",
+      "If you use an antacid, take it at least 2 hours after rosuvastatin.",
+      "It is usually taken long term; talk to your doctor before stopping."
+    ],
+    "se": [
+      "Headache",
+      "Muscle aches",
+      "Stomach pain, feeling sick or constipation",
+      "Dizziness",
+      "Weakness",
+      "Slightly higher blood sugar"
+    ],
+    "serious": [
+      "Unexplained muscle pain, tenderness or weakness, especially with fever or dark urine",
+      "Yellow skin or eyes (liver problem)",
+      "Swelling of the face, lips or throat, or trouble breathing (allergy)"
+    ],
+    "avoid": [
+      "Active liver disease",
+      "Breastfeeding: tell your doctor first",
+      "Taking ciclosporin",
+      "Underactive thyroid, heavy drinking or past muscle problems with a statin: tell your doctor first"
+    ],
+    "bf": "It is not recommended while breastfeeding. Tell your doctor if you are breastfeeding or plan to; they will usually pause it until you stop.",
+    "ix": [
+      "Ciclosporin: must not be taken together (much higher levels, muscle damage).",
+      "Gemfibrozil and other fibrates: higher risk of muscle damage.",
+      "Fusidic acid (tablets or injection): the statin is paused (risk of serious muscle damage).",
+      "Warfarin: INR can rise; your clinic should check INR when rosuvastatin is started or changed."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Is it stronger than atorvastatin?", "a": "Smaller amounts of rosuvastatin lower cholesterol as much as larger amounts of atorvastatin. Your doctor picks the right one for you." }
+    ],
+    "rel": ["atorvastatin", "aspirin", "clopidogrel"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "clopidogrel": {
+    "name": "Clopidogrel",
+    "what": "An antiplatelet medicine that stops platelets sticking together to form clots. It helps prevent heart attack and stroke, and stops a heart stent from blocking.",
+    "take": [
+      "Take it once a day, at the same time each day, with or without food.",
+      "After a stent, stopping early can block the stent and cause a heart attack.",
+      "Talk to your heart doctor before stopping, even for an operation or tooth extraction."
+    ],
+    "se": [
+      "Bruising easily",
+      "Nosebleeds",
+      "Cuts bleeding for longer",
+      "Stomach pain, indigestion or diarrhoea"
+    ],
+    "serious": [
+      "Black, tarry stools or vomiting blood (stomach bleeding)",
+      "Blood in urine, or bleeding that will not stop",
+      "Sudden severe headache, weakness on one side, or trouble speaking",
+      "Purple spots on the skin with fever, tiredness or confusion (a rare blood disorder)",
+      "Swelling of the face, lips or throat, or trouble breathing (allergy)"
+    ],
+    "avoid": [
+      "Active bleeding, such as a bleeding stomach ulcer or bleeding in the brain",
+      "A past stomach ulcer or bleeding problem: tell your doctor first",
+      "Any planned operation or dental work: tell the doctor or dentist you take it"
+    ],
+    "bf": "It is not known if it passes into breast milk. It is usually not recommended while breastfeeding; ask your doctor.",
+    "ix": [
+      "Warfarin or other blood thinners: much higher risk of bleeding.",
+      "NSAID painkillers (ibuprofen, diclofenac): higher risk of stomach bleeding.",
+      "SSRI antidepressants (sertraline, fluoxetine, escitalopram): higher risk of bleeding."
+    ],
+    "missed": "If you remember within 12 hours, take it now. If more than 12 hours have passed, skip it and take the next dose at the usual time. Never take two doses at once.",
+    "store": null,
+    "faq": [
+      { "q": "Can I take it with aspirin?", "a": "After a heart attack or stent, doctors often prescribe both for a time. Only take both if your doctor says so." },
+      { "q": "Which painkiller is safer with it?", "a": "Paracetamol is usually the safer choice. Avoid ibuprofen and similar painkillers unless your doctor agrees." }
+    ],
+    "rel": ["aspirin", "warfarin", "atorvastatin"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "warfarin": {
+    "name": "Warfarin",
+    "what": "A blood thinner (anticoagulant) that slows blood clotting. It prevents and treats blood clots, including in atrial fibrillation and with a mechanical heart valve.",
+    "take": [
+      "Take it once a day at the same time, usually in the evening.",
+      "The dose often changes with your INR result; check the strength printed on each tablet.",
+      "Carry a card or note saying you take warfarin.",
+      "Tell the clinic before starting or stopping any medicine, including herbal remedies."
+    ],
+    "se": [
+      "Bruising easily",
+      "Bleeding gums when brushing",
+      "Nosebleeds",
+      "Heavier or longer periods"
+    ],
+    "serious": [
+      "Black or tarry stools, red or dark brown urine, or vomiting or coughing blood",
+      "Bleeding that will not stop after 10 minutes of pressure",
+      "Severe headache, a fall or a head injury",
+      "Large unexplained bruises",
+      "Painful purple or dark patches on the skin or toes"
+    ],
+    "avoid": [
+      "Active bleeding or a bleeding stomach ulcer",
+      "Very high blood pressure that is not controlled",
+      "A recent stroke or operation: tell your doctor first",
+      "Planned surgery or tooth extraction: the clinic must plan your dose beforehand"
+    ],
+    "bf": "Warfarin does not pass into breast milk in amounts that harm the baby. It can be used while breastfeeding.",
+    "ix": [
+      "Antibiotics and antifungals (metronidazole, co-trimoxazole, ciprofloxacin, clarithromycin, fluconazole): can raise INR and cause bleeding; get an INR check.",
+      "Carbamazepine and rifampicin: can lower INR and raise the clot risk.",
+      "Amiodarone: raises INR; the warfarin dose usually needs lowering.",
+      "Clopidogrel and other antiplatelets: much higher risk of bleeding."
+    ],
+    "missed": "If you forget, take it as soon as you remember that same day. If you only remember the next day, skip the missed dose. Never take a double dose. Write it down and tell the clinic at your next INR test.",
+    "store": null,
+    "faq": [
+      { "q": "Can I take paracetamol for pain?", "a": "Yes, paracetamol is the usual choice. If you take it regularly for several days, tell your clinic, as INR can rise." },
+      { "q": "Can I eat green leafy vegetables (shak)?", "a": "Yes. Keep the amount about the same each week, so your INR stays steady." }
+    ],
+    "rel": ["clopidogrel", "aspirin"],
+    "src": ["bnf", "nhs", "smpc"]
+  }
+}

@@ -1,0 +1,510 @@
+{
+  "paracetamol": {
+    "name": "Paracétamol",
+    "what": "Un antidouleur courant qui fait aussi baisser la fièvre. On l'utilise pour les douleurs légères à modérées et pour la fièvre.",
+    "take": [
+      "Vous pouvez le prendre pendant ou en dehors des repas.",
+      "Avalez le comprimé avec un verre d'eau.",
+      "Laissez au moins 4 heures entre deux prises.",
+      "Il commence en général à agir en 30 à 60 minutes."
+    ],
+    "se": [
+      "Les effets indésirables sont rares à la dose habituelle.",
+      "Éruption cutanée ou démangeaisons (rare)."
+    ],
+    "serious": [
+      "Vous avez pris plus que la dose maximale, même si vous vous sentez bien : une atteinte du foie peut apparaître plusieurs jours plus tard.",
+      "Gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer (allergie).",
+      "Peau rouge avec cloques ou décollement (réaction cutanée grave).",
+      "Yeux ou peau jaunes, ou urines foncées."
+    ],
+    "avoid": [
+      "Vous avez une maladie du foie.",
+      "Vous buvez de l'alcool régulièrement ou en grande quantité.",
+      "Vous pesez moins de 50 kg, mangez très peu ou êtes déshydraté(e) : le médecin peut réduire la dose.",
+      "Vous avez une maladie grave des reins."
+    ],
+    "bf": "Le paracétamol est couramment utilisé pendant l'allaitement. Seule une très petite quantité passe dans le lait maternel.",
+    "ix": [
+      "Autres médicaments contenant du paracétamol (de nombreux produits contre le rhume et la grippe) : risque de surdosage ; vérifiez chaque étiquette.",
+      "Warfarine : prendre du paracétamol régulièrement pendant plusieurs jours peut augmenter l'INR ; prévenez votre médecin."
+    ],
+    "missed": "Vous ne le prenez qu'en cas de besoin, il n'y a donc pas de dose oubliée. Laissez au moins 4 heures entre deux prises.",
+    "store": null,
+    "faq": [
+      { "q": "Puis-je le prendre à jeun ?", "a": "Oui. Le paracétamol n'irrite généralement pas l'estomac." },
+      { "q": "Puis-je le prendre avec de l'ibuprofène ?", "a": "Oui, les adultes peuvent en général prendre les deux ensemble si un seul ne suffit pas. Respectez la dose de chacun." }
+    ]
+  },
+  "paracetamol-caffeine": {
+    "name": "Paracétamol + Caféine",
+    "what": "Un antidouleur qui associe le paracétamol à la caféine. La caféine ajoute un peu d'efficacité contre les maux de tête et d'autres douleurs légères à modérées.",
+    "take": [
+      "Vous pouvez le prendre pendant ou en dehors des repas.",
+      "Avalez les comprimés avec un verre d'eau.",
+      "Laissez au moins 4 heures entre deux prises.",
+      "Évitez de le prendre tard le soir, car la caféine peut vous empêcher de dormir."
+    ],
+    "se": [
+      "Difficultés à dormir.",
+      "Agitation, nervosité ou sensation d'être sur les nerfs.",
+      "Battements du cœur rapides ou forts, surtout avec beaucoup de thé ou de café.",
+      "Maux d'estomac."
+    ],
+    "serious": [
+      "Vous avez pris plus que la dose maximale, même si vous vous sentez bien : une atteinte du foie peut apparaître plusieurs jours plus tard.",
+      "Gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer (allergie).",
+      "Peau rouge avec cloques ou décollement (réaction cutanée grave).",
+      "Yeux ou peau jaunes, ou urines foncées."
+    ],
+    "avoid": [
+      "Vous avez une maladie du foie ou vous buvez régulièrement de l'alcool.",
+      "Vous avez une maladie grave des reins.",
+      "Vous pesez moins de 50 kg ou mangez très peu."
+    ],
+    "bf": "Le paracétamol convient pendant l'allaitement, mais la caféine passe dans le lait et peut rendre le bébé agité. Demandez conseil à votre médecin ; le paracétamol seul est souvent un meilleur choix.",
+    "ix": [
+      "Autres médicaments contenant du paracétamol (de nombreux produits contre le rhume et la grippe) : risque de surdosage ; vérifiez chaque étiquette.",
+      "Warfarine : prendre du paracétamol régulièrement pendant plusieurs jours peut augmenter l'INR ; prévenez votre médecin."
+    ],
+    "missed": "Vous ne le prenez qu'en cas de besoin, il n'y a donc pas de dose oubliée. Laissez au moins 4 heures entre deux prises.",
+    "store": null,
+    "faq": [
+      { "q": "Puis-je boire du thé ou du café avec ce médicament ?", "a": "Limitez le thé, le café et le cola à une petite quantité. Trop de caféine peut provoquer des tremblements et un cœur qui bat vite." },
+      { "q": "Est-il différent du paracétamol seul ?", "a": "Chaque comprimé contient le même paracétamol, plus de la caféine. Ne prenez jamais les deux produits ensemble." }
+    ]
+  },
+  "ibuprofen": {
+    "name": "Ibuprofène",
+    "what": "Un antidouleur anti-inflammatoire (AINS). Il soulage la douleur, la fièvre, les règles douloureuses et les douleurs des articulations avec gonflement.",
+    "take": [
+      "Prenez-le pendant ou juste après un repas, ou avec du lait, pour protéger l'estomac.",
+      "Avalez le comprimé entier avec un verre d'eau.",
+      "Utilisez la dose la plus faible qui soulage, le moins longtemps possible.",
+      "Contre la douleur, il commence à agir en 20 à 30 minutes environ."
+    ],
+    "se": [
+      "Mauvaise digestion (dyspepsie) ou douleur d'estomac.",
+      "Nausées ou vomissements.",
+      "Gaz ou diarrhée.",
+      "Mal de tête ou vertiges."
+    ],
+    "serious": [
+      "Selles noires comme du goudron, ou sang dans les vomissements (saignement de l'estomac).",
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (allergie).",
+      "Douleur dans la poitrine, ou faiblesse soudaine d'un côté du corps.",
+      "Très peu d'urines, ou chevilles gonflées et essoufflement."
+    ],
+    "avoid": [
+      "Vous avez, ou avez eu, un ulcère de l'estomac ou un saignement de l'estomac.",
+      "L'aspirine ou un autre AINS vous a déjà provoqué une allergie ou une crise d'asthme.",
+      "Vous avez une insuffisance cardiaque grave, ou une maladie grave des reins ou du foie.",
+      "Vous avez de l'hypertension (tension artérielle élevée) ou une maladie du cœur.",
+      "Vous êtes déshydraté(e), par exemple à cause de vomissements ou d'une diarrhée."
+    ],
+    "bf": "L'ibuprofène fait partie des antidouleurs préférés pendant l'allaitement. Seule une très petite quantité passe dans le lait maternel.",
+    "ix": [
+      "Médicaments qui fluidifient le sang (warfarine, clopidogrel) : risque de saignement plus élevé ; demandez d'abord l'avis de votre médecin.",
+      "Aspirine à faible dose pour le cœur : l'ibuprofène peut affaiblir sa protection et augmenter le risque de saignement ; demandez l'avis de votre médecin.",
+      "Médicaments contre la tension et diurétiques (ramipril, losartan, furosémide) : ils agissent moins bien et les reins peuvent être abîmés.",
+      "Corticoïdes en comprimés (prednisolone) ou antidépresseurs (ISRS) : risque de saignement de l'estomac plus élevé.",
+      "Autres AINS (diclofénac, naproxène et similaires) : n'en prenez pas deux ensemble."
+    ],
+    "missed": "Si vous le prenez seulement en cas de besoin, il n'y a pas de dose oubliée. Si un médecin vous a dit de le prendre régulièrement, prenez-le dès que vous y pensez, mais ne prenez jamais deux doses à la fois.",
+    "store": null,
+    "faq": [
+      { "q": "Puis-je le prendre à jeun ?", "a": "Mieux vaut éviter. Prenez-le pendant ou après un repas pour protéger l'estomac." },
+      { "q": "Puis-je le prendre avec du paracétamol ?", "a": "Oui, les adultes peuvent prendre les deux ensemble. Ce sont des médicaments différents. Respectez la dose de chacun." }
+    ]
+  },
+  "naproxen": {
+    "name": "Naproxène",
+    "what": "Un antidouleur anti-inflammatoire (AINS). On l'utilise contre la douleur, les règles douloureuses et les douleurs des articulations avec gonflement (arthrite).",
+    "take": [
+      "Prenez-le pendant ou juste après un repas.",
+      "Avalez le comprimé entier avec un verre d'eau ; ne le croquez pas.",
+      "Son effet dure plus longtemps, on le prend donc en général deux fois par jour.",
+      "Utilisez la dose la plus faible qui soulage, le moins longtemps possible."
+    ],
+    "se": [
+      "Mauvaise digestion (dyspepsie), brûlures d'estomac ou douleur d'estomac.",
+      "Nausées.",
+      "Mal de tête.",
+      "Vertiges ou somnolence.",
+      "Bourdonnements dans les oreilles."
+    ],
+    "serious": [
+      "Selles noires comme du goudron, ou sang dans les vomissements (saignement de l'estomac).",
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (allergie).",
+      "Douleur dans la poitrine, ou faiblesse soudaine d'un côté du corps.",
+      "Très peu d'urines, ou chevilles gonflées et essoufflement."
+    ],
+    "avoid": [
+      "Vous avez, ou avez eu, un ulcère de l'estomac ou un saignement de l'estomac.",
+      "L'aspirine ou un autre AINS vous a déjà provoqué une allergie ou une crise d'asthme.",
+      "Vous avez une insuffisance cardiaque grave, ou une maladie grave des reins ou du foie.",
+      "Vous avez de l'hypertension (tension artérielle élevée), une maladie du cœur ou vous avez eu un accident vasculaire cérébral (AVC).",
+      "Vous avez une inflammation de l'intestin (rectocolite hémorragique ou maladie de Crohn)."
+    ],
+    "bf": "Une petite quantité passe dans le lait maternel. Une utilisation de courte durée est en général acceptable, mais l'ibuprofène est souvent préféré, surtout pour un nouveau-né ou un bébé prématuré. Demandez conseil à votre médecin.",
+    "ix": [
+      "Médicaments qui fluidifient le sang (warfarine, clopidogrel) : risque de saignement plus élevé ; demandez d'abord l'avis de votre médecin.",
+      "Aspirine à faible dose pour le cœur : risque plus élevé de saignement de l'estomac ; demandez l'avis de votre médecin.",
+      "Médicaments contre la tension et diurétiques (ramipril, losartan, furosémide) : ils agissent moins bien et les reins peuvent être abîmés.",
+      "Corticoïdes en comprimés (prednisolone) ou antidépresseurs (ISRS) : risque de saignement de l'estomac plus élevé.",
+      "Autres AINS (ibuprofène, diclofénac et similaires) : n'en prenez pas deux ensemble."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Puis-je le prendre à jeun ?", "a": "Mieux vaut éviter. Prenez-le pendant ou après un repas pour protéger l'estomac." },
+      { "q": "Puis-je le prendre avec du paracétamol ?", "a": "Oui, les adultes peuvent prendre les deux ensemble. Ne le prenez pas avec un autre AINS comme l'ibuprofène." }
+    ]
+  },
+  "diclofenac": {
+    "name": "Diclofénac",
+    "what": "Un antidouleur anti-inflammatoire (AINS). On l'utilise contre la douleur, les règles douloureuses et les douleurs des articulations avec gonflement (arthrite).",
+    "take": [
+      "Prenez-le pendant ou juste après un repas.",
+      "Avalez le comprimé entier avec un verre d'eau ; ne l'écrasez pas et ne le croquez pas.",
+      "Utilisez la dose la plus faible qui soulage, le moins longtemps possible."
+    ],
+    "se": [
+      "Mauvaise digestion (dyspepsie) ou douleur d'estomac.",
+      "Nausées ou vomissements.",
+      "Diarrhée ou gaz.",
+      "Mal de tête ou vertiges.",
+      "Éruption cutanée."
+    ],
+    "serious": [
+      "Selles noires comme du goudron, ou sang dans les vomissements (saignement de l'estomac).",
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (allergie).",
+      "Douleur dans la poitrine, ou faiblesse soudaine d'un côté du corps.",
+      "Yeux ou peau jaunes, ou urines foncées (problème de foie).",
+      "Très peu d'urines, ou chevilles gonflées."
+    ],
+    "avoid": [
+      "Vous avez, ou avez eu, un ulcère de l'estomac ou un saignement de l'estomac.",
+      "L'aspirine ou un autre AINS vous a déjà provoqué une allergie ou une crise d'asthme.",
+      "Vous avez une maladie grave des reins ou du foie.",
+      "Vous avez de l'hypertension (tension artérielle élevée), un cholestérol élevé, du diabète ou vous fumez : votre risque pour le cœur peut être plus élevé.",
+      "Vous avez une inflammation de l'intestin (rectocolite hémorragique ou maladie de Crohn)."
+    ],
+    "bf": "Seule une petite quantité passe dans le lait maternel, et une utilisation de courte durée ne devrait pas nuire au bébé. Demandez conseil à votre médecin ; l'ibuprofène est souvent préféré.",
+    "ix": [
+      "Médicaments qui fluidifient le sang (warfarine, clopidogrel) : risque de saignement plus élevé ; demandez d'abord l'avis de votre médecin.",
+      "Aspirine à faible dose pour le cœur : risque plus élevé de saignement de l'estomac ; demandez l'avis de votre médecin.",
+      "Médicaments contre la tension et diurétiques (ramipril, losartan, furosémide) : ils agissent moins bien et les reins peuvent être abîmés.",
+      "Corticoïdes en comprimés (prednisolone) ou antidépresseurs (ISRS) : risque de saignement de l'estomac plus élevé.",
+      "Autres AINS (ibuprofène, naproxène et similaires) : n'en prenez pas deux ensemble."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Le gel de diclofénac est-il plus sûr que le comprimé ?", "a": "Un gel appliqué sur la peau fait passer beaucoup moins de médicament dans le sang. On l'essaie souvent en premier pour une entorse ou une douleur du genou." },
+      { "q": "Puis-je le prendre avec du paracétamol ?", "a": "Oui, les adultes peuvent prendre les deux ensemble. Ne le prenez pas avec un autre AINS comme l'ibuprofène." }
+    ]
+  },
+  "aceclofenac": {
+    "name": "Acéclofénac",
+    "what": "Un antidouleur anti-inflammatoire (AINS), proche du diclofénac. On l'utilise contre la douleur et les douleurs des articulations avec gonflement (arthrite).",
+    "take": [
+      "Prenez-le pendant ou juste après un repas.",
+      "Avalez le comprimé entier avec un verre d'eau ; ne l'écrasez pas et ne le croquez pas.",
+      "Utilisez la dose la plus faible qui soulage, le moins longtemps possible."
+    ],
+    "se": [
+      "Mauvaise digestion (dyspepsie) ou douleur d'estomac.",
+      "Nausées.",
+      "Diarrhée.",
+      "Vertiges."
+    ],
+    "serious": [
+      "Selles noires comme du goudron, ou sang dans les vomissements (saignement de l'estomac).",
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (allergie).",
+      "Douleur dans la poitrine, ou faiblesse soudaine d'un côté du corps.",
+      "Yeux ou peau jaunes, ou urines foncées (problème de foie).",
+      "Très peu d'urines, ou chevilles gonflées."
+    ],
+    "avoid": [
+      "Vous avez, ou avez eu, un ulcère de l'estomac ou un saignement de l'estomac.",
+      "L'aspirine ou un autre AINS vous a déjà provoqué une allergie ou une crise d'asthme.",
+      "Vous avez une maladie grave des reins ou du foie.",
+      "Vous avez de l'hypertension (tension artérielle élevée), un cholestérol élevé, du diabète ou vous fumez : votre risque pour le cœur peut être plus élevé.",
+      "Vous avez une inflammation de l'intestin (rectocolite hémorragique ou maladie de Crohn)."
+    ],
+    "bf": "On ne dispose pas de bonnes données sur l'acéclofénac pendant l'allaitement, et les fabricants le déconseillent. Demandez conseil à votre médecin ; un autre antidouleur est généralement choisi.",
+    "ix": [
+      "Médicaments qui fluidifient le sang (warfarine, clopidogrel) : risque de saignement plus élevé ; demandez d'abord l'avis de votre médecin.",
+      "Aspirine à faible dose pour le cœur : risque plus élevé de saignement de l'estomac ; demandez l'avis de votre médecin.",
+      "Médicaments contre la tension et diurétiques (ramipril, losartan, furosémide) : ils agissent moins bien et les reins peuvent être abîmés.",
+      "Corticoïdes en comprimés (prednisolone) ou antidépresseurs (ISRS) : risque de saignement de l'estomac plus élevé.",
+      "Autres AINS (diclofénac, ibuprofène et similaires) : n'en prenez pas deux ensemble."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Est-ce la même chose que le diclofénac ?", "a": "Non, mais il est très proche et présente des risques similaires. Ne prenez pas les deux ensemble." },
+      { "q": "Puis-je le prendre avec du paracétamol ?", "a": "Oui, les adultes peuvent prendre les deux ensemble. Ne le prenez pas avec un autre AINS." }
+    ]
+  },
+  "mefenamic-acid": {
+    "name": "Acide méfénamique",
+    "what": "Un antidouleur anti-inflammatoire (AINS). On l'utilise surtout contre les règles douloureuses, et aussi contre d'autres douleurs légères à modérées.",
+    "take": [
+      "Prenez-le pendant ou juste après un repas.",
+      "Avalez-le avec un verre d'eau.",
+      "Pour les règles douloureuses, commencez dès que la douleur ou les saignements débutent.",
+      "On le prend en général pendant quelques jours seulement."
+    ],
+    "se": [
+      "Diarrhée.",
+      "Mauvaise digestion (dyspepsie) ou douleur d'estomac.",
+      "Nausées ou vomissements.",
+      "Somnolence ou vertiges."
+    ],
+    "serious": [
+      "Selles noires comme du goudron, ou sang dans les vomissements ou les selles.",
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (allergie).",
+      "Mal de gorge, fièvre, bleus inhabituels ou peau très pâle (problème du sang).",
+      "Très peu d'urines."
+    ],
+    "avoid": [
+      "Vous avez, ou avez eu, un ulcère de l'estomac ou un saignement de l'estomac.",
+      "Vous avez une inflammation de l'intestin (rectocolite hémorragique ou maladie de Crohn).",
+      "L'aspirine ou un autre AINS vous a déjà provoqué une allergie ou une crise d'asthme.",
+      "Vous avez une maladie du cœur, une insuffisance cardiaque ou de l'hypertension (tension artérielle élevée).",
+      "Vous avez de l'épilepsie (convulsions)."
+    ],
+    "bf": "Seule une petite quantité passe dans le lait maternel, mais les fabricants le déconseillent. Demandez conseil à votre médecin ; l'ibuprofène est souvent préféré.",
+    "ix": [
+      "Médicaments qui fluidifient le sang (warfarine, clopidogrel) : risque de saignement plus élevé ; demandez d'abord l'avis de votre médecin.",
+      "Médicaments contre la tension et diurétiques (ramipril, losartan, furosémide) : ils agissent moins bien et les reins peuvent être abîmés.",
+      "Corticoïdes en comprimés (prednisolone) ou antidépresseurs (ISRS) : risque de saignement de l'estomac plus élevé.",
+      "Autres AINS (ibuprofène, diclofénac et similaires) : n'en prenez pas deux ensemble."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Puis-je le prendre à jeun ?", "a": "Mieux vaut éviter. Prenez-le pendant ou après un repas pour protéger l'estomac." },
+      { "q": "Puis-je le prendre avec du paracétamol ?", "a": "Oui, les adultes peuvent prendre les deux ensemble. Ne le prenez pas avec un autre AINS comme l'ibuprofène." }
+    ]
+  },
+  "ketorolac": {
+    "name": "Kétorolac",
+    "what": "Un antidouleur anti-inflammatoire (AINS) puissant. On l'utilise pendant quelques jours seulement, contre une douleur modérée à forte, souvent après une opération.",
+    "take": [
+      "Prenez-le pendant ou après un repas.",
+      "Avalez le comprimé avec un verre d'eau.",
+      "Utilisez-le seulement pendant les quelques jours indiqués par votre médecin, jamais plus longtemps.",
+      "Buvez suffisamment d'eau pendant le traitement."
+    ],
+    "se": [
+      "Mauvaise digestion (dyspepsie) ou douleur d'estomac.",
+      "Nausées.",
+      "Mal de tête.",
+      "Vertiges ou somnolence.",
+      "Chevilles gonflées (rétention d'eau)."
+    ],
+    "serious": [
+      "Selles noires comme du goudron, ou sang dans les vomissements (saignement de l'estomac).",
+      "Saignement qui ne s'arrête pas, ou bleus inhabituels.",
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (allergie).",
+      "Très peu d'urines.",
+      "Douleur dans la poitrine, ou faiblesse soudaine d'un côté du corps."
+    ],
+    "avoid": [
+      "Vous avez, ou avez eu, un ulcère de l'estomac ou un saignement de l'estomac.",
+      "Vous avez un trouble de la coagulation, ou vous avez déjà eu un saignement dans le cerveau.",
+      "L'aspirine ou un autre AINS vous a déjà provoqué une allergie ou une crise d'asthme.",
+      "Vous avez une insuffisance cardiaque.",
+      "Vous êtes déshydraté(e), par exemple à cause de vomissements ou d'une diarrhée."
+    ],
+    "bf": "La notice britannique du produit déconseille le kétorolac pendant l'allaitement. Demandez conseil à votre médecin, qui pourra choisir un autre antidouleur.",
+    "ix": [
+      "Aspirine ou tout autre AINS (ibuprofène, diclofénac et similaires) : ne doivent pas être pris ensemble.",
+      "Médicaments qui fluidifient le sang (warfarine, héparine) : ne doivent pas être pris ensemble ; risque grave de saignement.",
+      "Clopidogrel : risque de saignement plus élevé ; demandez d'abord l'avis de votre médecin.",
+      "Médicaments contre la tension et diurétiques (ramipril, losartan, furosémide) : les reins peuvent être abîmés.",
+      "Corticoïdes en comprimés (prednisolone) ou antidépresseurs (ISRS) : risque de saignement de l'estomac plus élevé."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Pourquoi seulement quelques jours ?", "a": "Le risque de saignement de l'estomac et d'atteinte des reins augmente vite avec une utilisation plus longue." },
+      { "q": "Puis-je le prendre avec du paracétamol ?", "a": "Oui, les adultes peuvent prendre du paracétamol avec ce médicament. N'ajoutez jamais un autre AINS." }
+    ]
+  },
+  "etoricoxib": {
+    "name": "Étoricoxib",
+    "what": "Un antidouleur anti-inflammatoire (inhibiteur de la COX-2). On l'utilise contre l'arthrite et, en traitement court, lors d'une crise de goutte.",
+    "take": [
+      "Prenez-le une fois par jour, pendant ou en dehors des repas.",
+      "Avalez le comprimé avec un verre d'eau.",
+      "Faites contrôler votre tension artérielle, surtout pendant les premières semaines.",
+      "Utilisez la dose la plus faible qui soulage, le moins longtemps possible."
+    ],
+    "se": [
+      "Gonflement des chevilles ou des jambes (rétention d'eau).",
+      "Hausse de la tension artérielle.",
+      "Mauvaise digestion (dyspepsie), brûlures d'estomac ou douleur d'estomac.",
+      "Mal de tête ou vertiges.",
+      "Fatigue."
+    ],
+    "serious": [
+      "Douleur dans la poitrine, ou faiblesse soudaine d'un côté du corps, ou difficulté à parler.",
+      "Selles noires comme du goudron, ou sang dans les vomissements (saignement de l'estomac).",
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (allergie).",
+      "Essoufflement soudain ou gonflement des jambes qui s'aggrave rapidement."
+    ],
+    "avoid": [
+      "Vous avez une hypertension (tension artérielle élevée) mal contrôlée.",
+      "Vous avez une maladie du cœur, une insuffisance cardiaque, une mauvaise circulation dans les jambes ou vous avez eu un accident vasculaire cérébral (AVC).",
+      "Vous avez un ulcère de l'estomac en cours ou un saignement de l'estomac.",
+      "L'aspirine ou un autre AINS vous a déjà provoqué une allergie ou une crise d'asthme.",
+      "Vous avez une inflammation de l'intestin (rectocolite hémorragique ou maladie de Crohn)."
+    ],
+    "bf": "On ne sait pas s'il passe dans le lait humain. Les fabricants indiquent qu'il ne faut pas allaiter pendant le traitement. Demandez conseil à votre médecin ; un autre antidouleur est généralement choisi.",
+    "ix": [
+      "Warfarine : le sang peut devenir trop fluide ; l'INR doit être contrôlé.",
+      "Aspirine à faible dose pour le cœur : risque plus élevé d'ulcères de l'estomac et de saignements.",
+      "Médicaments contre la tension et diurétiques (ramipril, losartan, furosémide) : ils agissent moins bien et les reins peuvent être abîmés.",
+      "Autres AINS (ibuprofène, diclofénac et similaires) : n'en prenez pas deux ensemble."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Est-il plus doux pour l'estomac que les autres antidouleurs ?", "a": "Il cause moins d'ulcères de l'estomac que les anciens AINS, mais des ulcères et des saignements peuvent quand même survenir." },
+      { "q": "Puis-je le prendre avec du paracétamol ?", "a": "Oui, les adultes peuvent prendre les deux ensemble. Ne le prenez pas avec un autre AINS." }
+    ]
+  },
+  "celecoxib": {
+    "name": "Célécoxib",
+    "what": "Un antidouleur anti-inflammatoire (inhibiteur de la COX-2). On l'utilise contre l'arthrite et contre d'autres douleurs légères à modérées.",
+    "take": [
+      "Vous pouvez le prendre pendant ou en dehors des repas.",
+      "Avalez la gélule entière avec un verre d'eau.",
+      "Utilisez la dose la plus faible qui soulage, le moins longtemps possible."
+    ],
+    "se": [
+      "Mauvaise digestion (dyspepsie), gaz ou douleur d'estomac.",
+      "Diarrhée.",
+      "Chevilles gonflées (rétention d'eau).",
+      "Hausse de la tension artérielle.",
+      "Vertiges ou difficultés à dormir."
+    ],
+    "serious": [
+      "Douleur dans la poitrine, ou faiblesse soudaine d'un côté du corps, ou difficulté à parler.",
+      "Selles noires comme du goudron, ou sang dans les vomissements (saignement de l'estomac).",
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (allergie).",
+      "Éruption cutanée avec cloques ou décollement (réaction cutanée grave)."
+    ],
+    "avoid": [
+      "Vous avez une maladie du cœur, une insuffisance cardiaque, une mauvaise circulation dans les jambes ou vous avez eu un accident vasculaire cérébral (AVC).",
+      "Vous avez un ulcère de l'estomac en cours ou un saignement de l'estomac.",
+      "L'aspirine ou un autre AINS vous a déjà provoqué une allergie ou une crise d'asthme.",
+      "Vous avez une inflammation de l'intestin (rectocolite hémorragique ou maladie de Crohn).",
+      "Vous avez de l'hypertension (tension artérielle élevée)."
+    ],
+    "bf": "Seule une très petite quantité passe dans le lait maternel, mais les fabricants le déconseillent. Demandez conseil à votre médecin.",
+    "ix": [
+      "Warfarine : risque de saignement plus élevé ; l'INR doit être contrôlé.",
+      "Fluconazole : augmente le taux de célécoxib ; le médecin peut réduire la dose.",
+      "Aspirine à faible dose pour le cœur : risque plus élevé d'ulcères de l'estomac et de saignements.",
+      "Médicaments contre la tension et diurétiques (ramipril, losartan, furosémide) : ils agissent moins bien et les reins peuvent être abîmés.",
+      "Autres AINS (ibuprofène, diclofénac et similaires) : n'en prenez pas deux ensemble."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Est-il plus doux pour l'estomac que les autres antidouleurs ?", "a": "Il cause moins d'ulcères de l'estomac que les anciens AINS, mais des ulcères et des saignements peuvent quand même survenir." },
+      { "q": "Puis-je le prendre avec du paracétamol ?", "a": "Oui, les adultes peuvent prendre les deux ensemble. Ne le prenez pas avec un autre AINS." }
+    ]
+  },
+  "tramadol": {
+    "name": "Tramadol",
+    "what": "Un antidouleur opioïde puissant. On l'utilise contre une douleur modérée à forte, sur ordonnance d'un médecin.",
+    "take": [
+      "Vous pouvez le prendre pendant ou en dehors des repas.",
+      "Avalez le comprimé ou la gélule entier(ère) ; n'écrasez pas et ne croquez pas les formes à libération prolongée.",
+      "Ne buvez pas d'alcool pendant le traitement.",
+      "Si vous le prenez depuis des semaines, parlez-en à votre médecin avant de l'arrêter ; un arrêt brutal peut provoquer un syndrome de sevrage."
+    ],
+    "se": [
+      "Nausées ou vomissements.",
+      "Constipation.",
+      "Vertiges ou somnolence.",
+      "Mal de tête.",
+      "Bouche sèche ou transpiration."
+    ],
+    "serious": [
+      "Respiration lente ou superficielle, ou grande somnolence avec difficulté à se réveiller.",
+      "Une convulsion (crise d'épilepsie).",
+      "Agitation, fièvre, tremblements, transpiration et battements du cœur rapides en même temps (syndrome sérotoninergique).",
+      "Gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer (allergie)."
+    ],
+    "avoid": [
+      "Vous avez de l'épilepsie ou vous avez déjà eu des convulsions.",
+      "Vous avez des problèmes respiratoires, comme un asthme grave ou une bronchopneumopathie chronique obstructive (BPCO), ou des apnées du sommeil.",
+      "Vous avez eu récemment un traumatisme crânien.",
+      "Vous avez déjà eu un problème de mauvais usage d'alcool ou de drogues.",
+      "Vous avez pris un antidépresseur IMAO au cours des 2 dernières semaines."
+    ],
+    "bf": "Le tramadol passe dans le lait maternel et peut rendre le bébé très somnolent ou gêner sa respiration. Il n'est en général pas recommandé ; demandez conseil à votre médecin.",
+    "ix": [
+      "Somnifères et calmants (clonazépam, diazépam), gabapentine, prégabaline ou alcool : la respiration peut ralentir de façon dangereuse.",
+      "Antidépresseurs (sertraline, fluoxétine, escitalopram, amitriptyline) : risque de syndrome sérotoninergique et de convulsions.",
+      "Antidépresseurs IMAO : ne doivent pas être pris ensemble.",
+      "Carbamazépine : le tramadol agit moins bien.",
+      "Warfarine : le sang peut devenir trop fluide ; l'INR doit être contrôlé."
+    ],
+    "missed": "Si vous le prenez seulement en cas de besoin, il n'y a pas de dose oubliée. Si vous le prenez à heures fixes, prenez-le dès que vous y pensez, sauf si la prochaine dose est proche. Ne prenez jamais deux doses à la fois.",
+    "store": "En dessous de 30 °C, au sec, à l'abri de la lumière du soleil. Gardez-le sous clé et hors de portée des enfants : un seul comprimé peut être dangereux pour un enfant. Ne l'utilisez pas après la date de péremption.",
+    "faq": [
+      { "q": "Est-ce un somnifère ?", "a": "Non, c'est un antidouleur. Il peut donner sommeil, mais il ne doit pas être utilisé pour dormir." },
+      { "q": "Peut-il devenir une habitude ?", "a": "Oui. Il peut provoquer une dépendance et fait souvent l'objet d'un mauvais usage. Prenez-le uniquement comme prescrit, et ne le partagez jamais." }
+    ]
+  },
+  "aspirin": {
+    "name": "Aspirine",
+    "what": "À faible dose, l'aspirine fluidifie le sang (antiagrégant plaquettaire). Elle aide à prévenir les crises cardiaques et les accidents vasculaires cérébraux (AVC), sur avis d'un médecin.",
+    "take": [
+      "Prenez-la une fois par jour, pendant ou juste après un repas.",
+      "Prenez-la à la même heure chaque jour.",
+      "Avalez les comprimés enrobés entiers ; les comprimés dispersibles peuvent être dissous dans l'eau.",
+      "Parlez-en à votre médecin avant d'arrêter ; un arrêt brutal peut augmenter le risque de crise cardiaque ou d'AVC."
+    ],
+    "se": [
+      "Mauvaise digestion (dyspepsie) ou maux d'estomac.",
+      "Bleus plus fréquents.",
+      "Coupures qui saignent plus longtemps que d'habitude.",
+      "Saignements de nez ou des gencives."
+    ],
+    "serious": [
+      "Selles noires comme du goudron, ou sang dans les vomissements (saignement de l'estomac).",
+      "Saignement qui ne s'arrête pas.",
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (allergie).",
+      "Mal de tête soudain et intense, confusion ou faiblesse (saignement possible dans le cerveau)."
+    ],
+    "avoid": [
+      "Vous avez, ou avez eu, un ulcère de l'estomac ou un saignement de l'estomac.",
+      "Vous avez un trouble de la coagulation comme l'hémophilie.",
+      "L'aspirine ou un autre AINS vous a déjà provoqué une allergie ou une crise d'asthme.",
+      "Vous avez de la goutte : l'aspirine peut l'aggraver chez certaines personnes.",
+      "Vous avez une hypertension (tension artérielle) très élevée et non contrôlée."
+    ],
+    "bf": "L'aspirine à faible dose peut être utilisée pendant l'allaitement si votre médecin le conseille ; seule une petite quantité passe dans le lait. Les doses plus élevées, utilisées comme antidouleur, sont évitées.",
+    "ix": [
+      "Autres médicaments qui fluidifient le sang (warfarine, clopidogrel) : risque de saignement plus élevé ; ne les prenez ensemble que si votre médecin l'a prévu.",
+      "Ibuprofène et autres AINS : risque plus élevé de saignement de l'estomac ; l'ibuprofène peut aussi affaiblir la protection de l'aspirine pour le cœur.",
+      "Antidépresseurs (ISRS) ou corticoïdes en comprimés (prednisolone) : risque de saignement de l'estomac plus élevé.",
+      "Méthotrexate : l'aspirine peut augmenter son taux ; prévenez votre médecin."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Puis-je prendre cette aspirine à faible dose contre un mal de tête ?", "a": "Non. Cette dose est destinée au cœur et soulage peu la douleur. Demandez conseil à un pharmacien au sujet du paracétamol." },
+      { "q": "Dois-je l'arrêter avant une extraction dentaire ou une opération ?", "a": "Ne l'arrêtez pas vous-même. Prévenez le dentiste ou le chirurgien ; votre médecin décidera." }
+    ]
+  }
+}

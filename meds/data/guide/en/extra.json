@@ -1,0 +1,337 @@
+{
+  "zinc": {
+    "name": "Zinc sulfate",
+    "what": "A mineral supplement. It treats zinc deficiency, and it is given to children with diarrhoea together with ORS.",
+    "take": [
+      "Take it after food to avoid stomach upset.",
+      "If the tablet is dispersible, dissolve it in a little clean water first.",
+      "Keep it a few hours apart from iron, calcium and some antibiotics.",
+      "For a child with diarrhoea, give it with ORS, not instead of ORS. Ask a doctor, health worker or pharmacist for the child's dose."
+    ],
+    "se": [
+      "Feeling sick or vomiting",
+      "Stomach pain or indigestion",
+      "Loose stools",
+      "Headache"
+    ],
+    "serious": [
+      "Signs of a serious allergy: swelling of the face, lips or tongue, or trouble breathing.",
+      "A child with diarrhoea who cannot drink, is very sleepy, has blood in the stool or is getting worse: see a doctor at once."
+    ],
+    "avoid": [
+      "Tell your doctor if you have kidney disease.",
+      "Do not take high doses for months without advice: it can lower copper in the body."
+    ],
+    "bf": "Zinc is a normal part of breast milk. Ask your doctor before taking treatment doses while breastfeeding.",
+    "ix": [
+      "Tetracycline or quinolone antibiotics (for example doxycycline, ciprofloxacin): zinc stops them working well. Keep them a few hours apart; ask your pharmacist for the gap.",
+      "Iron or calcium tablets: they lower zinc absorption. Take them at a different time of day."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Why is zinc given with ORS for diarrhoea in children?",
+        "a": "Zinc makes the diarrhoea shorter and milder. It also lowers the chance of diarrhoea in the next 2–3 months. ORS replaces the lost water; zinc does not."
+      },
+      {
+        "q": "Is zinc an antibiotic?",
+        "a": "No. It is a mineral. It does not kill germs."
+      }
+    ],
+    "rel": [
+      "ors",
+      "iron",
+      "calcium-d3",
+      "folic-acid"
+    ],
+    "src": [
+      "bnf",
+      "smpc",
+      "who"
+    ]
+  },
+  "levonorgestrel": {
+    "name": "Levonorgestrel (emergency pill)",
+    "what": "An emergency contraceptive pill. It helps prevent pregnancy after unprotected sex or when a condom breaks or pills are missed.",
+    "take": [
+      "Take it as soon as possible. The sooner you take it, the better it works.",
+      "It must be taken within 72 hours of unprotected sex.",
+      "Swallow it with water, with or without food. It can be taken on any day of your cycle.",
+      "Use condoms until your next period. Your next period may come a little early or late."
+    ],
+    "se": [
+      "Feeling sick",
+      "Lower stomach pain",
+      "Headache, tiredness or dizziness",
+      "Breast tenderness",
+      "Spotting or a change in your next period"
+    ],
+    "serious": [
+      "Severe pain low in the stomach, especially if your period is late (possible pregnancy outside the womb, ectopic pregnancy).",
+      "Signs of a serious allergy: swelling of the face, lips or tongue, or trouble breathing."
+    ],
+    "avoid": [
+      "You are already pregnant: it will not work.",
+      "Tell the pharmacist if you have severe liver disease.",
+      "Tell the pharmacist if you have a bowel disease that stops medicines being absorbed (for example severe Crohn's disease).",
+      "Tell the pharmacist if you have had an ectopic pregnancy or an infection of the tubes.",
+      "If you weigh over 70 kg or have a BMI over 26, it may work less well. Ask a pharmacist or doctor: a double dose or a copper coil (IUD) may be needed."
+    ],
+    "bf": "It can be used while breastfeeding. A small amount passes into milk. The leaflet suggests breastfeeding just before taking it, then waiting 8 hours; ask your pharmacist.",
+    "ix": [
+      "Rifampicin, carbamazepine, phenytoin, some HIV medicines or St John's wort (now or in the last 4 weeks): the pill may not work. A double dose or a copper coil (IUD) is needed; ask a pharmacist or doctor."
+    ],
+    "missed": "You take it once, so there is no missed dose. If you vomit within 3 hours of taking it, you need another dose: ask a pharmacist or doctor straight away.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it an abortion pill?",
+        "a": "No. It mainly works by delaying the release of an egg. It does not end a pregnancy that has already started."
+      },
+      {
+        "q": "Can I use it as my regular contraception?",
+        "a": "No. It is for emergencies only. It works less well than regular methods. Ask a doctor or family planning worker about a regular method."
+      }
+    ],
+    "rel": [
+      "ethinylestradiol-levonorgestrel",
+      "norethisterone"
+    ],
+    "src": [
+      "bnf",
+      "smpc",
+      "nhs"
+    ]
+  },
+  "ethinylestradiol-levonorgestrel": {
+    "name": "Ethinylestradiol + levonorgestrel (combined pill)",
+    "what": "A combined contraceptive pill with two hormones. It prevents pregnancy when taken every day.",
+    "take": [
+      "Take one pill at the same time every day, in the order shown on the pack.",
+      "If you start on the first day of your period, you are protected straight away. If you start on another day, use condoms for the first 7 days.",
+      "It can be taken with or without food.",
+      "If you vomit within 3 hours of a pill, take another active pill. Very bad diarrhoea for more than a day counts like missed pills."
+    ],
+    "se": [
+      "Spotting or bleeding between periods in the first few months",
+      "Feeling sick",
+      "Headache",
+      "Sore or tender breasts",
+      "Mood changes",
+      "Weight change"
+    ],
+    "serious": [
+      "A painful, swollen leg, chest pain, sudden breathlessness or coughing blood (possible blood clot).",
+      "A sudden severe headache, weakness on one side, or trouble seeing or speaking (possible stroke).",
+      "Yellow skin or eyes.",
+      "A first migraine with flashing lights or zigzag lines (aura)."
+    ],
+    "avoid": [
+      "Breast cancer now or in the past.",
+      "Severe liver disease or a liver tumour.",
+      "Diabetes with eye, kidney or nerve damage.",
+      "A baby born in the last 6 weeks (ask about a safer method), or a big operation or a long time unable to move.",
+      "Being very overweight: ask your doctor if this pill is right for you."
+    ],
+    "bf": "Not advised in the first 6 weeks after birth if you are breastfeeding. It can reduce milk supply. A progestogen-only method is often better; ask your doctor.",
+    "ix": [
+      "Rifampicin, carbamazepine, phenytoin, some HIV medicines or St John's wort: the pill can fail, and for 4 weeks after stopping them. Ask your doctor about another method.",
+      "Lamotrigine (for epilepsy): the pill lowers its level. Your doctor may need to change the dose."
+    ],
+    "missed": "Read the leaflet in your pack, and ask a pharmacist if you are unsure. Missing an iron or inactive (non-hormone) pill does not matter, but starting the active pills of the next pack late counts as missed pills. Missed 1 active pill (or started the pack 1 day late): take it as soon as you remember, even if that means 2 pills in one day, then carry on as usual. You are still protected if you took the other pills correctly. Missed 2 or more active pills (or started the pack 2 or more days late): take the last missed pill now (leave the earlier ones) and carry on as usual. Use condoms or avoid sex until you have taken 7 active pills in a row. If this happened in the first week of the pack and you had sex in the break week (or iron or inactive pill week) or in that first week, you may need emergency contraception: ask a pharmacist or doctor. If it happened in the last week of active pills, finish the active pills, then start the next pack the next day, with no break and no iron or inactive pills.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Do antibiotics stop the pill working?",
+        "a": "Most common antibiotics do not. Rifampicin and rifabutin do. Vomiting or very bad diarrhoea can also stop it working."
+      },
+      {
+        "q": "Will it affect my chance of having a baby later?",
+        "a": "No. Your fertility returns soon after you stop the pill."
+      }
+    ],
+    "rel": [
+      "levonorgestrel",
+      "norethisterone"
+    ],
+    "src": [
+      "bnf",
+      "smpc",
+      "nhs"
+    ]
+  },
+  "norethisterone": {
+    "name": "Norethisterone",
+    "what": "A hormone medicine (progestogen). It is used to delay a period and to treat heavy periods.",
+    "take": [
+      "Swallow with water, with or without food.",
+      "Space the doses evenly through the day.",
+      "To delay a period, start before the period is due. Your period usually comes a few days after the last tablet.",
+      "It is not a contraceptive: use condoms if you could get pregnant."
+    ],
+    "se": [
+      "Spotting or bleeding",
+      "Headache",
+      "Feeling sick",
+      "Sore breasts",
+      "Bloating or fluid swelling"
+    ],
+    "serious": [
+      "A painful, swollen leg, chest pain or sudden breathlessness (possible blood clot).",
+      "A sudden severe headache, migraine for the first time, or sudden loss of sight.",
+      "Yellow skin or eyes."
+    ],
+    "avoid": [
+      "You are or could be pregnant.",
+      "Bleeding from the vagina that has not been checked by a doctor.",
+      "Severe liver disease, a liver tumour, or yellow skin (jaundice) or severe itching in a past pregnancy.",
+      "Tell your doctor if you have migraine, epilepsy, diabetes, or heart or kidney problems."
+    ],
+    "bf": "High doses may reduce milk supply. Ask your doctor before using it while breastfeeding.",
+    "ix": [
+      "Rifampicin, carbamazepine, phenytoin or St John's wort: may make it work less well. Tell your doctor."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Can I use it to delay my period for a wedding, travel or Hajj?",
+        "a": "Yes, this is a common use. Ask a doctor first, especially if you want to delay it for a long time."
+      },
+      {
+        "q": "Does it stop me getting pregnant?",
+        "a": "No. It is not a contraceptive. Use condoms if you could get pregnant."
+      }
+    ],
+    "rel": [
+      "tranexamic-acid",
+      "mefenamic-acid",
+      "ethinylestradiol-levonorgestrel"
+    ],
+    "src": [
+      "bnf",
+      "smpc",
+      "nhs"
+    ]
+  },
+  "nifedipine": {
+    "name": "Nifedipine",
+    "what": "A blood pressure medicine (calcium channel blocker). The long-acting form treats high blood pressure and prevents angina chest pain.",
+    "take": [
+      "Swallow the tablet whole with water. Do not crush, chew or break it.",
+      "Take it at the same time each day.",
+      "Avoid grapefruit and grapefruit juice.",
+      "Get up slowly if you feel dizzy. Talk to your doctor before stopping it."
+    ],
+    "se": [
+      "Headache",
+      "Flushing or feeling hot",
+      "Swollen ankles",
+      "Dizziness",
+      "Constipation",
+      "Feeling weak or unwell"
+    ],
+    "serious": [
+      "Chest pain that starts or gets worse soon after you start it.",
+      "Fainting or very low blood pressure.",
+      "Signs of a serious allergy: swelling of the face, lips or tongue, or trouble breathing."
+    ],
+    "avoid": [
+      "A heart attack in the last month, or chest pain that comes at rest or is getting worse (unstable angina).",
+      "Severe narrowing of the heart valve (aortic stenosis) or shock.",
+      "Tell your doctor if you have heart failure, liver disease or low blood pressure.",
+      "Tell your doctor if you have had a blocked or narrowed bowel (some long-acting tablets are not suitable)."
+    ],
+    "bf": "Only a very small amount passes into breast milk, and doctors often use it while breastfeeding. Tell your doctor.",
+    "ix": [
+      "Rifampicin: makes nifedipine stop working. They must not be taken together.",
+      "Carbamazepine or phenytoin: can make it work less well.",
+      "Clarithromycin, some antifungals (for example itraconazole) or some HIV medicines: can raise its level and drop blood pressure too much."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Can I bite a capsule or put it under my tongue when my blood pressure is high?",
+        "a": "No. This can drop blood pressure too fast and cause a stroke or heart attack. Only swallow the long-acting tablet as prescribed. Very high blood pressure needs a doctor."
+      },
+      {
+        "q": "I saw a tablet shell in my stool. Is that a problem?",
+        "a": "Some long-acting tablets leave an empty shell. This is normal; the medicine has been released."
+      }
+    ],
+    "rel": [
+      "amlodipine",
+      "losartan",
+      "bisoprolol",
+      "hydrochlorothiazide"
+    ],
+    "src": [
+      "bnf",
+      "smpc",
+      "nhs"
+    ]
+  },
+  "mirtazapine": {
+    "name": "Mirtazapine",
+    "what": "An antidepressant. It is used to treat depression.",
+    "take": [
+      "Take it at bedtime, with water, with or without food.",
+      "Mouth-dissolving tablets can be put on the tongue to melt.",
+      "It takes 2–4 weeks to start working. Keep taking it.",
+      "Do not stop suddenly. Talk to your doctor before stopping; the dose is lowered slowly."
+    ],
+    "se": [
+      "Feeling sleepy",
+      "More hunger and weight gain",
+      "Dry mouth",
+      "Headache",
+      "Dizziness or tiredness",
+      "Swollen ankles"
+    ],
+    "serious": [
+      "Thoughts of harming yourself or ending your life.",
+      "Fever, sore throat or mouth ulcers (possible low white blood cells).",
+      "High fever, sweating, shaking, confusion or a fast heartbeat (serotonin syndrome).",
+      "Yellow skin or eyes, a fit, or a severe skin rash with blisters."
+    ],
+    "avoid": [
+      "You took an MAOI antidepressant in the last 2 weeks.",
+      "Tell your doctor if you have epilepsy, liver, kidney or heart disease, or low blood pressure.",
+      "Tell your doctor if you have diabetes, glaucoma, or trouble passing urine.",
+      "Tell your doctor if you have had mania or bipolar disorder."
+    ],
+    "bf": "Only small amounts pass into breast milk, and it is sometimes used while breastfeeding. Ask your doctor, and watch the baby for unusual sleepiness.",
+    "ix": [
+      "Alcohol, sleeping pills, benzodiazepines (for example clonazepam) or strong painkillers: more drowsiness. Avoid alcohol.",
+      "Tramadol, other antidepressants or linezolid: risk of serotonin syndrome. Tell your doctor about all your medicines.",
+      "MAOI antidepressants: must not be taken together or within 2 weeks of each other.",
+      "Warfarin: its effect may rise. Your INR may need checking."
+    ],
+    "missed": "If you forget your bedtime dose, skip it and take the next dose at the usual time. Never take two doses at once.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it a sleeping pill?",
+        "a": "No. It is an antidepressant. It makes many people sleepy, so it is taken at bedtime. Do not use it just for sleep unless a doctor prescribes it."
+      },
+      {
+        "q": "Is it addictive?",
+        "a": "It is not addictive like sleeping pills. But stopping suddenly can cause dizziness, anxiety or sickness, so the dose is lowered slowly."
+      }
+    ],
+    "rel": [
+      "sertraline",
+      "escitalopram",
+      "amitriptyline",
+      "fluoxetine"
+    ],
+    "src": [
+      "bnf",
+      "smpc",
+      "nhs",
+      "lactmed"
+    ]
+  }
+}

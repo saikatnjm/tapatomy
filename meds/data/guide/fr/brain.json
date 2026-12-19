@@ -1,0 +1,647 @@
+{
+  "amitriptyline": {
+    "name": "Amitriptyline",
+    "what": "Un antidépresseur plus ancien (tricyclique). À faible dose, on l'utilise surtout contre les douleurs des nerfs et pour prévenir la migraine ; à dose plus élevée, il traite la dépression.",
+    "take": [
+      "Prenez-le une fois par jour le soir ou au coucher, car il donne sommeil.",
+      "Vous pouvez le prendre pendant ou en dehors des repas. Avalez-le avec de l'eau.",
+      "Contre les douleurs des nerfs ou la migraine, il peut falloir quelques semaines avant qu'il aide. Contre la dépression, cela peut être plus long.",
+      "N'arrêtez pas brutalement. Parlez-en à votre médecin avant d'arrêter."
+    ],
+    "se": [
+      "Somnolence ou fatigue, parfois le lendemain matin",
+      "Bouche sèche",
+      "Constipation",
+      "Vertiges, surtout en se levant",
+      "Mal de tête",
+      "Prise de poids"
+    ],
+    "serious": [
+      "Battements du cœur rapides, forts ou irréguliers, ou évanouissement",
+      "Douleur dans l'œil ou vision floue soudaine",
+      "Impossibilité totale d'uriner",
+      "Idées de vous faire du mal : demandez de l'aide tout de suite",
+      "Quelqu'un a pris trop de comprimés : allez à l'hôpital tout de suite, même si la personne semble aller bien"
+    ],
+    "avoid": [
+      "Vous avez eu une crise cardiaque récemment, ou vous avez un trouble du rythme du cœur (bloc cardiaque)",
+      "Vous avez pris un antidépresseur IMAO au cours des 2 dernières semaines",
+      "Vous avez un trouble bipolaire (épisodes de manie)",
+      "Vous avez de l'épilepsie, du diabète ou une thyroïde trop active : prévenez d'abord votre médecin"
+    ],
+    "bf": "Seules de petites quantités passent dans le lait maternel, et il peut en général être utilisé pendant l'allaitement si votre médecin est d'accord. Surveillez chez le bébé une somnolence inhabituelle.",
+    "ix": [
+      "Antidépresseurs IMAO : dangereux ensemble ; ne les associez pas",
+      "Tramadol : risque plus élevé de convulsions et de syndrome sérotoninergique (fièvre, tremblements, agitation)",
+      "Fluoxétine et certains autres antidépresseurs : augmentent le taux d'amitriptyline ; la dose peut devoir être changée",
+      "Alcool, somnifères et autres médicaments qui donnent sommeil : somnolence beaucoup plus forte"
+    ],
+    "missed": "Si vous oubliez votre dose du coucher, ne la prenez pas le lendemain matin. Ne la prenez pas et prenez la dose suivante à l'heure habituelle. Ne prenez jamais deux doses à la fois.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Est-ce un somnifère ?",
+        "a": "Non. C'est un antidépresseur qui donne aussi sommeil. Ne le prenez que pour la raison pour laquelle votre médecin l'a prescrit."
+      },
+      {
+        "q": "Mon médecin me l'a donné contre la douleur. Cela veut-il dire que j'ai une dépression ?",
+        "a": "Non. À faible dose, il calme les signaux de douleur des nerfs et aide à prévenir la migraine. C'est une utilisation courante et distincte."
+      }
+    ]
+  },
+  "sertraline": {
+    "name": "Sertraline",
+    "what": "Un antidépresseur (ISRS). Il traite la dépression, l'anxiété, le trouble panique et le trouble obsessionnel compulsif (TOC).",
+    "take": [
+      "Prenez-la une fois par jour à la même heure, le matin ou le soir.",
+      "Vous pouvez la prendre pendant ou en dehors des repas.",
+      "Elle met quelques semaines à agir. Continuez à le prendre même si vous ne sentez aucun changement au début.",
+      "N'arrêtez pas brutalement. Votre médecin diminuera la dose lentement le moment venu."
+    ],
+    "se": [
+      "Nausées ou diarrhée",
+      "Mal de tête",
+      "Difficultés à dormir, ou somnolence",
+      "Vertiges",
+      "Transpiration",
+      "Moins d'intérêt pour le sexe ou orgasme retardé"
+    ],
+    "serious": [
+      "Idées de vous faire du mal ou de vous tuer : demandez de l'aide tout de suite, prévenez un proche et allez chez un médecin ou à l'hôpital",
+      "Forte fièvre, tremblements ou secousses, battements du cœur rapides et confusion (syndrome sérotoninergique)",
+      "Selles noires, vomissements de sang, ou saignements ou bleus inhabituels",
+      "Confusion, faiblesse intense ou convulsions, surtout chez les personnes âgées (sodium bas)",
+      "Gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer (allergie)"
+    ],
+    "avoid": [
+      "Vous avez pris un antidépresseur IMAO au cours des 2 dernières semaines",
+      "Vous avez de l'épilepsie",
+      "Vous avez un trouble bipolaire (épisodes de manie)",
+      "Vous avez un trouble de la coagulation ou un glaucome : prévenez d'abord votre médecin"
+    ],
+    "bf": "Seules de très petites quantités passent dans le lait maternel. C'est l'un des antidépresseurs que les médecins préfèrent souvent pendant l'allaitement ; demandez conseil à votre médecin.",
+    "ix": [
+      "Antidépresseurs IMAO : dangereux ensemble ; ne les associez pas",
+      "Tramadol, triptans et autres antidépresseurs : risque de syndrome sérotoninergique (fièvre, tremblements, agitation)",
+      "Aspirine, antidouleurs AINS, warfarine ou clopidogrel : risque de saignement plus élevé",
+      "Alcool : mieux vaut l'éviter ; il peut aggraver l'humeur basse et la somnolence"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Crée-t-elle une dépendance, comme un somnifère ?",
+        "a": "Non, elle ne crée pas d'accoutumance. Mais un arrêt brutal peut provoquer des vertiges, de l'irritabilité ou des sensations de décharge électrique ; n'arrêtez donc qu'avec votre médecin."
+      },
+      {
+        "q": "Combien de temps devrai-je la prendre ?",
+        "a": "En général pendant au moins 6 mois après que vous vous sentez mieux, pour éviter que la maladie ne revienne. Votre médecin en décidera avec vous."
+      }
+    ]
+  },
+  "escitalopram": {
+    "name": "Escitalopram",
+    "what": "Un antidépresseur (ISRS). Il traite la dépression, l'anxiété et le trouble panique.",
+    "take": [
+      "Prenez-le une fois par jour à la même heure, le matin ou le soir.",
+      "Vous pouvez le prendre pendant ou en dehors des repas. Avalez-le avec de l'eau.",
+      "Il met quelques semaines à agir. Continuez à le prendre même si vous ne sentez aucun changement au début.",
+      "N'arrêtez pas brutalement. Votre médecin diminuera la dose lentement le moment venu."
+    ],
+    "se": [
+      "Nausées",
+      "Mal de tête",
+      "Difficultés à dormir, ou somnolence",
+      "Transpiration",
+      "Sensation d'agitation ou d'anxiété au début",
+      "Moins d'intérêt pour le sexe ou orgasme retardé"
+    ],
+    "serious": [
+      "Idées de vous faire du mal ou de vous tuer : demandez de l'aide tout de suite, prévenez un proche et allez chez un médecin ou à l'hôpital",
+      "Évanouissement, ou battements du cœur rapides ou irréguliers",
+      "Forte fièvre, tremblements ou secousses, battements du cœur rapides et confusion (syndrome sérotoninergique)",
+      "Selles noires, vomissements de sang, ou saignements ou bleus inhabituels",
+      "Gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer (allergie)"
+    ],
+    "avoid": [
+      "Vous avez pris un antidépresseur IMAO au cours des 2 dernières semaines",
+      "Vous êtes né(e) avec un rythme du cœur de type QT long, ou on vous a dit que vous en aviez un",
+      "Vous avez de l'épilepsie ou un trouble bipolaire (épisodes de manie)",
+      "Vous avez un trouble de la coagulation ou un glaucome : prévenez d'abord votre médecin"
+    ],
+    "bf": "De petites quantités passent dans le lait maternel. Il est souvent considéré comme acceptable, mais demandez conseil à votre médecin et surveillez chez le bébé une somnolence ou une mauvaise alimentation.",
+    "ix": [
+      "Antidépresseurs IMAO : dangereux ensemble ; ne les associez pas",
+      "Autres médicaments qui affectent le rythme du cœur (allongement de l'intervalle QT), comme certains antibiotiques et antipsychotiques : prévenez votre médecin",
+      "Tramadol, triptans et autres antidépresseurs : risque de syndrome sérotoninergique (fièvre, tremblements, agitation)",
+      "Aspirine, antidouleurs AINS, warfarine ou clopidogrel : risque de saignement plus élevé"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Crée-t-il une dépendance, comme un somnifère ?",
+        "a": "Non, il ne crée pas d'accoutumance. Mais un arrêt brutal peut provoquer des vertiges, de l'irritabilité ou des sensations de décharge électrique ; n'arrêtez donc qu'avec votre médecin."
+      },
+      {
+        "q": "Puis-je le prendre avec du paracétamol ?",
+        "a": "Oui, le paracétamol convient avec ce médicament. Demandez conseil avant de prendre régulièrement des antidouleurs AINS comme l'ibuprofène."
+      }
+    ]
+  },
+  "fluoxetine": {
+    "name": "Fluoxétine",
+    "what": "Un antidépresseur (ISRS). Il traite la dépression, le trouble obsessionnel compulsif (TOC) et la boulimie.",
+    "take": [
+      "Prenez-la une fois par jour, en général le matin, car elle peut perturber le sommeil.",
+      "Vous pouvez la prendre pendant ou en dehors des repas. Avalez la gélule entière avec de l'eau.",
+      "Elle met quelques semaines à agir. Continuez à le prendre même si vous ne sentez aucun changement au début.",
+      "N'arrêtez pas de votre propre initiative. Parlez-en à votre médecin avant d'arrêter."
+    ],
+    "se": [
+      "Nausées ou diarrhée",
+      "Mal de tête",
+      "Difficultés à dormir",
+      "Fatigue, agitation ou anxiété",
+      "Appétit diminué",
+      "Moins d'intérêt pour le sexe ou orgasme retardé"
+    ],
+    "serious": [
+      "Idées de vous faire du mal ou de vous tuer : demandez de l'aide tout de suite, prévenez un proche et allez chez un médecin ou à l'hôpital",
+      "Forte fièvre, tremblements ou secousses, battements du cœur rapides et confusion (syndrome sérotoninergique)",
+      "Selles noires, vomissements de sang, ou saignements ou bleus inhabituels",
+      "Éruption cutanée avec fièvre ou articulations gonflées, ou gonflement du visage et des lèvres (allergie)",
+      "Convulsions (crises d'épilepsie)"
+    ],
+    "avoid": [
+      "Vous avez pris un antidépresseur IMAO au cours des 2 dernières semaines",
+      "Vous avez de l'épilepsie",
+      "Vous avez un trouble bipolaire (épisodes de manie)",
+      "Vous avez du diabète, un trouble du rythme du cœur ou un trouble de la coagulation : prévenez d'abord votre médecin"
+    ],
+    "bf": "Elle passe dans le lait maternel davantage que certains autres antidépresseurs ; les médecins en préfèrent donc souvent un autre pendant l'allaitement. Demandez conseil à votre médecin, et ne l'arrêtez pas de votre propre initiative.",
+    "ix": [
+      "Antidépresseurs IMAO : dangereux ensemble ; après l'arrêt de la fluoxétine, attendez au moins 5 semaines avant d'en commencer un",
+      "Tramadol, triptans et autres antidépresseurs : risque de syndrome sérotoninergique (fièvre, tremblements, agitation)",
+      "Aspirine, antidouleurs AINS, warfarine ou clopidogrel : risque de saignement plus élevé",
+      "Tamoxifène : la fluoxétine peut diminuer son efficacité",
+      "Beaucoup d'autres médicaments : elle reste dans le corps pendant des semaines ; dites donc à chaque médecin que vous la prenez"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Crée-t-il une dépendance, comme un somnifère ?",
+        "a": "Non, elle ne crée pas d'accoutumance. Elle quitte le corps lentement, mais n'arrêtez quand même qu'avec l'avis de votre médecin."
+      },
+      {
+        "q": "Puis-je la prendre avec du paracétamol ?",
+        "a": "Oui, le paracétamol convient avec ce médicament. Demandez conseil avant de prendre régulièrement des antidouleurs AINS comme l'ibuprofène."
+      }
+    ]
+  },
+  "clonazepam": {
+    "name": "Clonazépam",
+    "what": "Un médicament calmant (benzodiazépine). Il traite le trouble panique et certains types d'épilepsie.",
+    "take": [
+      "Prenez-le exactement comme prescrit ; n'en prenez pas plus.",
+      "Vous pouvez le prendre pendant ou en dehors des repas.",
+      "Contre la panique, il n'est en général destiné qu'à un usage de courte durée.",
+      "N'arrêtez pas brutalement, car cela peut provoquer un syndrome de sevrage ou des convulsions. Votre médecin diminuera la dose lentement."
+    ],
+    "se": [
+      "Somnolence et fatigue",
+      "Vertiges",
+      "Sensation d'instabilité ou de maladresse",
+      "Mauvaise mémoire ou mauvaise concentration",
+      "Humeur basse"
+    ],
+    "serious": [
+      "Respiration très lente ou superficielle, ou difficulté extrême à réveiller la personne : demandez une aide d'urgence",
+      "Agitation, agressivité, confusion ou comportement étrange",
+      "Idées de vous faire du mal : demandez de l'aide tout de suite",
+      "Gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer (allergie)"
+    ],
+    "avoid": [
+      "Vous avez de graves problèmes respiratoires ou des apnées du sommeil (arrêts de la respiration pendant le sommeil)",
+      "Vous avez une myasthénie (faiblesse musculaire grave)",
+      "Vous avez déjà été dépendant(e) de l'alcool ou de drogues",
+      "Vous avez une dépression : prévenez d'abord votre médecin",
+      "Vous êtes une personne âgée : les chutes sont plus probables"
+    ],
+    "bf": "Il passe dans le lait maternel et peut rendre le bébé somnolent ou gêner son alimentation. On l'évite en général si possible ; demandez conseil à votre médecin, et ne l'arrêtez pas brutalement de votre propre initiative.",
+    "ix": [
+      "Antidouleurs opioïdes comme le tramadol ou la codéine : la respiration peut ralentir de façon dangereuse",
+      "Alcool, somnifères, antihistaminiques qui donnent sommeil, gabapentine ou prégabaline : somnolence beaucoup plus forte et respiration lente",
+      "Carbamazépine et certains autres médicaments contre les convulsions : peuvent modifier le taux de clonazépam"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Est-ce un somnifère ?",
+        "a": "Il appartient à la même famille que de nombreux somnifères et donne sommeil. Il n'est pas destiné à un usage prolongé pour simplement dormir."
+      },
+      {
+        "q": "Puis-je en devenir dépendant(e) ?",
+        "a": "Oui, en cas d'usage régulier pendant plus de quelques semaines. Ne le prenez que comme prescrit, et arrêtez-le lentement avec votre médecin."
+      }
+    ]
+  },
+  "diazepam": {
+    "name": "Diazépam",
+    "what": "Un médicament calmant (benzodiazépine). On l'utilise pendant une courte durée contre l'anxiété sévère et pour détendre les spasmes musculaires.",
+    "take": [
+      "Prenez-le exactement comme prescrit, en général pour une courte durée seulement.",
+      "Vous pouvez le prendre pendant ou en dehors des repas. Avalez-le avec de l'eau.",
+      "Après un usage régulier, n'arrêtez pas brutalement. Votre médecin diminuera la dose lentement."
+    ],
+    "se": [
+      "Somnolence et fatigue",
+      "Sensation d'instabilité ou de maladresse",
+      "Faiblesse des muscles",
+      "Mauvaise mémoire ou confusion, surtout chez les personnes âgées",
+      "Vertiges"
+    ],
+    "serious": [
+      "Respiration très lente ou superficielle, ou difficulté extrême à réveiller la personne : demandez une aide d'urgence",
+      "Agitation, agressivité, confusion ou comportement étrange",
+      "Idées de vous faire du mal : demandez de l'aide tout de suite",
+      "Gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer (allergie)"
+    ],
+    "avoid": [
+      "Vous avez de graves problèmes respiratoires ou des apnées du sommeil (arrêts de la respiration pendant le sommeil)",
+      "Vous avez une myasthénie (faiblesse musculaire grave)",
+      "Vous avez déjà été dépendant(e) de l'alcool ou de drogues",
+      "Vous avez une dépression : prévenez d'abord votre médecin",
+      "Vous êtes une personne âgée : les chutes sont plus probables"
+    ],
+    "bf": "Il passe dans le lait maternel et peut s'accumuler chez le bébé, causant une somnolence et une mauvaise alimentation. On l'évite en général ; demandez conseil à votre médecin.",
+    "ix": [
+      "Antidouleurs opioïdes comme le tramadol ou la codéine : la respiration peut ralentir de façon dangereuse",
+      "Alcool, somnifères, antihistaminiques qui donnent sommeil, gabapentine ou prégabaline : somnolence beaucoup plus forte et respiration lente"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Est-ce un somnifère ?",
+        "a": "Il donne sommeil et appartient à la même famille que de nombreux somnifères. Il n'est pas destiné à un usage prolongé pour simplement dormir."
+      },
+      {
+        "q": "Puis-je en devenir dépendant(e) ?",
+        "a": "Oui, même après quelques semaines d'usage régulier. Ne le prenez que comme prescrit, et arrêtez-le lentement avec votre médecin."
+      }
+    ]
+  },
+  "olanzapine": {
+    "name": "Olanzapine",
+    "what": "Un antipsychotique. Il traite la schizophrénie et le trouble bipolaire, et aide à garder l'esprit stable.",
+    "take": [
+      "Prenez-le une fois par jour à la même heure ; beaucoup de personnes le prennent le soir, car il donne sommeil.",
+      "Vous pouvez le prendre pendant ou en dehors des repas. Un comprimé orodispersible se pose sur la langue pour fondre.",
+      "Votre médecin contrôlera de temps en temps votre poids, votre glycémie et votre cholestérol.",
+      "N'arrêtez pas de votre propre initiative, même si vous vous sentez bien. Parlez-en d'abord à votre médecin."
+    ],
+    "se": [
+      "Somnolence",
+      "Appétit accru et prise de poids",
+      "Vertiges en se levant",
+      "Bouche sèche",
+      "Constipation",
+      "Chevilles gonflées"
+    ],
+    "serious": [
+      "Forte fièvre, muscles raides, transpiration et confusion (syndrome malin des neuroleptiques) : demandez une aide d'urgence",
+      "Secousses ou mouvements du visage, de la langue ou du corps que vous ne pouvez pas contrôler",
+      "Grande soif et urines abondantes (glycémie élevée)",
+      "Jambe douloureuse et gonflée, douleur dans la poitrine ou essoufflement soudain (caillot de sang)",
+      "Convulsions (crises d'épilepsie) ou évanouissement"
+    ],
+    "avoid": [
+      "Vous avez un glaucome à angle fermé",
+      "Vous avez du diabète, une maladie du cœur ou un accident vasculaire cérébral (AVC) dans le passé : prévenez d'abord votre médecin",
+      "Vous avez de l'épilepsie, la maladie de Parkinson ou une prostate augmentée de volume : prévenez d'abord votre médecin"
+    ],
+    "bf": "De petites quantités passent dans le lait maternel. Demandez conseil à votre médecin ; s'il est utilisé, surveillez chez le bébé une somnolence ou une mauvaise alimentation.",
+    "ix": [
+      "Alcool et autres médicaments qui donnent sommeil : somnolence et vertiges beaucoup plus forts",
+      "Carbamazépine : diminue le taux d'olanzapine ; la dose peut devoir être changée",
+      "Tabac : diminue le taux d'olanzapine ; prévenez votre médecin si vous commencez ou arrêtez de fumer",
+      "Médicaments contre la maladie de Parkinson (lévodopa) : chacun peut affaiblir l'autre"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Est-ce un somnifère ?",
+        "a": "Non. Il traite des maladies comme la schizophrénie et le trouble bipolaire. La somnolence est un effet indésirable."
+      },
+      {
+        "q": "Combien de temps devrai-je le prendre ?",
+        "a": "Souvent longtemps, pour éviter le retour des symptômes. Votre médecin en décidera avec vous."
+      }
+    ]
+  },
+  "gabapentin": {
+    "name": "Gabapentine",
+    "what": "Un médicament contre les douleurs des nerfs et l'épilepsie (gabapentinoïde). Il calme les signaux excessifs des nerfs.",
+    "take": [
+      "Vous pouvez la prendre pendant ou en dehors des repas. Avalez-la avec de l'eau.",
+      "La dose est augmentée lentement sur plusieurs jours. Répartissez les prises dans la journée.",
+      "Si vous prenez un antiacide, prenez la gabapentine au moins 2 heures après lui.",
+      "N'arrêtez pas brutalement. Votre médecin diminuera la dose lentement."
+    ],
+    "se": [
+      "Somnolence et fatigue",
+      "Vertiges",
+      "Sensation d'instabilité",
+      "Mains, pieds ou chevilles gonflés",
+      "Prise de poids",
+      "Vision floue"
+    ],
+    "serious": [
+      "Respiration très lente ou superficielle, ou difficulté extrême à réveiller la personne : demandez une aide d'urgence",
+      "Idées de vous faire du mal : demandez de l'aide tout de suite",
+      "Éruption cutanée avec fièvre et ganglions gonflés, ou gonflement du visage et des lèvres (allergie)"
+    ],
+    "avoid": [
+      "Vous avez déjà été dépendant(e) de l'alcool ou de drogues",
+      "Vous avez une maladie des poumons ou des problèmes respiratoires : prévenez d'abord votre médecin",
+      "Vous êtes une personne âgée : les vertiges et les chutes sont plus probables"
+    ],
+    "bf": "Elle passe dans le lait maternel. Demandez conseil à votre médecin ; si elle est utilisée, surveillez chez le bébé une somnolence ou une mauvaise alimentation.",
+    "ix": [
+      "Antidouleurs opioïdes comme le tramadol ou la morphine : la respiration peut ralentir de façon dangereuse",
+      "Alcool, somnifères et autres médicaments qui donnent sommeil : somnolence beaucoup plus forte",
+      "Antiacides : moins de gabapentine est absorbée ; prenez la gabapentine au moins 2 heures après l'antiacide"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Agit-elle sur les douleurs ordinaires comme le mal de tête ?",
+        "a": "Non. Elle sert aux douleurs des nerfs, comme les douleurs brûlantes, fulgurantes ou les fourmillements. Elle ne soulage pas les douleurs ordinaires."
+      },
+      {
+        "q": "Est-ce un somnifère ?",
+        "a": "Non, même si elle peut donner sommeil. Elle traite les douleurs des nerfs et les convulsions."
+      }
+    ]
+  },
+  "pregabalin": {
+    "name": "Prégabaline",
+    "what": "Un médicament contre les douleurs des nerfs, l'anxiété et l'épilepsie (gabapentinoïde). Il calme les signaux excessifs des nerfs.",
+    "take": [
+      "Vous pouvez la prendre pendant ou en dehors des repas. Avalez-la avec de l'eau.",
+      "La dose est augmentée lentement. Prenez-la aux mêmes heures chaque jour.",
+      "N'arrêtez pas brutalement. Votre médecin diminuera la dose lentement, sur au moins une semaine."
+    ],
+    "se": [
+      "Somnolence et vertiges",
+      "Vision floue",
+      "Appétit accru et prise de poids",
+      "Bouche sèche ou constipation",
+      "Mains, pieds ou chevilles gonflés",
+      "Mauvais équilibre ou mauvaise concentration"
+    ],
+    "serious": [
+      "Respiration très lente ou superficielle, ou difficulté extrême à réveiller la personne : demandez une aide d'urgence",
+      "Gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer (allergie)",
+      "Idées de vous faire du mal : demandez de l'aide tout de suite",
+      "Cloques ou décollement de la peau"
+    ],
+    "avoid": [
+      "Vous avez déjà été dépendant(e) de l'alcool ou de drogues",
+      "Vous avez une insuffisance cardiaque : prévenez d'abord votre médecin",
+      "Vous avez une maladie des poumons ou des problèmes respiratoires : prévenez d'abord votre médecin",
+      "Vous êtes une personne âgée : les vertiges et les chutes sont plus probables"
+    ],
+    "bf": "Elle passe dans le lait maternel et n'est en général pas recommandée pendant l'allaitement. Demandez conseil à votre médecin.",
+    "ix": [
+      "Antidouleurs opioïdes comme le tramadol ou la morphine : la respiration peut ralentir de façon dangereuse",
+      "Alcool, somnifères et autres médicaments qui donnent sommeil : somnolence beaucoup plus forte"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Est-ce un somnifère ?",
+        "a": "Non, même si elle donne souvent sommeil. Elle traite les douleurs des nerfs, l'anxiété et les convulsions."
+      },
+      {
+        "q": "Peut-elle créer une accoutumance ?",
+        "a": "Oui, certaines personnes en font un mauvais usage. Ne prenez que la quantité prescrite, et ne la partagez jamais."
+      }
+    ]
+  },
+  "flunarizine": {
+    "name": "Flunarizine",
+    "what": "Un inhibiteur calcique qui agit sur le cerveau. Il aide à prévenir les crises de migraine et traite certains types de vertiges (sensation que tout tourne).",
+    "take": [
+      "Prenez-la une fois par jour le soir, car elle donne sommeil.",
+      "Contre la migraine, elle prévient les crises ; elle n'arrête pas une crise déjà commencée.",
+      "Votre médecin fera en général le point au bout de 2 mois environ."
+    ],
+    "se": [
+      "Somnolence et fatigue",
+      "Appétit accru et prise de poids",
+      "Gêne à l'estomac ou nausées",
+      "Humeur basse"
+    ],
+    "serious": [
+      "Tremblements, raideur ou mouvements lents (comme dans la maladie de Parkinson)",
+      "Mouvements du visage, de la bouche ou du corps que vous ne pouvez pas contrôler",
+      "Humeur très basse ou idées de vous faire du mal : demandez de l'aide tout de suite"
+    ],
+    "avoid": [
+      "Vous avez, ou avez déjà eu, une dépression",
+      "Vous avez la maladie de Parkinson ou un autre trouble du mouvement",
+      "Vous êtes une personne âgée : les effets indésirables sur les mouvements sont plus probables"
+    ],
+    "bf": "Elle n'est pas recommandée pendant l'allaitement. Demandez conseil à votre médecin.",
+    "ix": [
+      "Alcool, somnifères et autres médicaments qui donnent sommeil : somnolence beaucoup plus forte"
+    ],
+    "missed": "Si vous oubliez votre dose du soir, ne la prenez pas le lendemain matin. Ne la prenez pas et prenez la dose suivante à l'heure habituelle. Ne prenez jamais deux doses à la fois.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Puis-je la prendre pendant une crise de migraine ?",
+        "a": "Non. On la prend tous les jours pour rendre les crises moins fréquentes. Pour une crise, utilisez l'antidouleur que votre médecin vous a conseillé."
+      }
+    ]
+  },
+  "betahistine": {
+    "name": "Bétahistine",
+    "what": "Un médicament contre les vertiges. Il traite la maladie de Ménière : vertiges (sensation que tout tourne), bourdonnements dans les oreilles et perte de l'audition.",
+    "take": [
+      "Prenez-la pendant ou après un repas ; cela limite les maux d'estomac.",
+      "Répartissez les prises dans la journée.",
+      "Il peut falloir quelques semaines pour voir le plein bénéfice."
+    ],
+    "se": [
+      "Nausées",
+      "Mauvaise digestion (dyspepsie) ou gêne à l'estomac",
+      "Mal de tête"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, éruption étendue ou difficulté à respirer (allergie)"
+    ],
+    "avoid": [
+      "Vous avez un phéochromocytome (une tumeur rare de la glande surrénale)",
+      "Vous avez eu un ulcère de l'estomac ou vous avez de l'asthme : prévenez d'abord votre médecin"
+    ],
+    "bf": "On ne sait pas si elle passe dans le lait maternel. Demandez conseil à votre médecin.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Est-ce un somnifère ?",
+        "a": "Non. Elle ne donne en général pas sommeil."
+      },
+      {
+        "q": "Agit-elle sur toutes les sortes de vertiges ?",
+        "a": "Elle sert surtout à la maladie de Ménière. Les autres vertiges ont d'autres causes ; demandez donc à votre médecin de faire un bilan."
+      }
+    ]
+  },
+  "valproate": {
+    "name": "Valproate de sodium",
+    "what": "Un médicament contre les convulsions (antiépileptique). Il traite l'épilepsie et aussi le trouble bipolaire.",
+    "take": [
+      "Prenez-le pendant ou après un repas.",
+      "Avalez les comprimés enrobés ou à libération prolongée entiers ; ne les écrasez pas et ne les croquez pas.",
+      "Vous aurez besoin d'analyses de sang, surtout pendant les premiers mois.",
+      "N'arrêtez pas brutalement, car les convulsions peuvent revenir. Parlez-en d'abord à votre médecin."
+    ],
+    "se": [
+      "Nausées ou mal au ventre",
+      "Diarrhée",
+      "Tremblement des mains",
+      "Prise de poids",
+      "Cheveux qui s'éclaircissent ou chute de cheveux",
+      "Somnolence"
+    ],
+    "serious": [
+      "Peau ou yeux jaunes, vomissements répétés, ou gonflement des jambes ou du ventre (problème de foie)",
+      "Douleur intense au ventre qui irradie dans le dos (pancréatite)",
+      "Bleus ou saignements inhabituels",
+      "Confusion, somnolence inhabituelle, ou convulsions qui s'aggravent",
+      "Idées de vous faire du mal : demandez de l'aide tout de suite"
+    ],
+    "avoid": [
+      "Vous avez une maladie du foie, ou un proche parent a eu de graves problèmes de foie",
+      "Vous avez une porphyrie ou une maladie mitochondriale (maladies héréditaires rares)",
+      "Vous avez un trouble du cycle de l'urée (une maladie héréditaire rare)",
+      "Vous avez un lupus ou un trouble de la coagulation : prévenez d'abord votre médecin"
+    ],
+    "bf": "Seules de petites quantités passent dans le lait maternel, et l'allaitement est en général possible. Demandez conseil à votre médecin, et surveillez chez le bébé une peau jaune ou des bleus inhabituels. L'avertissement concernant la grossesse reste valable : utilisez une contraception fiable.",
+    "ix": [
+      "Méropénème et antibiotiques similaires (carbapénèmes) : le taux de valproate chute fortement et les convulsions peuvent revenir",
+      "Lamotrigine : le valproate augmente son taux ; les doses doivent être ajustées (risque d'éruption grave)",
+      "Aspirine aux doses d'un antidouleur : peut augmenter le taux de valproate ; demandez d'abord l'avis de votre médecin",
+      "Carbamazépine et autres médicaments contre les convulsions : les taux changent ; le médecin ajustera les doses"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Aurai-je besoin d'analyses de sang ?",
+        "a": "Oui. Votre médecin contrôlera votre foie et votre numération sanguine, surtout pendant les 6 premiers mois."
+      },
+      {
+        "q": "Puis-je le prendre avec du paracétamol ?",
+        "a": "Oui, le paracétamol convient avec ce médicament. N'utilisez pas d'aspirine comme antidouleur sans demander à votre médecin. Si votre médecin vous a prescrit de l'aspirine, continuez à la prendre."
+      }
+    ]
+  },
+  "carbamazepine": {
+    "name": "Carbamazépine",
+    "what": "Un médicament contre les convulsions (antiépileptique). Il traite l'épilepsie, la névralgie du trijumeau (douleur vive du visage) et le trouble bipolaire.",
+    "take": [
+      "Vous pouvez le prendre pendant ou en dehors des repas. N'écrasez pas et ne croquez pas les comprimés à libération prolongée.",
+      "La dose est augmentée lentement pour limiter les effets indésirables.",
+      "Évitez le pamplemousse et le jus de pamplemousse ; ils augmentent le taux du médicament.",
+      "N'arrêtez pas brutalement, car les convulsions peuvent revenir. Parlez-en d'abord à votre médecin."
+    ],
+    "se": [
+      "Vertiges et sensation d'instabilité",
+      "Somnolence",
+      "Nausées ou vomissements",
+      "Vision double ou floue",
+      "Bouche sèche",
+      "Éruption qui démange"
+    ],
+    "serious": [
+      "Éruption avec cloques, décollement de la peau, ou plaies dans la bouche ou les yeux : arrêtez et demandez de l'aide tout de suite",
+      "Fièvre, mal de gorge, ulcères dans la bouche ou bleus faciles (problème du sang)",
+      "Peau ou yeux jaunes (problème de foie)",
+      "Confusion, mal de tête ou plus de convulsions (sodium bas)",
+      "Idées de vous faire du mal : demandez de l'aide tout de suite"
+    ],
+    "avoid": [
+      "Vous avez un trouble de la conduction du cœur (bloc cardiaque)",
+      "Vous avez eu des problèmes de moelle osseuse ou de graves problèmes du sang",
+      "Vous avez une porphyrie (une maladie héréditaire rare)",
+      "Vous avez pris un antidépresseur IMAO au cours des 2 dernières semaines"
+    ],
+    "bf": "De petites quantités passent dans le lait maternel, et il est en général considéré comme acceptable. Demandez conseil à votre médecin, et surveillez chez le bébé une somnolence, une mauvaise alimentation ou une peau jaune.",
+    "ix": [
+      "Pilules et implants contraceptifs (et pilules d'urgence) : ils peuvent ne pas agir ; demandez à votre médecin une méthode plus fiable",
+      "Warfarine : elle agit moins bien ; davantage d'analyses de sang sont nécessaires",
+      "Clarithromycine et érythromycine : augmentent le taux de carbamazépine (vertiges, vision double)",
+      "Autres médicaments contre les convulsions, certains antidépresseurs et médicaments contre le VIH : les taux changent ; dites à votre médecin tout ce que vous prenez"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Pourquoi un test génétique peut-il être fait d'abord ?",
+        "a": "Certaines personnes d'origine asiatique portent un gène (HLA-B*1502) qui augmente le risque de réaction cutanée grave. Le test vérifie cela."
+      },
+      {
+        "q": "Est-ce un antidouleur ?",
+        "a": "Pas un antidouleur ordinaire. Il soulage la douleur des nerfs de la névralgie du trijumeau, mais n'agit pas sur le mal de tête ni sur les douleurs du corps."
+      }
+    ]
+  },
+  "levetiracetam": {
+    "name": "Lévétiracétam",
+    "what": "Un médicament contre les convulsions (antiépileptique). Il traite plusieurs types d'épilepsie.",
+    "take": [
+      "Prenez-le deux fois par jour, à environ 12 heures d'intervalle.",
+      "Vous pouvez le prendre pendant ou en dehors des repas. Avalez-le avec de l'eau.",
+      "N'arrêtez pas brutalement, car les convulsions peuvent revenir. Parlez-en d'abord à votre médecin."
+    ],
+    "se": [
+      "Somnolence et fatigue",
+      "Mal de tête",
+      "Vertiges",
+      "Irritabilité, humeur basse ou anxiété",
+      "Appétit diminué",
+      "Symptômes de rhume (nez qui coule, mal de gorge)"
+    ],
+    "serious": [
+      "Idées de vous faire du mal : demandez de l'aide tout de suite",
+      "Agressivité, agitation, ou voir ou entendre des choses qui n'existent pas",
+      "Éruption étendue, cloques ou décollement de la peau",
+      "Convulsions de plus en plus fréquentes ou plus sévères"
+    ],
+    "avoid": [
+      "Vous avez eu une dépression, d'autres problèmes de santé mentale ou des idées de suicide : prévenez d'abord votre médecin",
+      "Vous êtes allergique au lévétiracétam"
+    ],
+    "bf": "Il passe dans le lait maternel mais est souvent considéré comme acceptable. Demandez conseil à votre médecin, et surveillez chez le bébé une somnolence ou une mauvaise alimentation.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Interagit-il avec beaucoup de médicaments ?",
+        "a": "Il a peu d'interactions importantes comparé aux autres médicaments contre les convulsions. Dites tout de même à votre médecin tout ce que vous prenez."
+      }
+    ]
+  }
+}

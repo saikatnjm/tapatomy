@@ -1,0 +1,71 @@
+/* Tapatomy medicine guide pages. Same theme keys as the scanner; /palette.css loads after this. */
+:root { --bg: #f4f1ec; --panel: #fff; --text: #1b2430; --muted: #5b6676; --line: rgba(0,0,0,.12); --accent: #5b4cf0; --accent-ink: #fff; --ok: #15803d; --warn: #b45309; --bad: #dc2626; color-scheme: light; }
+:root[data-theme="dark"] { --bg: #0f1720; --panel: #16202b; --text: #e6edf3; --muted: #93a1b2; --line: rgba(255,255,255,.12); --accent: #a99dff; --accent-ink: #17123d; --ok: #4ade80; --warn: #fbbf24; --bad: #f87171; color-scheme: dark; }
+@media (prefers-color-scheme: dark) { :root[data-theme="system"] { --bg: #0f1720; --panel: #16202b; --text: #e6edf3; --muted: #93a1b2; --line: rgba(255,255,255,.12); --accent: #a99dff; --accent-ink: #17123d; --ok: #4ade80; --warn: #fbbf24; --bad: #f87171; color-scheme: dark; } }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", "Noto Sans Bengali", "Hind Siliguri", sans-serif; overflow-wrap: anywhere; }
+:lang(bn) body, html:lang(bn) { font-family: "Noto Sans Bengali", "Hind Siliguri", system-ui, sans-serif; }
+a { color: var(--accent-text, var(--accent)); }
+button, input { font: inherit; color: inherit; }
+.muted { color: var(--muted); } .small { font-size: 13px; }
+.top { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-bottom: 1px solid var(--line); background: var(--bg); }
+.brand { font-weight: 800; color: var(--text); text-decoration: none; display: flex; align-items: center; gap: 6px; }
+.brand .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+.crumb { text-decoration: none; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.spacer { flex: 1; }
+.chip { border: 1px solid var(--line); background: var(--panel); border-radius: 999px; padding: 4px 12px; font-size: 14px; cursor: pointer; list-style: none; }
+.chip::-webkit-details-marker { display: none; }
+#btn-theme { width: 36px; padding: 4px 0; text-align: center; }
+.langs { position: relative; }
+.langs .menu { position: absolute; right: 0; top: calc(100% + 6px); display: flex; flex-direction: column; min-width: 140px; padding: 6px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); box-shadow: 0 8px 24px rgba(0,0,0,.18); }
+.langs .menu > * { padding: 6px 10px; border-radius: 8px; text-decoration: none; }
+@media (max-width: 400px) { .top { gap: 8px; padding: 8px 10px; } .brand .name { display: none; } }
+.wrap { max-width: 760px; margin: 0 auto; padding: 8px 14px 28px; overflow-x: clip; }
+h1 { font-size: 1.3rem; line-height: 1.3; margin: 6px 0 4px; }
+h2 { font-size: 1.05rem; margin: 0; }
+.crumbs { margin: 4px 0 0; color: var(--muted); }
+.crumbs a { text-decoration: none; }
+.cls { margin: 0 0 6px; font-weight: 600; color: var(--muted); }
+.lead { margin: 0 0 8px; font-size: 1.02rem; }
+.kw { margin: -4px 0 8px; }
+.safety { margin: 8px 0 10px; padding: 9px 12px; border-radius: 12px; background: color-mix(in srgb, var(--warn) 12%, transparent); font-weight: 600; font-size: 14px; }
+.toc { display: flex; gap: 6px; overflow-x: auto; padding: 2px 0 8px; scrollbar-width: none; }
+.toc::-webkit-scrollbar { display: none; }
+.toc a, .pill { flex: 0 0 auto; display: inline-block; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); text-decoration: none; font-size: 14px; white-space: nowrap; }
+.sec { border: 1px solid var(--line); border-radius: 14px; background: var(--panel); margin: 8px 0; scroll-margin-top: 60px; }
+.sec > summary { cursor: pointer; padding: 10px 14px; list-style: none; display: flex; align-items: center; gap: 8px; min-height: 44px; }
+.sec > summary::-webkit-details-marker { display: none; }
+.sec > summary::after { content: "▾"; margin-left: auto; color: var(--muted); transition: transform .15s; }
+.sec:not([open]) > summary::after { transform: rotate(-90deg); }
+.sec .body { padding: 0 14px 10px; }
+.sec ul { margin: 0 0 6px; padding-left: 20px; } .sec li { margin: 3px 0; }
+.sec p { margin: 0 0 6px; } .sec h3 { font-size: 1rem; margin: 10px 0 2px; }
+.lab { font-weight: 600; }
+.warn { color: var(--warn); }
+.alert { margin-top: 8px; padding: 8px 12px; border-radius: 10px; border-left: 4px solid var(--bad); background: color-mix(in srgb, var(--bad) 8%, transparent); }
+.urgent { margin: 12px 0; padding: 10px 14px; border-radius: 14px; border: 2px solid var(--bad); }
+.urgent h2 { color: var(--bad); margin-bottom: 4px; }
+.urgent ul { margin: 0; padding-left: 20px; }
+.h-rel { margin: 16px 0 6px; }
+.rel, .scanlink { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+.src h2 { font-size: .9rem; margin: 16px 0 4px; }
+.src p { margin: 0 0 4px; }
+.foot { border-top: 1px solid var(--line); padding: 14px; text-align: center; }
+.foot p { margin: 4px auto; max-width: 720px; }
+.links { display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: center; }
+/* index */
+.searchrow { position: relative; margin: 6px 0; }
+.glass { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--muted); font-size: 20px; pointer-events: none; }
+.search { width: 100%; padding: 12px 14px 12px 38px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font-size: 17px; }
+.index h2 { margin: 16px 0 6px; }
+.grp h3 { margin: 0; font-size: 1rem; }
+.meds { list-style: none; padding: 0 !important; margin: 0; }
+.meds li { display: flex; flex-direction: column; padding: 6px 0; border-top: 1px solid var(--line); }
+.meds li:first-child { border-top: 0; }
+.meds a { text-decoration: none; }
+.letters { display: flex; flex-wrap: wrap; gap: 4px; }
+.letters a { width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); text-decoration: none; }
+.letter { margin: 12px 0 2px; scroll-margin-top: 60px; }
+.index > .meds { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 0 12px !important; }
+@media (min-width: 600px) { .toc { flex-wrap: wrap; overflow: visible; } }

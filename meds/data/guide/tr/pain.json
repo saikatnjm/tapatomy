@@ -1,0 +1,582 @@
+{
+  "paracetamol": {
+    "name": "Parasetamol",
+    "what": "Yaygın bir ağrı kesici; ateşi de düşürür. Hafif ve orta şiddetli ağrı ile ateşte kullanılır.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alabilirsiniz.",
+      "Tableti bir bardak suyla yutun.",
+      "Dozlar arasında en az 4 saat bırakın.",
+      "Genellikle 30 ila 60 dakika içinde etki etmeye başlar."
+    ],
+    "se": [
+      "Olağan dozda yan etkiler nadirdir.",
+      "Deri döküntüsü veya kaşıntı (nadir)."
+    ],
+    "serious": [
+      "En yüksek dozdan fazla aldınız; kendinizi iyi hissetseniz bile: karaciğer hasarı günler sonra ortaya çıkabilir.",
+      "Yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı (alerji).",
+      "Kabarcıklı veya soyulan kırmızı deri (ciddi deri reaksiyonu).",
+      "Gözlerde veya ciltte sarılık ya da koyu renkli idrar."
+    ],
+    "avoid": [
+      "Karaciğer hastalığınız var.",
+      "Düzenli olarak veya çok alkol alıyorsunuz.",
+      "50 kg'dan hafifsiniz, çok az yiyorsunuz veya vücudunuzda su kaybı var: doktor dozu düşürebilir.",
+      "Ağır böbrek hastalığınız var."
+    ],
+    "bf": "Parasetamol emzirirken yaygın olarak kullanılır. Anne sütüne yalnızca çok az miktarda geçer.",
+    "ix": [
+      "Parasetamol içeren diğer ilaçlar (birçok grip ve soğuk algınlığı ilacı): doz aşımı riski; her etiketi kontrol edin.",
+      "Varfarin: parasetamolü birkaç gün düzenli almak INR'yi yükseltebilir; doktorunuza söyleyin."
+    ],
+    "missed": "Yalnızca gerektiğinde aldığınız için unutulan doz yoktur. Dozlar arasında en az 4 saat bırakın.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Aç karnına alabilir miyim?",
+        "a": "Evet. Parasetamol genellikle midenizi rahatsız etmez."
+      },
+      {
+        "q": "İbuprofen ile birlikte alabilir miyim?",
+        "a": "Evet, tek başına işe yaramazsa yetişkinler genellikle ikisini birlikte alabilir. Her birinin dozuna uyun."
+      }
+    ]
+  },
+  "paracetamol-caffeine": {
+    "name": "Parasetamol + Kafein",
+    "what": "Parasetamolü kafeinle birleştiren bir ağrı kesici. Kafein, baş ağrısında ve diğer hafif ve orta şiddetli ağrılarda biraz ek etki sağlar.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alabilirsiniz.",
+      "Tabletleri bir bardak suyla yutun.",
+      "Dozlar arasında en az 4 saat bırakın.",
+      "Kafein uykunuzu kaçırabileceği için akşam geç saatte almaktan kaçının."
+    ],
+    "se": [
+      "Uyku sorunu.",
+      "Huzursuzluk, titreme hissi veya gerginlik.",
+      "Hızlı veya güçlü çarpıntı, özellikle çok çay veya kahve ile.",
+      "Mide bozukluğu."
+    ],
+    "serious": [
+      "En yüksek dozdan fazla aldınız; kendinizi iyi hissetseniz bile: karaciğer hasarı günler sonra ortaya çıkabilir.",
+      "Yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı (alerji).",
+      "Kabarcıklı veya soyulan kırmızı deri (ciddi deri reaksiyonu).",
+      "Gözlerde veya ciltte sarılık ya da koyu renkli idrar."
+    ],
+    "avoid": [
+      "Karaciğer hastalığınız var veya düzenli alkol alıyorsunuz.",
+      "Ağır böbrek hastalığınız var.",
+      "50 kg'dan hafifsiniz veya çok az yiyorsunuz."
+    ],
+    "bf": "Parasetamol emzirirken sorun olmaz, ancak kafein süte geçer ve bebeği huzursuz edebilir. Doktorunuza sorun; çoğu zaman yalnızca parasetamol daha iyi bir seçimdir.",
+    "ix": [
+      "Parasetamol içeren diğer ilaçlar (birçok grip ve soğuk algınlığı ilacı): doz aşımı riski; her etiketi kontrol edin.",
+      "Varfarin: parasetamolü birkaç gün düzenli almak INR'yi yükseltebilir; doktorunuza söyleyin."
+    ],
+    "missed": "Yalnızca gerektiğinde aldığınız için unutulan doz yoktur. Dozlar arasında en az 4 saat bırakın.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Yanında çay veya kahve içebilir miyim?",
+        "a": "Çay, kahve ve kolayı az miktarda tutun. Çok fazla kafein titremeye ve hızlı kalp atışına yol açabilir."
+      },
+      {
+        "q": "Yalnızca parasetamolden farkı var mı?",
+        "a": "Her tablette aynı parasetamol ile birlikte kafein bulunur. İki ürünü asla birlikte almayın."
+      }
+    ]
+  },
+  "ibuprofen": {
+    "name": "İbuprofen",
+    "what": "İltihap giderici bir ağrı kesici (NSAİİ). Ağrıyı, ateşi, adet sancısını ve şişlikle birlikte eklem ağrısını hafifletir.",
+    "take": [
+      "Midenizi korumak için yemekle birlikte, yemekten hemen sonra veya sütle alın.",
+      "Tableti bir bardak suyla bütün olarak yutun.",
+      "İşe yarayan en düşük dozu, en kısa süre kullanın.",
+      "Ağrıda yaklaşık 20 ila 30 dakikada etki etmeye başlar."
+    ],
+    "se": [
+      "Hazımsızlık veya mide ağrısı.",
+      "Bulantı veya kusma.",
+      "Gaz veya ishal.",
+      "Baş ağrısı veya baş dönmesi."
+    ],
+    "serious": [
+      "Siyah, katran gibi dışkı veya kusmukta kan (mide kanaması).",
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerji).",
+      "Göğüs ağrısı veya vücudun bir yanında ani güçsüzlük.",
+      "Çok az idrar yapma veya ayak bileklerinde şişlik ve nefes darlığı."
+    ],
+    "avoid": [
+      "Mide ülseriniz veya mide kanamanız var ya da geçmişte oldu.",
+      "Aspirin veya başka bir NSAİİ size hiç alerji ya da astım atağı yaptı.",
+      "Ağır kalp yetmezliğiniz, böbrek veya karaciğer hastalığınız var.",
+      "Yüksek tansiyonunuz veya kalp hastalığınız var.",
+      "Vücudunuzda su kaybı var, örneğin kusma veya ishal nedeniyle."
+    ],
+    "bf": "İbuprofen, emzirirken tercih edilen ağrı kesicilerden biridir. Anne sütüne yalnızca çok az miktarda geçer.",
+    "ix": [
+      "Kan sulandırıcılar (varfarin, klopidogrel): kanama riski artar; önce doktorunuza sorun.",
+      "Kalp için düşük doz aspirin: ibuprofen aspirinin korumasını zayıflatabilir ve kanama riskini artırabilir; doktorunuza sorun.",
+      "Tansiyon ve idrar söktürücü ilaçlar (ramipril, losartan, furosemid): daha az etki eder ve böbrekler zarar görebilir.",
+      "Steroid tabletler (prednizolon) veya antidepresanlar (SSRI): mide kanaması riski artar.",
+      "Diğer NSAİİ'ler (diklofenak, naproksen ve benzerleri): ikisini birlikte almayın."
+    ],
+    "missed": "Yalnızca gerektiğinde alıyorsanız unutulan doz yoktur. Doktor düzenli almanızı söylediyse, aklınıza geldiğinde alın ama asla iki dozu bir arada almayın.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Aç karnına alabilir miyim?",
+        "a": "Almamak daha iyidir. Midenizi korumak için yemekle birlikte veya yemekten sonra alın."
+      },
+      {
+        "q": "Parasetamol ile birlikte alabilir miyim?",
+        "a": "Evet, yetişkinler ikisini birlikte alabilir. Onlar farklı ilaçlardır. Her birinin dozuna uyun."
+      }
+    ]
+  },
+  "naproxen": {
+    "name": "Naproksen",
+    "what": "İltihap giderici bir ağrı kesici (NSAİİ). Ağrı, adet sancısı ve şişlikle birlikte eklem ağrısında (artrit) kullanılır.",
+    "take": [
+      "Yemekle birlikte veya yemekten hemen sonra alın.",
+      "Tableti bir bardak suyla bütün olarak yutun; çiğnemeyin.",
+      "Etkisi daha uzun sürer, bu yüzden genellikle günde iki kez alınır.",
+      "İşe yarayan en düşük dozu, en kısa süre kullanın."
+    ],
+    "se": [
+      "Hazımsızlık, mide yanması veya mide ağrısı.",
+      "Bulantı.",
+      "Baş ağrısı.",
+      "Baş dönmesi veya uyku hali.",
+      "Kulak çınlaması."
+    ],
+    "serious": [
+      "Siyah, katran gibi dışkı veya kusmukta kan (mide kanaması).",
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerji).",
+      "Göğüs ağrısı veya vücudun bir yanında ani güçsüzlük.",
+      "Çok az idrar yapma veya ayak bileklerinde şişlik ve nefes darlığı."
+    ],
+    "avoid": [
+      "Mide ülseriniz veya mide kanamanız var ya da geçmişte oldu.",
+      "Aspirin veya başka bir NSAİİ size hiç alerji ya da astım atağı yaptı.",
+      "Ağır kalp yetmezliğiniz, böbrek veya karaciğer hastalığınız var.",
+      "Yüksek tansiyonunuz, kalp hastalığınız var veya inme geçirdiniz.",
+      "Bağırsak iltihabınız var (ülseratif kolit veya Crohn hastalığı)."
+    ],
+    "bf": "Anne sütüne az miktarda geçer. Kısa süreli kullanım genellikle kabul edilebilir, ancak özellikle yenidoğan veya erken doğmuş bebeklerde çoğu zaman ibuprofen tercih edilir. Doktorunuza sorun.",
+    "ix": [
+      "Kan sulandırıcılar (varfarin, klopidogrel): kanama riski artar; önce doktorunuza sorun.",
+      "Kalp için düşük doz aspirin: mide kanaması riski artar; doktorunuza sorun.",
+      "Tansiyon ve idrar söktürücü ilaçlar (ramipril, losartan, furosemid): daha az etki eder ve böbrekler zarar görebilir.",
+      "Steroid tabletler (prednizolon) veya antidepresanlar (SSRI): mide kanaması riski artar.",
+      "Diğer NSAİİ'ler (ibuprofen, diklofenak ve benzerleri): ikisini birlikte almayın."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Aç karnına alabilir miyim?",
+        "a": "Almamak daha iyidir. Midenizi korumak için yemekle birlikte veya yemekten sonra alın."
+      },
+      {
+        "q": "Parasetamol ile birlikte alabilir miyim?",
+        "a": "Evet, yetişkinler ikisini birlikte alabilir. İbuprofen gibi başka bir NSAİİ ile birlikte almayın."
+      }
+    ]
+  },
+  "diclofenac": {
+    "name": "Diklofenak",
+    "what": "İltihap giderici bir ağrı kesici (NSAİİ). Ağrı, adet sancısı ve şişlikle birlikte eklem ağrısında (artrit) kullanılır.",
+    "take": [
+      "Yemekle birlikte veya yemekten hemen sonra alın.",
+      "Tableti bir bardak suyla bütün olarak yutun; ezmeyin veya çiğnemeyin.",
+      "İşe yarayan en düşük dozu, en kısa süre kullanın."
+    ],
+    "se": [
+      "Hazımsızlık veya mide ağrısı.",
+      "Bulantı veya kusma.",
+      "İshal veya gaz.",
+      "Baş ağrısı veya baş dönmesi.",
+      "Deri döküntüsü."
+    ],
+    "serious": [
+      "Siyah, katran gibi dışkı veya kusmukta kan (mide kanaması).",
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerji).",
+      "Göğüs ağrısı veya vücudun bir yanında ani güçsüzlük.",
+      "Gözlerde veya ciltte sarılık ya da koyu renkli idrar (karaciğer sorunu).",
+      "Çok az idrar yapma veya ayak bileklerinde şişlik."
+    ],
+    "avoid": [
+      "Mide ülseriniz veya mide kanamanız var ya da geçmişte oldu.",
+      "Aspirin veya başka bir NSAİİ size hiç alerji ya da astım atağı yaptı.",
+      "Ağır böbrek veya karaciğer hastalığınız var.",
+      "Yüksek tansiyonunuz, yüksek kolesterolünüz veya diyabetiniz var ya da sigara içiyorsunuz: kalp riskiniz daha yüksek olabilir.",
+      "Bağırsak iltihabınız var (ülseratif kolit veya Crohn hastalığı)."
+    ],
+    "bf": "Anne sütüne yalnızca az miktarda geçer ve kısa süreli kullanımın bebeğe zarar vermesi beklenmez. Doktorunuza sorun; çoğu zaman ibuprofen tercih edilir.",
+    "ix": [
+      "Kan sulandırıcılar (varfarin, klopidogrel): kanama riski artar; önce doktorunuza sorun.",
+      "Kalp için düşük doz aspirin: mide kanaması riski artar; doktorunuza sorun.",
+      "Tansiyon ve idrar söktürücü ilaçlar (ramipril, losartan, furosemid): daha az etki eder ve böbrekler zarar görebilir.",
+      "Steroid tabletler (prednizolon) veya antidepresanlar (SSRI): mide kanaması riski artar.",
+      "Diğer NSAİİ'ler (ibuprofen, naproksen ve benzerleri): ikisini birlikte almayın."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Diklofenak jeli tabletten daha güvenli mi?",
+        "a": "Cilde sürülen jel kana çok daha az ilaç geçirir. Burkulmalarda veya diz ağrısında çoğu zaman önce jel denenir."
+      },
+      {
+        "q": "Parasetamol ile birlikte alabilir miyim?",
+        "a": "Evet, yetişkinler ikisini birlikte alabilir. İbuprofen gibi başka bir NSAİİ ile birlikte almayın."
+      }
+    ]
+  },
+  "aceclofenac": {
+    "name": "Aseklofenak",
+    "what": "Diklofenağa yakın, iltihap giderici bir ağrı kesici (NSAİİ). Ağrı ve şişlikle birlikte eklem ağrısında (artrit) kullanılır.",
+    "take": [
+      "Yemekle birlikte veya yemekten hemen sonra alın.",
+      "Tableti bir bardak suyla bütün olarak yutun; ezmeyin veya çiğnemeyin.",
+      "İşe yarayan en düşük dozu, en kısa süre kullanın."
+    ],
+    "se": [
+      "Hazımsızlık veya mide ağrısı.",
+      "Bulantı.",
+      "İshal.",
+      "Baş dönmesi."
+    ],
+    "serious": [
+      "Siyah, katran gibi dışkı veya kusmukta kan (mide kanaması).",
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerji).",
+      "Göğüs ağrısı veya vücudun bir yanında ani güçsüzlük.",
+      "Gözlerde veya ciltte sarılık ya da koyu renkli idrar (karaciğer sorunu).",
+      "Çok az idrar yapma veya ayak bileklerinde şişlik."
+    ],
+    "avoid": [
+      "Mide ülseriniz veya mide kanamanız var ya da geçmişte oldu.",
+      "Aspirin veya başka bir NSAİİ size hiç alerji ya da astım atağı yaptı.",
+      "Ağır böbrek veya karaciğer hastalığınız var.",
+      "Yüksek tansiyonunuz, yüksek kolesterolünüz veya diyabetiniz var ya da sigara içiyorsunuz: kalp riskiniz daha yüksek olabilir.",
+      "Bağırsak iltihabınız var (ülseratif kolit veya Crohn hastalığı)."
+    ],
+    "bf": "Aseklofenağın emzirme sırasındaki kullanımına dair iyi bilgi yoktur ve üreticiler kullanılmamasını önerir. Doktorunuza sorun; genellikle başka bir ağrı kesici seçilir.",
+    "ix": [
+      "Kan sulandırıcılar (varfarin, klopidogrel): kanama riski artar; önce doktorunuza sorun.",
+      "Kalp için düşük doz aspirin: mide kanaması riski artar; doktorunuza sorun.",
+      "Tansiyon ve idrar söktürücü ilaçlar (ramipril, losartan, furosemid): daha az etki eder ve böbrekler zarar görebilir.",
+      "Steroid tabletler (prednizolon) veya antidepresanlar (SSRI): mide kanaması riski artar.",
+      "Diğer NSAİİ'ler (diklofenak, ibuprofen ve benzerleri): ikisini birlikte almayın."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Diklofenakla aynı mı?",
+        "a": "Hayır, ancak yakından ilişkilidir ve benzer riskleri vardır. İkisini birlikte almayın."
+      },
+      {
+        "q": "Parasetamol ile birlikte alabilir miyim?",
+        "a": "Evet, yetişkinler ikisini birlikte alabilir. Başka bir NSAİİ ile birlikte almayın."
+      }
+    ]
+  },
+  "mefenamic-acid": {
+    "name": "Mefenamik Asit",
+    "what": "İltihap giderici bir ağrı kesici (NSAİİ). Esas olarak adet sancısında, ayrıca diğer hafif ve orta şiddetli ağrılarda kullanılır.",
+    "take": [
+      "Yemekle birlikte veya yemekten hemen sonra alın.",
+      "Bir bardak suyla yutun.",
+      "Adet sancısında, ağrı veya kanama başladığında almaya başlayın.",
+      "Genellikle bir seferde birkaç gün alınır."
+    ],
+    "se": [
+      "İshal.",
+      "Hazımsızlık veya mide ağrısı.",
+      "Bulantı veya kusma.",
+      "Uyku hali veya baş dönmesi."
+    ],
+    "serious": [
+      "Siyah, katran gibi dışkı veya kusmukta ya da dışkıda kan.",
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerji).",
+      "Boğaz ağrısı, ateş, alışılmadık morarma veya çok soluk cilt (kan sorunu).",
+      "Çok az idrar yapma."
+    ],
+    "avoid": [
+      "Mide ülseriniz veya mide kanamanız var ya da geçmişte oldu.",
+      "Bağırsak iltihabınız var (ülseratif kolit veya Crohn hastalığı).",
+      "Aspirin veya başka bir NSAİİ size hiç alerji ya da astım atağı yaptı.",
+      "Kalp hastalığınız, kalp yetmezliğiniz veya yüksek tansiyonunuz var.",
+      "Epilepsiniz (nöbet) var."
+    ],
+    "bf": "Anne sütüne yalnızca az miktarda geçer, ancak üreticiler kullanılmamasını önerir. Doktorunuza sorun; çoğu zaman ibuprofen tercih edilir.",
+    "ix": [
+      "Kan sulandırıcılar (varfarin, klopidogrel): kanama riski artar; önce doktorunuza sorun.",
+      "Tansiyon ve idrar söktürücü ilaçlar (ramipril, losartan, furosemid): daha az etki eder ve böbrekler zarar görebilir.",
+      "Steroid tabletler (prednizolon) veya antidepresanlar (SSRI): mide kanaması riski artar.",
+      "Diğer NSAİİ'ler (ibuprofen, diklofenak ve benzerleri): ikisini birlikte almayın."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Aç karnına alabilir miyim?",
+        "a": "Almamak daha iyidir. Midenizi korumak için yemekle birlikte veya yemekten sonra alın."
+      },
+      {
+        "q": "Parasetamol ile birlikte alabilir miyim?",
+        "a": "Evet, yetişkinler ikisini birlikte alabilir. İbuprofen gibi başka bir NSAİİ ile birlikte almayın."
+      }
+    ]
+  },
+  "ketorolac": {
+    "name": "Ketorolak",
+    "what": "Güçlü, iltihap giderici bir ağrı kesici (NSAİİ). Yalnızca birkaç gün boyunca, çoğu zaman ameliyattan sonra, orta ila şiddetli ağrıda kullanılır.",
+    "take": [
+      "Yemekle birlikte veya yemekten sonra alın.",
+      "Tableti bir bardak suyla yutun.",
+      "Yalnızca doktorunuzun söylediği birkaç gün boyunca kullanın; asla daha uzun değil.",
+      "Kullanırken yeterince su için."
+    ],
+    "se": [
+      "Hazımsızlık veya mide ağrısı.",
+      "Bulantı.",
+      "Baş ağrısı.",
+      "Baş dönmesi veya uyku hali.",
+      "Ayak bileklerinde şişlik (sıvı birikmesi)."
+    ],
+    "serious": [
+      "Siyah, katran gibi dışkı veya kusmukta kan (mide kanaması).",
+      "Durmayan kanama veya alışılmadık morarma.",
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerji).",
+      "Çok az idrar yapma.",
+      "Göğüs ağrısı veya vücudun bir yanında ani güçsüzlük."
+    ],
+    "avoid": [
+      "Mide ülseriniz veya mide kanamanız var ya da geçmişte oldu.",
+      "Kanama probleminiz var veya geçmişte beyinde kanama geçirdiniz.",
+      "Aspirin veya başka bir NSAİİ size hiç alerji ya da astım atağı yaptı.",
+      "Kalp yetmezliğiniz var.",
+      "Vücudunuzda su kaybı var, örneğin kusma veya ishal nedeniyle."
+    ],
+    "bf": "Birleşik Krallık ürün bilgisi, emzirirken ketorolak kullanılmamasını önerir. Doktorunuza sorun; doktor başka bir ağrı kesici seçebilir.",
+    "ix": [
+      "Aspirin veya başka bir NSAİİ (ibuprofen, diklofenak ve benzerleri): birlikte alınmamalıdır.",
+      "Kan sulandırıcılar (varfarin, heparin): birlikte alınmamalıdır; ciddi kanama riski.",
+      "Klopidogrel: kanama riski artar; önce doktorunuza sorun.",
+      "Tansiyon ve idrar söktürücü ilaçlar (ramipril, losartan, furosemid): böbrekler zarar görebilir.",
+      "Steroid tabletler (prednizolon) veya antidepresanlar (SSRI): mide kanaması riski artar."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Neden yalnızca birkaç gün?",
+        "a": "Daha uzun kullanımda mide kanaması ve böbrek hasarı riski hızla artar."
+      },
+      {
+        "q": "Parasetamol ile birlikte alabilir miyim?",
+        "a": "Evet, yetişkinler yanında parasetamol alabilir. Asla başka bir NSAİİ eklemeyin."
+      }
+    ]
+  },
+  "etoricoxib": {
+    "name": "Etorikoksib",
+    "what": "İltihap giderici bir ağrı kesici (COX-2 inhibitörü). Artritte ve gut atağında kısa kürler halinde kullanılır.",
+    "take": [
+      "Günde bir kez, yemekle birlikte veya yemeksiz alın.",
+      "Tableti bir bardak suyla yutun.",
+      "Özellikle ilk haftalarda tansiyonunuzu kontrol ettirin.",
+      "İşe yarayan en düşük dozu, en kısa süre kullanın."
+    ],
+    "se": [
+      "Ayak bileklerinde veya bacaklarda şişlik (sıvı birikmesi).",
+      "Tansiyon yükselmesi.",
+      "Hazımsızlık, mide yanması veya mide ağrısı.",
+      "Baş ağrısı veya baş dönmesi.",
+      "Yorgunluk."
+    ],
+    "serious": [
+      "Göğüs ağrısı veya vücudun bir yanında ani güçsüzlük ya da konuşma güçlüğü.",
+      "Siyah, katran gibi dışkı veya kusmukta kan (mide kanaması).",
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerji).",
+      "Ani nefes darlığı veya hızla kötüleşen bacak şişliği."
+    ],
+    "avoid": [
+      "İyi kontrol edilemeyen yüksek tansiyonunuz var.",
+      "Kalp hastalığınız, kalp yetmezliğiniz, bacaklarda dolaşım bozukluğunuz var veya inme geçirdiniz.",
+      "Aktif bir mide ülseriniz veya mide kanamanız var.",
+      "Aspirin veya başka bir NSAİİ size hiç alerji ya da astım atağı yaptı.",
+      "Bağırsak iltihabınız var (ülseratif kolit veya Crohn hastalığı)."
+    ],
+    "bf": "İnsan sütüne geçip geçmediği bilinmiyor. Üreticiler, kullanırken emzirmemenizi söyler. Doktorunuza sorun; genellikle başka bir ağrı kesici seçilir.",
+    "ix": [
+      "Varfarin: kan fazla sulanabilir; INR'nin kontrol edilmesi gerekir.",
+      "Kalp için düşük doz aspirin: mide ülseri ve kanama riski artar.",
+      "Tansiyon ve idrar söktürücü ilaçlar (ramipril, losartan, furosemid): daha az etki eder ve böbrekler zarar görebilir.",
+      "Diğer NSAİİ'ler (ibuprofen, diklofenak ve benzerleri): ikisini birlikte almayın."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Diğer ağrı kesicilere göre mideye daha mı hafif?",
+        "a": "Eski NSAİİ'lere göre daha az mide ülserine yol açar, ancak ülser ve kanama yine de olabilir."
+      },
+      {
+        "q": "Parasetamol ile birlikte alabilir miyim?",
+        "a": "Evet, yetişkinler ikisini birlikte alabilir. Başka bir NSAİİ ile birlikte almayın."
+      }
+    ]
+  },
+  "celecoxib": {
+    "name": "Selekoksib",
+    "what": "İltihap giderici bir ağrı kesici (COX-2 inhibitörü). Artritte ve diğer hafif ve orta şiddetli ağrılarda kullanılır.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alabilirsiniz.",
+      "Kapsülü bir bardak suyla bütün olarak yutun.",
+      "İşe yarayan en düşük dozu, en kısa süre kullanın."
+    ],
+    "se": [
+      "Hazımsızlık, gaz veya mide ağrısı.",
+      "İshal.",
+      "Ayak bileklerinde şişlik (sıvı birikmesi).",
+      "Tansiyon yükselmesi.",
+      "Baş dönmesi veya uyku sorunu."
+    ],
+    "serious": [
+      "Göğüs ağrısı veya vücudun bir yanında ani güçsüzlük ya da konuşma güçlüğü.",
+      "Siyah, katran gibi dışkı veya kusmukta kan (mide kanaması).",
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerji).",
+      "Kabarcıklı veya soyulan deri döküntüsü (ciddi deri reaksiyonu)."
+    ],
+    "avoid": [
+      "Kalp hastalığınız, kalp yetmezliğiniz, bacaklarda dolaşım bozukluğunuz var veya inme geçirdiniz.",
+      "Aktif bir mide ülseriniz veya mide kanamanız var.",
+      "Aspirin veya başka bir NSAİİ size hiç alerji ya da astım atağı yaptı.",
+      "Bağırsak iltihabınız var (ülseratif kolit veya Crohn hastalığı).",
+      "Yüksek tansiyonunuz var."
+    ],
+    "bf": "Anne sütüne yalnızca çok az miktarda geçer, ancak üreticiler kullanılmamasını önerir. Doktorunuza sorun.",
+    "ix": [
+      "Varfarin: kanama riski artar; INR'nin kontrol edilmesi gerekir.",
+      "Flukonazol: selekoksibin düzeyini yükseltir; doktor dozu düşürebilir.",
+      "Kalp için düşük doz aspirin: mide ülseri ve kanama riski artar.",
+      "Tansiyon ve idrar söktürücü ilaçlar (ramipril, losartan, furosemid): daha az etki eder ve böbrekler zarar görebilir.",
+      "Diğer NSAİİ'ler (ibuprofen, diklofenak ve benzerleri): ikisini birlikte almayın."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Diğer ağrı kesicilere göre mideye daha mı hafif?",
+        "a": "Eski NSAİİ'lere göre daha az mide ülserine yol açar, ancak ülser ve kanama yine de olabilir."
+      },
+      {
+        "q": "Parasetamol ile birlikte alabilir miyim?",
+        "a": "Evet, yetişkinler ikisini birlikte alabilir. Başka bir NSAİİ ile birlikte almayın."
+      }
+    ]
+  },
+  "tramadol": {
+    "name": "Tramadol",
+    "what": "Güçlü, opioid bir ağrı kesici. Doktor reçetesiyle, orta ila şiddetli ağrıda kullanılır.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alabilirsiniz.",
+      "Tableti veya kapsülü bütün olarak yutun; uzun etkililerini ezmeyin veya çiğnemeyin.",
+      "Kullanırken alkol almayın.",
+      "Haftalardır kullanıyorsanız, bırakmadan önce doktorunuzla konuşun; birden bırakmak yoksunluk belirtilerine yol açabilir."
+    ],
+    "se": [
+      "Bulantı veya kusma.",
+      "Kabızlık.",
+      "Baş dönmesi veya uyku hali.",
+      "Baş ağrısı.",
+      "Ağız kuruluğu veya terleme."
+    ],
+    "serious": [
+      "Yavaş veya sığ solunum ya da çok uykulu olup uyandırılmanın zor olması.",
+      "Nöbet (havale).",
+      "Huzursuzluk, ateş, titreme, terleme ve hızlı kalp atışının birlikte görülmesi (serotonin sendromu).",
+      "Yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı (alerji)."
+    ],
+    "avoid": [
+      "Epilepsiniz var veya nöbet geçirdiniz.",
+      "Ağır astım veya KOAH gibi solunum sorunlarınız ya da uyku apneniz var.",
+      "Yakın zamanda kafa travması geçirdiniz.",
+      "Hiç alkol veya madde kötüye kullanımı sorunu yaşadınız.",
+      "Son 2 hafta içinde MAO inhibitörü bir antidepresan kullandınız."
+    ],
+    "bf": "Tramadol anne sütüne geçer ve bebeği çok uykulu yapabilir veya solunumunu etkileyebilir. Genellikle önerilmez; doktorunuza sorun.",
+    "ix": [
+      "Uyku ilaçları ve sakinleştiriciler (klonazepam, diazepam), gabapentin, pregabalin veya alkol: solunum tehlikeli biçimde yavaşlayabilir.",
+      "Antidepresanlar (sertralin, fluoksetin, essitalopram, amitriptilin): serotonin sendromu ve nöbet riski.",
+      "MAO inhibitörü antidepresanlar: birlikte alınmamalıdır.",
+      "Karbamazepin: tramadolün daha az etki etmesine yol açar.",
+      "Varfarin: kan fazla sulanabilir; INR'nin kontrol edilmesi gerekir."
+    ],
+    "missed": "Yalnızca gerektiğinde alıyorsanız unutulan doz yoktur. Belirli saatlerde alıyorsanız, bir sonraki doza yakın değilse aklınıza geldiğinde alın. Asla iki dozu bir arada almayın.",
+    "store": "30 °C'nin altında, kuru yerde ve güneş ışığından uzakta saklayın. Kilitli ve çocukların ulaşamayacağı yerde tutun: bir tablet bir çocuk için tehlikeli olabilir. Son kullanma tarihinden sonra kullanmayın.",
+    "faq": [
+      {
+        "q": "Uyku ilacı mıdır?",
+        "a": "Hayır, bir ağrı kesicidir. Sizi uykulu yapabilir, ancak uyumak için kullanılmamalıdır."
+      },
+      {
+        "q": "Alışkanlık haline gelebilir mi?",
+        "a": "Evet. Bağımlılığa yol açabilir ve sıklıkla kötüye kullanılır. Yalnızca reçete edildiği gibi alın ve asla başkasıyla paylaşmayın."
+      }
+    ]
+  },
+  "aspirin": {
+    "name": "Aspirin",
+    "what": "Düşük dozda aspirin kanı sulandırır (antiagregan). Doktor önerisiyle kalp krizini ve inmeyi önlemeye yardımcı olur.",
+    "take": [
+      "Günde bir kez, yemekle birlikte veya yemekten hemen sonra alın.",
+      "Her gün aynı saatte alın.",
+      "Kaplamalı tabletleri bütün olarak yutun; suda eriyen tabletler suda çözülebilir.",
+      "Bırakmadan önce doktorunuzla konuşun; birden bırakmak kalp krizi veya inme riskini artırabilir."
+    ],
+    "se": [
+      "Hazımsızlık veya mide rahatsızlığı.",
+      "Daha kolay morarma.",
+      "Kesiklerin normalden uzun süre kanaması.",
+      "Burun kanaması veya diş eti kanaması."
+    ],
+    "serious": [
+      "Siyah, katran gibi dışkı veya kusmukta kan (mide kanaması).",
+      "Durmayan kanama.",
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerji).",
+      "Ani şiddetli baş ağrısı, zihin karışıklığı veya güçsüzlük (olası beyin kanaması)."
+    ],
+    "avoid": [
+      "Mide ülseriniz veya mide kanamanız var ya da geçmişte oldu.",
+      "Hemofili gibi bir kanama hastalığınız var.",
+      "Aspirin veya başka bir NSAİİ size hiç alerji ya da astım atağı yaptı.",
+      "Gutunuz var: aspirin bazı kişilerde gutu kötüleştirebilir.",
+      "Kontrol altında olmayan çok yüksek tansiyonunuz var."
+    ],
+    "bf": "Doktorunuz önerirse düşük doz aspirin emzirirken kullanılabilir; süte yalnızca az miktarda geçer. Daha yüksek ağrı kesici dozlarından kaçınılır.",
+    "ix": [
+      "Diğer kan sulandırıcılar (varfarin, klopidogrel): kanama riski artar; yalnızca doktorunuz böyle planladıysa birlikte alın.",
+      "İbuprofen ve diğer NSAİİ'ler: mide kanaması riski artar; ibuprofen ayrıca aspirinin kalp korumasını zayıflatabilir.",
+      "Antidepresanlar (SSRI) veya steroid tabletler (prednizolon): mide kanaması riski artar.",
+      "Metotreksat: aspirin düzeyini yükseltebilir; doktorunuza söyleyin."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Bu düşük doz aspirini baş ağrısı için alabilir miyim?",
+        "a": "Hayır. Bu doz kalp içindir ve ağrıya çok az etki eder. Parasetamol için eczacınıza sorun."
+      },
+      {
+        "q": "Diş çekiminden veya ameliyattan önce bırakmalı mıyım?",
+        "a": "Kendiniz bırakmayın. Diş hekimine veya cerraha söyleyin; kararı doktorunuz verecektir."
+      }
+    ]
+  }
+}

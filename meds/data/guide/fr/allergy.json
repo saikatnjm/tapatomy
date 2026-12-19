@@ -1,0 +1,448 @@
+{
+  "cetirizine": {
+    "name": "Cétirizine",
+    "what": "Un antihistaminique qui donne peu sommeil. Il soulage les éternuements, le nez qui coule ou qui démange, les yeux qui démangent et qui pleurent, et les éruptions cutanées qui démangent (urticaire).",
+    "take": [
+      "Prenez-le pendant ou en dehors des repas.",
+      "Avalez le comprimé avec un verre d'eau.",
+      "S'il vous donne sommeil, prenez-le le soir.",
+      "Il commence en général à agir en moins d'une heure."
+    ],
+    "se": [
+      "Somnolence ou fatigue",
+      "Mal de tête",
+      "Bouche sèche",
+      "Vertiges",
+      "Nausées"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer (réaction allergique)",
+      "Impossibilité d'uriner",
+      "Convulsions (crises d'épilepsie)"
+    ],
+    "avoid": [
+      "Vous êtes allergique à la cétirizine, à la lévocétirizine ou à l'hydroxyzine",
+      "Vous avez une maladie grave des reins : prévenez d'abord votre médecin",
+      "Vous avez de l'épilepsie ou vous avez déjà eu des convulsions : prévenez d'abord votre médecin",
+      "Vous avez du mal à uriner (par exemple une prostate augmentée de volume) : prévenez d'abord votre médecin"
+    ],
+    "bf": "De petites quantités passent dans le lait maternel. Une utilisation occasionnelle est en général jugée acceptable, mais demandez d'abord conseil à votre médecin, surtout pour une prise quotidienne, et surveillez la somnolence du bébé.",
+    "ix": [
+      "Alcool, somnifères ou autres médicaments qui donnent sommeil : la somnolence peut augmenter"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Est-ce un somnifère ?", "a": "Non. C'est un médicament contre l'allergie. Quelques personnes ont sommeil en le prenant, mais il n'est pas fait pour dormir." },
+      { "q": "Puis-je le prendre avec du paracétamol ?", "a": "Oui. On ne connaît aucun problème à les prendre ensemble, par exemple en cas de rhume." }
+    ]
+  },
+  "levocetirizine": {
+    "name": "Lévocétirizine",
+    "what": "Un antihistaminique qui donne peu sommeil. Il soulage les éternuements, le nez qui coule ou qui démange, les yeux qui démangent et les éruptions cutanées qui démangent (urticaire).",
+    "take": [
+      "Prenez-le pendant ou en dehors des repas.",
+      "Avalez le comprimé entier avec un verre d'eau.",
+      "S'il vous donne sommeil, prenez-le le soir."
+    ],
+    "se": [
+      "Somnolence ou fatigue",
+      "Mal de tête",
+      "Bouche sèche"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer (réaction allergique)",
+      "Impossibilité d'uriner",
+      "Convulsions (crises d'épilepsie)"
+    ],
+    "avoid": [
+      "Vous êtes allergique à la lévocétirizine, à la cétirizine ou à l'hydroxyzine",
+      "Vous avez une insuffisance rénale très grave : il ne doit pas être utilisé",
+      "Vous avez de l'épilepsie ou vous avez déjà eu des convulsions : prévenez d'abord votre médecin",
+      "Vous avez du mal à uriner (par exemple une prostate augmentée de volume) : prévenez d'abord votre médecin"
+    ],
+    "bf": "Il passe probablement dans le lait maternel, comme la cétirizine. Demandez d'abord conseil à votre médecin, et surveillez la somnolence du bébé.",
+    "ix": [
+      "Alcool, somnifères ou autres médicaments qui donnent sommeil : la somnolence peut augmenter"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Est-il différent de la cétirizine ?", "a": "C'est la moitié active de la cétirizine ; il agit donc de la même façon à une dose plus faible. Ne prenez pas les deux ensemble." },
+      { "q": "Est-ce un somnifère ?", "a": "Non. C'est un médicament contre l'allergie. Certaines personnes ont sommeil en le prenant, mais il n'est pas fait pour dormir." }
+    ]
+  },
+  "fexofenadine": {
+    "name": "Fexofénadine",
+    "what": "Un antihistaminique qui donne rarement sommeil. Il soulage les symptômes du rhume des foins (éternuements, nez qui coule, yeux qui démangent) et les éruptions cutanées qui démangent (urticaire).",
+    "take": [
+      "Prenez-le avec un verre d'eau, avant un repas.",
+      "Avalez le comprimé entier.",
+      "Ne le prenez pas avec un jus de fruit comme le jus d'orange, de pomme ou de pamplemousse."
+    ],
+    "se": [
+      "Mal de tête",
+      "Somnolence",
+      "Vertiges",
+      "Nausées"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer (réaction allergique)",
+      "Oppression dans la poitrine, battements du cœur rapides ou irréguliers"
+    ],
+    "avoid": [
+      "Vous êtes allergique à la fexofénadine ou à la terfénadine",
+      "Vous avez une maladie du cœur ou des battements du cœur irréguliers : prévenez d'abord votre médecin"
+    ],
+    "bf": "Seules de petites quantités passent dans le lait maternel et il ne devrait pas nuire au bébé. Demandez tout de même d'abord conseil à votre médecin.",
+    "ix": [
+      "Médicaments contre les brûlures d'estomac (antiacides) à base d'aluminium ou de magnésium : ils diminuent l'absorption ; prenez-les à au moins 2 heures d'intervalle"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Va-t-il me donner sommeil ?", "a": "En général non. C'est l'un des médicaments contre l'allergie qui donnent le moins sommeil." },
+      { "q": "Puis-je le prendre avec du thé ou du lait ?", "a": "L'eau est ce qu'il y a de mieux. Évitez les jus de fruit, car ils empêchent le médicament d'être bien absorbé." }
+    ]
+  },
+  "loratadine": {
+    "name": "Loratadine",
+    "what": "Un antihistaminique qui donne rarement sommeil. Il soulage les éternuements, le nez qui coule ou qui démange, les yeux qui démangent et les éruptions cutanées qui démangent (urticaire).",
+    "take": [
+      "Prenez-le pendant ou en dehors des repas.",
+      "Avalez le comprimé avec un verre d'eau.",
+      "Prenez-le à peu près à la même heure chaque jour."
+    ],
+    "se": [
+      "Mal de tête",
+      "Fatigue ou somnolence",
+      "Bouche sèche"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer (réaction allergique)",
+      "Battements du cœur rapides ou forts",
+      "Convulsions (crises d'épilepsie)"
+    ],
+    "avoid": [
+      "Vous êtes allergique à la loratadine ou à la desloratadine",
+      "Vous avez une maladie grave du foie : prévenez d'abord votre médecin",
+      "Vous devez passer un test cutané d'allergie : arrêtez-le au moins 2 jours avant, comme votre médecin vous le conseille"
+    ],
+    "bf": "Seules de petites quantités passent dans le lait maternel. C'est l'un des antihistaminiques préférés pendant l'allaitement, mais demandez d'abord conseil à votre médecin.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Va-t-il me donner sommeil ?", "a": "En général non. Seules quelques personnes ont sommeil en le prenant." },
+      { "q": "Puis-je le prendre avec du paracétamol ?", "a": "Oui. On ne connaît aucun problème à les prendre ensemble." }
+    ]
+  },
+  "desloratadine": {
+    "name": "Desloratadine",
+    "what": "Un antihistaminique qui donne rarement sommeil. Il soulage les éternuements, le nez qui coule ou qui démange, les yeux qui démangent et les éruptions cutanées qui démangent (urticaire).",
+    "take": [
+      "Prenez-le pendant ou en dehors des repas.",
+      "Avalez le comprimé entier avec un verre d'eau.",
+      "Prenez-le à peu près à la même heure chaque jour."
+    ],
+    "se": [
+      "Mal de tête",
+      "Fatigue",
+      "Bouche sèche"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer (réaction allergique)",
+      "Battements du cœur rapides ou forts",
+      "Convulsions (crises d'épilepsie)"
+    ],
+    "avoid": [
+      "Vous êtes allergique à la desloratadine ou à la loratadine",
+      "Vous avez de l'épilepsie ou vous avez déjà eu des convulsions : prévenez d'abord votre médecin",
+      "Vous avez une maladie grave des reins : prévenez d'abord votre médecin"
+    ],
+    "bf": "Il passe dans le lait maternel. Demandez conseil à votre médecin avant de l'utiliser pendant l'allaitement.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Est-ce la même chose que la loratadine ?", "a": "Votre corps transforme la loratadine en desloratadine ; elles agissent donc de la même façon. Ne prenez pas les deux ensemble." }
+    ]
+  },
+  "chlorphenamine": {
+    "name": "Chlorphénamine",
+    "what": "Un antihistaminique plus ancien qui donne sommeil. Il soulage les éternuements, le nez qui coule, les yeux qui démangent, les éruptions cutanées qui démangent (urticaire) et les démangeaisons dues aux piqûres d'insectes.",
+    "take": [
+      "Prenez-le pendant ou en dehors des repas.",
+      "Avalez le comprimé avec un verre d'eau.",
+      "Il commence en général à agir en 30 à 60 minutes."
+    ],
+    "se": [
+      "Somnolence et mauvaise concentration",
+      "Bouche sèche",
+      "Vertiges ou mal de tête",
+      "Vision floue",
+      "Nausées ou maux d'estomac"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer (réaction allergique)",
+      "Impossibilité d'uriner",
+      "Confusion ou hallucinations (voir des choses qui n'existent pas), surtout chez les personnes âgées",
+      "Battements du cœur rapides ou irréguliers"
+    ],
+    "avoid": [
+      "Vous avez pris un antidépresseur IMAO au cours des 14 derniers jours : ne le prenez pas",
+      "Vous avez un glaucome (pression élevée dans l'œil) : prévenez d'abord votre médecin",
+      "Vous avez du mal à uriner ou une prostate augmentée de volume : prévenez d'abord votre médecin",
+      "Vous avez de l'épilepsie : prévenez d'abord votre médecin",
+      "Vous êtes une personne âgée : il risque davantage de provoquer de la confusion et des chutes"
+    ],
+    "bf": "Il peut rendre le bébé somnolent et peut diminuer la production de lait. Un antihistaminique qui ne donne pas sommeil est en général préférable ; demandez d'abord conseil à votre médecin.",
+    "ix": [
+      "Somnifères, antidouleurs puissants (opioïdes), médicaments contre l'anxiété ou alcool : somnolence beaucoup plus forte",
+      "Antidépresseurs IMAO : ne les prenez pas ensemble",
+      "Phénytoïne (un médicament contre l'épilepsie) : son taux dans le sang peut augmenter ; prévenez votre médecin avant de prendre les deux"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Est-ce un somnifère ?", "a": "Non. C'est un médicament contre l'allergie qui donne sommeil comme effet indésirable. Ne l'utilisez pas pour vous aider à dormir sans demander l'avis de votre médecin." },
+      { "q": "Puis-je le prendre avec de la cétirizine ?", "a": "Pas sans l'avis d'un médecin. Prendre deux antihistaminiques ensemble ajoute leurs effets indésirables." }
+    ]
+  },
+  "ketotifen": {
+    "name": "Kétotifène",
+    "what": "Un antihistaminique qui calme aussi les cellules qui libèrent les substances de l'allergie. On l'utilise pour prévenir, au fil du temps, les symptômes d'allergie et les crises d'asthme.",
+    "take": [
+      "Prenez-le pendant un repas, aux mêmes heures chaque jour, même quand vous vous sentez bien.",
+      "Son effet complet peut demander plusieurs semaines.",
+      "N'arrêtez pas vos autres médicaments contre l'asthme, surtout les corticoïdes, sauf si votre médecin le dit.",
+      "Ne l'arrêtez pas brutalement : parlez-en à votre médecin avant d'arrêter."
+    ],
+    "se": [
+      "Somnolence, surtout les premiers jours",
+      "Agitation, irritabilité ou difficultés à dormir, surtout chez les enfants",
+      "Bouche sèche",
+      "Vertiges",
+      "Appétit accru et prise de poids"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer (réaction allergique)",
+      "Convulsions (crises d'épilepsie)",
+      "Bleus ou saignements inhabituels",
+      "Yeux ou peau jaunes (jaunisse)"
+    ],
+    "avoid": [
+      "Vous avez de l'épilepsie ou vous avez déjà eu des convulsions : prévenez d'abord votre médecin",
+      "Vous prenez des comprimés contre le diabète : prévenez d'abord votre médecin",
+      "Vous comptez sur lui pour arrêter une crise d'asthme : il ne le peut pas ; utilisez votre inhalateur de secours"
+    ],
+    "bf": "Il peut passer dans le lait maternel, et le fabricant déconseille d'allaiter pendant le traitement. Demandez conseil à votre médecin.",
+    "ix": [
+      "Comprimés contre le diabète : rarement, le nombre de plaquettes peut baisser (thrombopénie) ; votre médecin peut éviter cette association ou contrôler votre sang",
+      "Alcool, somnifères ou autres médicaments qui donnent sommeil : somnolence accrue"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Agit-il tout de suite ?", "a": "Non. C'est un traitement de fond, son effet s'installe donc lentement, sur plusieurs semaines. Continuez à le prendre comme votre médecin le dit." },
+      { "q": "Pourquoi ai-je plus faim ?", "a": "Un appétit accru est un effet connu de ce médicament. Dites à votre médecin si la prise de poids vous inquiète." }
+    ]
+  },
+  "montelukast": {
+    "name": "Montélukast",
+    "what": "Un comprimé de fond contre l'asthme. Il bloque des substances (les leucotriènes) qui rétrécissent les voies respiratoires, et il soulage aussi les symptômes du rhume des foins.",
+    "take": [
+      "Prenez-le pendant ou en dehors des repas.",
+      "Prenez-le tous les jours, même quand vous n'avez pas de symptômes.",
+      "Continuez à utiliser vos autres inhalateurs contre l'asthme comme votre médecin vous l'a dit.",
+      "Ayez toujours sur vous votre inhalateur de secours pour les crises soudaines."
+    ],
+    "se": [
+      "Mal de tête",
+      "Mal au ventre, diarrhée ou nausées",
+      "Symptômes de rhume (infection des voies respiratoires hautes)",
+      "Fièvre",
+      "Éruption cutanée"
+    ],
+    "serious": [
+      "Agitation, somnambulisme, dépression ou idées de vous faire du mal",
+      "Fourmillements ou engourdissement des bras et des jambes avec une maladie qui ressemble à la grippe et une respiration qui s'aggrave",
+      "Gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer (réaction allergique)",
+      "Yeux ou peau jaunes (problème de foie)"
+    ],
+    "avoid": [
+      "Vous avez déjà eu une dépression ou d'autres problèmes de santé mentale : prévenez d'abord votre médecin",
+      "Votre asthme s'aggrave avec l'aspirine ou des antidouleurs comme l'ibuprofène : continuez à les éviter",
+      "Vous avez une phénylcétonurie : les comprimés à croquer contiennent de l'aspartame"
+    ],
+    "bf": "Seules de petites quantités passent probablement dans le lait maternel. Demandez conseil à votre médecin avant de l'utiliser.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Est-ce un corticoïde ?", "a": "Non. C'est un autre type de traitement de fond de l'asthme. Il ne remplace pas un inhalateur de corticoïde, sauf si votre médecin le dit." },
+      { "q": "Puis-je arrêter mon inhalateur maintenant ?", "a": "N'arrêtez aucun médicament contre l'asthme de votre propre initiative. Parlez-en d'abord à votre médecin." }
+    ]
+  },
+  "salbutamol": {
+    "name": "Salbutamol",
+    "what": "Un médicament de secours qui ouvre rapidement les voies respiratoires. Il soulage les sifflements et l'essoufflement dans l'asthme et dans la bronchopneumopathie chronique obstructive (BPCO).",
+    "take": [
+      "Inhalateur : agitez-le, expirez, puis appuyez une fois en inspirant lentement et profondément. Retenez votre souffle pendant environ 10 secondes.",
+      "Une chambre d'inhalation aide une plus grande quantité de médicament à atteindre les poumons.",
+      "L'inhalateur commence à agir en quelques minutes.",
+      "Les comprimés se prennent pendant ou en dehors des repas."
+    ],
+    "se": [
+      "Mains qui tremblent (tremblement)",
+      "Mal de tête",
+      "Battements du cœur rapides ou palpitations",
+      "Crampes musculaires",
+      "Sensation de nervosité ou d'agitation"
+    ],
+    "serious": [
+      "Les sifflements s'aggravent juste après l'utilisation de l'inhalateur",
+      "Douleur dans la poitrine ou battements du cœur irréguliers",
+      "Faiblesse ou crampes des muscles après de nombreuses doses (potassium bas)",
+      "Gonflement du visage, des lèvres ou de la langue (réaction allergique)"
+    ],
+    "avoid": [
+      "Vous avez une maladie du cœur ou des battements du cœur irréguliers : prévenez d'abord votre médecin",
+      "Vous avez une thyroïde trop active : prévenez d'abord votre médecin",
+      "Vous avez du diabète : prévenez votre médecin, car de fortes doses peuvent faire monter la glycémie (taux de sucre dans le sang)",
+      "Vous avez un taux de potassium bas : prévenez d'abord votre médecin"
+    ],
+    "bf": "L'inhalateur est en général considéré comme sûr pendant l'allaitement, car très peu passe dans le lait. Demandez à votre médecin pour les comprimés.",
+    "ix": [
+      "Bêtabloquants comme le propranolol : ils peuvent bloquer le salbutamol et aggraver l'asthme ; les personnes asthmatiques ne doivent en général pas en prendre",
+      "Corticoïdes, diurétiques (médicaments qui font uriner) ou théophylline : à fortes doses, le potassium peut devenir trop bas"
+    ],
+    "missed": "L'inhalateur ne s'utilise qu'en cas de besoin, il n'y a donc pas de dose oubliée. Si vous prenez des comprimés à heures fixes, prenez une dose oubliée dès que vous y pensez, sauf si la suivante est presque due. Ne prenez jamais deux doses à la fois.",
+    "store": "En dessous de 30 °C, à l'abri de la lumière du soleil et de la chaleur, hors de portée des enfants. Ne percez pas et ne brûlez pas l'inhalateur, même vide. Ne le congelez pas. Ne l'utilisez pas après la date de péremption.",
+    "faq": [
+      { "q": "L'inhalateur crée-t-il une dépendance ?", "a": "Non. On n'en devient pas dépendant. Mais en avoir souvent besoin signifie que votre asthme doit être mieux contrôlé." },
+      { "q": "Inhalateur ou comprimé : lequel est le meilleur ?", "a": "L'inhalateur agit plus vite et cause moins d'effets indésirables. Les comprimés sont utilisés plus rarement." }
+    ]
+  },
+  "ambroxol": {
+    "name": "Ambroxol",
+    "what": "Un fluidifiant du mucus. Il rend les sécrétions épaisses plus liquides, ce qui permet de les cracher plus facilement.",
+    "take": [
+      "Avalez les comprimés avec un verre d'eau.",
+      "Buvez beaucoup d'eau pendant la journée ; cela aide à fluidifier le mucus.",
+      "Consultez un médecin si la toux dure plus de 2 semaines."
+    ],
+    "se": [
+      "Nausées",
+      "Changement du goût",
+      "Bouche ou gorge engourdie",
+      "Maux d'estomac ou diarrhée",
+      "Bouche sèche"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer (réaction allergique)",
+      "Fièvre avec décollement de la peau ou plaies dans la bouche, les yeux ou les organes génitaux"
+    ],
+    "avoid": [
+      "Vous êtes allergique à l'ambroxol ou à la bromhexine",
+      "Vous crachez du sang, ou vous avez une douleur dans la poitrine ou une forte fièvre : consultez un médecin",
+      "Vous avez une maladie des reins ou du foie : prévenez d'abord votre médecin"
+    ],
+    "bf": "Il passe dans le lait maternel, et le fabricant ne le recommande pas pendant l'allaitement. Demandez conseil à votre médecin.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Est-ce un antibiotique ?", "a": "Non. Il ne fait que fluidifier le mucus. Il ne tue pas les microbes." },
+      { "q": "Puis-je le prendre avec du paracétamol ?", "a": "Oui. On ne connaît aucun problème à les prendre ensemble." }
+    ]
+  },
+  "prednisolone": {
+    "name": "Prednisolone",
+    "what": "Un comprimé de corticoïde qui calme le gonflement (l'inflammation) et un système immunitaire trop actif. On l'utilise pour les crises d'asthme, les allergies graves et de nombreuses maladies inflammatoires.",
+    "take": [
+      "Prenez-le une fois par jour le matin, pendant ou après le petit-déjeuner.",
+      "Avalez le comprimé avec un verre d'eau.",
+      "Ne l'arrêtez pas brutalement : parlez-en à votre médecin avant d'arrêter.",
+      "Si vous le prenez longtemps, gardez sur vous une carte ou une note de corticoïde."
+    ],
+    "se": [
+      "Mauvaise digestion (dyspepsie) ou brûlures d'estomac",
+      "Appétit accru et prise de poids",
+      "Difficultés à dormir",
+      "Changements d'humeur ou agitation",
+      "Glycémie (taux de sucre dans le sang) plus élevée"
+    ],
+    "serious": [
+      "Selles noires ou vomissements de sang (saignement de l'estomac)",
+      "Fièvre, frissons ou autres signes d'infection",
+      "Fort changement d'humeur, confusion ou idées de vous faire du mal",
+      "Vision floue ou douleur dans l'œil",
+      "Douleur intense à l'estomac"
+    ],
+    "avoid": [
+      "Vous avez une infection grave non traitée : prévenez d'abord votre médecin",
+      "Vous devez recevoir un vaccin vivant : prévenez d'abord votre médecin",
+      "Vous avez du diabète, de l'hypertension (tension artérielle élevée), un ulcère de l'estomac ou une tuberculose passée : prévenez votre médecin",
+      "Vous avez un glaucome, des os fragiles (ostéoporose) ou une maladie mentale passée : prévenez votre médecin"
+    ],
+    "bf": "De petites quantités passent dans le lait maternel. Les doses habituelles sont en général considérées comme sûres pendant l'allaitement, mais demandez conseil à votre médecin, surtout à forte dose.",
+    "ix": [
+      "Antidouleurs comme l'ibuprofène, le diclofénac ou l'aspirine : risque plus élevé d'ulcère de l'estomac et de saignement",
+      "Médicaments contre le diabète : la glycémie peut monter ; contrôlez-la plus souvent",
+      "Warfarine : son effet peut changer ; l'INR doit être contrôlé",
+      "Vaccins vivants : à éviter pendant un traitement à fortes doses",
+      "Rifampicine, carbamazépine ou phénytoïne : l'effet du corticoïde peut être plus faible"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Pourquoi le prendre le matin ?", "a": "Le corps fabrique son propre corticoïde le matin. Une dose le matin suit ce rythme et gêne moins le sommeil." },
+      { "q": "Est-ce un antidouleur ?", "a": "Non. Il diminue le gonflement et l'allergie, ce qui peut soulager la douleur, mais ce n'est pas un antidouleur." }
+    ]
+  },
+  "dexamethasone": {
+    "name": "Dexaméthasone",
+    "what": "Un corticoïde puissant, à action prolongée. Il calme le gonflement (l'inflammation) et le système immunitaire dans les allergies graves et de nombreuses maladies inflammatoires.",
+    "take": [
+      "Prenez-le le matin, pendant ou après un repas.",
+      "Avalez le comprimé avec un verre d'eau.",
+      "Ne l'arrêtez pas brutalement : parlez-en à votre médecin avant d'arrêter.",
+      "Si vous le prenez longtemps, gardez sur vous une carte ou une note de corticoïde."
+    ],
+    "se": [
+      "Mauvaise digestion (dyspepsie) ou brûlures d'estomac",
+      "Appétit accru et prise de poids",
+      "Difficultés à dormir",
+      "Changements d'humeur ou agitation",
+      "Glycémie (taux de sucre dans le sang) plus élevée"
+    ],
+    "serious": [
+      "Selles noires ou vomissements de sang (saignement de l'estomac)",
+      "Fièvre, frissons ou autres signes d'infection",
+      "Fort changement d'humeur, confusion ou idées de vous faire du mal",
+      "Vision floue ou douleur dans l'œil",
+      "Gonflement des jambes ou prise de poids soudaine"
+    ],
+    "avoid": [
+      "Vous avez une infection grave non traitée : prévenez d'abord votre médecin",
+      "Vous devez recevoir un vaccin vivant : prévenez d'abord votre médecin",
+      "Vous avez du diabète, de l'hypertension (tension artérielle élevée), un ulcère de l'estomac ou une tuberculose passée : prévenez votre médecin",
+      "Vous avez un glaucome, des os fragiles (ostéoporose) ou une maladie mentale passée : prévenez votre médecin"
+    ],
+    "bf": "On dispose de peu d'informations sur la dexaméthasone dans le lait maternel. Demandez conseil à votre médecin avant de l'utiliser pendant l'allaitement.",
+    "ix": [
+      "Antidouleurs comme l'ibuprofène, le diclofénac ou l'aspirine : risque plus élevé d'ulcère de l'estomac et de saignement",
+      "Médicaments contre le diabète : la glycémie peut monter ; contrôlez-la plus souvent",
+      "Warfarine : son effet peut changer ; l'INR doit être contrôlé",
+      "Vaccins vivants : à éviter pendant un traitement à fortes doses",
+      "Rifampicine, carbamazépine ou phénytoïne : l'effet du corticoïde peut être beaucoup plus faible"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Peut-on le prendre pour grossir ou pour des courbatures ?", "a": "Non. L'utiliser ainsi est dangereux. Il peut provoquer du diabète, de l'hypertension, des os fragiles et des infections." },
+      { "q": "Est-il plus fort que la prednisolone ?", "a": "Oui. Milligramme pour milligramme, il est plusieurs fois plus fort, et il agit plus longtemps. Ne le prenez que comme votre médecin le prescrit." }
+    ]
+  }
+}

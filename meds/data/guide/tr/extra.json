@@ -1,0 +1,275 @@
+{
+  "zinc": {
+    "name": "Çinko sülfat",
+    "what": "Bir mineral takviyesi. Çinko eksikliğini tedavi eder ve ishali olan çocuklara ORS ile birlikte verilir.",
+    "take": [
+      "Mide bozukluğunu önlemek için yemekten sonra alın.",
+      "Tablet suda eriyen türdense önce biraz temiz suda çözün.",
+      "Demir, kalsiyum ve bazı antibiyotiklerden birkaç saat arayla alın.",
+      "İshali olan bir çocuğa ORS ile birlikte verin, ORS yerine değil. Çocuğun dozunu bir doktora, sağlık çalışanına veya eczacıya sorun."
+    ],
+    "se": [
+      "Bulantı veya kusma",
+      "Karın ağrısı veya hazımsızlık",
+      "Yumuşak dışkı",
+      "Baş ağrısı"
+    ],
+    "serious": [
+      "Ciddi alerji belirtileri: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı.",
+      "İshali olan ve içemeyen, çok uykulu olan, dışkısında kan bulunan ya da durumu kötüleşen bir çocuk: hemen doktora gidin."
+    ],
+    "avoid": [
+      "Böbrek hastalığınız varsa doktorunuza söyleyin.",
+      "Tavsiye almadan aylarca yüksek dozda almayın: vücuttaki bakırı düşürebilir."
+    ],
+    "bf": "Çinko anne sütünün normal bir parçasıdır. Emzirirken tedavi dozlarını almadan önce doktorunuza sorun.",
+    "ix": [
+      "Tetrasiklin veya kinolon antibiyotikler (örneğin doksisiklin, siprofloksasin): çinko bunların iyi etki etmesini engeller. Aralarında birkaç saat bırakın; aradaki süreyi eczacınıza sorun.",
+      "Demir veya kalsiyum tabletleri: çinko emilimini azaltırlar. Günün farklı bir saatinde alın."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Çocuklarda ishal için çinko neden ORS ile verilir?",
+        "a": "Çinko ishali daha kısa ve daha hafif yapar. Ayrıca sonraki 2–3 ayda ishal olma olasılığını azaltır. ORS kaybedilen suyu yerine koyar; çinko koymaz."
+      },
+      {
+        "q": "Çinko antibiyotik midir?",
+        "a": "Hayır. Bir mineraldir. Mikropları öldürmez."
+      }
+    ]
+  },
+  "levonorgestrel": {
+    "name": "Levonorgestrel (acil doğum kontrol hapı)",
+    "what": "Bir acil doğum kontrol hapı. Korunmasız cinsel ilişkiden sonra ya da prezervatif yırtıldığında veya haplar unutulduğunda gebeliği önlemeye yardımcı olur.",
+    "take": [
+      "Mümkün olan en kısa sürede alın. Ne kadar erken alırsanız o kadar iyi etki eder.",
+      "Korunmasız cinsel ilişkiden sonraki 72 saat içinde alınmalıdır.",
+      "Yemekle birlikte veya yemeksiz, su ile yutun. Döngünüzün herhangi bir gününde alınabilir.",
+      "Bir sonraki adetinize kadar prezervatif kullanın. Bir sonraki adetiniz biraz erken veya geç gelebilir."
+    ],
+    "se": [
+      "Bulantı",
+      "Alt karın ağrısı",
+      "Baş ağrısı, yorgunluk veya baş dönmesi",
+      "Memelerde hassasiyet",
+      "Lekelenme veya bir sonraki adetinizde değişiklik"
+    ],
+    "serious": [
+      "Alt karında şiddetli ağrı, özellikle adetiniz gecikmişse (olası rahim dışı gebelik, ektopik gebelik).",
+      "Ciddi alerji belirtileri: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı."
+    ],
+    "avoid": [
+      "Zaten gebesiniz: etki etmez.",
+      "Ağır karaciğer hastalığınız varsa eczacıya söyleyin.",
+      "İlaçların emilimini engelleyen bir bağırsak hastalığınız varsa (örneğin ağır Crohn hastalığı) eczacıya söyleyin.",
+      "Daha önce ektopik gebelik veya tüplerde enfeksiyon geçirdiyseniz eczacıya söyleyin.",
+      "70 kg'ın üzerindeyseniz veya VKİ'niz 26'nın üzerindeyse daha az etki edebilir. Bir eczacıya veya doktora sorun: çift doz ya da bakırlı spiral (RİA) gerekebilir."
+    ],
+    "bf": "Emzirirken kullanılabilir. Süte az miktarda geçer. Prospektüs, hapı almadan hemen önce emzirmeyi, sonra 8 saat beklemeyi önerir; eczacınıza sorun.",
+    "ix": [
+      "Rifampisin, karbamazepin, fenitoin, bazı HIV ilaçları veya sarı kantaron (şimdi ya da son 4 hafta içinde): hap etki etmeyebilir. Çift doz veya bakırlı spiral (RİA) gerekir; bir eczacıya veya doktora sorun."
+    ],
+    "missed": "Tek seferde alındığı için unutulan doz yoktur. Aldıktan sonraki 3 saat içinde kusarsanız bir doz daha almanız gerekir: hemen bir eczacıya veya doktora sorun.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Kürtaj hapı mıdır?",
+        "a": "Hayır. Esas olarak yumurtanın salınmasını geciktirerek etki eder. Başlamış bir gebeliği sonlandırmaz."
+      },
+      {
+        "q": "Düzenli doğum kontrolü olarak kullanabilir miyim?",
+        "a": "Hayır. Yalnızca acil durumlar içindir. Düzenli yöntemlerden daha az etki eder. Düzenli bir yöntem için bir doktora veya aile planlaması çalışanına sorun."
+      }
+    ]
+  },
+  "ethinylestradiol-levonorgestrel": {
+    "name": "Etinilöstradiol + levonorgestrel (kombine hap)",
+    "what": "İki hormon içeren kombine bir doğum kontrol hapı. Her gün alındığında gebeliği önler.",
+    "take": [
+      "Her gün aynı saatte, paketin üzerinde gösterilen sırayla bir hap alın.",
+      "Adetinizin ilk günü başlarsanız hemen korunursunuz. Başka bir günde başlarsanız ilk 7 gün prezervatif kullanın.",
+      "Yemekle birlikte veya yemeksiz alınabilir.",
+      "Bir haptan sonraki 3 saat içinde kusarsanız başka bir etkin hap alın. Bir günden uzun süren çok şiddetli ishal, unutulan hap gibi sayılır."
+    ],
+    "se": [
+      "İlk birkaç ayda adetler arasında lekelenme veya kanama",
+      "Bulantı",
+      "Baş ağrısı",
+      "Memelerde ağrı veya hassasiyet",
+      "Ruh hali değişiklikleri",
+      "Kilo değişikliği"
+    ],
+    "serious": [
+      "Ağrılı, şiş bir bacak, göğüs ağrısı, ani nefes darlığı veya kanlı öksürük (olası kan pıhtısı).",
+      "Ani şiddetli baş ağrısı, vücudun bir yanında güçsüzlük veya görme ya da konuşma güçlüğü (olası inme).",
+      "Ciltte veya gözlerde sarılık.",
+      "Işık çakmaları veya zikzak çizgilerle (aura) birlikte ilk migren."
+    ],
+    "avoid": [
+      "Şu anda veya geçmişte meme kanseri.",
+      "Ağır karaciğer hastalığı veya karaciğer tümörü.",
+      "Göz, böbrek veya sinir hasarı olan diyabet.",
+      "Son 6 hafta içinde doğum yapmış olmak (daha güvenli bir yöntemi sorun), ya da büyük bir ameliyat veya uzun süre hareket edememe.",
+      "Çok kilolu olmak: bu hapın size uygun olup olmadığını doktorunuza sorun."
+    ],
+    "bf": "Emziriyorsanız doğumdan sonraki ilk 6 hafta önerilmez. Süt miktarını azaltabilir. Yalnızca progestojen içeren bir yöntem çoğu zaman daha iyidir; doktorunuza sorun.",
+    "ix": [
+      "Rifampisin, karbamazepin, fenitoin, bazı HIV ilaçları veya sarı kantaron: hap başarısız olabilir ve bunları bıraktıktan sonra 4 hafta boyunca da. Başka bir yöntemi doktorunuza sorun.",
+      "Lamotrijin (epilepsi için): hap düzeyini düşürür. Doktorunuzun dozu değiştirmesi gerekebilir."
+    ],
+    "missed": "Paketinizdeki prospektüsü okuyun ve emin değilseniz bir eczacıya sorun. Demir veya etkin olmayan (hormonsuz) bir hapı unutmanın önemi yoktur, ancak bir sonraki paketin etkin haplarına geç başlamak unutulan hap sayılır. 1 etkin hap unutuldu (veya pakete 1 gün geç başlandı): aklınıza geldiği anda alın, bu bir günde 2 hap anlamına gelse bile, sonra her zamanki gibi devam edin. Diğer hapları doğru aldıysanız yine korunursunuz. 2 veya daha fazla etkin hap unutuldu (veya pakete 2 veya daha fazla gün geç başlandı): unutulan son hapı şimdi alın (öncekileri bırakın) ve her zamanki gibi devam edin. Art arda 7 etkin hap alana kadar prezervatif kullanın veya cinsel ilişkiden kaçının. Bu paketin ilk haftasında olduysa ve ara haftasında (veya demir ya da etkin olmayan hap haftasında) ya da o ilk haftada cinsel ilişkiye girdiyseniz acil doğum kontrolüne ihtiyacınız olabilir: bir eczacıya veya doktora sorun. Etkin hapların son haftasında olduysa, etkin hapları bitirin, sonra ara vermeden ve demir ya da etkin olmayan hap almadan bir sonraki pakete ertesi gün başlayın.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Antibiyotikler hapın etki etmesini engeller mi?",
+        "a": "Yaygın antibiyotiklerin çoğu engellemez. Rifampisin ve rifabutin engeller. Kusma veya çok şiddetli ishal de etkisini engelleyebilir."
+      },
+      {
+        "q": "Daha sonra bebek sahibi olma şansımı etkiler mi?",
+        "a": "Hayır. Hapı bıraktıktan kısa süre sonra doğurganlığınız geri döner."
+      }
+    ]
+  },
+  "norethisterone": {
+    "name": "Noretisteron",
+    "what": "Bir hormon ilacı (progestojen). Adeti ertelemek ve yoğun adet kanamasını tedavi etmek için kullanılır.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz, su ile yutun.",
+      "Dozları gün içine eşit olarak yayın.",
+      "Adeti ertelemek için, adet beklenmeden önce başlayın. Adetiniz genellikle son tabletten birkaç gün sonra gelir.",
+      "Doğum kontrol yöntemi değildir: gebe kalabilecekseniz prezervatif kullanın."
+    ],
+    "se": [
+      "Lekelenme veya kanama",
+      "Baş ağrısı",
+      "Bulantı",
+      "Memelerde ağrı",
+      "Şişkinlik veya sıvıya bağlı şişlik"
+    ],
+    "serious": [
+      "Ağrılı, şiş bir bacak, göğüs ağrısı veya ani nefes darlığı (olası kan pıhtısı).",
+      "Ani şiddetli baş ağrısı, ilk kez migren veya ani görme kaybı.",
+      "Ciltte veya gözlerde sarılık."
+    ],
+    "avoid": [
+      "Gebesiniz veya gebe olabilirsiniz.",
+      "Bir doktor tarafından kontrol edilmemiş vajinal kanama.",
+      "Ağır karaciğer hastalığı, karaciğer tümörü ya da geçmiş bir gebelikte ciltte sararma (sarılık) veya şiddetli kaşıntı.",
+      "Migreniniz, epilepsiniz, diyabetiniz veya kalp ya da böbrek sorunlarınız varsa doktorunuza söyleyin."
+    ],
+    "bf": "Yüksek dozlar süt miktarını azaltabilir. Emzirirken kullanmadan önce doktorunuza sorun.",
+    "ix": [
+      "Rifampisin, karbamazepin, fenitoin veya sarı kantaron: daha az etki etmesine yol açabilir. Doktorunuza söyleyin."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Düğün, seyahat veya hac için adetimi ertelemek amacıyla kullanabilir miyim?",
+        "a": "Evet, bu yaygın bir kullanımdır. Özellikle uzun süre ertelemek istiyorsanız önce bir doktora sorun."
+      },
+      {
+        "q": "Gebe kalmamı engeller mi?",
+        "a": "Hayır. Doğum kontrol yöntemi değildir. Gebe kalabilecekseniz prezervatif kullanın."
+      }
+    ]
+  },
+  "nifedipine": {
+    "name": "Nifedipin",
+    "what": "Bir tansiyon ilacı (kalsiyum kanal blokeri). Uzun etkili biçimi yüksek tansiyonu tedavi eder ve anjina göğüs ağrısını önler.",
+    "take": [
+      "Tableti su ile bütün olarak yutun. Ezmeyin, çiğnemeyin veya bölmeyin.",
+      "Her gün aynı saatte alın.",
+      "Greyfurttan ve greyfurt suyundan kaçının.",
+      "Baş dönmesi hissederseniz yavaşça kalkın. Bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Baş ağrısı",
+      "Kızarma veya sıcak basması",
+      "Ayak bileklerinde şişlik",
+      "Baş dönmesi",
+      "Kabızlık",
+      "Halsiz veya kötü hissetme"
+    ],
+    "serious": [
+      "Başladıktan kısa süre sonra başlayan veya kötüleşen göğüs ağrısı.",
+      "Bayılma veya çok düşük tansiyon.",
+      "Ciddi alerji belirtileri: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı."
+    ],
+    "avoid": [
+      "Son ay içinde kalp krizi geçirdiniz veya istirahatte gelen ya da kötüleşen göğüs ağrınız var (kararsız anjina).",
+      "Kalp kapakçığında ağır daralma (aort darlığı) veya şok.",
+      "Kalp yetmezliğiniz, karaciğer hastalığınız veya düşük tansiyonunuz varsa doktorunuza söyleyin.",
+      "Tıkanmış veya daralmış bir bağırsak geçirdiyseniz doktorunuza söyleyin (bazı uzun etkili tabletler uygun değildir)."
+    ],
+    "bf": "Anne sütüne yalnızca çok az miktarda geçer ve doktorlar emzirirken sıklıkla kullanır. Doktorunuza söyleyin.",
+    "ix": [
+      "Rifampisin: nifedipinin etkisiz kalmasına yol açar. Birlikte alınmamalıdır.",
+      "Karbamazepin veya fenitoin: daha az etki etmesine yol açabilir.",
+      "Klaritromisin, bazı antifungaller (örneğin itrakonazol) veya bazı HIV ilaçları: düzeyini yükseltebilir ve tansiyonu çok fazla düşürebilir."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Tansiyonum yüksekken kapsülü ısırabilir veya dilimin altına koyabilir miyim?",
+        "a": "Hayır. Bu, tansiyonu çok hızlı düşürebilir ve inmeye ya da kalp krizine yol açabilir. Uzun etkili tableti yalnızca reçete edildiği gibi yutun. Çok yüksek tansiyon için doktora gidilmelidir."
+      },
+      {
+        "q": "Dışkımda bir tablet kabuğu gördüm. Bu bir sorun mu?",
+        "a": "Bazı uzun etkili tabletler boş bir kabuk bırakır. Bu normaldir; ilaç salınmıştır."
+      }
+    ]
+  },
+  "mirtazapine": {
+    "name": "Mirtazapin",
+    "what": "Bir antidepresan. Depresyonu tedavi etmek için kullanılır.",
+    "take": [
+      "Yatmadan önce, su ile, yemekle birlikte veya yemeksiz alın.",
+      "Ağızda eriyen tabletler dilin üzerine konarak eritilebilir.",
+      "Etki etmeye başlaması 2–4 hafta sürer. Almaya devam edin.",
+      "Birden bırakmayın. Bırakmadan önce doktorunuzla konuşun; doz yavaş yavaş düşürülür."
+    ],
+    "se": [
+      "Uyku hali",
+      "Daha fazla açlık ve kilo alma",
+      "Ağız kuruluğu",
+      "Baş ağrısı",
+      "Baş dönmesi veya yorgunluk",
+      "Ayak bileklerinde şişlik"
+    ],
+    "serious": [
+      "Kendinize zarar verme veya hayatınıza son verme düşünceleri.",
+      "Ateş, boğaz ağrısı veya ağız yaraları (olası düşük akyuvar).",
+      "Yüksek ateş, terleme, titreme, zihin karışıklığı veya hızlı kalp atışı (serotonin sendromu).",
+      "Ciltte veya gözlerde sarılık, nöbet ya da kabarcıklı şiddetli deri döküntüsü."
+    ],
+    "avoid": [
+      "Son 2 hafta içinde MAO inhibitörü bir antidepresan kullandınız.",
+      "Epilepsiniz, karaciğer, böbrek veya kalp hastalığınız ya da düşük tansiyonunuz varsa doktorunuza söyleyin.",
+      "Diyabetiniz, glokomunuz veya idrar yapma güçlüğünüz varsa doktorunuza söyleyin.",
+      "Mani veya bipolar bozukluk geçirdiyseniz doktorunuza söyleyin."
+    ],
+    "bf": "Anne sütüne yalnızca az miktarda geçer ve bazen emzirirken kullanılır. Doktorunuza sorun ve bebeği alışılmadık uyku hali açısından izleyin.",
+    "ix": [
+      "Alkol, uyku ilaçları, benzodiazepinler (örneğin klonazepam) veya güçlü ağrı kesiciler: uyku hali artar. Alkolden kaçının.",
+      "Tramadol, diğer antidepresanlar veya linezolid: serotonin sendromu riski. Tüm ilaçlarınızı doktorunuza söyleyin.",
+      "MAO inhibitörü antidepresanlar: birlikte veya birbirinden sonra 2 hafta içinde alınmamalıdır.",
+      "Varfarin: etkisi artabilir. INR'nizin kontrol edilmesi gerekebilir."
+    ],
+    "missed": "Yatmadan önceki dozu unutursanız atlayın ve bir sonraki dozu her zamanki saatte alın. Asla iki dozu bir arada almayın.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Uyku ilacı mıdır?",
+        "a": "Hayır. Bir antidepresandır. Birçok kişiyi uykulu yaptığı için yatmadan önce alınır. Bir doktor reçete etmedikçe yalnızca uyumak için kullanmayın."
+      },
+      {
+        "q": "Bağımlılık yapar mı?",
+        "a": "Uyku ilaçları gibi bağımlılık yapmaz. Ancak birden bırakmak baş dönmesine, anksiyeteye veya bulantıya yol açabilir, bu yüzden doz yavaş yavaş düşürülür."
+      }
+    ]
+  }
+}

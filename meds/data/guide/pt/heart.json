@@ -1,0 +1,750 @@
+{
+  "amlodipine": {
+    "name": "Anlodipino",
+    "what": "Um bloqueador dos canais de cálcio que relaxa e alarga os vasos sanguíneos. Trata pressão alta e previne angina (dor no peito causada pelo coração).",
+    "take": [
+      "Tome uma vez ao dia, mais ou menos no mesmo horário.",
+      "Você pode tomar com ou sem alimentos.",
+      "Baixa a pressão devagar; o efeito completo pode levar algumas semanas.",
+      "Continue tomando mesmo quando se sentir bem; converse com seu médico antes de parar."
+    ],
+    "se": [
+      "Dor de cabeça",
+      "Tornozelos ou pés inchados",
+      "Sensação de calor ou rosto vermelho (rubor)",
+      "Tontura ou cansaço",
+      "Sentir o batimento do coração (palpitações)",
+      "Dor de estômago ou enjoo"
+    ],
+    "serious": [
+      "Inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar (alergia)",
+      "Dor no peito nova, pior ou que dura mais do que o habitual",
+      "Desmaio ou pressão muito baixa",
+      "Pele ou olhos amarelados (problema no fígado)"
+    ],
+    "avoid": [
+      "Pressão muito baixa ou choque",
+      "Estreitamento da principal válvula do coração (estenose aórtica grave)",
+      "Dor no peito que surge em repouso ou piora rapidamente (angina instável)",
+      "Insuficiência cardíaca depois de um infarto recente: avise seu médico antes"
+    ],
+    "bf": "Passa para o leite materno em pequenas quantidades e não foram relatados problemas nos bebês. Pergunte ao seu médico; às vezes é usado durante a amamentação.",
+    "ix": [
+      "Sinvastatina: a dose de sinvastatina deve ser mantida baixa (maior risco de dano aos músculos).",
+      "Claritromicina e alguns antifúngicos (itraconazol, cetoconazol): podem aumentar os níveis de anlodipino e baixar demais a pressão."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Devo tomar de manhã ou à noite?",
+        "a": "Qualquer um serve. Escolha um horário e mantenha todos os dias."
+      },
+      {
+        "q": "Posso tomar junto com losartana ou outros remédios para pressão?",
+        "a": "Sim, os médicos muitas vezes combinam com outros remédios para pressão. Tome apenas a combinação que seu médico receitou."
+      }
+    ]
+  },
+  "losartan": {
+    "name": "Losartana",
+    "what": "Um bloqueador do receptor de angiotensina (BRA) que relaxa os vasos sanguíneos. Trata pressão alta e insuficiência cardíaca, e protege os rins no diabetes.",
+    "take": [
+      "Tome uma vez ao dia, sempre no mesmo horário, com ou sem alimentos.",
+      "As primeiras doses podem causar tontura; levante-se devagar.",
+      "A pressão cai em 3 a 6 semanas; continue tomando.",
+      "Seu médico pode conferir seus rins e o potássio com exames de sangue."
+    ],
+    "se": [
+      "Tontura, principalmente ao se levantar",
+      "Cansaço ou fraqueza",
+      "Potássio alto no sangue (visto em exames de sangue)",
+      "Pressão baixa, sensação de desmaio"
+    ],
+    "serious": [
+      "Inchaço no rosto, nos lábios, na língua ou na garganta, ou dificuldade para respirar",
+      "Desmaio",
+      "Batimentos do coração muito irregulares ou lentos, ou fraqueza muscular (possível potássio alto)",
+      "Urinar muito menos do que o normal"
+    ],
+    "avoid": [
+      "Gravidez ou planejamento de gravidez: avise seu médico imediatamente",
+      "Diabetes ou doença nos rins tomando também alisquireno",
+      "Estreitamento das artérias dos dois rins (estenose da artéria renal)",
+      "Vômito, diarreia ou suor intenso: pergunte ao seu médico, pois pode ser preciso pausar por pouco tempo"
+    ],
+    "bf": "Não se sabe se passa para o leite materno. Geralmente não é recomendada; seu médico pode escolher outro remédio, principalmente para recém-nascidos ou bebês prematuros.",
+    "ix": [
+      "Suplementos de potássio, substitutos do sal, espironolactona: o potássio pode subir demais (hipercalemia).",
+      "Analgésicos AINEs (ibuprofeno, diclofenaco, naproxeno): efeito menor na pressão e risco de dano aos rins.",
+      "Lítio: os níveis de lítio podem subir até um nível tóxico.",
+      "Inibidores da ECA (ramipril) ou alisquireno juntos: geralmente evitados, maior risco de problemas nos rins e potássio alto."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Causa tosse seca?",
+        "a": "A tosse é bem menos comum do que com os inibidores da ECA, como o ramipril. Por isso os médicos muitas vezes trocam para ela."
+      }
+    ]
+  },
+  "telmisartan": {
+    "name": "Telmisartana",
+    "what": "Um bloqueador do receptor de angiotensina (BRA) que relaxa os vasos sanguíneos. Trata pressão alta e reduz o risco de infarto e AVC em pessoas de alto risco.",
+    "take": [
+      "Tome uma vez ao dia, sempre no mesmo horário, com ou sem alimentos.",
+      "Engula o comprimido com água.",
+      "O efeito completo na pressão geralmente leva de 4 a 8 semanas.",
+      "Levante-se devagar se sentir tontura, principalmente nas primeiras semanas."
+    ],
+    "se": [
+      "Tontura",
+      "Dor nas costas ou cãibras musculares",
+      "Dor de estômago, indigestão ou diarreia",
+      "Pressão baixa, sensação de desmaio",
+      "Potássio alto no sangue (visto em exames de sangue)"
+    ],
+    "serious": [
+      "Inchaço no rosto, nos lábios, na língua ou na garganta, ou dificuldade para respirar",
+      "Desmaio",
+      "Batimentos do coração muito irregulares ou fraqueza muscular (possível potássio alto)",
+      "Pele ou olhos amarelados"
+    ],
+    "avoid": [
+      "Gravidez ou planejamento de gravidez: avise seu médico imediatamente",
+      "Bloqueio do fluxo da bile (obstrução biliar)",
+      "Diabetes ou doença nos rins tomando também alisquireno",
+      "Estreitamento das artérias dos rins (estenose da artéria renal): avise seu médico antes"
+    ],
+    "bf": "Não há informações sobre o uso durante a amamentação, por isso não é recomendada. Seu médico pode escolher outro remédio.",
+    "ix": [
+      "Suplementos de potássio, substitutos do sal, espironolactona: o potássio pode subir demais (hipercalemia).",
+      "Analgésicos AINEs (ibuprofeno, diclofenaco): efeito menor e risco de dano aos rins.",
+      "Lítio: os níveis de lítio podem subir até um nível tóxico.",
+      "Digoxina: os níveis de digoxina podem subir; seu médico pode conferi-los."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "É o mesmo que a losartana?",
+        "a": "Pertence ao mesmo grupo (BRA) e age do mesmo jeito. Dura mais tempo no corpo. Não troque sem falar com seu médico."
+      }
+    ]
+  },
+  "olmesartan": {
+    "name": "Olmesartana",
+    "what": "Um bloqueador do receptor de angiotensina (BRA) que relaxa os vasos sanguíneos. É usado para tratar pressão alta.",
+    "take": [
+      "Tome uma vez ao dia, sempre no mesmo horário, com ou sem alimentos.",
+      "Engula o comprimido com água.",
+      "A pressão cai em cerca de 2 a 8 semanas; continue tomando.",
+      "Levante-se devagar se sentir tontura."
+    ],
+    "se": [
+      "Tontura",
+      "Dor de cabeça",
+      "Cansaço",
+      "Dor de estômago, indigestão, diarreia ou enjoo",
+      "Dor nas costas",
+      "Inchaço nas pernas ou nos tornozelos"
+    ],
+    "serious": [
+      "Diarreia intensa e prolongada com perda de peso (uma reação rara do intestino à olmesartana)",
+      "Inchaço no rosto, nos lábios, na língua ou na garganta, ou dificuldade para respirar",
+      "Desmaio",
+      "Batimentos do coração muito irregulares ou fraqueza muscular (possível potássio alto)"
+    ],
+    "avoid": [
+      "Gravidez ou planejamento de gravidez: avise seu médico imediatamente",
+      "Bloqueio do fluxo da bile (obstrução biliar)",
+      "Diabetes ou doença nos rins tomando também alisquireno",
+      "Vômito, diarreia ou desidratação: pergunte antes ao seu médico"
+    ],
+    "bf": "Não se sabe se passa para o leite materno. Não é recomendada durante a amamentação; pergunte ao seu médico sobre outro remédio.",
+    "ix": [
+      "Suplementos de potássio, substitutos do sal, espironolactona: o potássio pode subir demais (hipercalemia).",
+      "Analgésicos AINEs (ibuprofeno, diclofenaco): efeito menor e risco de dano aos rins.",
+      "Lítio: os níveis de lítio podem subir até um nível tóxico."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": []
+  },
+  "ramipril": {
+    "name": "Ramipril",
+    "what": "Um inibidor da ECA que relaxa os vasos sanguíneos. Trata pressão alta e insuficiência cardíaca, e ajuda a prevenir infarto e AVC.",
+    "take": [
+      "Tome uma vez ao dia, sempre no mesmo horário, com ou sem alimentos.",
+      "A primeira dose pode causar tontura; seu médico pode orientar tomar na hora de dormir.",
+      "Engula as cápsulas ou os comprimidos inteiros com água.",
+      "Seu médico vai conferir seus rins e o potássio com exames de sangue."
+    ],
+    "se": [
+      "Tosse seca, com cócegas na garganta",
+      "Tontura ou sensação de cabeça leve",
+      "Dor de cabeça",
+      "Cansaço",
+      "Mal-estar no estômago ou diarreia",
+      "Erupção na pele"
+    ],
+    "serious": [
+      "Inchaço no rosto, nos lábios, na língua ou na garganta, ou dificuldade para respirar (pode acontecer até depois de meses)",
+      "Pele ou olhos amarelados",
+      "Febre, dor de garganta ou feridas na boca que não passam (poucos glóbulos brancos)",
+      "Dor de estômago intensa que vai para as costas (pancreatite)",
+      "Urinar muito menos do que o normal"
+    ],
+    "avoid": [
+      "Inchaço no rosto, nos lábios ou na garganta (angioedema) no passado, por qualquer causa",
+      "Tomar sacubitril com valsartana: é preciso um intervalo de 36 horas",
+      "Estreitamento das artérias dos dois rins (estenose da artéria renal)",
+      "Diabetes ou doença nos rins tomando também alisquireno",
+      "Vômito, diarreia ou desidratação: pergunte antes ao seu médico"
+    ],
+    "bf": "Não há informações sobre o ramipril na amamentação. Os médicos geralmente preferem um inibidor da ECA com mais dados, como o enalapril; pergunte ao seu médico.",
+    "ix": [
+      "Sacubitril com valsartana: nunca juntos (alto risco de inchaço grave, angioedema).",
+      "Suplementos de potássio, substitutos do sal, espironolactona: o potássio pode subir demais (hipercalemia).",
+      "Analgésicos AINEs (ibuprofeno, diclofenaco): efeito menor e risco de dano aos rins.",
+      "Lítio: os níveis de lítio podem subir até um nível tóxico.",
+      "BRAs (losartana, telmisartana) juntos: geralmente evitados, maior risco de problemas nos rins."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "A tosse passa com xarope para tosse?",
+        "a": "Geralmente não. Se a tosse incomoda, avise seu médico; ele pode trocar por um BRA, como a losartana."
+      }
+    ]
+  },
+  "bisoprolol": {
+    "name": "Bisoprolol",
+    "what": "Um betabloqueador que diminui o ritmo do coração e reduz o trabalho dele. Trata pressão alta, angina, insuficiência cardíaca e batimento do coração rápido e irregular (fibrilação atrial).",
+    "take": [
+      "Tome uma vez ao dia, geralmente de manhã, com ou sem alimentos.",
+      "Engula o comprimido com água; não mastigue.",
+      "Na insuficiência cardíaca, a dose é aumentada devagar; você pode sentir mais cansaço no início.",
+      "Não pare de repente; converse com seu médico antes de parar."
+    ],
+    "se": [
+      "Cansaço ou tontura",
+      "Dor de cabeça",
+      "Mãos ou pés frios",
+      "Enjoo, diarreia ou prisão de ventre",
+      "Pulso lento"
+    ],
+    "serious": [
+      "Chiado no peito ou falta de ar",
+      "Pulso muito lento com desmaio ou sensação de que vai desmaiar",
+      "Ganho de peso rápido, mais inchaço nas pernas ou mais falta de ar (piora da insuficiência cardíaca)",
+      "Inchaço no rosto, nos lábios ou na garganta, ou dificuldade para respirar (alergia)"
+    ],
+    "avoid": [
+      "Pulso muito lento ou certos bloqueios do ritmo do coração (bloqueio cardíaco, síndrome do nó sinusal doente)",
+      "Insuficiência cardíaca que piorou de repente",
+      "Pressão muito baixa ou problemas graves de circulação nas pernas",
+      "Diabetes ou psoríase: avise seu médico antes"
+    ],
+    "bf": "Há poucas informações sobre o bisoprolol no leite materno. Pergunte ao seu médico; outro betabloqueador pode ser preferido.",
+    "ix": [
+      "Verapamil ou diltiazem: o pulso pode ficar perigosamente lento (bloqueio cardíaco).",
+      "Amiodarona, digoxina e outros remédios para o ritmo do coração: o pulso fica ainda mais lento.",
+      "Insulina e comprimidos para diabetes: os sinais de açúcar baixo (tremores, batimentos rápidos) podem ficar escondidos."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Por que a dose deve ser reduzida devagar?",
+        "a": "Parar de repente pode piorar a dor no peito, o ritmo do coração ou a pressão. Seu médico vai reduzir ao longo de 1 a 2 semanas, se necessário."
+      }
+    ]
+  },
+  "atenolol": {
+    "name": "Atenolol",
+    "what": "Um betabloqueador que diminui o ritmo do coração e reduz o trabalho dele. Trata pressão alta, angina e batimento do coração rápido e irregular (fibrilação atrial).",
+    "take": [
+      "Tome sempre no mesmo horário, com ou sem alimentos.",
+      "Engula o comprimido com um copo de água.",
+      "Não pare de repente; converse com seu médico antes de parar."
+    ],
+    "se": [
+      "Cansaço",
+      "Mãos ou pés frios",
+      "Pulso lento",
+      "Mal-estar no estômago, enjoo ou diarreia",
+      "Tontura"
+    ],
+    "serious": [
+      "Chiado no peito ou falta de ar",
+      "Pulso muito lento com desmaio ou sensação de que vai desmaiar",
+      "Inchaço nas pernas ou mais falta de ar (piora da insuficiência cardíaca)",
+      "Inchaço no rosto, nos lábios ou na garganta, ou dificuldade para respirar (alergia)"
+    ],
+    "avoid": [
+      "Pulso muito lento ou certos bloqueios do ritmo do coração (bloqueio cardíaco, síndrome do nó sinusal doente)",
+      "Insuficiência cardíaca sem controle",
+      "Pressão muito baixa ou problemas graves de circulação nas pernas",
+      "Diabetes ou doença nos rins: avise seu médico antes"
+    ],
+    "bf": "O atenolol passa para o leite materno mais do que alguns outros betabloqueadores, e já se viu batimento lento do coração em bebês. Os médicos muitas vezes escolhem outro; pergunte ao seu médico.",
+    "ix": [
+      "Verapamil ou diltiazem: o pulso pode ficar perigosamente lento (bloqueio cardíaco).",
+      "Amiodarona, digoxina e outros remédios para o ritmo do coração: o pulso fica ainda mais lento.",
+      "Insulina e comprimidos para diabetes: os sinais de açúcar baixo podem ficar escondidos."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": []
+  },
+  "metoprolol": {
+    "name": "Metoprolol",
+    "what": "Um betabloqueador que diminui o ritmo do coração e reduz o trabalho dele. Trata pressão alta, angina, batimento do coração rápido e irregular e insuficiência cardíaca.",
+    "take": [
+      "Você pode tomar com ou sem alimentos, mas tome sempre do mesmo jeito.",
+      "Comprimidos de ação prolongada (liberação modificada): engula inteiros; não triture nem mastigue.",
+      "Não pare de repente; converse com seu médico antes de parar."
+    ],
+    "se": [
+      "Cansaço",
+      "Tontura ou dor de cabeça",
+      "Mãos ou pés frios",
+      "Pulso lento",
+      "Dor de estômago, enjoo, diarreia ou prisão de ventre",
+      "Falta de ar ao esforço"
+    ],
+    "serious": [
+      "Chiado no peito ou falta de ar",
+      "Pulso muito lento com desmaio ou sensação de que vai desmaiar",
+      "Ganho de peso rápido, inchaço nas pernas ou mais falta de ar (piora da insuficiência cardíaca)",
+      "Inchaço no rosto, nos lábios ou na garganta, ou dificuldade para respirar (alergia)"
+    ],
+    "avoid": [
+      "Pulso muito lento ou certos bloqueios do ritmo do coração (bloqueio cardíaco, síndrome do nó sinusal doente)",
+      "Insuficiência cardíaca sem controle",
+      "Pressão muito baixa ou problemas graves de circulação nas pernas",
+      "Diabetes: avise seu médico antes"
+    ],
+    "bf": "Só pequenas quantidades passam para o leite materno, e geralmente é considerado aceitável. Pergunte ao seu médico e observe se o bebê fica com sonolência incomum ou mama mal.",
+    "ix": [
+      "Verapamil ou diltiazem: o pulso pode ficar perigosamente lento (bloqueio cardíaco).",
+      "Amiodarona, digoxina e outros remédios para o ritmo do coração: o pulso fica ainda mais lento.",
+      "Fluoxetina e alguns outros antidepressivos: podem aumentar os níveis de metoprolol e deixar o pulso lento.",
+      "Insulina e comprimidos para diabetes: os sinais de açúcar baixo podem ficar escondidos."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": []
+  },
+  "propranolol": {
+    "name": "Propranolol",
+    "what": "Um betabloqueador que diminui o ritmo do coração. Trata pressão alta e também é usado para prevenir enxaqueca, acalmar o tremor e a aceleração do coração da ansiedade, e reduzir tremores.",
+    "take": [
+      "Tome sempre nos mesmos horários, com ou sem alimentos.",
+      "Cápsulas de ação prolongada: engula inteiras; não triture nem mastigue.",
+      "Para prevenir enxaqueca, pode levar algumas semanas para funcionar.",
+      "Não pare de repente se toma todos os dias; converse com seu médico antes de parar."
+    ],
+    "se": [
+      "Cansaço",
+      "Mãos ou pés frios",
+      "Dificuldade para dormir ou pesadelos",
+      "Enjoo, diarreia ou dor de estômago",
+      "Pulso lento",
+      "Tontura"
+    ],
+    "serious": [
+      "Chiado no peito ou falta de ar",
+      "Pulso muito lento com desmaio ou sensação de que vai desmaiar",
+      "Inchaço nas pernas ou mais falta de ar (insuficiência cardíaca)",
+      "Ver ou ouvir coisas que não existem (alucinações)",
+      "Inchaço no rosto, nos lábios ou na garganta, ou dificuldade para respirar (alergia)"
+    ],
+    "avoid": [
+      "Asma ou histórico de chiado no peito: geralmente não é usado",
+      "Pulso muito lento ou certos bloqueios do ritmo do coração (bloqueio cardíaco)",
+      "Insuficiência cardíaca sem controle, ou pressão muito baixa",
+      "Diabetes, principalmente com açúcar baixo frequente: avise seu médico antes",
+      "Humor baixo ou pensamentos de se machucar: avise seu médico (overdose é perigosa)"
+    ],
+    "bf": "Só pequenas quantidades passam para o leite materno, e geralmente é considerado aceitável. Pergunte ao seu médico e observe se o bebê fica com sonolência incomum ou mama mal.",
+    "ix": [
+      "Verapamil ou diltiazem: o pulso pode ficar perigosamente lento (bloqueio cardíaco).",
+      "Insulina e comprimidos para diabetes: os sinais de açúcar baixo podem ficar escondidos.",
+      "Rizatriptana (remédio para enxaqueca): os níveis aumentam; é preciso uma dose menor de rizatriptana.",
+      "Amiodarona e outros remédios para o ritmo do coração: o pulso fica ainda mais lento."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "É um remédio para dormir ou um calmante para ansiedade?",
+        "a": "Não. Ele alivia os sinais da ansiedade no corpo, como tremor e coração acelerado. Não causa dependência."
+      },
+      {
+        "q": "Posso tomar junto com flunarizina para enxaqueca?",
+        "a": "Os médicos às vezes usam os dois juntos. Só faça isso se seu médico receitar os dois."
+      }
+    ]
+  },
+  "carvedilol": {
+    "name": "Carvedilol",
+    "what": "Um betabloqueador que também alarga os vasos sanguíneos. É usado principalmente para insuficiência cardíaca e também para pressão alta.",
+    "take": [
+      "Tome com alimentos; isso diminui a chance de tontura.",
+      "A dose é aumentada devagar ao longo de semanas; você pode sentir mais cansaço no início.",
+      "Pese-se com regularidade se tem insuficiência cardíaca; avise se ganhar peso de repente.",
+      "Não pare de repente; converse com seu médico antes de parar."
+    ],
+    "se": [
+      "Tontura, principalmente ao se levantar",
+      "Cansaço ou fraqueza",
+      "Dor de cabeça",
+      "Pulso lento",
+      "Enjoo, diarreia ou dor de estômago",
+      "Inchaço nas pernas ou ganho de peso por retenção de líquido"
+    ],
+    "serious": [
+      "Desmaio",
+      "Chiado no peito ou falta de ar",
+      "Ganho de peso rápido, mais inchaço ou mais falta de ar (piora da insuficiência cardíaca)",
+      "Erupção intensa na pele com bolhas ou descamação",
+      "Inchaço no rosto, nos lábios ou na garganta, ou dificuldade para respirar (alergia)"
+    ],
+    "avoid": [
+      "Pulso muito lento ou certos bloqueios do ritmo do coração (bloqueio cardíaco, síndrome do nó sinusal doente)",
+      "Insuficiência cardíaca que piorou de repente e precisa de cuidado no hospital",
+      "Pressão muito baixa",
+      "Doença no fígado (geralmente é evitado)",
+      "Diabetes ou psoríase: avise seu médico antes"
+    ],
+    "bf": "Não há boas informações sobre o carvedilol no leite materno, por isso geralmente não é recomendado. Pergunte ao seu médico.",
+    "ix": [
+      "Verapamil ou diltiazem: o pulso pode ficar perigosamente lento (bloqueio cardíaco).",
+      "Digoxina: os níveis de digoxina sobem e o pulso pode ficar ainda mais lento.",
+      "Insulina e comprimidos para diabetes: os sinais de açúcar baixo podem ficar escondidos.",
+      "Ciclosporina: os níveis sobem; é preciso conferir os níveis no sangue."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": []
+  },
+  "hydrochlorothiazide": {
+    "name": "Hidroclorotiazida",
+    "what": "Um diurético (tiazídico) que ajuda os rins a eliminar o excesso de sal e água. Trata pressão alta e inchaço por retenção de líquido.",
+    "take": [
+      "Tome de manhã para não precisar levantar à noite para urinar.",
+      "Você pode tomar com ou sem alimentos.",
+      "Beba normalmente; não reduza a água a menos que seu médico diga.",
+      "Seu médico pode conferir seus sais, açúcar e ácido úrico com exames de sangue."
+    ],
+    "se": [
+      "Urinar com mais frequência",
+      "Tontura ao se levantar",
+      "Cãibras ou fraqueza musculares (potássio baixo)",
+      "Açúcar ou ácido úrico mais altos",
+      "Enjoo ou mal-estar no estômago"
+    ],
+    "serious": [
+      "Dor súbita no olho ou visão embaçada (um tipo de glaucoma): procure ajuda em poucas horas",
+      "Confusão, fraqueza intensa ou cãibras musculares intensas (sais muito baixos)",
+      "Falta de ar intensa e repentina",
+      "Inchaço no rosto, nos lábios ou na garganta, ou erupção intensa na pele (alergia)"
+    ],
+    "avoid": [
+      "Não urinar nada (anúria)",
+      "Alergia a remédios com sulfa (sulfonamidas)",
+      "Potássio ou sódio baixos, ou cálcio alto, sem tratamento",
+      "Doença de Addison, gota ou diabetes: avise seu médico antes"
+    ],
+    "bf": "Doses baixas geralmente são consideradas aceitáveis durante a amamentação. Doses mais altas podem reduzir a produção de leite; pergunte ao seu médico.",
+    "ix": [
+      "Lítio: os níveis de lítio podem subir até um nível tóxico.",
+      "Digoxina: o potássio baixo torna mais provável problemas no ritmo do coração.",
+      "Analgésicos AINEs (ibuprofeno, diclofenaco): efeito menor e risco de dano aos rins."
+    ],
+    "missed": "Tome assim que lembrar, a menos que já seja fim de tarde ou noite. Nesse caso, pule a dose para não precisar levantar à noite, e tome a próxima no horário habitual. Nunca tome duas doses de uma vez.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Vou urinar o dia todo?",
+        "a": "Principalmente nas primeiras horas depois da dose. Tomar de manhã ajuda."
+      }
+    ]
+  },
+  "furosemide": {
+    "name": "Furosemida",
+    "what": "Um diurético forte (de alça) que faz os rins eliminarem o excesso de líquido. Trata inchaço por retenção de líquido (edema) e acúmulo de líquido na insuficiência cardíaca.",
+    "take": [
+      "Tome de manhã; começa a agir em cerca de uma hora e dura cerca de 6 horas.",
+      "Se tomar uma segunda dose, tome até o início da tarde para não precisar levantar à noite.",
+      "Você pode tomar com ou sem alimentos.",
+      "Pese-se com regularidade se seu médico pedir; avise se ganhar ou perder peso de repente."
+    ],
+    "se": [
+      "Urinar muito",
+      "Tontura ou sensação de cabeça leve, principalmente ao se levantar",
+      "Sede ou boca seca",
+      "Cãibras musculares (potássio ou sódio baixos)",
+      "Dor de cabeça"
+    ],
+    "serious": [
+      "Zumbido nos ouvidos ou perda de audição",
+      "Boca muito seca, muito pouca urina, confusão ou desmaio (desidratação grave)",
+      "Erupção intensa na pele com bolhas ou descamação",
+      "Dor de estômago intensa que vai para as costas (pancreatite)"
+    ],
+    "avoid": [
+      "Não urinar nada (anúria)",
+      "Desidratação grave ou sódio ou potássio muito baixos",
+      "Doença grave no fígado com confusão (encefalopatia hepática)",
+      "Dificuldade para urinar por próstata aumentada, gota ou diabetes: avise seu médico antes"
+    ],
+    "bf": "Pequenas quantidades passam para o leite materno. Pode reduzir a produção de leite; pergunte ao seu médico.",
+    "ix": [
+      "Lítio: os níveis de lítio podem subir até um nível tóxico.",
+      "Gentamicina e antibióticos injetáveis semelhantes: maior risco de dano aos ouvidos e aos rins.",
+      "Digoxina: o potássio baixo torna mais provável problemas no ritmo do coração.",
+      "Analgésicos AINEs (ibuprofeno, diclofenaco): efeito menor e risco de dano aos rins."
+    ],
+    "missed": "Tome assim que lembrar, se ainda for de manhã ou início da tarde. Se for mais tarde, pule a dose para não precisar levantar à noite, e tome a próxima no horário habitual. Nunca tome duas doses de uma vez.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Posso usar para emagrecer?",
+        "a": "Não. Ela só elimina água, não gordura. Usada sem necessidade, pode causar desidratação perigosa e problemas com os sais do corpo."
+      }
+    ]
+  },
+  "spironolactone": {
+    "name": "Espironolactona",
+    "what": "Um diurético que mantém o potássio no corpo (poupador de potássio). Trata insuficiência cardíaca, inchaço por retenção de líquido e líquido na barriga por doença do fígado.",
+    "take": [
+      "Tome uma vez ao dia com alimentos, sempre no mesmo horário.",
+      "Não use substitutos do sal nem suplementos de potássio a menos que seu médico concorde.",
+      "Seu médico vai conferir o potássio e os rins com exames de sangue, principalmente no início."
+    ],
+    "se": [
+      "Inchaço ou dor nas mamas (em homens e mulheres)",
+      "Enjoo ou mal-estar no estômago",
+      "Tontura",
+      "Cansaço ou cãibras nas pernas",
+      "Alterações na menstruação",
+      "Potássio alto no sangue (visto em exames de sangue)"
+    ],
+    "serious": [
+      "Batimentos do coração muito irregulares ou lentos, fraqueza muscular ou formigamento (possível potássio alto)",
+      "Confusão ou sonolência incomum, principalmente com doença do fígado",
+      "Urinar muito menos do que o normal",
+      "Erupção intensa na pele com bolhas ou descamação"
+    ],
+    "avoid": [
+      "Potássio alto no sangue",
+      "Doença de Addison",
+      "Não urinar nada (anúria) ou problemas graves nos rins",
+      "Tomar eplerenona"
+    ],
+    "bf": "Só pequenas quantidades de um produto da degradação passam para o leite, e geralmente é considerada aceitável. Pergunte ao seu médico.",
+    "ix": [
+      "Inibidores da ECA (ramipril) ou BRAs (losartana): o potássio pode subir demais; muitas vezes são usados juntos, mas são necessários exames de sangue.",
+      "Suplementos de potássio e substitutos do sal: potássio alto perigoso.",
+      "Cotrimoxazol (trimetoprima): o potássio pode subir demais.",
+      "Analgésicos AINEs (ibuprofeno, diclofenaco): risco de potássio alto e dano aos rins."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Por que minhas mamas estão doloridas ou inchadas?",
+        "a": "É um efeito conhecido da espironolactona. Avise seu médico; geralmente melhora se a dose for reduzida ou o remédio trocado. Não pare por conta própria."
+      }
+    ]
+  },
+  "atorvastatin": {
+    "name": "Atorvastatina",
+    "what": "Uma estatina que reduz o colesterol. Ajuda a prevenir infarto e AVC.",
+    "take": [
+      "Tome uma vez ao dia, a qualquer hora, mas sempre no mesmo horário.",
+      "Você pode tomar com ou sem alimentos.",
+      "Continue se alimentando bem e se mantendo ativo(a); o remédio age junto com isso.",
+      "Geralmente é tomada por longo prazo; converse com seu médico antes de parar."
+    ],
+    "se": [
+      "Dor de cabeça",
+      "Dores nos músculos ou nas articulações",
+      "Enjoo, indigestão, gases, prisão de ventre ou diarreia",
+      "Dor de garganta ou nariz entupido",
+      "Açúcar no sangue um pouco mais alto"
+    ],
+    "serious": [
+      "Dor, sensibilidade ou fraqueza muscular sem explicação, principalmente com febre ou urina escura",
+      "Pele ou olhos amarelados (problema no fígado)",
+      "Dor de estômago intensa que vai para as costas (pancreatite)",
+      "Inchaço no rosto, nos lábios ou na garganta, ou dificuldade para respirar (alergia)"
+    ],
+    "avoid": [
+      "Doença ativa no fígado",
+      "Amamentação: avise seu médico antes",
+      "Consumo elevado de álcool: avise seu médico",
+      "Tireoide pouco ativa ou problemas musculares anteriores com uma estatina: avise seu médico antes"
+    ],
+    "bf": "Não é recomendada durante a amamentação. Avise seu médico se você está amamentando ou pretende amamentar; geralmente ele vai pausar o remédio até você parar.",
+    "ix": [
+      "Ácido fusídico (comprimidos ou injeção): não podem ser tomados juntos; a estatina é pausada (risco de dano muscular grave).",
+      "Claritromicina e alguns antifúngicos (itraconazol): aumentam os níveis de atorvastatina; a estatina pode ser pausada.",
+      "Ciclosporina, genfibrozila e alguns remédios para HIV ou hepatite C: maior risco de dano aos músculos."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Devo tomar à noite?",
+        "a": "A atorvastatina age do mesmo jeito em qualquer hora do dia. Escolha um horário de que você vai se lembrar."
+      },
+      {
+        "q": "Posso parar quando meu colesterol ficar normal?",
+        "a": "Geralmente não; o colesterol volta a subir depois de parar. Converse com seu médico antes de parar."
+      }
+    ]
+  },
+  "rosuvastatin": {
+    "name": "Rosuvastatina",
+    "what": "Uma estatina que reduz o colesterol. Ajuda a prevenir infarto e AVC.",
+    "take": [
+      "Tome uma vez ao dia, a qualquer hora, mas sempre no mesmo horário.",
+      "Você pode tomar com ou sem alimentos.",
+      "Se usar um antiácido, tome pelo menos 2 horas depois da rosuvastatina.",
+      "Geralmente é tomada por longo prazo; converse com seu médico antes de parar."
+    ],
+    "se": [
+      "Dor de cabeça",
+      "Dores musculares",
+      "Dor de estômago, enjoo ou prisão de ventre",
+      "Tontura",
+      "Fraqueza",
+      "Açúcar no sangue um pouco mais alto"
+    ],
+    "serious": [
+      "Dor, sensibilidade ou fraqueza muscular sem explicação, principalmente com febre ou urina escura",
+      "Pele ou olhos amarelados (problema no fígado)",
+      "Inchaço no rosto, nos lábios ou na garganta, ou dificuldade para respirar (alergia)"
+    ],
+    "avoid": [
+      "Doença ativa no fígado",
+      "Amamentação: avise seu médico antes",
+      "Tomar ciclosporina",
+      "Tireoide pouco ativa, consumo elevado de álcool ou problemas musculares anteriores com uma estatina: avise seu médico antes"
+    ],
+    "bf": "Não é recomendada durante a amamentação. Avise seu médico se você está amamentando ou pretende amamentar; geralmente ele vai pausar o remédio até você parar.",
+    "ix": [
+      "Ciclosporina: não podem ser tomadas juntas (níveis muito mais altos, dano aos músculos).",
+      "Genfibrozila e outros fibratos: maior risco de dano aos músculos.",
+      "Ácido fusídico (comprimidos ou injeção): a estatina é pausada (risco de dano muscular grave).",
+      "Varfarina: o INR pode subir; sua clínica deve conferir o INR quando a rosuvastatina for iniciada ou alterada."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "É mais forte que a atorvastatina?",
+        "a": "Quantidades menores de rosuvastatina reduzem o colesterol tanto quanto quantidades maiores de atorvastatina. Seu médico escolhe a mais adequada para você."
+      }
+    ]
+  },
+  "clopidogrel": {
+    "name": "Clopidogrel",
+    "what": "Um antiagregante plaquetário que impede que as plaquetas se agrupem e formem coágulos. Ajuda a prevenir infarto e AVC, e evita que um stent do coração entupa.",
+    "take": [
+      "Tome uma vez ao dia, sempre no mesmo horário, com ou sem alimentos.",
+      "Depois de um stent, parar cedo pode entupir o stent e causar um infarto.",
+      "Converse com seu cardiologista antes de parar, mesmo para uma cirurgia ou extração de dente."
+    ],
+    "se": [
+      "Manchas roxas com facilidade",
+      "Sangramento no nariz",
+      "Cortes que sangram por mais tempo",
+      "Dor de estômago, indigestão ou diarreia"
+    ],
+    "serious": [
+      "Fezes pretas, parecidas com piche, ou vômito com sangue (sangramento no estômago)",
+      "Sangue na urina, ou sangramento que não para",
+      "Dor de cabeça intensa e repentina, fraqueza de um lado do corpo ou dificuldade para falar",
+      "Manchas roxas na pele com febre, cansaço ou confusão (um distúrbio raro do sangue)",
+      "Inchaço no rosto, nos lábios ou na garganta, ou dificuldade para respirar (alergia)"
+    ],
+    "avoid": [
+      "Sangramento ativo, como úlcera sangrando no estômago ou sangramento no cérebro",
+      "Úlcera no estômago ou problema de sangramento no passado: avise seu médico antes",
+      "Qualquer cirurgia ou tratamento dentário planejado: avise o médico ou o dentista que você toma"
+    ],
+    "bf": "Não se sabe se passa para o leite materno. Geralmente não é recomendado durante a amamentação; pergunte ao seu médico.",
+    "ix": [
+      "Varfarina ou outros anticoagulantes: risco de sangramento muito maior.",
+      "Analgésicos AINEs (ibuprofeno, diclofenaco): maior risco de sangramento no estômago.",
+      "Antidepressivos ISRS (sertralina, fluoxetina, escitalopram): maior risco de sangramento."
+    ],
+    "missed": "Se lembrar em até 12 horas, tome agora. Se já passaram mais de 12 horas, pule a dose e tome a próxima no horário habitual. Nunca tome duas doses de uma vez.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Posso tomar junto com aspirina?",
+        "a": "Depois de um infarto ou de um stent, os médicos muitas vezes receitam os dois por um tempo. Só tome os dois se seu médico disser."
+      },
+      {
+        "q": "Qual analgésico é mais seguro com ele?",
+        "a": "O paracetamol geralmente é a escolha mais segura. Evite ibuprofeno e analgésicos parecidos, a menos que seu médico concorde."
+      }
+    ]
+  },
+  "warfarin": {
+    "name": "Varfarina",
+    "what": "Um anticoagulante que retarda a coagulação do sangue. Previne e trata coágulos, inclusive na fibrilação atrial e com válvula mecânica do coração.",
+    "take": [
+      "Tome uma vez ao dia, no mesmo horário, geralmente à noite.",
+      "A dose muitas vezes muda conforme o resultado do seu INR; confira a dosagem impressa em cada comprimido.",
+      "Leve um cartão ou bilhete dizendo que você toma varfarina.",
+      "Avise a clínica antes de começar ou parar qualquer remédio, inclusive fitoterápicos."
+    ],
+    "se": [
+      "Manchas roxas com facilidade",
+      "Gengivas sangrando ao escovar",
+      "Sangramento no nariz",
+      "Menstruação mais intensa ou mais longa"
+    ],
+    "serious": [
+      "Fezes pretas ou parecidas com piche, urina vermelha ou marrom-escura, ou vômito ou tosse com sangue",
+      "Sangramento que não para depois de 10 minutos de pressão",
+      "Dor de cabeça intensa, uma queda ou uma pancada na cabeça",
+      "Manchas roxas grandes sem explicação",
+      "Manchas roxas ou escuras e dolorosas na pele ou nos dedos dos pés"
+    ],
+    "avoid": [
+      "Sangramento ativo ou úlcera sangrando no estômago",
+      "Pressão muito alta sem controle",
+      "AVC ou cirurgia recentes: avise seu médico antes",
+      "Cirurgia ou extração de dente planejadas: a clínica deve planejar sua dose antes"
+    ],
+    "bf": "A varfarina não passa para o leite materno em quantidades que prejudiquem o bebê. Pode ser usada durante a amamentação.",
+    "ix": [
+      "Antibióticos e antifúngicos (metronidazol, cotrimoxazol, ciprofloxacino, claritromicina, fluconazol): podem aumentar o INR e causar sangramento; faça um exame de INR.",
+      "Carbamazepina e rifampicina: podem reduzir o INR e aumentar o risco de coágulos.",
+      "Amiodarona: aumenta o INR; geralmente é preciso reduzir a dose de varfarina.",
+      "Clopidogrel e outros antiagregantes plaquetários: risco de sangramento muito maior."
+    ],
+    "missed": "Se esquecer, tome assim que lembrar no mesmo dia. Se só lembrar no dia seguinte, pule a dose esquecida. Nunca tome dose dupla. Anote e avise a clínica no seu próximo exame de INR.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Posso tomar paracetamol para dor?",
+        "a": "Sim, o paracetamol é a escolha habitual. Se tomar com regularidade por vários dias, avise sua clínica, pois o INR pode subir."
+      },
+      {
+        "q": "Posso comer verduras de folha verde (shak)?",
+        "a": "Sim. Mantenha a quantidade parecida a cada semana, para que seu INR fique estável."
+      }
+    ]
+  }
+}

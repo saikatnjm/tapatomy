@@ -1,0 +1,534 @@
+{
+  "paracetamol": {
+    "name": "Paracetamol",
+    "what": "A common painkiller that also brings down fever. It is used for mild to moderate pain and fever.",
+    "take": [
+      "You can take it with or without food.",
+      "Swallow the tablet with a glass of water.",
+      "Leave at least 4 hours between doses.",
+      "It usually starts to work within 30 to 60 minutes."
+    ],
+    "se": [
+      "Side effects are rare at the usual dose.",
+      "Skin rash or itching (rare)."
+    ],
+    "serious": [
+      "You have taken more than the maximum dose, even if you feel well: liver damage can show up days later.",
+      "Swelling of the face, lips or tongue, or trouble breathing (allergy).",
+      "Red skin with blisters or peeling (serious skin reaction).",
+      "Yellow eyes or skin, or dark urine."
+    ],
+    "avoid": [
+      "You have liver disease.",
+      "You drink alcohol regularly or heavily.",
+      "You weigh less than 50 kg, eat very little or are dehydrated: the doctor may lower the dose.",
+      "You have severe kidney disease."
+    ],
+    "bf": "Paracetamol is commonly used while breastfeeding. Only a very small amount passes into breast milk.",
+    "ix": [
+      "Other medicines that contain paracetamol (many cold and flu products): risk of overdose; check every label.",
+      "Warfarin: taking paracetamol regularly for several days can raise the INR; tell your doctor."
+    ],
+    "missed": "You take it only when you need it, so there is no missed dose. Keep at least 4 hours between doses.",
+    "store": null,
+    "faq": [
+      { "q": "Can I take it on an empty stomach?", "a": "Yes. Paracetamol does not usually upset the stomach." },
+      { "q": "Can I take it with ibuprofen?", "a": "Yes, adults can usually take both together if one alone does not help. Keep to the dose of each." }
+    ],
+    "rel": ["paracetamol-caffeine", "ibuprofen", "aspirin"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  },
+  "paracetamol-caffeine": {
+    "name": "Paracetamol + Caffeine",
+    "what": "A painkiller that combines paracetamol with caffeine. The caffeine adds a little extra effect for headache and other mild to moderate pain.",
+    "take": [
+      "You can take it with or without food.",
+      "Swallow the tablets with a glass of water.",
+      "Leave at least 4 hours between doses.",
+      "Avoid taking it late in the evening, as the caffeine may keep you awake."
+    ],
+    "se": [
+      "Trouble sleeping.",
+      "Feeling restless, jittery or nervous.",
+      "Fast or pounding heartbeat, especially with a lot of tea or coffee.",
+      "Upset stomach."
+    ],
+    "serious": [
+      "You have taken more than the maximum dose, even if you feel well: liver damage can show up days later.",
+      "Swelling of the face, lips or tongue, or trouble breathing (allergy).",
+      "Red skin with blisters or peeling (serious skin reaction).",
+      "Yellow eyes or skin, or dark urine."
+    ],
+    "avoid": [
+      "You have liver disease or drink alcohol regularly.",
+      "You have severe kidney disease.",
+      "You weigh less than 50 kg or eat very little."
+    ],
+    "bf": "Paracetamol is fine while breastfeeding, but caffeine passes into milk and can make the baby restless. Ask your doctor; plain paracetamol is often a better choice.",
+    "ix": [
+      "Other medicines that contain paracetamol (many cold and flu products): risk of overdose; check every label.",
+      "Warfarin: taking paracetamol regularly for several days can raise the INR; tell your doctor."
+    ],
+    "missed": "You take it only when you need it, so there is no missed dose. Keep at least 4 hours between doses.",
+    "store": null,
+    "faq": [
+      { "q": "Can I drink tea or coffee with it?", "a": "Keep tea, coffee and cola to a small amount. Too much caffeine can cause shakiness and a fast heartbeat." },
+      { "q": "Is it different from plain paracetamol?", "a": "Each tablet has the same paracetamol plus caffeine. Never take both products together." }
+    ],
+    "rel": ["paracetamol", "ibuprofen", "naproxen"],
+    "src": ["bnf", "smpc", "lactmed"]
+  },
+  "ibuprofen": {
+    "name": "Ibuprofen",
+    "what": "An anti-inflammatory painkiller (NSAID). It eases pain, fever, period pain and joint pain with swelling.",
+    "take": [
+      "Take it with or just after food or milk to protect your stomach.",
+      "Swallow the tablet whole with a glass of water.",
+      "Use the lowest dose that works, for the shortest time.",
+      "For pain it starts to work in about 20 to 30 minutes."
+    ],
+    "se": [
+      "Indigestion or stomach pain.",
+      "Feeling sick or being sick.",
+      "Wind or diarrhoea.",
+      "Headache or dizziness."
+    ],
+    "serious": [
+      "Black, tarry stools, or blood in your vomit (stomach bleeding).",
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergy).",
+      "Chest pain, or sudden weakness on one side of the body.",
+      "Passing very little urine, or swollen ankles and breathlessness."
+    ],
+    "avoid": [
+      "You have, or have had, a stomach ulcer or stomach bleeding.",
+      "Aspirin or another NSAID has ever caused you an allergy or asthma attack.",
+      "You have severe heart failure, kidney or liver disease.",
+      "You have high blood pressure or heart disease.",
+      "You are dehydrated, for example with vomiting or diarrhoea."
+    ],
+    "bf": "Ibuprofen is one of the preferred painkillers while breastfeeding. Only a very small amount passes into breast milk.",
+    "ix": [
+      "Blood thinners (warfarin, clopidogrel): higher risk of bleeding; ask your doctor first.",
+      "Low-dose aspirin for the heart: ibuprofen can weaken its protection and raise bleeding risk; ask your doctor.",
+      "Blood pressure and water tablets (ramipril, losartan, furosemide): they work less well and the kidneys can be harmed.",
+      "Steroid tablets (prednisolone) or antidepressants (SSRIs): higher risk of stomach bleeding.",
+      "Other NSAIDs (diclofenac, naproxen and similar): do not take two together."
+    ],
+    "missed": "If you take it only when needed, there is no missed dose. If a doctor told you to take it regularly, take it when you remember, but never take two doses at once.",
+    "store": null,
+    "faq": [
+      { "q": "Can I take it on an empty stomach?", "a": "It is better not to. Take it with or after food to protect your stomach." },
+      { "q": "Can I take it with paracetamol?", "a": "Yes, adults can take both together. They are different medicines. Keep to the dose of each." }
+    ],
+    "rel": ["paracetamol", "naproxen", "diclofenac", "omeprazole"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  },
+  "naproxen": {
+    "name": "Naproxen",
+    "what": "An anti-inflammatory painkiller (NSAID). It is used for pain, period pain and joint pain with swelling (arthritis).",
+    "take": [
+      "Take it with or just after food.",
+      "Swallow the tablet whole with a glass of water; do not chew it.",
+      "Its effect lasts longer, so it is usually taken twice a day.",
+      "Use the lowest dose that works, for the shortest time."
+    ],
+    "se": [
+      "Indigestion, heartburn or stomach pain.",
+      "Feeling sick.",
+      "Headache.",
+      "Dizziness or drowsiness.",
+      "Ringing in the ears."
+    ],
+    "serious": [
+      "Black, tarry stools, or blood in your vomit (stomach bleeding).",
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergy).",
+      "Chest pain, or sudden weakness on one side of the body.",
+      "Passing very little urine, or swollen ankles and breathlessness."
+    ],
+    "avoid": [
+      "You have, or have had, a stomach ulcer or stomach bleeding.",
+      "Aspirin or another NSAID has ever caused you an allergy or asthma attack.",
+      "You have severe heart failure, kidney or liver disease.",
+      "You have high blood pressure, heart disease or have had a stroke.",
+      "You have bowel inflammation (ulcerative colitis or Crohn's disease)."
+    ],
+    "bf": "A small amount passes into breast milk. Short-term use is usually acceptable, but ibuprofen is often preferred, especially for a newborn or premature baby. Ask your doctor.",
+    "ix": [
+      "Blood thinners (warfarin, clopidogrel): higher risk of bleeding; ask your doctor first.",
+      "Low-dose aspirin for the heart: higher risk of stomach bleeding; ask your doctor.",
+      "Blood pressure and water tablets (ramipril, losartan, furosemide): they work less well and the kidneys can be harmed.",
+      "Steroid tablets (prednisolone) or antidepressants (SSRIs): higher risk of stomach bleeding.",
+      "Other NSAIDs (ibuprofen, diclofenac and similar): do not take two together."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Can I take it on an empty stomach?", "a": "It is better not to. Take it with or after food to protect your stomach." },
+      { "q": "Can I take it with paracetamol?", "a": "Yes, adults can take both together. Do not take it with another NSAID such as ibuprofen." }
+    ],
+    "rel": ["ibuprofen", "diclofenac", "mefenamic-acid", "omeprazole"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  },
+  "diclofenac": {
+    "name": "Diclofenac",
+    "what": "An anti-inflammatory painkiller (NSAID). It is used for pain, period pain and joint pain with swelling (arthritis).",
+    "take": [
+      "Take it with or just after food.",
+      "Swallow the tablet whole with a glass of water; do not crush or chew it.",
+      "Use the lowest dose that works, for the shortest time."
+    ],
+    "se": [
+      "Indigestion or stomach pain.",
+      "Feeling sick or being sick.",
+      "Diarrhoea or wind.",
+      "Headache or dizziness.",
+      "Skin rash."
+    ],
+    "serious": [
+      "Black, tarry stools, or blood in your vomit (stomach bleeding).",
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergy).",
+      "Chest pain, or sudden weakness on one side of the body.",
+      "Yellow eyes or skin, or dark urine (liver problem).",
+      "Passing very little urine, or swollen ankles."
+    ],
+    "avoid": [
+      "You have, or have had, a stomach ulcer or stomach bleeding.",
+      "Aspirin or another NSAID has ever caused you an allergy or asthma attack.",
+      "You have severe kidney or liver disease.",
+      "You have high blood pressure, high cholesterol, diabetes or you smoke: your heart risk may be higher.",
+      "You have bowel inflammation (ulcerative colitis or Crohn's disease)."
+    ],
+    "bf": "Only a small amount passes into breast milk, and short-term use is not expected to harm the baby. Ask your doctor; ibuprofen is often preferred.",
+    "ix": [
+      "Blood thinners (warfarin, clopidogrel): higher risk of bleeding; ask your doctor first.",
+      "Low-dose aspirin for the heart: higher risk of stomach bleeding; ask your doctor.",
+      "Blood pressure and water tablets (ramipril, losartan, furosemide): they work less well and the kidneys can be harmed.",
+      "Steroid tablets (prednisolone) or antidepressants (SSRIs): higher risk of stomach bleeding.",
+      "Other NSAIDs (ibuprofen, naproxen and similar): do not take two together."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Is diclofenac gel safer than the tablet?", "a": "Gel rubbed on the skin puts much less medicine into the blood. It is often tried first for sprains or knee pain." },
+      { "q": "Can I take it with paracetamol?", "a": "Yes, adults can take both together. Do not take it with another NSAID such as ibuprofen." }
+    ],
+    "rel": ["aceclofenac", "ibuprofen", "naproxen", "omeprazole"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  },
+  "aceclofenac": {
+    "name": "Aceclofenac",
+    "what": "An anti-inflammatory painkiller (NSAID), close to diclofenac. It is used for pain and joint pain with swelling (arthritis).",
+    "take": [
+      "Take it with or just after food.",
+      "Swallow the tablet whole with a glass of water; do not crush or chew it.",
+      "Use the lowest dose that works, for the shortest time."
+    ],
+    "se": [
+      "Indigestion or stomach pain.",
+      "Feeling sick.",
+      "Diarrhoea.",
+      "Dizziness."
+    ],
+    "serious": [
+      "Black, tarry stools, or blood in your vomit (stomach bleeding).",
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergy).",
+      "Chest pain, or sudden weakness on one side of the body.",
+      "Yellow eyes or skin, or dark urine (liver problem).",
+      "Passing very little urine, or swollen ankles."
+    ],
+    "avoid": [
+      "You have, or have had, a stomach ulcer or stomach bleeding.",
+      "Aspirin or another NSAID has ever caused you an allergy or asthma attack.",
+      "You have severe kidney or liver disease.",
+      "You have high blood pressure, high cholesterol, diabetes or you smoke: your heart risk may be higher.",
+      "You have bowel inflammation (ulcerative colitis or Crohn's disease)."
+    ],
+    "bf": "There is no good information on aceclofenac in breastfeeding, and the makers advise against it. Ask your doctor; another painkiller is usually chosen.",
+    "ix": [
+      "Blood thinners (warfarin, clopidogrel): higher risk of bleeding; ask your doctor first.",
+      "Low-dose aspirin for the heart: higher risk of stomach bleeding; ask your doctor.",
+      "Blood pressure and water tablets (ramipril, losartan, furosemide): they work less well and the kidneys can be harmed.",
+      "Steroid tablets (prednisolone) or antidepressants (SSRIs): higher risk of stomach bleeding.",
+      "Other NSAIDs (diclofenac, ibuprofen and similar): do not take two together."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Is it the same as diclofenac?", "a": "No, but it is closely related and has similar risks. Do not take the two together." },
+      { "q": "Can I take it with paracetamol?", "a": "Yes, adults can take both together. Do not take it with another NSAID." }
+    ],
+    "rel": ["diclofenac", "naproxen", "etoricoxib", "omeprazole"],
+    "src": ["bnf", "smpc"]
+  },
+  "mefenamic-acid": {
+    "name": "Mefenamic Acid",
+    "what": "An anti-inflammatory painkiller (NSAID). It is mainly used for period pain, and also for other mild to moderate pain.",
+    "take": [
+      "Take it with or just after food.",
+      "Swallow it with a glass of water.",
+      "For period pain, start when the pain or bleeding begins.",
+      "It is usually taken for a few days at a time."
+    ],
+    "se": [
+      "Diarrhoea.",
+      "Indigestion or stomach pain.",
+      "Feeling sick or being sick.",
+      "Drowsiness or dizziness."
+    ],
+    "serious": [
+      "Black, tarry stools, or blood in your vomit or stools.",
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergy).",
+      "Sore throat, fever, unusual bruising or very pale skin (blood problem).",
+      "Passing very little urine."
+    ],
+    "avoid": [
+      "You have, or have had, a stomach ulcer or stomach bleeding.",
+      "You have bowel inflammation (ulcerative colitis or Crohn's disease).",
+      "Aspirin or another NSAID has ever caused you an allergy or asthma attack.",
+      "You have heart disease, heart failure or high blood pressure.",
+      "You have epilepsy (fits)."
+    ],
+    "bf": "Only a small amount passes into breast milk, but the makers advise against it. Ask your doctor; ibuprofen is often preferred.",
+    "ix": [
+      "Blood thinners (warfarin, clopidogrel): higher risk of bleeding; ask your doctor first.",
+      "Blood pressure and water tablets (ramipril, losartan, furosemide): they work less well and the kidneys can be harmed.",
+      "Steroid tablets (prednisolone) or antidepressants (SSRIs): higher risk of stomach bleeding.",
+      "Other NSAIDs (ibuprofen, diclofenac and similar): do not take two together."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Can I take it on an empty stomach?", "a": "It is better not to. Take it with or after food to protect your stomach." },
+      { "q": "Can I take it with paracetamol?", "a": "Yes, adults can take both together. Do not take it with another NSAID such as ibuprofen." }
+    ],
+    "rel": ["ibuprofen", "naproxen", "tranexamic-acid", "paracetamol"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  },
+  "ketorolac": {
+    "name": "Ketorolac",
+    "what": "A strong anti-inflammatory painkiller (NSAID). It is used for a few days only, for moderate to severe pain, often after an operation.",
+    "take": [
+      "Take it with or after food.",
+      "Swallow the tablet with a glass of water.",
+      "Use it only for the few days your doctor says; never longer.",
+      "Drink enough water while you take it."
+    ],
+    "se": [
+      "Indigestion or stomach pain.",
+      "Feeling sick.",
+      "Headache.",
+      "Dizziness or drowsiness.",
+      "Swelling of the ankles (fluid build-up)."
+    ],
+    "serious": [
+      "Black, tarry stools, or blood in your vomit (stomach bleeding).",
+      "Bleeding that will not stop, or unusual bruising.",
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergy).",
+      "Passing very little urine.",
+      "Chest pain, or sudden weakness on one side of the body."
+    ],
+    "avoid": [
+      "You have, or have had, a stomach ulcer or stomach bleeding.",
+      "You have a bleeding problem, or a past bleed in the brain.",
+      "Aspirin or another NSAID has ever caused you an allergy or asthma attack.",
+      "You have heart failure.",
+      "You are dehydrated, for example with vomiting or diarrhoea."
+    ],
+    "bf": "The UK product information advises against ketorolac while breastfeeding. Ask your doctor, who may choose another painkiller.",
+    "ix": [
+      "Aspirin or any other NSAID (ibuprofen, diclofenac and similar): must not be taken together.",
+      "Blood thinners (warfarin, heparin): must not be taken together; serious bleeding risk.",
+      "Clopidogrel: higher risk of bleeding; ask your doctor first.",
+      "Blood pressure and water tablets (ramipril, losartan, furosemide): the kidneys can be harmed.",
+      "Steroid tablets (prednisolone) or antidepressants (SSRIs): higher risk of stomach bleeding."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Why only a few days?", "a": "The risk of stomach bleeding and kidney damage rises quickly with longer use." },
+      { "q": "Can I take it with paracetamol?", "a": "Yes, adults can take paracetamol with it. Never add another NSAID." }
+    ],
+    "rel": ["diclofenac", "tramadol", "paracetamol"],
+    "src": ["bnf", "smpc", "fda"]
+  },
+  "etoricoxib": {
+    "name": "Etoricoxib",
+    "what": "An anti-inflammatory painkiller (COX-2 inhibitor). It is used for arthritis and for short courses in a gout attack.",
+    "take": [
+      "Take it once a day, with or without food.",
+      "Swallow the tablet with a glass of water.",
+      "Have your blood pressure checked, especially in the first weeks.",
+      "Use the lowest dose that works, for the shortest time."
+    ],
+    "se": [
+      "Swelling of the ankles or legs (fluid build-up).",
+      "Raised blood pressure.",
+      "Indigestion, heartburn or stomach pain.",
+      "Headache or dizziness.",
+      "Tiredness."
+    ],
+    "serious": [
+      "Chest pain, or sudden weakness on one side of the body or trouble speaking.",
+      "Black, tarry stools, or blood in your vomit (stomach bleeding).",
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergy).",
+      "Sudden breathlessness or quickly worsening leg swelling."
+    ],
+    "avoid": [
+      "You have high blood pressure that is not well controlled.",
+      "You have heart disease, heart failure, poor leg circulation or have had a stroke.",
+      "You have an active stomach ulcer or stomach bleeding.",
+      "Aspirin or another NSAID has ever caused you an allergy or asthma attack.",
+      "You have bowel inflammation (ulcerative colitis or Crohn's disease)."
+    ],
+    "bf": "It is not known if it passes into human milk. The makers say you should not breastfeed while taking it. Ask your doctor; another painkiller is usually chosen.",
+    "ix": [
+      "Warfarin: the blood can become too thin; the INR needs checking.",
+      "Low-dose aspirin for the heart: higher risk of stomach ulcers and bleeding.",
+      "Blood pressure and water tablets (ramipril, losartan, furosemide): they work less well and the kidneys can be harmed.",
+      "Other NSAIDs (ibuprofen, diclofenac and similar): do not take two together."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Is it gentler on the stomach than other painkillers?", "a": "It causes fewer stomach ulcers than older NSAIDs, but ulcers and bleeding can still happen." },
+      { "q": "Can I take it with paracetamol?", "a": "Yes, adults can take both together. Do not take it with another NSAID." }
+    ],
+    "rel": ["celecoxib", "aceclofenac", "colchicine", "naproxen"],
+    "src": ["bnf", "smpc"]
+  },
+  "celecoxib": {
+    "name": "Celecoxib",
+    "what": "An anti-inflammatory painkiller (COX-2 inhibitor). It is used for arthritis and for other mild to moderate pain.",
+    "take": [
+      "You can take it with or without food.",
+      "Swallow the capsule whole with a glass of water.",
+      "Use the lowest dose that works, for the shortest time."
+    ],
+    "se": [
+      "Indigestion, wind or stomach pain.",
+      "Diarrhoea.",
+      "Swelling of the ankles (fluid build-up).",
+      "Raised blood pressure.",
+      "Dizziness or trouble sleeping."
+    ],
+    "serious": [
+      "Chest pain, or sudden weakness on one side of the body or trouble speaking.",
+      "Black, tarry stools, or blood in your vomit (stomach bleeding).",
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergy).",
+      "Skin rash with blisters or peeling (serious skin reaction)."
+    ],
+    "avoid": [
+      "You have heart disease, heart failure, poor leg circulation or have had a stroke.",
+      "You have an active stomach ulcer or stomach bleeding.",
+      "Aspirin or another NSAID has ever caused you an allergy or asthma attack.",
+      "You have bowel inflammation (ulcerative colitis or Crohn's disease).",
+      "You have high blood pressure."
+    ],
+    "bf": "Only a very small amount passes into breast milk, but the makers advise against it. Ask your doctor.",
+    "ix": [
+      "Warfarin: higher risk of bleeding; the INR needs checking.",
+      "Fluconazole: raises the level of celecoxib; the doctor may lower the dose.",
+      "Low-dose aspirin for the heart: higher risk of stomach ulcers and bleeding.",
+      "Blood pressure and water tablets (ramipril, losartan, furosemide): they work less well and the kidneys can be harmed.",
+      "Other NSAIDs (ibuprofen, diclofenac and similar): do not take two together."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Is it gentler on the stomach than other painkillers?", "a": "It causes fewer stomach ulcers than older NSAIDs, but ulcers and bleeding can still happen." },
+      { "q": "Can I take it with paracetamol?", "a": "Yes, adults can take both together. Do not take it with another NSAID." }
+    ],
+    "rel": ["etoricoxib", "naproxen", "ibuprofen"],
+    "src": ["bnf", "smpc", "fda", "lactmed"]
+  },
+  "tramadol": {
+    "name": "Tramadol",
+    "what": "A strong opioid painkiller. It is used for moderate to severe pain, on a doctor's prescription.",
+    "take": [
+      "You can take it with or without food.",
+      "Swallow the tablet or capsule whole; do not crush or chew long-acting ones.",
+      "Do not drink alcohol while you take it.",
+      "If you have taken it for weeks, talk to your doctor before stopping; stopping suddenly can cause withdrawal."
+    ],
+    "se": [
+      "Feeling sick or being sick.",
+      "Constipation.",
+      "Dizziness or drowsiness.",
+      "Headache.",
+      "Dry mouth or sweating."
+    ],
+    "serious": [
+      "Slow or shallow breathing, or being very sleepy and hard to wake.",
+      "A fit (seizure).",
+      "Agitation, fever, shaking, sweating and fast heartbeat together (serotonin syndrome).",
+      "Swelling of the face, lips or tongue, or trouble breathing (allergy)."
+    ],
+    "avoid": [
+      "You have epilepsy or have had fits.",
+      "You have breathing problems, such as severe asthma or COPD, or sleep apnoea.",
+      "You have had a recent head injury.",
+      "You have ever had a problem with alcohol or drug misuse.",
+      "You have taken an MAOI antidepressant in the last 2 weeks."
+    ],
+    "bf": "Tramadol passes into breast milk and can make the baby very sleepy or affect breathing. It is usually not recommended; ask your doctor.",
+    "ix": [
+      "Sleeping pills and calming medicines (clonazepam, diazepam), gabapentin, pregabalin or alcohol: breathing can slow dangerously.",
+      "Antidepressants (sertraline, fluoxetine, escitalopram, amitriptyline): risk of serotonin syndrome and fits.",
+      "MAOI antidepressants: must not be taken together.",
+      "Carbamazepine: makes tramadol work less well.",
+      "Warfarin: the blood can become too thin; the INR needs checking."
+    ],
+    "missed": "If you take it only when needed, there is no missed dose. If you take it at set times, take it when you remember unless the next dose is near. Never take two doses at once.",
+    "store": "Below 30 °C, dry, away from sunlight. Keep it locked away and out of reach of children: one tablet can be dangerous for a child. Do not use after the expiry date.",
+    "faq": [
+      { "q": "Is it a sleeping pill?", "a": "No, it is a painkiller. It can make you sleepy, but it should not be used for sleep." },
+      { "q": "Can it become a habit?", "a": "Yes. It can cause dependence and is often misused. Take it only as prescribed, and never share it." }
+    ],
+    "rel": ["paracetamol", "ketorolac", "gabapentin", "pregabalin"],
+    "src": ["bnf", "nhs", "smpc", "fda"]
+  },
+  "aspirin": {
+    "name": "Aspirin",
+    "what": "At a low dose, aspirin thins the blood (antiplatelet). It helps prevent heart attacks and strokes, on a doctor's advice.",
+    "take": [
+      "Take it once a day with or just after food.",
+      "Take it at the same time each day.",
+      "Swallow coated tablets whole; dispersible tablets can be dissolved in water.",
+      "Talk to your doctor before stopping; stopping suddenly can raise the risk of a heart attack or stroke."
+    ],
+    "se": [
+      "Indigestion or stomach upset.",
+      "Bruising more easily.",
+      "Cuts bleeding for longer than usual.",
+      "Nosebleeds or bleeding gums."
+    ],
+    "serious": [
+      "Black, tarry stools, or blood in your vomit (stomach bleeding).",
+      "Bleeding that will not stop.",
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergy).",
+      "Sudden severe headache, confusion or weakness (possible bleeding in the brain)."
+    ],
+    "avoid": [
+      "You have, or have had, a stomach ulcer or stomach bleeding.",
+      "You have a bleeding disorder such as haemophilia.",
+      "Aspirin or another NSAID has ever caused you an allergy or asthma attack.",
+      "You have gout: aspirin can make it worse in some people.",
+      "You have very high blood pressure that is not controlled."
+    ],
+    "bf": "Low-dose aspirin may be used while breastfeeding if your doctor advises it; only a small amount passes into milk. Higher painkiller doses are avoided.",
+    "ix": [
+      "Other blood thinners (warfarin, clopidogrel): higher risk of bleeding; take them together only if your doctor planned it.",
+      "Ibuprofen and other NSAIDs: higher risk of stomach bleeding; ibuprofen may also weaken aspirin's heart protection.",
+      "Antidepressants (SSRIs) or steroid tablets (prednisolone): higher risk of stomach bleeding.",
+      "Methotrexate: aspirin can raise its level; tell your doctor."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Can I take this low-dose aspirin for headache?", "a": "No. This dose is for the heart and does little for pain. Ask a pharmacist about paracetamol." },
+      { "q": "Should I stop it before a tooth extraction or operation?", "a": "Do not stop it yourself. Tell the dentist or surgeon; your doctor will decide." }
+    ],
+    "rel": ["clopidogrel", "warfarin", "atorvastatin", "omeprazole"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  }
+}

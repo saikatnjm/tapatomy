@@ -1,0 +1,402 @@
+{
+  "calcium-d3": {
+    "name": "Carbonate de calcium + Vitamine D3",
+    "what": "Un complément de calcium et de vitamine D pour les os. On l'utilise pour la santé des os en cas d'os qui s'amincissent (ostéoporose) et quand l'alimentation apporte trop peu de calcium.",
+    "take": [
+      "Prenez-le pendant ou juste après un repas ; le calcium est mieux absorbé avec de la nourriture.",
+      "Les comprimés à croquer doivent être croqués ; avalez les autres comprimés avec un verre d'eau.",
+      "Si vous le prenez deux fois par jour, répartissez les doses sur des repas différents.",
+      "Espacez-le de quelques heures des comprimés pour la thyroïde, du fer et de certains antibiotiques."
+    ],
+    "se": [
+      "Constipation",
+      "Gaz ou ballonnements",
+      "Mal au ventre",
+      "Nausées"
+    ],
+    "serious": [
+      "Signes d'un excès de calcium dans le sang : grande soif, urines abondantes, vomissements, confusion ou grande fatigue",
+      "Douleur intense sur le côté ou dans le dos, ou sang dans les urines (calcul rénal possible)",
+      "Réaction allergique : gonflement du visage, des lèvres ou de la gorge, ou difficulté à respirer"
+    ],
+    "avoid": [
+      "Vous avez un taux élevé de calcium dans le sang ou dans les urines",
+      "Vous avez une maladie grave des reins",
+      "Vous avez une sarcoïdose",
+      "Vous prenez déjà un autre produit à base de vitamine D ou de calcium"
+    ],
+    "bf": "Il peut être pris pendant l'allaitement. La vitamine D passe dans le lait maternel ; dites donc à votre médecin si votre bébé reçoit aussi des gouttes de vitamine D.",
+    "ix": [
+      "Diurétiques comme l'hydrochlorothiazide (diurétiques thiazidiques) : le calcium dans le sang peut devenir trop élevé ; votre médecin peut le contrôler",
+      "Doxycycline, ciprofloxacine, lévofloxacine : le calcium bloque leur absorption ; prenez-les au moins 2 heures avant le calcium",
+      "Lévothyroxine : le calcium diminue son effet ; espacez-les d'au moins 4 heures",
+      "Comprimés de fer : le calcium diminue l'absorption du fer ; prenez-les à des moments différents",
+      "Digoxine : un calcium élevé augmente le risque de troubles du rythme du cœur ; votre médecin peut contrôler votre sang"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Puis-je le prendre avec un comprimé de vitamine D à part ?",
+        "a": "Seulement si votre médecin le dit. Ce comprimé contient déjà de la vitamine D3, et trop de vitamine D fait monter le calcium dans le sang."
+      }
+    ]
+  },
+  "cholecalciferol": {
+    "name": "Cholécalciférol (vitamine D3)",
+    "what": "De la vitamine D3. Elle aide le corps à absorber le calcium pour avoir des os solides. On l'utilise pour prévenir et traiter un taux bas de vitamine D (carence en vitamine D).",
+    "take": [
+      "Prenez-la pendant un repas ; elle est mieux absorbée avec de la nourriture.",
+      "Avalez les gélules ou les comprimés entiers avec de l'eau.",
+      "Si vous prenez une dose hebdomadaire, prenez-la le même jour chaque semaine, pas plus souvent.",
+      "Ne prenez pas d'autres produits à base de vitamine D en même temps, sauf si votre médecin le dit."
+    ],
+    "se": [
+      "Les effets indésirables sont peu fréquents aux doses habituelles",
+      "Démangeaisons ou éruption cutanée",
+      "Maux d'estomac, nausées ou constipation (signe en général d'un excès)"
+    ],
+    "serious": [
+      "Signes d'un excès de vitamine D (calcium élevé dans le sang) : grande soif, urines abondantes, vomissements, perte d'appétit, confusion ou faiblesse des muscles",
+      "Douleur intense sur le côté ou dans le dos, ou sang dans les urines (calcul rénal possible)",
+      "Réaction allergique : gonflement du visage, des lèvres ou de la gorge, ou difficulté à respirer"
+    ],
+    "avoid": [
+      "Vous avez un taux élevé de calcium dans le sang ou dans les urines",
+      "Vous avez eu des calculs rénaux ou vous avez une maladie grave des reins",
+      "Vous avez une sarcoïdose",
+      "Vous prenez déjà du calcium avec de la vitamine D ou un multivitaminé"
+    ],
+    "bf": "Elle peut être prise pendant l'allaitement aux doses habituelles. Demandez à votre médecin si votre bébé a aussi besoin de gouttes de vitamine D.",
+    "ix": [
+      "Diurétiques comme l'hydrochlorothiazide (diurétiques thiazidiques) : le calcium dans le sang peut devenir trop élevé ; votre médecin peut le contrôler",
+      "Digoxine : un calcium élevé augmente le risque de troubles du rythme du cœur ; votre médecin peut contrôler votre sang",
+      "Carbamazépine, phénytoïne, phénobarbital et corticoïdes comme la prednisolone : ils diminuent le taux de vitamine D ; vous pouvez en avoir besoin de plus, demandez à votre médecin"
+    ],
+    "missed": "Si vous la prenez tous les jours, prenez-la dès que vous y pensez, sauf si la dose suivante est proche. Si vous la prenez une fois par semaine, prenez-la dès que vous y pensez, puis prenez la dose suivante votre jour habituel ; si votre jour habituel est presque arrivé, ne prenez pas la dose oubliée. Ne prenez jamais deux doses à la fois.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Ai-je besoin d'une prise de sang avant de la prendre ?",
+        "a": "Pour une petite dose quotidienne, en général non. Les fortes doses hebdomadaires ne doivent être prises qu'après une prise de sang et l'avis d'un médecin."
+      },
+      {
+        "q": "Le soleil peut-il la remplacer ?",
+        "a": "Le soleil sur la peau fabrique de la vitamine D. Mais si votre taux est bas, votre médecin peut quand même conseiller des comprimés."
+      }
+    ]
+  },
+  "iron": {
+    "name": "Sulfate ferreux (fer)",
+    "what": "Un complément de fer. Il traite et prévient l'anémie due à un manque de fer, et il est souvent donné avant et pendant la grossesse.",
+    "take": [
+      "Il agit mieux à jeun. S'il vous donne mal à l'estomac, prenez-le pendant ou après un repas.",
+      "Avalez le comprimé entier avec de l'eau ou un verre de jus d'orange (la vitamine C aide l'absorption).",
+      "Espacez-le de 2 heures du thé, du café, du lait, des antiacides et du calcium.",
+      "Continuez à le prendre aussi longtemps qu'on vous le conseille ; on le poursuit en général pendant environ 3 mois après la normalisation de votre numération sanguine, pour reconstituer vos réserves de fer."
+    ],
+    "se": [
+      "Nausées ou mal au ventre",
+      "Constipation ou diarrhée",
+      "Selles foncées ou noires (sans danger)",
+      "Brûlures d'estomac",
+      "Le fer liquide peut tacher les dents"
+    ],
+    "serious": [
+      "Sang rouge dans les selles ou les vomissements, ou selles noires avec une douleur intense à l'estomac",
+      "Réaction allergique : gonflement du visage, des lèvres ou de la gorge, ou difficulté à respirer",
+      "Un enfant a avalé des comprimés de fer : allez à l'hôpital tout de suite, même si l'enfant semble aller bien"
+    ],
+    "avoid": [
+      "Votre anémie n'est pas due à un manque de fer, par exemple une thalassémie : un excès de fer peut s'accumuler dans le corps",
+      "Vous avez trop de fer dans le corps (surcharge en fer, hémochromatose)",
+      "Vous avez de fréquentes transfusions sanguines",
+      "Vous avez un ulcère de l'estomac ou une maladie de l'intestin (comme la rectocolite hémorragique ou la maladie de Crohn)"
+    ],
+    "bf": "Il peut en général être pris pendant l'allaitement.",
+    "ix": [
+      "Doxycycline, ciprofloxacine, lévofloxacine : le fer bloque leur absorption ; prenez-les au moins 2 heures avant le fer",
+      "Lévothyroxine : le fer diminue son effet ; espacez-les d'au moins 4 heures",
+      "Antiacides, suppléments de calcium et de zinc : ils diminuent l'absorption du fer ; espacez-les de 2 heures du fer"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Puis-je le prendre avec de l'acide folique ?",
+        "a": "Oui. Le fer et l'acide folique sont souvent donnés ensemble, surtout pendant la grossesse."
+      },
+      {
+        "q": "Au bout de combien de temps agit-il ?",
+        "a": "Beaucoup de personnes se sentent mieux en quelques semaines. Votre médecin peut refaire une prise de sang au bout d'un mois environ pour vérifier."
+      }
+    ]
+  },
+  "folic-acid": {
+    "name": "Acide folique",
+    "what": "Une vitamine B (vitamine B9). On la prend avant et au début de la grossesse pour diminuer le risque d'anomalies de la colonne vertébrale et du cerveau chez le bébé (anomalies de fermeture du tube neural). Elle traite aussi l'anémie due à un manque de folates.",
+    "take": [
+      "Prenez-la pendant ou en dehors des repas, à la même heure chaque jour.",
+      "Avalez le comprimé avec un verre d'eau.",
+      "Pour une grossesse, le mieux est de commencer avant d'essayer de tomber enceinte. Si vous êtes déjà enceinte et n'avez pas commencé, commencez tout de suite.",
+      "Contre l'anémie, continuez à la prendre aussi longtemps que votre médecin le conseille."
+    ],
+    "se": [
+      "Les effets indésirables sont rares",
+      "Nausées ou perte d'appétit",
+      "Gaz ou ballonnements"
+    ],
+    "serious": [
+      "Réaction allergique : éruption cutanée, gonflement du visage, des lèvres ou de la gorge, ou difficulté à respirer"
+    ],
+    "avoid": [
+      "Votre anémie n'a pas encore été correctement diagnostiquée",
+      "Vous avez un taux bas de vitamine B12 ou une anémie pernicieuse non traitée",
+      "Vous avez un cancer : prévenez votre médecin avant de la prendre"
+    ],
+    "bf": "Elle peut en général être prise pendant l'allaitement.",
+    "ix": [
+      "Phénytoïne, phénobarbital, primidone (médicaments contre l'épilepsie) : l'acide folique peut diminuer leur taux ; votre médecin peut le contrôler",
+      "Méthotrexate : l'acide folique est souvent donné avec lui à des jours précis ; suivez exactement le calendrier de votre médecin"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Qui a besoin d'un comprimé d'acide folique plus dosé avant une grossesse ?",
+        "a": "Les femmes qui ont du diabète ou qui prennent des médicaments contre l'épilepsie. Aussi si vous, votre partenaire, une grossesse passée ou un proche parent a eu une anomalie de fermeture du tube neural. Votre médecin décidera."
+      },
+      {
+        "q": "Puis-je la prendre avec du fer ?",
+        "a": "Oui. Ils sont souvent donnés ensemble."
+      }
+    ]
+  },
+  "tranexamic-acid": {
+    "name": "Acide tranexamique",
+    "what": "Un médicament contre les saignements. Il aide les caillots de sang à rester en place, et on l'utilise contre les règles abondantes et certains autres problèmes de saignement.",
+    "take": [
+      "Contre les règles abondantes, commencez quand vos règles commencent et ne le prenez que les jours abondants.",
+      "Prenez-le pendant ou en dehors des repas. Avalez le comprimé entier avec de l'eau.",
+      "Consultez votre médecin si vos règles ne vont pas mieux après 3 cycles."
+    ],
+    "se": [
+      "Nausées",
+      "Vomissements",
+      "Diarrhée"
+    ],
+    "serious": [
+      "Gonflement douloureux ou rougeur d'une jambe (caillot de sang possible)",
+      "Douleur dans la poitrine ou essoufflement soudain",
+      "Visage qui s'affaisse, faiblesse d'un bras ou difficulté à parler (accident vasculaire cérébral possible)",
+      "Changements de votre vue ou de la vision des couleurs",
+      "Réaction allergique : gonflement du visage, des lèvres ou de la gorge, ou difficulté à respirer"
+    ],
+    "avoid": [
+      "Vous avez du sang dans les urines",
+      "Vous avez eu des convulsions (crises d'épilepsie)",
+      "Vous avez une maladie des reins",
+      "Vous prenez la pilule contraceptive combinée"
+    ],
+    "bf": "Seules de petites quantités passent dans le lait maternel. Demandez conseil à votre médecin avant de l'utiliser pendant l'allaitement.",
+    "ix": [
+      "Pilule contraceptive combinée ou autres œstrogènes : risque plus élevé de caillots de sang ; prévenez votre médecin"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Va-t-il arrêter ou retarder mes règles ?",
+        "a": "Non. Il ne fait que diminuer le saignement. Il ne change pas le moment où vos règles arrivent."
+      },
+      {
+        "q": "Est-ce une hormone ou un contraceptif ?",
+        "a": "Non. Il ne contient pas d'hormones et ne prévient pas la grossesse."
+      }
+    ]
+  },
+  "tamsulosin": {
+    "name": "Tamsulosine",
+    "what": "Un alphabloquant. Il détend les muscles de la prostate et du col de la vessie, ce qui facilite l'écoulement de l'urine quand la prostate est augmentée de volume.",
+    "take": [
+      "Prenez-la après le même repas chaque jour.",
+      "Avalez la gélule entière avec de l'eau. Ne l'ouvrez pas, ne l'écrasez pas et ne la croquez pas.",
+      "Asseyez-vous ou allongez-vous si vous avez des vertiges, surtout après les premières doses.",
+      "Il peut falloir quelques semaines pour sentir le plein bénéfice."
+    ],
+    "se": [
+      "Vertiges, surtout quand vous vous levez",
+      "Moins de sperme ou pas de sperme à l'éjaculation (sans danger)"
+    ],
+    "serious": [
+      "Évanouissement",
+      "Réaction allergique : gonflement du visage, des lèvres ou de la gorge, ou difficulté à respirer",
+      "Érection douloureuse de plus de 4 heures (priapisme)",
+      "Éruption cutanée grave avec cloques ou décollement de la peau"
+    ],
+    "avoid": [
+      "Vous vous êtes déjà évanoui(e) ou vous avez des vertiges en vous levant (tension artérielle basse)",
+      "Vous avez une maladie grave des reins",
+      "Vous êtes allergique à la tamsulosine"
+    ],
+    "bf": "Elle n'est pas utilisée chez les femmes ; cela ne s'applique donc pas.",
+    "ix": [
+      "Autres alphabloquants comme la prazosine ou la doxazosine : la tension artérielle peut trop baisser ; ne les prenez pas ensemble",
+      "Kétoconazole, itraconazole, clarithromycine : ils augmentent le taux de tamsulosine ; demandez conseil à votre médecin",
+      "Sildénafil ou tadalafil : vertiges et tension artérielle basse ; demandez conseil à votre médecin"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Va-t-elle réduire ma prostate ?",
+        "a": "Non. Elle détend les muscles pour que l'urine s'écoule mieux. Elle ne réduit pas la prostate."
+      },
+      {
+        "q": "Puis-je la prendre avec des médicaments contre la tension ?",
+        "a": "Souvent oui, mais votre tension peut baisser davantage. Parlez à votre médecin de tous vos médicaments."
+      }
+    ]
+  },
+  "allopurinol": {
+    "name": "Allopurinol",
+    "what": "Un médicament qui fait baisser l'acide urique. On le prend tous les jours pour prévenir les crises de goutte.",
+    "take": [
+      "Prenez-le après un repas avec un grand verre d'eau.",
+      "Prenez-le tous les jours, au long cours. Il agit lentement, en quelques semaines à quelques mois.",
+      "On le commence en général après la fin d'une crise. Si vous le prenez déjà, continuez à le prendre pendant une crise.",
+      "Parlez-en à votre médecin avant de l'arrêter."
+    ],
+    "se": [
+      "Davantage de crises de goutte pendant les premiers mois",
+      "Nausées, vomissements ou diarrhée",
+      "Éruption cutanée : arrêtez de le prendre et consultez un médecin tout de suite"
+    ],
+    "serious": [
+      "Toute éruption cutanée, surtout avec de la fièvre, des cloques, un décollement de la peau ou des plaies dans la bouche",
+      "Fièvre avec ganglions gonflés",
+      "Yeux ou peau jaunes",
+      "Bleus ou saignements inhabituels, mal de gorge ou infections fréquentes",
+      "Urines beaucoup moins abondantes, ou sang dans les urines"
+    ],
+    "avoid": [
+      "Vous avez déjà eu une éruption ou une allergie avec l'allopurinol",
+      "Vous avez une maladie des reins ou du foie",
+      "Vous prenez de l'azathioprine ou de la mercaptopurine",
+      "Vous avez une crise de goutte en ce moment et vous ne l'avez pas encore commencé"
+    ],
+    "bf": "Il passe dans le lait maternel. On ne sait pas qu'il soit nocif pour le bébé, mais les informations sont limitées. Demandez conseil à votre médecin avant de l'utiliser pendant l'allaitement.",
+    "ix": [
+      "Azathioprine, mercaptopurine : leurs taux montent à des niveaux dangereux (atteinte de la moelle osseuse) ; le médecin doit beaucoup réduire leur dose",
+      "Warfarine : le risque de saignement peut augmenter ; votre INR peut devoir être contrôlé",
+      "Amoxicilline ou ampicilline : risque plus élevé d'éruption cutanée",
+      "Ramipril et médicaments similaires (IEC) : risque plus élevé de réactions allergiques, surtout en cas de maladie des reins"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Est-ce un antidouleur ?",
+        "a": "Non. Il ne soulage pas la douleur d'une crise. Il fait baisser l'acide urique pour que les crises soient moins fréquentes."
+      },
+      {
+        "q": "Puis-je le prendre avec de la colchicine ?",
+        "a": "Oui. Les médecins donnent souvent de la colchicine pendant les premiers mois pour prévenir les crises, le temps que l'allopurinol commence à agir."
+      }
+    ]
+  },
+  "febuxostat": {
+    "name": "Fébuxostat",
+    "what": "Un médicament qui fait baisser l'acide urique. On le prend tous les jours pour prévenir les crises de goutte.",
+    "take": [
+      "Prenez-le pendant ou en dehors des repas, à la même heure chaque jour.",
+      "Prenez-le tous les jours, au long cours. Il agit lentement, en quelques semaines à quelques mois.",
+      "On le commence après la fin complète d'une crise. Votre médecin peut donner un autre médicament pour prévenir les crises pendant les premiers mois.",
+      "Parlez-en à votre médecin avant de l'arrêter."
+    ],
+    "se": [
+      "Davantage de crises de goutte pendant les premiers mois",
+      "Mal de tête",
+      "Diarrhée ou nausées",
+      "Éruption cutanée",
+      "Chevilles ou jambes gonflées",
+      "Modifications des analyses de sang du foie"
+    ],
+    "serious": [
+      "Douleur dans la poitrine ou essoufflement soudain",
+      "Visage qui s'affaisse, faiblesse d'un bras ou difficulté à parler (accident vasculaire cérébral possible)",
+      "Éruption grave avec fièvre, cloques ou décollement de la peau",
+      "Réaction allergique : gonflement du visage, des lèvres ou de la gorge, ou difficulté à respirer",
+      "Yeux ou peau jaunes, ou urines foncées"
+    ],
+    "avoid": [
+      "Vous prenez de l'azathioprine ou de la mercaptopurine",
+      "Vous avez déjà eu une réaction allergique grave à l'allopurinol",
+      "Vous avez des problèmes de thyroïde",
+      "Vous avez une crise de goutte en ce moment et vous ne l'avez pas encore commencé"
+    ],
+    "bf": "On ne dispose pas de suffisamment d'informations sur sa sécurité ; il n'est donc en général pas utilisé pendant l'allaitement. Demandez conseil à votre médecin.",
+    "ix": [
+      "Azathioprine, mercaptopurine : leurs taux montent à des niveaux dangereux (atteinte de la moelle osseuse) ; en général pas pris ensemble"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Est-il meilleur que l'allopurinol ?",
+        "a": "Les deux font baisser l'acide urique. L'allopurinol est en général essayé en premier ; le fébuxostat est utilisé quand l'allopurinol ne convient pas."
+      },
+      {
+        "q": "Puis-je le prendre avec de la colchicine ?",
+        "a": "Oui. Les médecins donnent souvent de la colchicine pendant les premiers mois pour prévenir les crises."
+      }
+    ]
+  },
+  "colchicine": {
+    "name": "Colchicine",
+    "what": "Un médicament contre la goutte. Il calme le gonflement et la douleur d'une crise de goutte.",
+    "take": [
+      "Commencez-la dès le début d'une crise ; elle agit mieux tôt.",
+      "Prenez-la pendant ou en dehors des repas, avec de l'eau.",
+      "Pendant une crise, arrêtez quand la douleur diminue ou quand le traitement prescrit est terminé. Si une diarrhée ou des vomissements commencent, arrêtez tout de suite et demandez un avis médical.",
+      "Ne prenez jamais plus que la dose prescrite ; un excès est dangereux. Évitez le jus de pamplemousse."
+    ],
+    "se": [
+      "Diarrhée",
+      "Nausées",
+      "Vomissements",
+      "Mal au ventre"
+    ],
+    "serious": [
+      "Diarrhée sévère ou sanglante, ou vomissements qui ne s'arrêtent pas",
+      "Douleur ou faiblesse des muscles",
+      "Bleus ou saignements inhabituels, mal de gorge ou fièvre",
+      "Engourdissement ou fourmillements dans les mains ou les pieds",
+      "Vous en avez pris plus que prescrit : allez à l'hôpital tout de suite, même si vous vous sentez bien"
+    ],
+    "avoid": [
+      "Vous avez un trouble du sang",
+      "Vous avez une maladie des reins ou du foie",
+      "Vous prenez de la clarithromycine, de l'érythromycine ou certains antifongiques",
+      "Vous êtes une personne âgée ou fragile : prévenez d'abord votre médecin"
+    ],
+    "bf": "Elle passe dans le lait maternel. Demandez conseil à votre médecin avant de l'utiliser pendant l'allaitement.",
+    "ix": [
+      "Clarithromycine, érythromycine : la colchicine s'accumule et peut être mortelle ; évitez de les prendre ensemble",
+      "Kétoconazole, itraconazole, vérapamil, diltiazem, ciclosporine : le taux de colchicine augmente ; demandez conseil à votre médecin",
+      "Atorvastatine, rosuvastatine et autres statines : risque plus élevé d'atteinte des muscles ; signalez toute douleur musculaire"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Est-ce un antidouleur ?",
+        "a": "Pas un antidouleur général. Elle n'agit que sur la goutte et quelques autres problèmes inflammatoires."
+      },
+      {
+        "q": "Puis-je la prendre avec du paracétamol ?",
+        "a": "Oui. On ne connaît aucun problème à les prendre ensemble."
+      }
+    ]
+  }
+}

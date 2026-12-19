@@ -1,0 +1,767 @@
+{
+  "amoxicillin": {
+    "name": "Amoxicilline",
+    "what": "Un antibiotique de la famille des pénicillines. Il traite les infections bactériennes de la poitrine, de la gorge, des oreilles, des urines et des dents.",
+    "take": [
+      "Prenez-le pendant ou en dehors des repas.",
+      "Répartissez les prises de façon régulière dans la journée.",
+      "Terminez le traitement complet, même si vous vous sentez mieux. Ne l'utilisez que sur ordonnance ; ne partagez jamais les restes."
+    ],
+    "se": [
+      "Diarrhée",
+      "Nausées",
+      "Éruption cutanée qui démange"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (réaction allergique)",
+      "Diarrhée aqueuse ou sanglante sévère avec crampes d'estomac, même plusieurs semaines après le traitement",
+      "Éruption étendue avec cloques, décollement de la peau ou plaies dans la bouche ou les yeux"
+    ],
+    "avoid": [
+      "Vous avez déjà eu une réaction à un antibiotique de la famille des céphalosporines : prévenez d'abord votre médecin",
+      "Vous avez une mononucléose infectieuse (maladie du baiser) : une éruption est probable ; prévenez d'abord votre médecin",
+      "Vous avez des problèmes de reins : prévenez d'abord votre médecin"
+    ],
+    "bf": "De petites quantités passent dans le lait maternel. Il est en général considéré comme sûr. Surveillez chez le bébé une diarrhée, une candidose (muguet) ou une éruption.",
+    "ix": [
+      "Méthotrexate : son taux peut augmenter et être nocif ; prévenez votre médecin",
+      "Warfarine : son effet peut changer ; des contrôles supplémentaires du sang (INR) peuvent être nécessaires"
+    ],
+    "missed": null,
+    "store": "Comprimés et gélules : en dessous de 30 °C, au sec, à l'abri de la lumière du soleil, hors de portée des enfants. Sirop préparé : suivez l'étiquette pour savoir où le conserver et quand le jeter.",
+    "faq": [
+      {
+        "q": "Pourquoi ne pas acheter d'antibiotiques sans ordonnance ?",
+        "a": "Les antibiotiques pris quand ils ne sont pas nécessaires, ou autrement que comme prescrit, aident les microbes à devenir résistants (résistance aux antibiotiques). Les infections résistantes sont un problème croissant au Bangladesh, comme dans le reste du monde. Le médicament risque alors de ne plus agir quand vous en avez vraiment besoin."
+      },
+      {
+        "q": "Va-t-il guérir un rhume ou une fièvre virale ?",
+        "a": "Non. Les rhumes, la grippe et la plupart des fièvres sont causés par des virus. Les antibiotiques n'agissent pas sur les virus."
+      }
+    ]
+  },
+  "co-amoxiclav": {
+    "name": "Amoxicilline + Acide clavulanique",
+    "what": "De l'amoxicilline associée à de l'acide clavulanique, qui empêche certains microbes de détruire l'amoxicilline. Il traite les infections de la poitrine, des sinus, des oreilles, des urines, de la peau et des dents.",
+    "take": [
+      "Prenez-le au début d'un repas. Cela limite les maux d'estomac.",
+      "Avalez le comprimé avec de l'eau.",
+      "Terminez le traitement complet, même si vous vous sentez mieux. Ne l'utilisez que sur ordonnance ; ne partagez jamais les restes."
+    ],
+    "se": [
+      "Diarrhée",
+      "Nausées ou vomissements",
+      "Candidose (muguet) dans la bouche ou le vagin",
+      "Éruption cutanée qui démange"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (réaction allergique)",
+      "Peau ou yeux jaunes, urines foncées ou selles pâles (problème de foie), même plusieurs semaines après le traitement",
+      "Diarrhée aqueuse ou sanglante sévère avec crampes d'estomac, même plusieurs semaines après le traitement",
+      "Éruption étendue avec cloques, décollement de la peau ou plaies dans la bouche ou les yeux"
+    ],
+    "avoid": [
+      "Vous avez déjà eu une peau jaune (jaunisse) ou des problèmes de foie avec ce médicament ou avec l'amoxicilline : ne le prenez pas",
+      "Vous avez déjà eu une réaction à un antibiotique de la famille des céphalosporines : prévenez d'abord votre médecin",
+      "Vous avez une mononucléose infectieuse (maladie du baiser) : prévenez d'abord votre médecin",
+      "Vous avez une maladie des reins ou du foie : prévenez d'abord votre médecin"
+    ],
+    "bf": "De petites quantités passent dans le lait maternel. Il est en général considéré comme sûr. Surveillez chez le bébé une diarrhée, une candidose (muguet) ou une éruption.",
+    "ix": [
+      "Méthotrexate : son taux peut augmenter et être nocif ; prévenez votre médecin",
+      "Warfarine : son effet peut changer ; des contrôles supplémentaires du sang (INR) peuvent être nécessaires"
+    ],
+    "missed": null,
+    "store": "Comprimés : en dessous de 30 °C, au sec, dans leur emballage d'origine (l'humidité les abîme), hors de portée des enfants. Sirop préparé : gardez-le au réfrigérateur et jetez-le après 7 jours.",
+    "faq": [
+      {
+        "q": "Pourquoi ne pas acheter d'antibiotiques sans ordonnance ?",
+        "a": "Les antibiotiques pris quand ils ne sont pas nécessaires, ou autrement que comme prescrit, aident les microbes à devenir résistants (résistance aux antibiotiques). Les infections résistantes sont un problème croissant au Bangladesh, comme dans le reste du monde. Le médicament risque alors de ne plus agir quand vous en avez vraiment besoin."
+      },
+      {
+        "q": "Est-ce la même chose que l'amoxicilline ?",
+        "a": "Il contient de l'amoxicilline plus de l'acide clavulanique. Cela agit sur plus de microbes, mais provoque plus souvent de la diarrhée."
+      }
+    ]
+  },
+  "flucloxacillin": {
+    "name": "Flucloxacilline",
+    "what": "Un antibiotique de la famille des pénicillines. Il traite les infections de la peau et des tissus mous, comme les furoncles, la cellulite infectieuse et les plaies infectées.",
+    "take": [
+      "Prenez-le à jeun : au moins 30 à 60 minutes avant un repas, ou 2 heures après.",
+      "Avalez-le avec un grand verre d'eau.",
+      "Terminez le traitement complet, même si vous vous sentez mieux. Ne l'utilisez que sur ordonnance ; ne partagez jamais les restes."
+    ],
+    "se": [
+      "Diarrhée",
+      "Nausées",
+      "Mauvaise digestion (dyspepsie)",
+      "Éruption cutanée qui démange"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (réaction allergique)",
+      "Peau ou yeux jaunes, urines foncées ou selles pâles (problème de foie). Cela peut commencer jusqu'à 2 mois après le traitement.",
+      "Diarrhée aqueuse ou sanglante sévère avec crampes d'estomac, même plusieurs semaines après le traitement",
+      "Éruption étendue avec cloques, décollement de la peau ou plaies dans la bouche ou les yeux"
+    ],
+    "avoid": [
+      "Vous avez déjà eu une peau jaune (jaunisse) ou des problèmes de foie avec la flucloxacilline : ne la prenez pas",
+      "Vous avez une maladie du foie : prévenez d'abord votre médecin",
+      "Vous avez plus de 50 ans ou besoin d'un traitement long : le risque pour le foie est plus élevé ; prévenez votre médecin",
+      "Vous avez des problèmes de reins : prévenez d'abord votre médecin"
+    ],
+    "bf": "De petites quantités passent dans le lait maternel. Il est en général considéré comme sûr. Surveillez chez le bébé une diarrhée, une candidose (muguet) ou une éruption.",
+    "ix": [
+      "Paracétamol pris régulièrement : rarement, de l'acide peut s'accumuler dans le sang (acidose métabolique à trou anionique élevé). Le risque concerne surtout les maladies graves des reins, les infections graves (sepsis) ou la dénutrition, et les doses complètes de paracétamol pendant de nombreux jours ; prévenez votre médecin",
+      "Méthotrexate : son taux peut augmenter et être nocif ; prévenez votre médecin"
+    ],
+    "missed": null,
+    "store": "Comprimés et gélules : en dessous de 30 °C, au sec, à l'abri de la lumière du soleil, hors de portée des enfants. Sirop préparé : suivez l'étiquette pour savoir où le conserver et quand le jeter.",
+    "faq": [
+      {
+        "q": "Pourquoi ne pas acheter d'antibiotiques sans ordonnance ?",
+        "a": "Les antibiotiques pris quand ils ne sont pas nécessaires, ou autrement que comme prescrit, aident les microbes à devenir résistants (résistance aux antibiotiques). Les infections résistantes sont un problème croissant au Bangladesh, comme dans le reste du monde. Le médicament risque alors de ne plus agir quand vous en avez vraiment besoin."
+      }
+    ]
+  },
+  "cephradine": {
+    "name": "Céfradine",
+    "what": "Un antibiotique de la famille des céphalosporines. Il traite les infections de la poitrine, des urines et de la peau.",
+    "take": [
+      "Prenez-le pendant ou en dehors des repas.",
+      "Répartissez les prises de façon régulière dans la journée.",
+      "Terminez le traitement complet, même si vous vous sentez mieux. Ne l'utilisez que sur ordonnance ; ne partagez jamais les restes."
+    ],
+    "se": [
+      "Nausées",
+      "Diarrhée",
+      "Maux d'estomac",
+      "Éruption cutanée",
+      "Candidose (muguet) dans la bouche ou le vagin"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (réaction allergique)",
+      "Diarrhée aqueuse ou sanglante sévère avec crampes d'estomac, même plusieurs semaines après le traitement",
+      "Éruption étendue avec cloques, décollement de la peau ou plaies dans la bouche ou les yeux"
+    ],
+    "avoid": [
+      "Vous êtes allergique à un antibiotique de la famille des céphalosporines : ne le prenez pas",
+      "Vous avez des problèmes de reins : prévenez d'abord votre médecin",
+      "Vous avez eu une inflammation de l'intestin (colite) : prévenez d'abord votre médecin"
+    ],
+    "bf": "De petites quantités passent dans le lait maternel. Les céphalosporines sont en général considérées comme sûres. Surveillez chez le bébé une diarrhée ou une candidose (muguet), et demandez conseil à votre médecin.",
+    "ix": [],
+    "missed": null,
+    "store": "Comprimés et gélules : en dessous de 30 °C, au sec, à l'abri de la lumière du soleil, hors de portée des enfants. Sirop préparé : suivez l'étiquette pour savoir où le conserver et quand le jeter.",
+    "faq": [
+      {
+        "q": "Pourquoi ne pas acheter d'antibiotiques sans ordonnance ?",
+        "a": "Les antibiotiques pris quand ils ne sont pas nécessaires, ou autrement que comme prescrit, aident les microbes à devenir résistants (résistance aux antibiotiques). Les infections résistantes sont un problème croissant au Bangladesh, comme dans le reste du monde. Le médicament risque alors de ne plus agir quand vous en avez vraiment besoin."
+      }
+    ]
+  },
+  "cefuroxime": {
+    "name": "Céfuroxime",
+    "what": "Un antibiotique de la famille des céphalosporines. Il traite les infections de la poitrine, des sinus, des oreilles, des urines et de la peau.",
+    "take": [
+      "Prenez-le pendant un repas ; les aliments aident le corps à l'absorber.",
+      "Avalez le comprimé entier. Les comprimés écrasés ont un goût très amer.",
+      "Terminez le traitement complet, même si vous vous sentez mieux. Ne l'utilisez que sur ordonnance ; ne partagez jamais les restes."
+    ],
+    "se": [
+      "Diarrhée",
+      "Nausées",
+      "Mal de tête",
+      "Vertiges",
+      "Candidose (muguet) dans la bouche ou le vagin"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (réaction allergique)",
+      "Diarrhée aqueuse ou sanglante sévère avec crampes d'estomac, même plusieurs semaines après le traitement",
+      "Éruption étendue avec cloques, décollement de la peau ou plaies dans la bouche ou les yeux"
+    ],
+    "avoid": [
+      "Vous êtes allergique à un antibiotique de la famille des céphalosporines : ne le prenez pas",
+      "Vous avez des problèmes de reins : prévenez d'abord votre médecin",
+      "Vous avez eu une inflammation de l'intestin (colite) : prévenez d'abord votre médecin"
+    ],
+    "bf": "De petites quantités passent dans le lait maternel. Il est en général considéré comme sûr. Surveillez chez le bébé une diarrhée ou une candidose (muguet).",
+    "ix": [],
+    "missed": null,
+    "store": "Comprimés et gélules : en dessous de 30 °C, au sec, à l'abri de la lumière du soleil, hors de portée des enfants. Sirop préparé : suivez l'étiquette pour savoir où le conserver et quand le jeter.",
+    "faq": [
+      {
+        "q": "Pourquoi ne pas acheter d'antibiotiques sans ordonnance ?",
+        "a": "Les antibiotiques pris quand ils ne sont pas nécessaires, ou autrement que comme prescrit, aident les microbes à devenir résistants (résistance aux antibiotiques). Les infections résistantes sont un problème croissant au Bangladesh, comme dans le reste du monde. Le médicament risque alors de ne plus agir quand vous en avez vraiment besoin."
+      }
+    ]
+  },
+  "cefixime": {
+    "name": "Céfixime",
+    "what": "Un antibiotique de la famille des céphalosporines. Il traite les infections des urines, la fièvre typhoïde et certaines infections de la poitrine.",
+    "take": [
+      "Prenez-le pendant ou en dehors des repas.",
+      "Prenez-le à la même heure (aux mêmes heures) chaque jour.",
+      "Terminez le traitement complet, même si vous vous sentez mieux. Ne l'utilisez que sur ordonnance ; ne partagez jamais les restes."
+    ],
+    "se": [
+      "Diarrhée ou selles molles",
+      "Mal au ventre",
+      "Nausées",
+      "Mauvaise digestion (dyspepsie) ou gaz"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (réaction allergique)",
+      "Diarrhée aqueuse ou sanglante sévère avec crampes d'estomac, même plusieurs semaines après le traitement",
+      "Éruption étendue avec cloques, décollement de la peau ou plaies dans la bouche ou les yeux"
+    ],
+    "avoid": [
+      "Vous êtes allergique à un antibiotique de la famille des céphalosporines : ne le prenez pas",
+      "Vous avez des problèmes de reins : prévenez d'abord votre médecin",
+      "Vous avez eu une inflammation de l'intestin (colite) : prévenez d'abord votre médecin"
+    ],
+    "bf": "On dispose de peu d'informations sur le céfixime dans le lait maternel. Les céphalosporines sont en général considérées comme acceptables pendant l'allaitement. Demandez conseil à votre médecin, et surveillez chez le bébé une diarrhée ou une candidose (muguet).",
+    "ix": [
+      "Warfarine : son effet peut changer ; des contrôles supplémentaires du sang (INR) peuvent être nécessaires"
+    ],
+    "missed": null,
+    "store": "Comprimés et gélules : en dessous de 30 °C, au sec, à l'abri de la lumière du soleil, hors de portée des enfants. Sirop préparé : suivez l'étiquette pour savoir où le conserver et quand le jeter.",
+    "faq": [
+      {
+        "q": "Pourquoi ne pas acheter d'antibiotiques sans ordonnance ?",
+        "a": "Les antibiotiques pris quand ils ne sont pas nécessaires, ou autrement que comme prescrit, aident les microbes à devenir résistants (résistance aux antibiotiques). Les infections résistantes sont un problème croissant au Bangladesh, comme dans le reste du monde. Le médicament risque alors de ne plus agir quand vous en avez vraiment besoin."
+      },
+      {
+        "q": "Est-il utilisé contre la typhoïde ?",
+        "a": "Oui, les médecins l'utilisent souvent contre la typhoïde. Prenez le traitement complet. La typhoïde peut revenir si vous arrêtez trop tôt."
+      }
+    ]
+  },
+  "azithromycin": {
+    "name": "Azithromycine",
+    "what": "Un antibiotique de la famille des macrolides. Il traite les infections de la poitrine, des voies respiratoires et de la gorge.",
+    "take": [
+      "Les comprimés peuvent être pris pendant ou en dehors des repas. Gélules : 1 heure avant ou 2 heures après un repas.",
+      "Prenez-le à la même heure chaque jour.",
+      "Espacez-le de 2 heures des antiacides.",
+      "Il continue d'agir après la dernière dose, mais prenez toutes les doses prescrites. Ne l'utilisez que sur ordonnance."
+    ],
+    "se": [
+      "Diarrhée",
+      "Nausées ou vomissements",
+      "Mal au ventre",
+      "Mal de tête"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (réaction allergique)",
+      "Battements du cœur rapides ou irréguliers, ou évanouissement",
+      "Diarrhée aqueuse ou sanglante sévère avec crampes d'estomac, même plusieurs semaines après le traitement",
+      "Peau ou yeux jaunes, urines foncées ou selles pâles (problème de foie)",
+      "Éruption étendue avec cloques, décollement de la peau ou plaies dans la bouche ou les yeux"
+    ],
+    "avoid": [
+      "Vous êtes allergique à l'azithromycine, à l'érythromycine ou à un autre macrolide : ne le prenez pas",
+      "Vous avez un taux de potassium ou de magnésium bas dans le sang : prévenez d'abord votre médecin",
+      "Vous avez une myasthénie (maladie de faiblesse des muscles) : elle peut s'aggraver ; prévenez votre médecin"
+    ],
+    "bf": "De petites quantités passent dans le lait maternel, et il est souvent utilisé. Surveillez chez le bébé une diarrhée ou des vomissements, et prévenez votre médecin.",
+    "ix": [
+      "Autres médicaments qui affectent le rythme du cœur (certains antipsychotiques, médicaments du rythme du cœur, autres antibiotiques) : risque plus élevé de battements du cœur irréguliers",
+      "Digoxine : son taux peut augmenter ; prévenez votre médecin",
+      "Warfarine : son effet peut changer ; des contrôles supplémentaires du sang (INR) peuvent être nécessaires"
+    ],
+    "missed": null,
+    "store": "Comprimés et gélules : en dessous de 30 °C, au sec, à l'abri de la lumière du soleil, hors de portée des enfants. Sirop préparé : suivez l'étiquette pour savoir où le conserver et quand le jeter.",
+    "faq": [
+      {
+        "q": "Pourquoi ne pas acheter d'antibiotiques sans ordonnance ?",
+        "a": "Les antibiotiques pris quand ils ne sont pas nécessaires, ou autrement que comme prescrit, aident les microbes à devenir résistants (résistance aux antibiotiques). Les infections résistantes sont un problème croissant au Bangladesh, comme dans le reste du monde. Le médicament risque alors de ne plus agir quand vous en avez vraiment besoin."
+      },
+      {
+        "q": "Pourquoi le traitement ne dure-t-il que quelques jours ?",
+        "a": "L'azithromycine reste longtemps dans le corps. Elle continue d'agir pendant quelques jours après le dernier comprimé."
+      }
+    ]
+  },
+  "clarithromycin": {
+    "name": "Clarithromycine",
+    "what": "Un antibiotique de la famille des macrolides. Il traite les infections de la poitrine et de la peau, ainsi que l'infection de l'estomac à H. pylori, avec d'autres médicaments.",
+    "take": [
+      "Prenez-le pendant ou en dehors des repas.",
+      "Espacez les prises d'environ 12 heures.",
+      "Avalez les comprimés à libération prolongée entiers, pendant un repas.",
+      "Terminez le traitement complet, même si vous vous sentez mieux. Ne l'utilisez que sur ordonnance ; ne partagez jamais les restes."
+    ],
+    "se": [
+      "Goût modifié ou amer",
+      "Nausées",
+      "Diarrhée",
+      "Mal au ventre ou mauvaise digestion (dyspepsie)",
+      "Mal de tête",
+      "Difficultés à dormir"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (réaction allergique)",
+      "Battements du cœur rapides ou irréguliers, ou évanouissement",
+      "Diarrhée aqueuse ou sanglante sévère avec crampes d'estomac, même plusieurs semaines après le traitement",
+      "Peau ou yeux jaunes, urines foncées ou selles pâles (problème de foie)",
+      "Éruption étendue avec cloques, décollement de la peau ou plaies dans la bouche ou les yeux"
+    ],
+    "avoid": [
+      "Vous êtes allergique à la clarithromycine, à l'érythromycine ou à un autre macrolide : ne le prenez pas",
+      "Vous avez un taux de potassium ou de magnésium bas dans le sang : ne le prenez pas tant que votre médecin n'a pas traité ce problème",
+      "Vous avez à la fois une maladie grave du foie et des reins : ne le prenez pas",
+      "Vous avez une myasthénie (maladie de faiblesse des muscles) : prévenez d'abord votre médecin"
+    ],
+    "bf": "De petites quantités passent dans le lait maternel. Il est parfois utilisé, mais demandez d'abord conseil à votre médecin. Surveillez chez le bébé une diarrhée.",
+    "ix": [
+      "Simvastatine ou lovastatine : ne les prenez pas ensemble (atteinte des muscles) ; l'atorvastatine peut devoir être suspendue ou réduite",
+      "Colchicine : ne les prenez pas ensemble ; son taux peut monter à un niveau dangereux",
+      "Dompéridone : ne les prenez pas ensemble. Autres médicaments qui affectent le rythme du cœur (certains antipsychotiques, médicaments du rythme du cœur, autres antibiotiques) : risque plus élevé de battements du cœur irréguliers",
+      "Warfarine : risque de saignement plus élevé ; des contrôles supplémentaires de l'INR peuvent être nécessaires"
+    ],
+    "missed": null,
+    "store": "Comprimés et gélules : en dessous de 30 °C, au sec, à l'abri de la lumière du soleil, hors de portée des enfants. Sirop préparé : suivez l'étiquette pour savoir où le conserver et quand le jeter.",
+    "faq": [
+      {
+        "q": "Pourquoi ne pas acheter d'antibiotiques sans ordonnance ?",
+        "a": "Les antibiotiques pris quand ils ne sont pas nécessaires, ou autrement que comme prescrit, aident les microbes à devenir résistants (résistance aux antibiotiques). Les infections résistantes sont un problème croissant au Bangladesh, comme dans le reste du monde. Le médicament risque alors de ne plus agir quand vous en avez vraiment besoin."
+      },
+      {
+        "q": "Est-il utilisé contre H. pylori ?",
+        "a": "Oui. Il est utilisé avec un autre antibiotique et un médicament qui diminue l'acidité de l'estomac (comme l'oméprazole)."
+      }
+    ]
+  },
+  "ciprofloxacin": {
+    "name": "Ciprofloxacine",
+    "what": "Un antibiotique de la famille des fluoroquinolones. Il traite les infections des urines, certaines infections bactériennes graves de l'intestin et certaines infections de la poitrine.",
+    "take": [
+      "Prenez-la pendant ou en dehors des repas, mais pas avec du lait ou du yaourt seuls.",
+      "Prenez-la au moins 2 heures avant, ou 4 heures après, les antiacides, le fer, le calcium ou le zinc.",
+      "Buvez beaucoup d'eau.",
+      "Terminez le traitement complet, même si vous vous sentez mieux. Ne l'utilisez que sur ordonnance ; ne partagez jamais les restes."
+    ],
+    "se": [
+      "Nausées",
+      "Diarrhée",
+      "Mal de tête",
+      "Vertiges",
+      "Difficultés à dormir"
+    ],
+    "serious": [
+      "Douleur, gonflement ou claquement soudain dans un tendon, souvent celui du talon",
+      "Engourdissement, fourmillements, douleur brûlante ou faiblesse dans les mains ou les pieds",
+      "Douleur soudaine et intense dans la poitrine, le dos ou le ventre",
+      "Confusion, forts changements d'humeur ou idées de vous faire du mal",
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (réaction allergique)"
+    ],
+    "avoid": [
+      "Vous avez déjà eu des problèmes de tendons avec un antibiotique de la famille des quinolones : ne la prenez pas",
+      "Vous avez de l'épilepsie ou vous avez déjà eu des convulsions : prévenez d'abord votre médecin",
+      "Vous avez une myasthénie (maladie de faiblesse des muscles) : prévenez d'abord votre médecin",
+      "Vous avez une artère principale dilatée (anévrisme de l'aorte) : prévenez d'abord votre médecin",
+      "Vous avez plus de 60 ans ou vous prenez des corticoïdes : le risque pour les tendons est plus élevé"
+    ],
+    "bf": "De petites quantités passent dans le lait maternel. Certains guides conseillent de l'éviter. Demandez conseil à votre médecin ; un autre antibiotique peut être choisi.",
+    "ix": [
+      "Tizanidine : ne les prenez pas ensemble (tension artérielle très basse, somnolence)",
+      "Théophylline : son taux peut augmenter et provoquer des convulsions ; prévenez votre médecin",
+      "Corticoïdes comme la prednisolone : risque plus élevé d'atteinte des tendons",
+      "Warfarine : son effet peut changer ; des contrôles supplémentaires du sang (INR) peuvent être nécessaires",
+      "Autres médicaments qui affectent le rythme du cœur (certains antipsychotiques, médicaments du rythme du cœur, autres antibiotiques) : risque plus élevé de battements du cœur irréguliers"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Pourquoi ne pas acheter d'antibiotiques sans ordonnance ?",
+        "a": "Les antibiotiques pris quand ils ne sont pas nécessaires, ou autrement que comme prescrit, aident les microbes à devenir résistants (résistance aux antibiotiques). Les infections résistantes sont un problème croissant au Bangladesh, comme dans le reste du monde. Le médicament risque alors de ne plus agir quand vous en avez vraiment besoin."
+      },
+      {
+        "q": "Dois-je en prendre pour chaque diarrhée ?",
+        "a": "Non. La plupart des diarrhées s'améliorent avec la SRO et les liquides. La ciprofloxacine est réservée à certaines infections bactériennes graves de l'intestin, quand un médecin le décide."
+      }
+    ]
+  },
+  "levofloxacin": {
+    "name": "Lévofloxacine",
+    "what": "Un antibiotique de la famille des fluoroquinolones. Il traite les infections de la poitrine, la pneumonie, la sinusite et les infections des urines.",
+    "take": [
+      "Prenez-la pendant ou en dehors des repas, à la même heure chaque jour.",
+      "Laissez au moins 2 heures entre la lévofloxacine et les antiacides, le fer, le calcium ou le zinc.",
+      "Avalez le comprimé avec un verre d'eau.",
+      "Terminez le traitement complet, même si vous vous sentez mieux. Ne l'utilisez que sur ordonnance ; ne partagez jamais les restes."
+    ],
+    "se": [
+      "Nausées",
+      "Diarrhée",
+      "Mal de tête",
+      "Vertiges",
+      "Difficultés à dormir"
+    ],
+    "serious": [
+      "Douleur, gonflement ou claquement soudain dans un tendon, souvent celui du talon",
+      "Engourdissement, fourmillements, douleur brûlante ou faiblesse dans les mains ou les pieds",
+      "Douleur soudaine et intense dans la poitrine, le dos ou le ventre",
+      "Confusion, forts changements d'humeur ou idées de vous faire du mal",
+      "Battements du cœur rapides ou irréguliers, ou évanouissement"
+    ],
+    "avoid": [
+      "Vous avez de l'épilepsie : ne la prenez pas",
+      "Vous avez déjà eu des problèmes de tendons avec un antibiotique de la famille des quinolones : ne la prenez pas",
+      "Vous avez une myasthénie (maladie de faiblesse des muscles) : prévenez d'abord votre médecin",
+      "Vous avez une artère principale dilatée (anévrisme de l'aorte) : prévenez d'abord votre médecin",
+      "Vous avez plus de 60 ans ou vous prenez des corticoïdes : le risque pour les tendons est plus élevé"
+    ],
+    "bf": "La notice du produit indique de ne pas l'utiliser pendant l'allaitement. Demandez conseil à votre médecin ; un autre antibiotique peut être choisi.",
+    "ix": [
+      "Corticoïdes comme la prednisolone : risque plus élevé d'atteinte des tendons",
+      "Antidouleurs comme l'ibuprofène (AINS) ou théophylline : risque plus élevé de convulsions",
+      "Warfarine : son effet peut changer ; des contrôles supplémentaires du sang (INR) peuvent être nécessaires",
+      "Autres médicaments qui affectent le rythme du cœur (certains antipsychotiques, médicaments du rythme du cœur, autres antibiotiques) : risque plus élevé de battements du cœur irréguliers"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Pourquoi ne pas acheter d'antibiotiques sans ordonnance ?",
+        "a": "Les antibiotiques pris quand ils ne sont pas nécessaires, ou autrement que comme prescrit, aident les microbes à devenir résistants (résistance aux antibiotiques). Les infections résistantes sont un problème croissant au Bangladesh, comme dans le reste du monde. Le médicament risque alors de ne plus agir quand vous en avez vraiment besoin."
+      },
+      {
+        "q": "Dois-je quand même terminer le traitement si je me sens mieux ?",
+        "a": "Oui. Terminez le traitement donné par votre médecin, sauf en cas d'effet indésirable grave. Dans ce cas, arrêtez et consultez un médecin tout de suite."
+      }
+    ]
+  },
+  "doxycycline": {
+    "name": "Doxycycline",
+    "what": "Un antibiotique de la famille des tétracyclines. Il traite les infections de la poitrine et des voies respiratoires.",
+    "take": [
+      "Prenez-la pendant un repas si elle vous donne mal à l'estomac.",
+      "Ne la prenez pas juste avant de vous allonger ou d'aller au lit.",
+      "Avalez la gélule ou le comprimé entier.",
+      "Terminez le traitement complet, même si vous vous sentez mieux. Ne l'utilisez que sur ordonnance ; ne partagez jamais les restes."
+    ],
+    "se": [
+      "Nausées ou vomissements",
+      "Mal de tête",
+      "Maux d'estomac ou diarrhée",
+      "Peau qui brûle plus facilement au soleil"
+    ],
+    "serious": [
+      "Douleur ou difficulté à avaler, ou douleur derrière le sternum (ulcère de l'œsophage)",
+      "Mal de tête intense avec vision floue ou double (pression élevée dans la tête)",
+      "Diarrhée aqueuse ou sanglante sévère avec crampes d'estomac, même plusieurs semaines après le traitement",
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (réaction allergique)",
+      "Peau ou yeux jaunes, urines foncées ou selles pâles (problème de foie)"
+    ],
+    "avoid": [
+      "Vous êtes allergique à un antibiotique de la famille des tétracyclines : ne la prenez pas",
+      "Vous avez un lupus (LES) ou une myasthénie : prévenez d'abord votre médecin",
+      "Vous prenez des comprimés contre l'acné comme l'isotrétinoïne : prévenez d'abord votre médecin"
+    ],
+    "bf": "Elle passe dans le lait maternel. Un traitement court peut être acceptable si votre médecin juge qu'il est nécessaire. Les traitements longs ou répétés sont évités, car ils pourraient affecter les dents et les os du bébé. Demandez d'abord conseil à votre médecin.",
+    "ix": [
+      "Isotrétinoïne ou comprimés similaires contre l'acné (rétinoïdes) : pression élevée dans la tête ; évitez de les prendre ensemble",
+      "Warfarine : son effet peut changer ; des contrôles supplémentaires du sang (INR) peuvent être nécessaires",
+      "Carbamazépine ou phénytoïne : peuvent diminuer l'efficacité de la doxycycline"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Pourquoi ne pas acheter d'antibiotiques sans ordonnance ?",
+        "a": "Les antibiotiques pris quand ils ne sont pas nécessaires, ou autrement que comme prescrit, aident les microbes à devenir résistants (résistance aux antibiotiques). Les infections résistantes sont un problème croissant au Bangladesh, comme dans le reste du monde. Le médicament risque alors de ne plus agir quand vous en avez vraiment besoin."
+      }
+    ]
+  },
+  "nitrofurantoin": {
+    "name": "Nitrofurantoïne",
+    "what": "Un médicament antibactérien contre les infections de la vessie et des urines. Il n'agit que dans les urines.",
+    "take": [
+      "Prenez-la pendant un repas ou avec du lait ; cela limite les nausées.",
+      "Avalez la gélule ou le comprimé entier.",
+      "Terminez le traitement complet, même si vous vous sentez mieux. Ne l'utilisez que sur ordonnance ; ne partagez jamais les restes."
+    ],
+    "se": [
+      "Nausées",
+      "Perte d'appétit",
+      "Mal de tête",
+      "Diarrhée",
+      "Vertiges ou somnolence",
+      "Urines jaune foncé ou brunes (sans danger)"
+    ],
+    "serious": [
+      "Essoufflement, toux, douleur dans la poitrine ou fièvre (réaction des poumons)",
+      "Engourdissement, fourmillements ou faiblesse dans les mains ou les pieds",
+      "Peau ou yeux jaunes, urines foncées ou selles pâles (problème de foie)",
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (réaction allergique)",
+      "Diarrhée aqueuse ou sanglante sévère avec crampes d'estomac, même plusieurs semaines après le traitement"
+    ],
+    "avoid": [
+      "Vous avez de la fièvre avec une douleur dans le dos ou sur le côté (infection des reins) : elle ne la traite pas ; consultez un médecin",
+      "Vous avez une porphyrie : ne la prenez pas",
+      "Vous avez une maladie des poumons, du diabète ou une atteinte des nerfs : prévenez d'abord votre médecin"
+    ],
+    "bf": "De petites quantités passent dans le lait maternel. C'est en général acceptable, mais pas si le bébé a moins de 1 mois, s'il est prématuré, malade ou s'il a un déficit en G6PD. Demandez conseil à votre médecin.",
+    "ix": [
+      "Antiacides à base de magnésium : peuvent diminuer son efficacité ; espacez-les"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Pourquoi ne pas acheter d'antibiotiques sans ordonnance ?",
+        "a": "Les antibiotiques pris quand ils ne sont pas nécessaires, ou autrement que comme prescrit, aident les microbes à devenir résistants (résistance aux antibiotiques). Les infections résistantes sont un problème croissant au Bangladesh, comme dans le reste du monde. Le médicament risque alors de ne plus agir quand vous en avez vraiment besoin."
+      },
+      {
+        "q": "Pourquoi mes urines sont-elles devenues foncées ?",
+        "a": "La nitrofurantoïne peut rendre les urines jaune foncé ou brunes. Ce n'est pas dangereux et cela disparaît après le traitement."
+      }
+    ]
+  },
+  "co-trimoxazole": {
+    "name": "Sulfaméthoxazole + Triméthoprime (cotrimoxazole)",
+    "what": "Un antibiotique qui associe deux médicaments. Il traite les infections des urines.",
+    "take": [
+      "Prenez-le pendant un repas avec un grand verre d'eau.",
+      "Buvez beaucoup de liquides pendant le traitement.",
+      "Répartissez les prises de façon régulière dans la journée.",
+      "Terminez le traitement complet, même si vous vous sentez mieux. Ne l'utilisez que sur ordonnance ; ne partagez jamais les restes."
+    ],
+    "se": [
+      "Nausées ou vomissements",
+      "Diarrhée",
+      "Perte d'appétit",
+      "Éruption cutanée légère",
+      "Candidose (muguet) dans la bouche ou le vagin"
+    ],
+    "serious": [
+      "Cloques ou décollement de la peau, ou plaies dans la bouche, les yeux ou les organes génitaux",
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (réaction allergique)",
+      "Faiblesse des muscles ou battements du cœur très lents ou irréguliers (potassium élevé)",
+      "Peau ou yeux jaunes, urines foncées ou selles pâles (problème de foie)",
+      "Diarrhée aqueuse ou sanglante sévère avec crampes d'estomac, même plusieurs semaines après le traitement"
+    ],
+    "avoid": [
+      "Vous avez un déficit en G6PD : prévenez d'abord votre médecin",
+      "Vous avez une anémie ou un taux de folates bas : prévenez d'abord votre médecin",
+      "Vous avez une porphyrie : ne le prenez pas",
+      "Vous êtes une personne âgée : les effets indésirables sont plus probables ; votre médecin peut contrôler votre sang"
+    ],
+    "bf": "En général sans problème pour un bébé en bonne santé né à terme. À éviter si le bébé est un nouveau-né, s'il est prématuré, s'il a une jaunisse ou un déficit en G6PD. Demandez conseil à votre médecin.",
+    "ix": [
+      "Méthotrexate : peut faire baisser gravement les cellules du sang ; ne les prenez pas ensemble sauf si votre médecin est d'accord",
+      "Warfarine : risque de saignement plus élevé ; des contrôles supplémentaires de l'INR peuvent être nécessaires",
+      "Spironolactone, ramipril, losartan et médicaments similaires : le potassium peut devenir trop élevé",
+      "Gliclazide ou glimépiride : la glycémie peut trop baisser"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Pourquoi ne pas acheter d'antibiotiques sans ordonnance ?",
+        "a": "Les antibiotiques pris quand ils ne sont pas nécessaires, ou autrement que comme prescrit, aident les microbes à devenir résistants (résistance aux antibiotiques). Les infections résistantes sont un problème croissant au Bangladesh, comme dans le reste du monde. Le médicament risque alors de ne plus agir quand vous en avez vraiment besoin."
+      },
+      {
+        "q": "Dois-je terminer le traitement ?",
+        "a": "Oui, terminez-le, même si vous vous sentez mieux. N'arrêtez qu'en cas d'éruption ou d'une autre réaction grave, et consultez un médecin."
+      }
+    ]
+  },
+  "fluconazole": {
+    "name": "Fluconazole",
+    "what": "Un médicament antifongique. Il traite la candidose (muguet) vaginale et d'autres infections dues à des champignons.",
+    "take": [
+      "Prenez-le pendant ou en dehors des repas.",
+      "Avalez la gélule entière avec de l'eau.",
+      "La candidose s'améliore en général en 7 jours. Consultez un médecin si ce n'est pas le cas."
+    ],
+    "se": [
+      "Mal de tête",
+      "Mal au ventre",
+      "Diarrhée",
+      "Nausées",
+      "Éruption cutanée"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (réaction allergique)",
+      "Éruption étendue avec cloques, décollement de la peau ou plaies dans la bouche ou les yeux",
+      "Peau ou yeux jaunes, urines foncées ou selles pâles (problème de foie)",
+      "Battements du cœur rapides ou irréguliers, ou évanouissement"
+    ],
+    "avoid": [
+      "Vous êtes allergique au fluconazole ou à d'autres antifongiques azolés : ne le prenez pas",
+      "Votre candidose revient sans cesse (plus de deux fois en 6 mois) : consultez un médecin",
+      "Vous avez une maladie du foie ou des reins : prévenez d'abord votre médecin"
+    ],
+    "bf": "Il passe dans le lait maternel, mais il est en général considéré comme acceptable, y compris en dose unique. Demandez à votre médecin pour les traitements plus longs.",
+    "ix": [
+      "Warfarine : risque de saignement plus élevé ; des contrôles supplémentaires de l'INR peuvent être nécessaires",
+      "Simvastatine ou atorvastatine : risque plus élevé d'atteinte des muscles",
+      "Gliclazide ou glimépiride : la glycémie peut trop baisser",
+      "Autres médicaments qui affectent le rythme du cœur (certains antipsychotiques, médicaments du rythme du cœur, autres antibiotiques) : risque plus élevé de battements du cœur irréguliers"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Est-ce un antibiotique ?",
+        "a": "Non. Il agit contre les champignons (levures), pas contre les bactéries. Les antibiotiques peuvent en fait déclencher une candidose."
+      }
+    ]
+  },
+  "albendazole": {
+    "name": "Albendazole",
+    "what": "Un vermifuge. Il traite les vers de l'intestin, comme l'ascaris, l'ankylostome et l'oxyure.",
+    "take": [
+      "Vous pouvez le croquer ou l'avaler entier.",
+      "Contre les vers de l'intestin, prenez-le pendant ou en dehors des repas.",
+      "Lavez-vous les mains après être allé(e) aux toilettes et avant de manger. Gardez les ongles courts."
+    ],
+    "se": [
+      "Mal au ventre",
+      "Nausées",
+      "Diarrhée",
+      "Mal de tête",
+      "Vertiges"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (réaction allergique)",
+      "Fièvre, mal de gorge ou bleus inhabituels pendant un traitement long (problème du sang)",
+      "Peau ou yeux jaunes, urines foncées ou selles pâles (problème de foie)"
+    ],
+    "avoid": [
+      "Vous êtes allergique à l'albendazole ou au mébendazole : ne le prenez pas",
+      "Vous êtes enceinte ou vous pourriez l'être : prévenez votre médecin avant de le prendre",
+      "Vous avez une maladie du foie : prévenez d'abord votre médecin"
+    ],
+    "bf": "Très peu passe dans le lait maternel. L'OMS considère qu'une dose unique est acceptable pendant l'allaitement. Demandez à votre médecin pour les traitements plus longs.",
+    "ix": [],
+    "missed": "C'est en général une dose unique. Si vous l'avez oubliée, prenez-la dès que vous y pensez. Ne prenez jamais deux doses à la fois.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Toute la famille doit-elle le prendre ?",
+        "a": "Les vers se transmettent facilement à la maison. Les médecins traitent souvent tout le monde dans la maison en même temps. Demandez conseil à votre médecin."
+      }
+    ]
+  },
+  "mebendazole": {
+    "name": "Mébendazole",
+    "what": "Un vermifuge. Il traite les vers de l'intestin, comme l'oxyure, l'ascaris et l'ankylostome.",
+    "take": [
+      "Vous pouvez le croquer ou l'avaler entier, pendant ou en dehors des repas.",
+      "Contre les oxyures, une deuxième dose 2 semaines plus tard est souvent conseillée.",
+      "Lavez-vous les mains après être allé(e) aux toilettes et avant de manger. Gardez les ongles courts."
+    ],
+    "se": [
+      "Mal au ventre",
+      "Diarrhée",
+      "Gaz (flatulences)",
+      "Nausées"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (réaction allergique)",
+      "Éruption étendue avec cloques, décollement de la peau ou plaies dans la bouche ou les yeux"
+    ],
+    "avoid": [
+      "Vous êtes allergique au mébendazole ou à l'albendazole : ne le prenez pas",
+      "L'enfant a moins de 2 ans : seulement sur avis d'un médecin"
+    ],
+    "bf": "Très peu est absorbé par l'organisme, donc très peu atteint le lait maternel. Il est en général considéré comme acceptable ; demandez conseil à votre médecin.",
+    "ix": [
+      "Métronidazole : évitez de les prendre ensemble (réaction cutanée grave rare)"
+    ],
+    "missed": "Si vous suivez un traitement de 3 jours et que vous oubliez une dose, prenez-la dès que vous y pensez, puis continuez. Une dose unique peut être prise dès que vous y pensez. Ne prenez jamais deux doses à la fois.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Toute la famille doit-elle le prendre ?",
+        "a": "Les oxyures se transmettent facilement à la maison. En général, tout le monde dans la maison est traité en même temps. Demandez conseil à votre médecin."
+      }
+    ]
+  },
+  "ivermectin": {
+    "name": "Ivermectine",
+    "what": "Un médicament contre les parasites. Il traite l'infection par le ver Strongyloides et la gale quand les crèmes n'ont pas marché.",
+    "take": [
+      "Prenez-le avec de l'eau, à jeun.",
+      "Contre la gale, lavez les vêtements, les serviettes et la literie à l'eau chaude.",
+      "Les personnes qui vivent avec vous peuvent avoir besoin d'être traitées en même temps.",
+      "Les démangeaisons de la gale peuvent durer 2 à 4 semaines après le traitement."
+    ],
+    "se": [
+      "Vertiges",
+      "Nausées",
+      "Diarrhée",
+      "Fatigue",
+      "Démangeaisons de courte durée"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (réaction allergique)",
+      "Confusion, somnolence intense ou difficulté à marcher",
+      "Éruption étendue avec cloques, décollement de la peau ou plaies dans la bouche ou les yeux"
+    ],
+    "avoid": [
+      "Vous avez vécu en Afrique centrale ou occidentale (risque lié au ver Loa loa) : prévenez d'abord votre médecin",
+      "L'enfant pèse moins de 15 kg : il n'est normalement pas utilisé",
+      "Vous avez une maladie du foie ou un système immunitaire affaibli : prévenez d'abord votre médecin"
+    ],
+    "bf": "De petites quantités passent dans le lait maternel. Une dose unique est souvent considérée comme acceptable, mais demandez d'abord conseil à votre médecin.",
+    "ix": [
+      "Warfarine : l'effet fluidifiant sur le sang (INR) a rarement augmenté ; un contrôle supplémentaire de l'INR peut être nécessaire"
+    ],
+    "missed": "C'est en général une dose unique. Si vous l'avez oubliée, prenez-la dès que vous y pensez, à jeun. Demandez à votre médecin quand prendre une éventuelle dose de rappel.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Traite-t-elle la COVID-19 ?",
+        "a": "Non. De grands essais de bonne qualité n'ont montré aucun réel bénéfice dans la COVID-19. L'OMS déconseille de l'utiliser contre la COVID-19 en dehors des études de recherche."
+      }
+    ]
+  },
+  "aciclovir": {
+    "name": "Aciclovir",
+    "what": "Un médicament antiviral. Il traite l'herpès labial (bouton de fièvre), l'herpès génital et le zona.",
+    "take": [
+      "Commencez-le dès que les boutons ou l'éruption du zona apparaissent.",
+      "Prenez-le pendant ou en dehors des repas.",
+      "Répartissez les prises de façon régulière pendant la journée où vous êtes éveillé(e).",
+      "Terminez le traitement donné par votre médecin."
+    ],
+    "se": [
+      "Mal de tête",
+      "Vertiges",
+      "Nausées, vomissements ou diarrhée",
+      "Mal au ventre",
+      "Éruption qui démange",
+      "Peau sensible à la lumière du soleil"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, sifflements ou difficulté à respirer (réaction allergique)",
+      "Très peu d'urines, ou douleur sur le côté (problème de reins)",
+      "Confusion, hallucinations (voir des choses qui n'existent pas), tremblements ou convulsions"
+    ],
+    "avoid": [
+      "Vous êtes allergique à l'aciclovir ou au valaciclovir : ne le prenez pas",
+      "Vous êtes une personne âgée ou vous ne buvez pas assez : les effets indésirables sur les reins sont plus probables",
+      "Vous avez un système immunitaire affaibli : prévenez d'abord votre médecin"
+    ],
+    "bf": "Il passe dans le lait maternel, mais il est en général considéré comme sans danger pour les bébés allaités.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Est-ce un antibiotique ?",
+        "a": "Non. C'est un antiviral. Il agit contre les virus de l'herpès, pas contre les bactéries."
+      },
+      {
+        "q": "Va-t-il guérir l'herpès pour de bon ?",
+        "a": "Non. Il raccourcit une poussée et la soulage. Le virus reste dans le corps et peut revenir."
+      }
+    ]
+  }
+}

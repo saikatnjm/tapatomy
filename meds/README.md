@@ -1,4 +1,4 @@
-# Tapatomy medicine scanner (`/meds/`)
+# Tapatomy medicine scanner (`/meds/`) and medicine guide
 
 Photograph (or upload) a medicine strip, box or label. The text is read **on the device** with Tesseract.js, the generic name and strength are matched, and a card shows the drug class, uses, usual adult dose, children's-dose warning, pregnancy, kidney and liver advice, and key cautions. There is also a typed search. The interface is in 7 languages: en, bn, es, pt, fr, ru, tr.
 
@@ -19,7 +19,27 @@ python3 -I meds/test/make-strips.py   # remake the synthetic strip photos in tes
 - `src/match.js`: the OCR-text → medicine matcher. It splits words from numbers, fixes 0/O and 1/l slips, compares 1–4 neighbouring words letters-only, and allows edit distance 0–3 depending on name length. Overlapping hits keep the best and longest name. Salt words such as "Calcium" in "Atorvastatin Calcium" are ignored. A combination product matches only if all of its parts are on the pack; if only some parts can be read, it is offered after the single medicine. The same file parses strengths ("500 mg", "5OO mg", "125 mg/5 ml", "40,000 IU", "400 mcg").
 - `src/ocr.js`: loads Tesseract.js lazily, prepares the image (crop, rotate, scale, grayscale, contrast stretch, dark-on-light), and makes a second pass with inverted colours if nothing is found.
 - `src/strings.js`: interface text. `src/terms.js`: every word on a card (class, uses, frequencies, notes, pregnancy, kidney/liver, cautions, dose amounts), in 7 languages.
-- `data/drugs.mjs`: 105 generic medicines stored as codes only. `build.mjs` writes `data/drugs.json` (about 25 KB, 6 KB gzipped) plus one `data/terms-<lang>.json` per language, so a visitor downloads only their own language.
+- `data/drugs.mjs`: 111 generic medicines stored as codes only. `build.mjs` writes `data/drugs.json` (about 25 KB, 6 KB gzipped) plus one `data/terms-<lang>.json` per language, so a visitor downloads only their own language.
+
+## Medicine guide (one page per generic)
+
+Static pages built by `guide.mjs` (called from `build.mjs`), readable without JavaScript:
+
+- `/meds/<id>/` in Bangla (the main language), `/meds/<lang>/<id>/` for en es pt fr ru tr; each with canonical, hreflang for all 7 and `x-default` → English.
+- `/meds/guide/` and `/meds/<lang>/guide/`: index by use and A–Z, with a small inline search.
+- Sections: uses (এর কাজ কি), how to take it (খাওয়ার নিয়ম), adult dose and the children's weight-based warning (from the card), side effects with "get help now" signs, who should not take it, pregnancy and breastfeeding, kidney and liver, interactions, missed dose, storage, FAQ, red flags, related medicines, sources. `MedicalWebPage` + `Drug` + `FAQPage` structured data.
+- Text: the card (`data/drugs.mjs` + `src/terms.js`) plus `data/guide/<lang>/<section>.json` (sections = by-use groups). `rel` and `src` are only in the `en` files. `missed`/`store` = `null` means the standard text in `src/guide-strings.js`.
+- The scanner card links to the guide ("পুরো গাইড পড়ুন"); `/meds/#<id>` still opens the card.
+- All page URLs go to `dist/meds/urls.txt` for the sitemap. Tests: `test/guide.test.mjs`.
+- Bangla uses the polite আপনি form everywhere (scanner too).
+
+### How the guide text was written and checked (2026-12-19)
+1. Written in English and Bangla from BNF, EMC SmPC/leaflets, NHS medicines A–Z, FDA labels, LactMed, WHO and FSRH (contraception).
+2. Each section independently fact-checked by Fable against those references; errors fixed and unverifiable claims deleted (about 160 changes in total).
+3. Translated from the checked English into es, pt, fr, ru, tr (AI-assisted; the pages say so), then the safety-critical parts (serious effects, interactions, missed doses, breastfeeding, all contraception text) checked again by Fable.
+4. Six generics added with cards and guides: zinc sulfate, levonorgestrel (emergency pill), ethinylestradiol + levonorgestrel (combined pill), norethisterone, nifedipine (modified-release), mirtazapine — cards fact-checked by Fable too.
+
+Known limits: a 30 mcg levonorgestrel mini-pill would match the emergency-pill card, and norethisterone inside HRT/combined pills matches the 5 mg card; the scanner shows the card it found, so the typed search and the pack leaflet remain the check.
 
 ## Download size
 

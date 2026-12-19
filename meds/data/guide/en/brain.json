@@ -1,0 +1,675 @@
+{
+  "amitriptyline": {
+    "name": "Amitriptyline",
+    "what": "An older antidepressant (tricyclic). At low doses it is mostly used for nerve pain and to prevent migraine; higher doses treat depression.",
+    "take": [
+      "Take it once a day in the evening or at bedtime, as it makes you sleepy.",
+      "You can take it with or without food. Swallow it with water.",
+      "For nerve pain or migraine it can take a few weeks to help. For depression it can take longer.",
+      "Do not stop suddenly. Talk to your doctor before stopping."
+    ],
+    "se": [
+      "Feeling sleepy or tired, sometimes the next morning",
+      "Dry mouth",
+      "Constipation",
+      "Dizziness, especially when standing up",
+      "Headache",
+      "Weight gain"
+    ],
+    "serious": [
+      "Fast, pounding or uneven heartbeat, or fainting",
+      "Eye pain or sudden blurred vision",
+      "You cannot pass urine at all",
+      "Thoughts of harming yourself: get help at once",
+      "Someone has taken too many tablets: go to hospital at once, even if they seem well"
+    ],
+    "avoid": [
+      "You had a heart attack recently, or have a heart rhythm problem (heart block)",
+      "You took an MAOI antidepressant in the last 2 weeks",
+      "You have bipolar disorder (episodes of mania)",
+      "You have epilepsy, diabetes or an overactive thyroid: tell your doctor first"
+    ],
+    "bf": "Only small amounts pass into breast milk, and it can usually be used while breastfeeding if your doctor agrees. Watch the baby for unusual sleepiness.",
+    "ix": [
+      "MAOI antidepressants: dangerous together; do not combine",
+      "Tramadol: higher risk of fits and serotonin syndrome (fever, shaking, agitation)",
+      "Fluoxetine and some other antidepressants: raise the amitriptyline level; the dose may need changing",
+      "Alcohol, sleeping pills and other drowsy medicines: much more sleepiness"
+    ],
+    "missed": "If you forget your bedtime dose, do not take it the next morning. Skip it and take the next dose at the usual time. Never take two doses at once.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it a sleeping pill?",
+        "a": "No. It is an antidepressant that also causes sleepiness. Take it only for the reason your doctor prescribed it."
+      },
+      {
+        "q": "My doctor gave it for pain. Does that mean I have depression?",
+        "a": "No. At low doses it calms nerve pain signals and helps prevent migraine. This is a common, separate use."
+      }
+    ],
+    "rel": ["pregabalin", "gabapentin", "flunarizine", "propranolol"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "sertraline": {
+    "name": "Sertraline",
+    "what": "An antidepressant (SSRI). It treats depression, anxiety, panic disorder and obsessive-compulsive disorder (OCD).",
+    "take": [
+      "Take it once a day at the same time, morning or evening.",
+      "You can take it with or without food.",
+      "It takes a few weeks to work. Keep taking it even if you feel no change at first.",
+      "Do not stop suddenly. Your doctor will lower the dose slowly when it is time to stop."
+    ],
+    "se": [
+      "Feeling sick (nausea) or diarrhoea",
+      "Headache",
+      "Trouble sleeping, or feeling sleepy",
+      "Dizziness",
+      "Sweating",
+      "Less interest in sex or delayed climax"
+    ],
+    "serious": [
+      "Thoughts of harming or killing yourself: get help at once, tell someone close and go to a doctor or hospital",
+      "High temperature, shaking or jerking, fast heartbeat and confusion (serotonin syndrome)",
+      "Black stools, vomiting blood, or unusual bleeding or bruising",
+      "Confusion, severe weakness or fits, especially in older people (low sodium)",
+      "Face, lip or tongue swelling or trouble breathing (allergy)"
+    ],
+    "avoid": [
+      "You took an MAOI antidepressant in the last 2 weeks",
+      "You have epilepsy",
+      "You have bipolar disorder (episodes of mania)",
+      "You have a bleeding problem or glaucoma: tell your doctor first"
+    ],
+    "bf": "Only very small amounts pass into breast milk. It is one of the antidepressants doctors often prefer while breastfeeding; ask your doctor.",
+    "ix": [
+      "MAOI antidepressants: dangerous together; do not combine",
+      "Tramadol, triptans and other antidepressants: risk of serotonin syndrome (fever, shaking, agitation)",
+      "Aspirin, NSAID painkillers, warfarin or clopidogrel: higher bleeding risk",
+      "Alcohol: best avoided; it can worsen low mood and drowsiness"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it addictive, like a sleeping pill?",
+        "a": "No, it is not habit-forming. But stopping suddenly can cause dizziness, irritability or electric-shock feelings, so stop only with your doctor."
+      },
+      {
+        "q": "How long will I need to take it?",
+        "a": "Usually for at least 6 months after you feel better, to stop the illness coming back. Your doctor will decide with you."
+      }
+    ],
+    "rel": ["escitalopram", "fluoxetine", "amitriptyline"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  },
+  "escitalopram": {
+    "name": "Escitalopram",
+    "what": "An antidepressant (SSRI). It treats depression, anxiety and panic disorder.",
+    "take": [
+      "Take it once a day at the same time, morning or evening.",
+      "You can take it with or without food. Swallow it with water.",
+      "It takes a few weeks to work. Keep taking it even if you feel no change at first.",
+      "Do not stop suddenly. Your doctor will lower the dose slowly when it is time to stop."
+    ],
+    "se": [
+      "Feeling sick (nausea)",
+      "Headache",
+      "Trouble sleeping, or feeling sleepy",
+      "Sweating",
+      "Feeling restless or anxious at first",
+      "Less interest in sex or delayed climax"
+    ],
+    "serious": [
+      "Thoughts of harming or killing yourself: get help at once, tell someone close and go to a doctor or hospital",
+      "Fainting, or a fast or uneven heartbeat",
+      "High temperature, shaking or jerking, fast heartbeat and confusion (serotonin syndrome)",
+      "Black stools, vomiting blood, or unusual bleeding or bruising",
+      "Face, lip or tongue swelling or trouble breathing (allergy)"
+    ],
+    "avoid": [
+      "You took an MAOI antidepressant in the last 2 weeks",
+      "You were born with, or have been told you have, a long QT heart rhythm",
+      "You have epilepsy or bipolar disorder (episodes of mania)",
+      "You have a bleeding problem or glaucoma: tell your doctor first"
+    ],
+    "bf": "Small amounts pass into breast milk. It is often considered acceptable, but ask your doctor and watch the baby for sleepiness or poor feeding.",
+    "ix": [
+      "MAOI antidepressants: dangerous together; do not combine",
+      "Other medicines that affect heart rhythm (QT prolongation), such as some antibiotics and antipsychotics: tell your doctor",
+      "Tramadol, triptans and other antidepressants: risk of serotonin syndrome (fever, shaking, agitation)",
+      "Aspirin, NSAID painkillers, warfarin or clopidogrel: higher bleeding risk"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it addictive, like a sleeping pill?",
+        "a": "No, it is not habit-forming. But stopping suddenly can cause dizziness, irritability or electric-shock feelings, so stop only with your doctor."
+      },
+      {
+        "q": "Can I take it with paracetamol?",
+        "a": "Yes, paracetamol is fine with it. Ask before taking NSAID painkillers such as ibuprofen regularly."
+      }
+    ],
+    "rel": ["sertraline", "fluoxetine", "clonazepam"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  },
+  "fluoxetine": {
+    "name": "Fluoxetine",
+    "what": "An antidepressant (SSRI). It treats depression, obsessive-compulsive disorder (OCD) and bulimia.",
+    "take": [
+      "Take it once a day, usually in the morning, as it can disturb sleep.",
+      "You can take it with or without food. Swallow the capsule whole with water.",
+      "It takes a few weeks to work. Keep taking it even if you feel no change at first.",
+      "Do not stop on your own. Talk to your doctor before stopping."
+    ],
+    "se": [
+      "Feeling sick (nausea) or diarrhoea",
+      "Headache",
+      "Trouble sleeping",
+      "Feeling tired, restless or anxious",
+      "Less appetite",
+      "Less interest in sex or delayed climax"
+    ],
+    "serious": [
+      "Thoughts of harming or killing yourself: get help at once, tell someone close and go to a doctor or hospital",
+      "High temperature, shaking or jerking, fast heartbeat and confusion (serotonin syndrome)",
+      "Black stools, vomiting blood, or unusual bleeding or bruising",
+      "A rash with fever or swollen joints, or face and lip swelling (allergy)",
+      "Fits (seizures)"
+    ],
+    "avoid": [
+      "You took an MAOI antidepressant in the last 2 weeks",
+      "You have epilepsy",
+      "You have bipolar disorder (episodes of mania)",
+      "You have diabetes, a heart rhythm problem or a bleeding problem: tell your doctor first"
+    ],
+    "bf": "It passes into breast milk more than some other antidepressants, so doctors often prefer a different one while breastfeeding. Ask your doctor, and do not stop it on your own.",
+    "ix": [
+      "MAOI antidepressants: dangerous together; after stopping fluoxetine, wait at least 5 weeks before starting one",
+      "Tramadol, triptans and other antidepressants: risk of serotonin syndrome (fever, shaking, agitation)",
+      "Aspirin, NSAID painkillers, warfarin or clopidogrel: higher bleeding risk",
+      "Tamoxifen: fluoxetine can make it work less well",
+      "Many other medicines: it stays in the body for weeks, so tell every doctor you take it"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it addictive, like a sleeping pill?",
+        "a": "No, it is not habit-forming. It leaves the body slowly, but you should still stop only with your doctor's advice."
+      },
+      {
+        "q": "Can I take it with paracetamol?",
+        "a": "Yes, paracetamol is fine with it. Ask before taking NSAID painkillers such as ibuprofen regularly."
+      }
+    ],
+    "rel": ["sertraline", "escitalopram", "amitriptyline"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  },
+  "clonazepam": {
+    "name": "Clonazepam",
+    "what": "A calming medicine (benzodiazepine). It treats panic disorder and some types of epilepsy.",
+    "take": [
+      "Take it exactly as prescribed; do not take extra.",
+      "You can take it with or without food.",
+      "For panic it is usually meant for a short time only.",
+      "Do not stop suddenly, as this can cause withdrawal or fits. Your doctor will lower the dose slowly."
+    ],
+    "se": [
+      "Sleepiness and tiredness",
+      "Dizziness",
+      "Feeling unsteady or clumsy",
+      "Poor memory or concentration",
+      "Low mood"
+    ],
+    "serious": [
+      "Very slow or shallow breathing, or being very hard to wake: get emergency help",
+      "Agitation, aggression, confusion or strange behaviour",
+      "Thoughts of harming yourself: get help at once",
+      "Face, lip or tongue swelling or trouble breathing (allergy)"
+    ],
+    "avoid": [
+      "You have serious breathing problems or sleep apnoea (stopping breathing in sleep)",
+      "You have myasthenia gravis (severe muscle weakness)",
+      "You have ever been dependent on alcohol or drugs",
+      "You have depression: tell your doctor first",
+      "You are older: falls are more likely"
+    ],
+    "bf": "It passes into breast milk and can make the baby sleepy or feed poorly. It is usually avoided if possible; ask your doctor, and do not stop it suddenly on your own.",
+    "ix": [
+      "Opioid painkillers such as tramadol or codeine: breathing can slow dangerously",
+      "Alcohol, sleeping pills, drowsy antihistamines, gabapentin or pregabalin: much more sleepiness and slow breathing",
+      "Carbamazepine and some other anti-seizure medicines: can change the clonazepam level"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it a sleeping pill?",
+        "a": "It belongs to the same family as many sleeping pills and causes sleepiness. It is not meant for long-term use just to sleep."
+      },
+      {
+        "q": "Can I become dependent on it?",
+        "a": "Yes, with regular use for more than a few weeks. Take it only as prescribed, and stop slowly with your doctor."
+      }
+    ],
+    "rel": ["diazepam", "escitalopram", "sertraline", "pregabalin"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "diazepam": {
+    "name": "Diazepam",
+    "what": "A calming medicine (benzodiazepine). It is used for a short time for severe anxiety and to relax muscle spasms.",
+    "take": [
+      "Take it exactly as prescribed, usually for a short time only.",
+      "You can take it with or without food. Swallow it with water.",
+      "After regular use, do not stop suddenly. Your doctor will lower the dose slowly."
+    ],
+    "se": [
+      "Sleepiness and tiredness",
+      "Feeling unsteady or clumsy",
+      "Muscle weakness",
+      "Poor memory or confusion, especially in older people",
+      "Dizziness"
+    ],
+    "serious": [
+      "Very slow or shallow breathing, or being very hard to wake: get emergency help",
+      "Agitation, aggression, confusion or strange behaviour",
+      "Thoughts of harming yourself: get help at once",
+      "Face, lip or tongue swelling or trouble breathing (allergy)"
+    ],
+    "avoid": [
+      "You have serious breathing problems or sleep apnoea (stopping breathing in sleep)",
+      "You have myasthenia gravis (severe muscle weakness)",
+      "You have ever been dependent on alcohol or drugs",
+      "You have depression: tell your doctor first",
+      "You are older: falls are more likely"
+    ],
+    "bf": "It passes into breast milk and can build up in the baby, causing sleepiness and poor feeding. It is usually avoided; ask your doctor.",
+    "ix": [
+      "Opioid painkillers such as tramadol or codeine: breathing can slow dangerously",
+      "Alcohol, sleeping pills, drowsy antihistamines, gabapentin or pregabalin: much more sleepiness and slow breathing"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it a sleeping pill?",
+        "a": "It causes sleepiness and is in the same family as many sleeping pills. It is not meant for long-term use just to sleep."
+      },
+      {
+        "q": "Can I become dependent on it?",
+        "a": "Yes, even after a few weeks of regular use. Take it only as prescribed, and stop slowly with your doctor."
+      }
+    ],
+    "rel": ["clonazepam", "pregabalin"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "olanzapine": {
+    "name": "Olanzapine",
+    "what": "An antipsychotic medicine. It treats schizophrenia and bipolar disorder, and helps keep the mind steady.",
+    "take": [
+      "Take it once a day at the same time; many people take it in the evening as it causes sleepiness.",
+      "You can take it with or without food. A melt-in-the-mouth tablet goes on the tongue to dissolve.",
+      "Your doctor will check your weight, blood sugar and cholesterol from time to time.",
+      "Do not stop on your own, even if you feel well. Talk to your doctor first."
+    ],
+    "se": [
+      "Sleepiness",
+      "More appetite and weight gain",
+      "Dizziness when standing up",
+      "Dry mouth",
+      "Constipation",
+      "Swollen ankles"
+    ],
+    "serious": [
+      "High fever, stiff muscles, sweating and confusion (neuroleptic malignant syndrome): get emergency help",
+      "Twitching or movements of the face, tongue or body that you cannot control",
+      "Great thirst and passing a lot of urine (high blood sugar)",
+      "A painful, swollen leg, chest pain or sudden breathlessness (blood clot)",
+      "Fits (seizures) or fainting"
+    ],
+    "avoid": [
+      "You have narrow-angle glaucoma",
+      "You have diabetes, or heart disease or a past stroke: tell your doctor first",
+      "You have epilepsy, Parkinson's disease or an enlarged prostate: tell your doctor first"
+    ],
+    "bf": "Small amounts pass into breast milk. Ask your doctor; if it is used, watch the baby for sleepiness or poor feeding.",
+    "ix": [
+      "Alcohol and other drowsy medicines: much more sleepiness and dizziness",
+      "Carbamazepine: lowers the olanzapine level; the dose may need changing",
+      "Smoking: lowers the olanzapine level; tell your doctor if you start or stop smoking",
+      "Parkinson's medicines (levodopa): each can weaken the other"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it a sleeping pill?",
+        "a": "No. It treats illnesses like schizophrenia and bipolar disorder. Sleepiness is a side effect."
+      },
+      {
+        "q": "How long will I need to take it?",
+        "a": "Often for a long time, to stop symptoms coming back. Your doctor will decide with you."
+      }
+    ],
+    "rel": ["valproate", "carbamazepine", "clonazepam"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "gabapentin": {
+    "name": "Gabapentin",
+    "what": "A medicine for nerve pain and epilepsy (gabapentinoid). It calms overactive nerve signals.",
+    "take": [
+      "You can take it with or without food. Swallow it with water.",
+      "The dose is raised slowly over days. Spread the doses through the day.",
+      "If you take an antacid, take gabapentin at least 2 hours after it.",
+      "Do not stop suddenly. Your doctor will lower the dose slowly."
+    ],
+    "se": [
+      "Sleepiness and tiredness",
+      "Dizziness",
+      "Feeling unsteady",
+      "Swollen hands, feet or ankles",
+      "Weight gain",
+      "Blurred vision"
+    ],
+    "serious": [
+      "Very slow or shallow breathing, or being very hard to wake: get emergency help",
+      "Thoughts of harming yourself: get help at once",
+      "A rash with fever and swollen glands, or face and lip swelling (allergy)"
+    ],
+    "avoid": [
+      "You have ever been dependent on alcohol or drugs",
+      "You have lung disease or breathing problems: tell your doctor first",
+      "You are older: dizziness and falls are more likely"
+    ],
+    "bf": "It passes into breast milk. Ask your doctor; if it is used, watch the baby for sleepiness or poor feeding.",
+    "ix": [
+      "Opioid painkillers such as tramadol or morphine: breathing can slow dangerously",
+      "Alcohol, sleeping pills and other drowsy medicines: much more sleepiness",
+      "Antacids: less gabapentin is absorbed; take gabapentin at least 2 hours after the antacid"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Does it work for ordinary pain like headache?",
+        "a": "No. It is for nerve pain, such as burning, shooting or tingling pain. It does not help ordinary aches."
+      },
+      {
+        "q": "Is it a sleeping pill?",
+        "a": "No, though it can make you sleepy. It treats nerve pain and fits."
+      }
+    ],
+    "rel": ["pregabalin", "amitriptyline", "carbamazepine", "levetiracetam"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "pregabalin": {
+    "name": "Pregabalin",
+    "what": "A medicine for nerve pain, anxiety and epilepsy (gabapentinoid). It calms overactive nerve signals.",
+    "take": [
+      "You can take it with or without food. Swallow it with water.",
+      "The dose is raised slowly. Take it at the same times each day.",
+      "Do not stop suddenly. Your doctor will lower the dose slowly over at least a week."
+    ],
+    "se": [
+      "Sleepiness and dizziness",
+      "Blurred vision",
+      "More appetite and weight gain",
+      "Dry mouth or constipation",
+      "Swollen hands, feet or ankles",
+      "Poor balance or concentration"
+    ],
+    "serious": [
+      "Very slow or shallow breathing, or being very hard to wake: get emergency help",
+      "Face, lip or tongue swelling or trouble breathing (allergy)",
+      "Thoughts of harming yourself: get help at once",
+      "Blistering or peeling skin"
+    ],
+    "avoid": [
+      "You have ever been dependent on alcohol or drugs",
+      "You have heart failure: tell your doctor first",
+      "You have lung disease or breathing problems: tell your doctor first",
+      "You are older: dizziness and falls are more likely"
+    ],
+    "bf": "It passes into breast milk and is usually not recommended while breastfeeding. Ask your doctor.",
+    "ix": [
+      "Opioid painkillers such as tramadol or morphine: breathing can slow dangerously",
+      "Alcohol, sleeping pills and other drowsy medicines: much more sleepiness"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it a sleeping pill?",
+        "a": "No, though it often makes people sleepy. It treats nerve pain, anxiety and fits."
+      },
+      {
+        "q": "Can it be habit-forming?",
+        "a": "Yes, some people misuse it. Take only the amount prescribed, and never share it."
+      }
+    ],
+    "rel": ["gabapentin", "amitriptyline", "escitalopram"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "flunarizine": {
+    "name": "Flunarizine",
+    "what": "A calcium channel blocker that acts on the brain. It helps prevent migraine attacks and treats some kinds of vertigo (spinning dizziness).",
+    "take": [
+      "Take it once a day at night, as it makes you sleepy.",
+      "For migraine, it prevents attacks; it does not stop an attack that has already started.",
+      "Your doctor will usually review it after about 2 months."
+    ],
+    "se": [
+      "Sleepiness and tiredness",
+      "More appetite and weight gain",
+      "Stomach discomfort or feeling sick",
+      "Low mood"
+    ],
+    "serious": [
+      "Shaking, stiffness or slow movements (like Parkinson's)",
+      "Movements of the face, mouth or body that you cannot control",
+      "Very low mood or thoughts of harming yourself: get help at once"
+    ],
+    "avoid": [
+      "You have, or have ever had, depression",
+      "You have Parkinson's disease or another movement disorder",
+      "You are older: movement side effects are more likely"
+    ],
+    "bf": "It is not recommended while breastfeeding. Ask your doctor.",
+    "ix": [
+      "Alcohol, sleeping pills and other drowsy medicines: much more sleepiness"
+    ],
+    "missed": "If you forget your night-time dose, do not take it the next morning. Skip it and take the next dose at the usual time. Never take two doses at once.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Can I take it during a migraine attack?",
+        "a": "No. It is taken every day to make attacks less frequent. For an attack, use the pain medicine your doctor advised."
+      }
+    ],
+    "rel": ["amitriptyline", "propranolol", "betahistine"],
+    "src": ["smpc"]
+  },
+  "betahistine": {
+    "name": "Betahistine",
+    "what": "An anti-vertigo medicine. It treats Ménière's disease: spinning dizziness, ringing in the ears and hearing loss.",
+    "take": [
+      "Take it with or after food; this reduces stomach upset.",
+      "Spread the doses through the day.",
+      "It may take some weeks to see the full benefit."
+    ],
+    "se": [
+      "Feeling sick (nausea)",
+      "Indigestion or stomach discomfort",
+      "Headache"
+    ],
+    "serious": [
+      "Face, lip or tongue swelling, a widespread rash or trouble breathing (allergy)"
+    ],
+    "avoid": [
+      "You have phaeochromocytoma (a rare adrenal gland tumour)",
+      "You have had a stomach ulcer or have asthma: tell your doctor first"
+    ],
+    "bf": "It is not known whether it passes into breast milk. Ask your doctor.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it a sleeping pill?",
+        "a": "No. It does not usually make you sleepy."
+      },
+      {
+        "q": "Does it work for any kind of dizziness?",
+        "a": "It is mainly for Ménière's disease. Other dizziness has other causes, so ask your doctor to check."
+      }
+    ],
+    "rel": ["flunarizine"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "valproate": {
+    "name": "Sodium Valproate",
+    "what": "An anti-seizure medicine (antiepileptic). It treats epilepsy and also bipolar disorder.",
+    "take": [
+      "Take it with or after food.",
+      "Swallow coated or slow-release tablets whole; do not crush or chew them.",
+      "You will need blood tests, especially in the first months.",
+      "Do not stop suddenly, as fits can come back. Talk to your doctor first."
+    ],
+    "se": [
+      "Feeling sick or stomach pain",
+      "Diarrhoea",
+      "Shaking hands (tremor)",
+      "Weight gain",
+      "Thinning hair or hair loss",
+      "Sleepiness"
+    ],
+    "serious": [
+      "Yellow skin or eyes, repeated vomiting, or swelling of the legs or tummy (liver problem)",
+      "Severe stomach pain that spreads to the back (pancreatitis)",
+      "Unusual bruising or bleeding",
+      "Confusion, unusual sleepiness, or fits getting worse",
+      "Thoughts of harming yourself: get help at once"
+    ],
+    "avoid": [
+      "You have liver disease, or a close family member had serious liver problems",
+      "You have porphyria or a mitochondrial disorder (rare inherited conditions)",
+      "You have a urea cycle disorder (a rare inherited condition)",
+      "You have lupus or a bleeding problem: tell your doctor first"
+    ],
+    "bf": "Only small amounts pass into breast milk, and breastfeeding is usually possible. Ask your doctor, and watch the baby for yellow skin or unusual bruising. The pregnancy warning still applies: use reliable contraception.",
+    "ix": [
+      "Meropenem and similar antibiotics (carbapenems): the valproate level falls sharply and fits can return",
+      "Lamotrigine: valproate raises its level; doses must be adjusted (risk of serious rash)",
+      "Aspirin at painkiller doses: can raise the valproate level; ask your doctor first",
+      "Carbamazepine and other anti-seizure medicines: levels change; the doctor will adjust doses"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Will I need blood tests?",
+        "a": "Yes. Your doctor will check your liver and blood count, mostly in the first 6 months."
+      },
+      {
+        "q": "Can I take it with paracetamol?",
+        "a": "Yes, paracetamol is fine with it. Do not use aspirin as a painkiller without asking your doctor. If your doctor prescribed aspirin, keep taking it."
+      }
+    ],
+    "rel": ["carbamazepine", "levetiracetam", "olanzapine"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  },
+  "carbamazepine": {
+    "name": "Carbamazepine",
+    "what": "An anti-seizure medicine (antiepileptic). It treats epilepsy, trigeminal neuralgia (sharp face pain) and bipolar disorder.",
+    "take": [
+      "You can take it with or without food. Do not crush or chew slow-release tablets.",
+      "The dose is raised slowly to reduce side effects.",
+      "Avoid grapefruit and grapefruit juice; they raise the level.",
+      "Do not stop suddenly, as fits can come back. Talk to your doctor first."
+    ],
+    "se": [
+      "Dizziness and feeling unsteady",
+      "Sleepiness",
+      "Feeling sick or being sick",
+      "Double or blurred vision",
+      "Dry mouth",
+      "Itchy rash"
+    ],
+    "serious": [
+      "A rash with blisters, peeling skin, or sores in the mouth or eyes: stop and get help at once",
+      "Fever, sore throat, mouth ulcers or easy bruising (blood problem)",
+      "Yellow skin or eyes (liver problem)",
+      "Confusion, headache or more fits (low sodium)",
+      "Thoughts of harming yourself: get help at once"
+    ],
+    "avoid": [
+      "You have a heart conduction problem (heart block)",
+      "You have had bone marrow or serious blood problems",
+      "You have porphyria (a rare inherited condition)",
+      "You took an MAOI antidepressant in the last 2 weeks"
+    ],
+    "bf": "Small amounts pass into breast milk, and it is usually considered acceptable. Ask your doctor, and watch the baby for sleepiness, poor feeding or yellow skin.",
+    "ix": [
+      "Birth control pills and implants (and emergency pills): may not work; ask your doctor about a more reliable method",
+      "Warfarin: works less well; more blood tests are needed",
+      "Clarithromycin and erythromycin: raise the carbamazepine level (dizziness, double vision)",
+      "Other anti-seizure medicines, some antidepressants and HIV medicines: levels change; tell your doctor everything you take"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Why might a gene test be done first?",
+        "a": "Some people of Asian origin carry a gene (HLA-B*1502) that raises the risk of a severe skin reaction. The test checks this."
+      },
+      {
+        "q": "Is it a painkiller?",
+        "a": "Not an ordinary one. It eases the nerve pain of trigeminal neuralgia, but does not help headache or body aches."
+      }
+    ],
+    "rel": ["valproate", "levetiracetam", "gabapentin"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  },
+  "levetiracetam": {
+    "name": "Levetiracetam",
+    "what": "An anti-seizure medicine (antiepileptic). It treats several types of epilepsy.",
+    "take": [
+      "Take it twice a day, about 12 hours apart.",
+      "You can take it with or without food. Swallow it with water.",
+      "Do not stop suddenly, as fits can come back. Talk to your doctor first."
+    ],
+    "se": [
+      "Sleepiness and tiredness",
+      "Headache",
+      "Dizziness",
+      "Feeling irritable, low or anxious",
+      "Less appetite",
+      "Cold-like symptoms (runny nose, sore throat)"
+    ],
+    "serious": [
+      "Thoughts of harming yourself: get help at once",
+      "Aggression, agitation or seeing or hearing things that are not there",
+      "A widespread rash, blisters or peeling skin",
+      "Fits becoming more frequent or more severe"
+    ],
+    "avoid": [
+      "You have had depression, other mental health problems or thoughts of suicide: tell your doctor first",
+      "You are allergic to levetiracetam"
+    ],
+    "bf": "It passes into breast milk but is often considered acceptable. Ask your doctor, and watch the baby for sleepiness or poor feeding.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Does it interact with many medicines?",
+        "a": "It has few important interactions compared with other anti-seizure medicines. Still, tell your doctor everything you take."
+      }
+    ],
+    "rel": ["valproate", "carbamazepine", "clonazepam"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  }
+}

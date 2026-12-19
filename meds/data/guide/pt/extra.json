@@ -1,0 +1,275 @@
+{
+  "zinc": {
+    "name": "Sulfato de zinco",
+    "what": "Um suplemento mineral. Trata a deficiência de zinco e é dado a crianças com diarreia junto com SRO.",
+    "take": [
+      "Tome depois de comer para evitar mal-estar no estômago.",
+      "Se o comprimido for dispersível, dissolva-o primeiro em um pouco de água limpa.",
+      "Mantenha algumas horas de intervalo de ferro, cálcio e alguns antibióticos.",
+      "Para uma criança com diarreia, dê junto com SRO, e não no lugar do SRO. Pergunte a um médico, agente de saúde ou farmacêutico a dose para a criança."
+    ],
+    "se": [
+      "Enjoo ou vômito",
+      "Dor de estômago ou indigestão",
+      "Fezes moles",
+      "Dor de cabeça"
+    ],
+    "serious": [
+      "Sinais de alergia grave: inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar.",
+      "Uma criança com diarreia que não consegue beber, está muito sonolenta, tem sangue nas fezes ou está piorando: procure um médico na hora."
+    ],
+    "avoid": [
+      "Avise seu médico se você tem doença nos rins.",
+      "Não tome doses altas por meses sem orientação: pode reduzir o cobre no corpo."
+    ],
+    "bf": "O zinco é uma parte normal do leite materno. Pergunte ao seu médico antes de tomar doses de tratamento durante a amamentação.",
+    "ix": [
+      "Antibióticos tetraciclinas ou quinolonas (por exemplo doxiciclina, ciprofloxacino): o zinco impede que funcionem bem. Mantenha algumas horas de intervalo; pergunte ao seu farmacêutico qual o intervalo.",
+      "Comprimidos de ferro ou de cálcio: reduzem a absorção do zinco. Tome em outro horário do dia."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Por que o zinco é dado com SRO na diarreia das crianças?",
+        "a": "O zinco torna a diarreia mais curta e mais leve. Também reduz a chance de diarreia nos 2 a 3 meses seguintes. O SRO repõe a água perdida; o zinco não."
+      },
+      {
+        "q": "O zinco é um antibiótico?",
+        "a": "Não. É um mineral. Não mata germes."
+      }
+    ]
+  },
+  "levonorgestrel": {
+    "name": "Levonorgestrel (pílula de emergência)",
+    "what": "Uma pílula anticoncepcional de emergência. Ajuda a prevenir a gravidez depois de sexo sem proteção, ou quando a camisinha rompe ou pílulas são esquecidas.",
+    "take": [
+      "Tome o mais rápido possível. Quanto antes tomar, melhor funciona.",
+      "Deve ser tomada em até 72 horas depois do sexo sem proteção.",
+      "Engula com água, com ou sem alimentos. Pode ser tomada em qualquer dia do seu ciclo.",
+      "Use camisinha até a próxima menstruação. Sua próxima menstruação pode vir um pouco antes ou depois."
+    ],
+    "se": [
+      "Enjoo",
+      "Dor na parte baixa do estômago",
+      "Dor de cabeça, cansaço ou tontura",
+      "Mamas sensíveis",
+      "Pequenos sangramentos ou alteração na próxima menstruação"
+    ],
+    "serious": [
+      "Dor intensa na parte baixa do estômago, principalmente se a menstruação estiver atrasada (possível gravidez fora do útero, gravidez ectópica).",
+      "Sinais de alergia grave: inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar."
+    ],
+    "avoid": [
+      "Você já está grávida: não vai funcionar.",
+      "Avise o farmacêutico se você tem doença grave no fígado.",
+      "Avise o farmacêutico se você tem uma doença do intestino que impede a absorção de remédios (por exemplo, doença de Crohn grave).",
+      "Avise o farmacêutico se você já teve uma gravidez ectópica ou uma infecção nas trompas.",
+      "Se você pesa mais de 70 kg ou tem IMC acima de 26, pode funcionar pior. Pergunte a um farmacêutico ou médico: pode ser preciso uma dose dupla ou um DIU de cobre."
+    ],
+    "bf": "Pode ser usada durante a amamentação. Uma pequena quantidade passa para o leite. A bula sugere amamentar logo antes de tomar e depois esperar 8 horas; pergunte ao seu farmacêutico.",
+    "ix": [
+      "Rifampicina, carbamazepina, fenitoína, alguns remédios para HIV ou erva-de-são-joão (agora ou nas últimas 4 semanas): a pílula pode não funcionar. É preciso uma dose dupla ou um DIU de cobre; pergunte a um farmacêutico ou médico."
+    ],
+    "missed": "Você toma uma vez, então não existe dose esquecida. Se vomitar em até 3 horas depois de tomar, você precisa de outra dose: pergunte a um farmacêutico ou médico imediatamente.",
+    "store": null,
+    "faq": [
+      {
+        "q": "É uma pílula abortiva?",
+        "a": "Não. Age principalmente atrasando a liberação de um óvulo. Não interrompe uma gravidez que já começou."
+      },
+      {
+        "q": "Posso usar como meu anticoncepcional regular?",
+        "a": "Não. É só para emergências. Funciona pior que os métodos regulares. Pergunte a um médico ou profissional de planejamento familiar sobre um método regular."
+      }
+    ]
+  },
+  "ethinylestradiol-levonorgestrel": {
+    "name": "Etinilestradiol + levonorgestrel (pílula combinada)",
+    "what": "Uma pílula anticoncepcional combinada com dois hormônios. Previne a gravidez quando tomada todos os dias.",
+    "take": [
+      "Tome uma pílula sempre no mesmo horário, na ordem indicada na cartela.",
+      "Se começar no primeiro dia da menstruação, você está protegida imediatamente. Se começar em outro dia, use camisinha nos primeiros 7 dias.",
+      "Pode ser tomada com ou sem alimentos.",
+      "Se vomitar em até 3 horas depois de uma pílula, tome outra pílula ativa. Diarreia muito forte por mais de um dia conta como pílulas esquecidas."
+    ],
+    "se": [
+      "Pequenos sangramentos ou sangramento entre as menstruações nos primeiros meses",
+      "Enjoo",
+      "Dor de cabeça",
+      "Mamas doloridas ou sensíveis",
+      "Mudanças de humor",
+      "Alteração de peso"
+    ],
+    "serious": [
+      "Perna dolorida e inchada, dor no peito, falta de ar repentina ou tosse com sangue (possível coágulo de sangue).",
+      "Dor de cabeça intensa e repentina, fraqueza de um lado do corpo, ou dificuldade para ver ou falar (possível AVC).",
+      "Pele ou olhos amarelados.",
+      "Uma primeira enxaqueca com luzes piscando ou linhas em zigue-zague (aura)."
+    ],
+    "avoid": [
+      "Câncer de mama agora ou no passado.",
+      "Doença grave no fígado ou tumor no fígado.",
+      "Diabetes com dano nos olhos, nos rins ou nos nervos.",
+      "Bebê nascido nas últimas 6 semanas (pergunte sobre um método mais seguro), ou uma cirurgia grande ou muito tempo sem conseguir se mover.",
+      "Obesidade importante: pergunte ao seu médico se esta pílula é adequada para você."
+    ],
+    "bf": "Não é recomendada nas primeiras 6 semanas depois do parto se você está amamentando. Pode reduzir a produção de leite. Um método só com progestogênio muitas vezes é melhor; pergunte ao seu médico.",
+    "ix": [
+      "Rifampicina, carbamazepina, fenitoína, alguns remédios para HIV ou erva-de-são-joão: a pílula pode falhar, e por 4 semanas depois de parar de tomá-los. Pergunte ao seu médico sobre outro método.",
+      "Lamotrigina (para epilepsia): a pílula reduz o nível dela. Seu médico pode precisar mudar a dose."
+    ],
+    "missed": "Leia a bula na sua cartela e pergunte a um farmacêutico se tiver dúvida. Esquecer uma pílula de ferro ou inativa (sem hormônio) não importa, mas começar com atraso as pílulas ativas da cartela seguinte conta como pílulas esquecidas. Esqueceu 1 pílula ativa (ou começou a cartela com 1 dia de atraso): tome assim que lembrar, mesmo que sejam 2 pílulas no mesmo dia, e depois continue normalmente. Você continua protegida se tomou as outras pílulas corretamente. Esqueceu 2 ou mais pílulas ativas (ou começou a cartela com 2 ou mais dias de atraso): tome agora a última pílula esquecida (deixe as anteriores) e continue normalmente. Use camisinha ou evite sexo até ter tomado 7 pílulas ativas seguidas. Se isso aconteceu na primeira semana da cartela e você teve sexo na semana de pausa (ou na semana das pílulas de ferro ou inativas) ou nessa primeira semana, você pode precisar de anticoncepção de emergência: pergunte a um farmacêutico ou médico. Se aconteceu na última semana de pílulas ativas, termine as pílulas ativas e depois comece a próxima cartela no dia seguinte, sem pausa e sem pílulas de ferro ou inativas.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Os antibióticos impedem a pílula de funcionar?",
+        "a": "A maioria dos antibióticos comuns, não. A rifampicina e a rifabutina, sim. Vômito ou diarreia muito forte também podem impedir que ela funcione."
+      },
+      {
+        "q": "Vai afetar minha chance de ter um bebê mais tarde?",
+        "a": "Não. Sua fertilidade volta logo depois que você para a pílula."
+      }
+    ]
+  },
+  "norethisterone": {
+    "name": "Noretisterona",
+    "what": "Um remédio hormonal (progestogênio). É usado para atrasar a menstruação e para tratar menstruação intensa.",
+    "take": [
+      "Engula com água, com ou sem alimentos.",
+      "Distribua as doses de forma uniforme ao longo do dia.",
+      "Para atrasar a menstruação, comece antes de ela estar prevista. A menstruação geralmente vem alguns dias depois do último comprimido.",
+      "Não é um anticoncepcional: use camisinha se você pode engravidar."
+    ],
+    "se": [
+      "Pequenos sangramentos ou sangramento",
+      "Dor de cabeça",
+      "Enjoo",
+      "Mamas doloridas",
+      "Barriga inchada ou retenção de líquido"
+    ],
+    "serious": [
+      "Perna dolorida e inchada, dor no peito ou falta de ar repentina (possível coágulo de sangue).",
+      "Dor de cabeça intensa e repentina, enxaqueca pela primeira vez, ou perda repentina da visão.",
+      "Pele ou olhos amarelados."
+    ],
+    "avoid": [
+      "Você está ou pode estar grávida.",
+      "Sangramento pela vagina que um médico ainda não investigou.",
+      "Doença grave no fígado, tumor no fígado, ou pele amarelada (icterícia) ou coceira intensa em uma gravidez anterior.",
+      "Avise seu médico se você tem enxaqueca, epilepsia, diabetes, ou problemas no coração ou nos rins."
+    ],
+    "bf": "Doses altas podem reduzir a produção de leite. Pergunte ao seu médico antes de usar durante a amamentação.",
+    "ix": [
+      "Rifampicina, carbamazepina, fenitoína ou erva-de-são-joão: podem fazê-la funcionar pior. Avise seu médico."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Posso usar para atrasar minha menstruação em um casamento, viagem ou Hajj?",
+        "a": "Sim, é um uso comum. Pergunte antes a um médico, principalmente se quiser atrasar por muito tempo."
+      },
+      {
+        "q": "Impede que eu engravide?",
+        "a": "Não. Não é um anticoncepcional. Use camisinha se você pode engravidar."
+      }
+    ]
+  },
+  "nifedipine": {
+    "name": "Nifedipino",
+    "what": "Um remédio para pressão (bloqueador dos canais de cálcio). A forma de ação prolongada trata pressão alta e previne a dor no peito da angina.",
+    "take": [
+      "Engula o comprimido inteiro com água. Não triture, não mastigue nem parta.",
+      "Tome sempre no mesmo horário.",
+      "Evite toranja e suco de toranja.",
+      "Levante-se devagar se sentir tontura. Converse com seu médico antes de parar."
+    ],
+    "se": [
+      "Dor de cabeça",
+      "Rubor ou sensação de calor",
+      "Tornozelos inchados",
+      "Tontura",
+      "Prisão de ventre",
+      "Sensação de fraqueza ou mal-estar"
+    ],
+    "serious": [
+      "Dor no peito que começa ou piora logo depois que você começa a tomar.",
+      "Desmaio ou pressão muito baixa.",
+      "Sinais de alergia grave: inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar."
+    ],
+    "avoid": [
+      "Infarto no último mês, ou dor no peito que surge em repouso ou está piorando (angina instável).",
+      "Estreitamento grave da válvula do coração (estenose aórtica) ou choque.",
+      "Avise seu médico se você tem insuficiência cardíaca, doença no fígado ou pressão baixa.",
+      "Avise seu médico se você já teve intestino obstruído ou estreitado (alguns comprimidos de ação prolongada não são adequados)."
+    ],
+    "bf": "Só uma quantidade muito pequena passa para o leite materno, e os médicos muitas vezes usam durante a amamentação. Avise seu médico.",
+    "ix": [
+      "Rifampicina: faz o nifedipino deixar de funcionar. Não devem ser tomados juntos.",
+      "Carbamazepina ou fenitoína: podem fazê-lo funcionar pior.",
+      "Claritromicina, alguns antifúngicos (por exemplo itraconazol) ou alguns remédios para HIV: podem aumentar o nível dele e baixar demais a pressão."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Posso morder uma cápsula ou colocá-la debaixo da língua quando minha pressão está alta?",
+        "a": "Não. Isso pode baixar a pressão rápido demais e causar um AVC ou infarto. Só engula o comprimido de ação prolongada como foi receitado. Pressão muito alta precisa de um médico."
+      },
+      {
+        "q": "Vi a casca de um comprimido nas fezes. É um problema?",
+        "a": "Alguns comprimidos de ação prolongada deixam uma casca vazia. Isso é normal; o remédio já foi liberado."
+      }
+    ]
+  },
+  "mirtazapine": {
+    "name": "Mirtazapina",
+    "what": "Um antidepressivo. É usado para tratar depressão.",
+    "take": [
+      "Tome na hora de dormir, com água, com ou sem alimentos.",
+      "Os comprimidos que se dissolvem na boca podem ser colocados sobre a língua para derreter.",
+      "Leva de 2 a 4 semanas para começar a fazer efeito. Continue tomando.",
+      "Não pare de repente. Converse com seu médico antes de parar; a dose é reduzida devagar."
+    ],
+    "se": [
+      "Sonolência",
+      "Mais fome e ganho de peso",
+      "Boca seca",
+      "Dor de cabeça",
+      "Tontura ou cansaço",
+      "Tornozelos inchados"
+    ],
+    "serious": [
+      "Pensamentos de se machucar ou de acabar com a própria vida.",
+      "Febre, dor de garganta ou feridas na boca (possível queda dos glóbulos brancos).",
+      "Febre alta, suor, tremores, confusão ou batimentos do coração rápidos (síndrome serotoninérgica).",
+      "Pele ou olhos amarelados, uma convulsão, ou erupção intensa na pele com bolhas."
+    ],
+    "avoid": [
+      "Você tomou um antidepressivo IMAO nas últimas 2 semanas.",
+      "Avise seu médico se você tem epilepsia, doença no fígado, nos rins ou no coração, ou pressão baixa.",
+      "Avise seu médico se você tem diabetes, glaucoma ou dificuldade para urinar.",
+      "Avise seu médico se você já teve mania ou transtorno bipolar."
+    ],
+    "bf": "Só pequenas quantidades passam para o leite materno, e às vezes é usada durante a amamentação. Pergunte ao seu médico e observe se o bebê fica com sonolência incomum.",
+    "ix": [
+      "Álcool, remédios para dormir, benzodiazepínicos (por exemplo clonazepam) ou analgésicos fortes: mais sonolência. Evite álcool.",
+      "Tramadol, outros antidepressivos ou linezolida: risco de síndrome serotoninérgica. Avise seu médico sobre todos os seus remédios.",
+      "Antidepressivos IMAO: não devem ser tomados juntos nem com menos de 2 semanas de intervalo.",
+      "Varfarina: o efeito pode aumentar. Seu INR pode precisar ser conferido."
+    ],
+    "missed": "Se esquecer a dose da hora de dormir, pule e tome a próxima dose no horário habitual. Nunca tome duas doses de uma vez.",
+    "store": null,
+    "faq": [
+      {
+        "q": "É um remédio para dormir?",
+        "a": "Não. É um antidepressivo. Dá sono em muita gente, por isso é tomado na hora de dormir. Não use só para dormir, a menos que um médico receite."
+      },
+      {
+        "q": "Causa dependência?",
+        "a": "Não causa dependência como os remédios para dormir. Mas parar de repente pode causar tontura, ansiedade ou enjoo, por isso a dose é reduzida devagar."
+      }
+    ]
+  }
+}

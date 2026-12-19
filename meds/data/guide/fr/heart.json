@@ -1,0 +1,696 @@
+{
+  "amlodipine": {
+    "name": "Amlodipine",
+    "what": "Un inhibiteur calcique qui détend et élargit les vaisseaux sanguins. Il traite l'hypertension (tension artérielle élevée) et prévient l'angine de poitrine (douleur dans la poitrine d'origine cardiaque).",
+    "take": [
+      "Prenez-le une fois par jour, à peu près à la même heure chaque jour.",
+      "Vous pouvez le prendre pendant ou en dehors des repas.",
+      "Il fait baisser la tension lentement ; l'effet complet peut demander quelques semaines.",
+      "Continuez à le prendre même quand vous vous sentez bien ; parlez-en à votre médecin avant de l'arrêter."
+    ],
+    "se": [
+      "Mal de tête",
+      "Chevilles ou pieds gonflés",
+      "Sensation de chaleur ou visage rouge (bouffées de chaleur)",
+      "Vertiges ou fatigue",
+      "Sensation de battements du cœur (palpitations)",
+      "Mal au ventre ou nausées"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer (allergie)",
+      "Douleur dans la poitrine nouvelle, plus forte ou plus longue que d'habitude",
+      "Évanouissement ou tension artérielle très basse",
+      "Peau ou yeux jaunes (problème de foie)"
+    ],
+    "avoid": [
+      "Tension artérielle très basse ou choc",
+      "Rétrécissement de la valve principale du cœur (sténose aortique sévère)",
+      "Douleur dans la poitrine qui survient au repos ou qui s'aggrave rapidement (angor instable)",
+      "Insuffisance cardiaque après une crise cardiaque récente : prévenez d'abord votre médecin"
+    ],
+    "bf": "Il passe dans le lait maternel en petites quantités et aucun problème n'a été signalé chez les bébés. Demandez conseil à votre médecin ; il est parfois utilisé pendant l'allaitement.",
+    "ix": [
+      "Simvastatine : la dose de simvastatine doit rester faible (risque plus élevé d'atteinte des muscles).",
+      "Clarithromycine et certains antifongiques (itraconazole, kétoconazole) : peuvent augmenter le taux d'amlodipine et faire trop baisser la tension."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Dois-je le prendre le matin ou le soir ?", "a": "L'un comme l'autre convient. Choisissez une heure et gardez-la tous les jours." },
+      { "q": "Puis-je le prendre avec du losartan ou d'autres médicaments contre la tension ?", "a": "Oui, les médecins l'associent souvent à d'autres médicaments contre la tension. Ne prenez que l'association prescrite par votre médecin." }
+    ]
+  },
+  "losartan": {
+    "name": "Losartan",
+    "what": "Un antagoniste des récepteurs de l'angiotensine (ARA II) qui détend les vaisseaux sanguins. Il traite l'hypertension (tension artérielle élevée) et l'insuffisance cardiaque, et protège les reins en cas de diabète.",
+    "take": [
+      "Prenez-le une fois par jour, à la même heure chaque jour, pendant ou en dehors des repas.",
+      "Les premières doses peuvent donner des vertiges ; levez-vous lentement.",
+      "La tension baisse en 3 à 6 semaines ; continuez à le prendre.",
+      "Votre médecin peut contrôler vos reins et votre potassium par des analyses de sang."
+    ],
+    "se": [
+      "Vertiges, surtout en se levant",
+      "Fatigue ou faiblesse",
+      "Potassium élevé dans le sang (découvert par des analyses de sang)",
+      "Tension artérielle basse, sensation de malaise"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres, de la langue ou de la gorge, ou difficulté à respirer",
+      "Évanouissement",
+      "Battements du cœur très irréguliers ou lents, ou faiblesse des muscles (potassium élevé possible)",
+      "Urines beaucoup moins abondantes que d'habitude"
+    ],
+    "avoid": [
+      "Grossesse ou projet de grossesse : prévenez immédiatement votre médecin",
+      "Diabète ou maladie des reins avec prise d'aliskirène en même temps",
+      "Rétrécissement des artères des deux reins (sténose de l'artère rénale)",
+      "Vomissements, diarrhée ou transpiration abondante : demandez conseil à votre médecin, car vous pourriez devoir le suspendre un court moment"
+    ],
+    "bf": "On ne sait pas s'il passe dans le lait maternel. Il n'est en général pas recommandé ; votre médecin peut choisir un autre médicament, surtout pour un nouveau-né ou un bébé prématuré.",
+    "ix": [
+      "Suppléments de potassium, substituts de sel, spironolactone : le potassium peut devenir trop élevé (hyperkaliémie).",
+      "Antidouleurs AINS (ibuprofène, diclofénac, naproxène) : effet moins fort sur la tension et risque d'atteinte des reins.",
+      "Lithium : le taux de lithium peut monter jusqu'à un niveau toxique.",
+      "Inhibiteurs de l'enzyme de conversion (IEC, ramipril) ou aliskirène en même temps : en général évités, risque plus élevé de problèmes de reins et de potassium élevé."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Provoque-t-il une toux sèche ?", "a": "La toux est beaucoup moins fréquente qu'avec les IEC comme le ramipril. Les médecins passent souvent à ce médicament pour cette raison." }
+    ]
+  },
+  "telmisartan": {
+    "name": "Telmisartan",
+    "what": "Un antagoniste des récepteurs de l'angiotensine (ARA II) qui détend les vaisseaux sanguins. Il traite l'hypertension (tension artérielle élevée) et diminue le risque de crise cardiaque et d'accident vasculaire cérébral (AVC) chez les personnes à haut risque.",
+    "take": [
+      "Prenez-le une fois par jour, à la même heure chaque jour, pendant ou en dehors des repas.",
+      "Avalez le comprimé avec de l'eau.",
+      "L'effet complet sur la tension demande en général 4 à 8 semaines.",
+      "Levez-vous lentement si vous avez des vertiges, surtout pendant les premières semaines."
+    ],
+    "se": [
+      "Vertiges",
+      "Mal de dos ou crampes musculaires",
+      "Mal au ventre, mauvaise digestion (dyspepsie) ou diarrhée",
+      "Tension artérielle basse, sensation de malaise",
+      "Potassium élevé dans le sang (découvert par des analyses de sang)"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres, de la langue ou de la gorge, ou difficulté à respirer",
+      "Évanouissement",
+      "Battements du cœur très irréguliers ou faiblesse des muscles (potassium élevé possible)",
+      "Peau ou yeux jaunes"
+    ],
+    "avoid": [
+      "Grossesse ou projet de grossesse : prévenez immédiatement votre médecin",
+      "Blocage de l'écoulement de la bile (obstruction des voies biliaires)",
+      "Diabète ou maladie des reins avec prise d'aliskirène en même temps",
+      "Rétrécissement des artères des reins (sténose de l'artère rénale) : prévenez d'abord votre médecin"
+    ],
+    "bf": "On ne dispose d'aucune information sur son utilisation pendant l'allaitement ; il n'est donc pas recommandé. Votre médecin peut choisir un autre médicament.",
+    "ix": [
+      "Suppléments de potassium, substituts de sel, spironolactone : le potassium peut devenir trop élevé (hyperkaliémie).",
+      "Antidouleurs AINS (ibuprofène, diclofénac) : effet moins fort et risque d'atteinte des reins.",
+      "Lithium : le taux de lithium peut monter jusqu'à un niveau toxique.",
+      "Digoxine : le taux de digoxine peut augmenter ; votre médecin peut le contrôler."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Est-ce la même chose que le losartan ?", "a": "Il fait partie du même groupe (ARA II) et agit de la même façon. Il reste plus longtemps dans le corps. Ne changez pas sans l'avis de votre médecin." }
+    ]
+  },
+  "olmesartan": {
+    "name": "Olmésartan",
+    "what": "Un antagoniste des récepteurs de l'angiotensine (ARA II) qui détend les vaisseaux sanguins. On l'utilise pour traiter l'hypertension (tension artérielle élevée).",
+    "take": [
+      "Prenez-le une fois par jour, à la même heure chaque jour, pendant ou en dehors des repas.",
+      "Avalez le comprimé avec de l'eau.",
+      "La tension baisse en 2 à 8 semaines environ ; continuez à le prendre.",
+      "Levez-vous lentement si vous avez des vertiges."
+    ],
+    "se": [
+      "Vertiges",
+      "Mal de tête",
+      "Fatigue",
+      "Mal au ventre, mauvaise digestion (dyspepsie), diarrhée ou nausées",
+      "Mal de dos",
+      "Jambes ou chevilles gonflées"
+    ],
+    "serious": [
+      "Diarrhée sévère et prolongée avec perte de poids (une réaction rare de l'intestin à l'olmésartan)",
+      "Gonflement du visage, des lèvres, de la langue ou de la gorge, ou difficulté à respirer",
+      "Évanouissement",
+      "Battements du cœur très irréguliers ou faiblesse des muscles (potassium élevé possible)"
+    ],
+    "avoid": [
+      "Grossesse ou projet de grossesse : prévenez immédiatement votre médecin",
+      "Blocage de l'écoulement de la bile (obstruction des voies biliaires)",
+      "Diabète ou maladie des reins avec prise d'aliskirène en même temps",
+      "Vomissements, diarrhée ou déshydratation : demandez d'abord conseil à votre médecin"
+    ],
+    "bf": "On ne sait pas s'il passe dans le lait maternel. Il n'est pas recommandé pendant l'allaitement ; demandez à votre médecin un autre médicament.",
+    "ix": [
+      "Suppléments de potassium, substituts de sel, spironolactone : le potassium peut devenir trop élevé (hyperkaliémie).",
+      "Antidouleurs AINS (ibuprofène, diclofénac) : effet moins fort et risque d'atteinte des reins.",
+      "Lithium : le taux de lithium peut monter jusqu'à un niveau toxique."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": []
+  },
+  "ramipril": {
+    "name": "Ramipril",
+    "what": "Un inhibiteur de l'enzyme de conversion (IEC) qui détend les vaisseaux sanguins. Il traite l'hypertension (tension artérielle élevée) et l'insuffisance cardiaque, et aide à prévenir la crise cardiaque et l'accident vasculaire cérébral (AVC).",
+    "take": [
+      "Prenez-le une fois par jour, à la même heure chaque jour, pendant ou en dehors des repas.",
+      "La première dose peut donner des vertiges ; votre médecin peut vous conseiller de la prendre au coucher.",
+      "Avalez les gélules ou les comprimés entiers avec de l'eau.",
+      "Votre médecin contrôlera vos reins et votre potassium par des analyses de sang."
+    ],
+    "se": [
+      "Toux sèche qui chatouille",
+      "Vertiges ou sensation de tête vide",
+      "Mal de tête",
+      "Fatigue",
+      "Maux d'estomac ou diarrhée",
+      "Éruption cutanée"
+    ],
+    "serious": [
+      "Gonflement du visage, des lèvres, de la langue ou de la gorge, ou difficulté à respirer (peut survenir même après des mois)",
+      "Peau ou yeux jaunes",
+      "Fièvre, mal de gorge ou ulcères dans la bouche qui ne passent pas (globules blancs bas)",
+      "Douleur intense au ventre qui irradie dans le dos (pancréatite)",
+      "Urines beaucoup moins abondantes que d'habitude"
+    ],
+    "avoid": [
+      "Gonflement du visage, des lèvres ou de la gorge dans le passé (angiœdème), quelle qu'en soit la cause",
+      "Prise de sacubitril avec valsartan : il doit y avoir un intervalle de 36 heures",
+      "Rétrécissement des artères des deux reins (sténose de l'artère rénale)",
+      "Diabète ou maladie des reins avec prise d'aliskirène en même temps",
+      "Vomissements, diarrhée ou déshydratation : demandez d'abord conseil à votre médecin"
+    ],
+    "bf": "On ne dispose d'aucune information sur le ramipril pendant l'allaitement. Les médecins préfèrent en général un IEC pour lequel on a plus de données, comme l'énalapril ; demandez conseil à votre médecin.",
+    "ix": [
+      "Sacubitril avec valsartan : jamais ensemble (risque élevé de gonflement grave, angiœdème).",
+      "Suppléments de potassium, substituts de sel, spironolactone : le potassium peut devenir trop élevé (hyperkaliémie).",
+      "Antidouleurs AINS (ibuprofène, diclofénac) : effet moins fort et risque d'atteinte des reins.",
+      "Lithium : le taux de lithium peut monter jusqu'à un niveau toxique.",
+      "Antagonistes des récepteurs de l'angiotensine (ARA II : losartan, telmisartan) en même temps : en général évités, risque plus élevé de problèmes de reins."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Un sirop contre la toux fera-t-il disparaître la toux ?", "a": "En général non. Si la toux vous gêne, dites-le à votre médecin ; il pourra vous faire passer à un ARA II comme le losartan." }
+    ]
+  },
+  "bisoprolol": {
+    "name": "Bisoprolol",
+    "what": "Un bêtabloquant qui ralentit le cœur et diminue son travail. Il traite l'hypertension (tension artérielle élevée), l'angine de poitrine, l'insuffisance cardiaque et les battements du cœur rapides et irréguliers (fibrillation auriculaire).",
+    "take": [
+      "Prenez-le une fois par jour, en général le matin, pendant ou en dehors des repas.",
+      "Avalez le comprimé avec de l'eau ; ne le croquez pas.",
+      "Dans l'insuffisance cardiaque, la dose est augmentée lentement ; vous pouvez vous sentir plus fatigué(e) au début.",
+      "Ne l'arrêtez pas brutalement ; parlez-en à votre médecin avant d'arrêter."
+    ],
+    "se": [
+      "Fatigue ou vertiges",
+      "Mal de tête",
+      "Mains ou pieds froids",
+      "Nausées, diarrhée ou constipation",
+      "Pouls lent"
+    ],
+    "serious": [
+      "Sifflements ou essoufflement",
+      "Pouls très lent avec évanouissement ou sensation que vous allez vous évanouir",
+      "Prise de poids rapide, jambes plus gonflées ou essoufflement accru (aggravation de l'insuffisance cardiaque)",
+      "Gonflement du visage, des lèvres ou de la gorge, ou difficulté à respirer (allergie)"
+    ],
+    "avoid": [
+      "Pouls très lent ou certains blocs du rythme du cœur (bloc auriculo-ventriculaire, maladie du sinus)",
+      "Insuffisance cardiaque qui s'est brusquement aggravée",
+      "Tension artérielle très basse ou problèmes graves de circulation dans les jambes",
+      "Diabète ou psoriasis : prévenez d'abord votre médecin"
+    ],
+    "bf": "On dispose de peu d'informations sur le bisoprolol dans le lait maternel. Demandez conseil à votre médecin ; un autre bêtabloquant peut être préféré.",
+    "ix": [
+      "Vérapamil ou diltiazem : le pouls peut devenir dangereusement lent (bloc cardiaque).",
+      "Amiodarone, digoxine et autres médicaments du rythme du cœur : ralentissement supplémentaire du pouls.",
+      "Insuline et comprimés contre le diabète : les signes d'une baisse du sucre (tremblements, battements du cœur rapides) peuvent être masqués."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Pourquoi faut-il diminuer la dose lentement ?", "a": "Un arrêt brutal peut aggraver la douleur dans la poitrine, le rythme du cœur ou la tension artérielle. Votre médecin la diminuera sur 1 à 2 semaines si nécessaire." }
+    ]
+  },
+  "atenolol": {
+    "name": "Aténolol",
+    "what": "Un bêtabloquant qui ralentit le cœur et diminue son travail. Il traite l'hypertension (tension artérielle élevée), l'angine de poitrine et les battements du cœur rapides et irréguliers (fibrillation auriculaire).",
+    "take": [
+      "Prenez-le à la même heure chaque jour, pendant ou en dehors des repas.",
+      "Avalez le comprimé avec un verre d'eau.",
+      "Ne l'arrêtez pas brutalement ; parlez-en à votre médecin avant d'arrêter."
+    ],
+    "se": [
+      "Fatigue",
+      "Mains ou pieds froids",
+      "Pouls lent",
+      "Maux d'estomac, nausées ou diarrhée",
+      "Vertiges"
+    ],
+    "serious": [
+      "Sifflements ou essoufflement",
+      "Pouls très lent avec évanouissement ou sensation que vous allez vous évanouir",
+      "Jambes gonflées ou essoufflement accru (aggravation de l'insuffisance cardiaque)",
+      "Gonflement du visage, des lèvres ou de la gorge, ou difficulté à respirer (allergie)"
+    ],
+    "avoid": [
+      "Pouls très lent ou certains blocs du rythme du cœur (bloc auriculo-ventriculaire, maladie du sinus)",
+      "Insuffisance cardiaque non contrôlée",
+      "Tension artérielle très basse ou problèmes graves de circulation dans les jambes",
+      "Diabète ou maladie des reins : prévenez d'abord votre médecin"
+    ],
+    "bf": "L'aténolol passe dans le lait maternel davantage que certains autres bêtabloquants, et un rythme du cœur lent a été observé chez des bébés. Les médecins en choisissent souvent un autre ; demandez conseil à votre médecin.",
+    "ix": [
+      "Vérapamil ou diltiazem : le pouls peut devenir dangereusement lent (bloc cardiaque).",
+      "Amiodarone, digoxine et autres médicaments du rythme du cœur : ralentissement supplémentaire du pouls.",
+      "Insuline et comprimés contre le diabète : les signes d'une baisse du sucre peuvent être masqués."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": []
+  },
+  "metoprolol": {
+    "name": "Métoprolol",
+    "what": "Un bêtabloquant qui ralentit le cœur et diminue son travail. Il traite l'hypertension (tension artérielle élevée), l'angine de poitrine, les battements du cœur rapides et irréguliers et l'insuffisance cardiaque.",
+    "take": [
+      "Vous pouvez le prendre pendant ou en dehors des repas, mais prenez-le de la même façon chaque jour.",
+      "Comprimés à action prolongée (libération modifiée) : avalez-les entiers ; ne les écrasez pas et ne les croquez pas.",
+      "Ne l'arrêtez pas brutalement ; parlez-en à votre médecin avant d'arrêter."
+    ],
+    "se": [
+      "Fatigue",
+      "Vertiges ou mal de tête",
+      "Mains ou pieds froids",
+      "Pouls lent",
+      "Mal au ventre, nausées, diarrhée ou constipation",
+      "Essoufflement à l'effort"
+    ],
+    "serious": [
+      "Sifflements ou essoufflement",
+      "Pouls très lent avec évanouissement ou sensation que vous allez vous évanouir",
+      "Prise de poids rapide, jambes gonflées ou essoufflement accru (aggravation de l'insuffisance cardiaque)",
+      "Gonflement du visage, des lèvres ou de la gorge, ou difficulté à respirer (allergie)"
+    ],
+    "avoid": [
+      "Pouls très lent ou certains blocs du rythme du cœur (bloc auriculo-ventriculaire, maladie du sinus)",
+      "Insuffisance cardiaque non contrôlée",
+      "Tension artérielle très basse ou problèmes graves de circulation dans les jambes",
+      "Diabète : prévenez d'abord votre médecin"
+    ],
+    "bf": "Seules de petites quantités passent dans le lait maternel, et il est en général considéré comme acceptable. Demandez conseil à votre médecin, et surveillez chez le bébé une somnolence inhabituelle ou une mauvaise alimentation.",
+    "ix": [
+      "Vérapamil ou diltiazem : le pouls peut devenir dangereusement lent (bloc cardiaque).",
+      "Amiodarone, digoxine et autres médicaments du rythme du cœur : ralentissement supplémentaire du pouls.",
+      "Fluoxétine et certains autres antidépresseurs : peuvent augmenter le taux de métoprolol et ralentir le pouls.",
+      "Insuline et comprimés contre le diabète : les signes d'une baisse du sucre peuvent être masqués."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": []
+  },
+  "propranolol": {
+    "name": "Propranolol",
+    "what": "Un bêtabloquant qui ralentit le cœur. Il traite l'hypertension (tension artérielle élevée) et sert aussi à prévenir la migraine, à calmer les tremblements et les battements du cœur rapides de l'anxiété, et à diminuer les tremblements.",
+    "take": [
+      "Prenez-le aux mêmes heures chaque jour, pendant ou en dehors des repas.",
+      "Gélules à action prolongée : avalez-les entières ; ne les écrasez pas et ne les croquez pas.",
+      "Pour prévenir la migraine, il peut falloir quelques semaines pour qu'il agisse.",
+      "Ne l'arrêtez pas brutalement si vous le prenez tous les jours ; parlez-en à votre médecin avant d'arrêter."
+    ],
+    "se": [
+      "Fatigue",
+      "Mains ou pieds froids",
+      "Difficultés à dormir ou cauchemars",
+      "Nausées, diarrhée ou mal au ventre",
+      "Pouls lent",
+      "Vertiges"
+    ],
+    "serious": [
+      "Sifflements ou essoufflement",
+      "Pouls très lent avec évanouissement ou sensation que vous allez vous évanouir",
+      "Jambes gonflées ou essoufflement accru (insuffisance cardiaque)",
+      "Voir ou entendre des choses qui n'existent pas (hallucinations)",
+      "Gonflement du visage, des lèvres ou de la gorge, ou difficulté à respirer (allergie)"
+    ],
+    "avoid": [
+      "Asthme ou sifflements dans le passé : il n'est en général pas utilisé",
+      "Pouls très lent ou certains blocs du rythme du cœur (bloc auriculo-ventriculaire)",
+      "Insuffisance cardiaque non contrôlée, ou tension artérielle très basse",
+      "Diabète, surtout avec de fréquentes baisses du sucre : prévenez d'abord votre médecin",
+      "Humeur basse ou idées de vous faire du mal : prévenez votre médecin (le surdosage est dangereux)"
+    ],
+    "bf": "Seules de petites quantités passent dans le lait maternel, et il est en général considéré comme acceptable. Demandez conseil à votre médecin, et surveillez chez le bébé une somnolence inhabituelle ou une mauvaise alimentation.",
+    "ix": [
+      "Vérapamil ou diltiazem : le pouls peut devenir dangereusement lent (bloc cardiaque).",
+      "Insuline et comprimés contre le diabète : les signes d'une baisse du sucre peuvent être masqués.",
+      "Rizatriptan (médicament contre la migraine) : son taux augmente ; une dose plus faible de rizatriptan est nécessaire.",
+      "Amiodarone et autres médicaments du rythme du cœur : ralentissement supplémentaire du pouls."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Est-ce un somnifère ou un calmant contre l'anxiété ?", "a": "Non. Il soulage les signes de l'anxiété dans le corps, comme les tremblements et les battements du cœur rapides. Il ne crée pas de dépendance." },
+      { "q": "Puis-je le prendre avec de la flunarizine contre la migraine ?", "a": "Les médecins les utilisent parfois ensemble. Ne le faites que si votre médecin prescrit les deux." }
+    ]
+  },
+  "carvedilol": {
+    "name": "Carvédilol",
+    "what": "Un bêtabloquant qui élargit aussi les vaisseaux sanguins. On l'utilise surtout pour l'insuffisance cardiaque, et aussi pour l'hypertension (tension artérielle élevée).",
+    "take": [
+      "Prenez-le pendant un repas ; cela diminue le risque de vertiges.",
+      "La dose est augmentée lentement sur plusieurs semaines ; vous pouvez vous sentir plus fatigué(e) au début.",
+      "Pesez-vous régulièrement si vous avez une insuffisance cardiaque ; signalez toute prise de poids soudaine.",
+      "Ne l'arrêtez pas brutalement ; parlez-en à votre médecin avant d'arrêter."
+    ],
+    "se": [
+      "Vertiges, surtout en se levant",
+      "Fatigue ou faiblesse",
+      "Mal de tête",
+      "Pouls lent",
+      "Nausées, diarrhée ou mal au ventre",
+      "Jambes gonflées ou prise de poids due à l'eau"
+    ],
+    "serious": [
+      "Évanouissement",
+      "Sifflements ou essoufflement",
+      "Prise de poids rapide, gonflement accru ou essoufflement accru (aggravation de l'insuffisance cardiaque)",
+      "Éruption cutanée grave avec cloques ou décollement de la peau",
+      "Gonflement du visage, des lèvres ou de la gorge, ou difficulté à respirer (allergie)"
+    ],
+    "avoid": [
+      "Pouls très lent ou certains blocs du rythme du cœur (bloc auriculo-ventriculaire, maladie du sinus)",
+      "Insuffisance cardiaque qui s'est brusquement aggravée et qui demande des soins à l'hôpital",
+      "Tension artérielle très basse",
+      "Maladie du foie (on l'évite en général)",
+      "Diabète ou psoriasis : prévenez d'abord votre médecin"
+    ],
+    "bf": "On ne dispose pas de bonnes informations sur le carvédilol dans le lait maternel ; il n'est donc en général pas recommandé. Demandez conseil à votre médecin.",
+    "ix": [
+      "Vérapamil ou diltiazem : le pouls peut devenir dangereusement lent (bloc cardiaque).",
+      "Digoxine : le taux de digoxine augmente et le pouls peut ralentir davantage.",
+      "Insuline et comprimés contre le diabète : les signes d'une baisse du sucre peuvent être masqués.",
+      "Ciclosporine : son taux augmente ; il faut contrôler les taux dans le sang."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": []
+  },
+  "hydrochlorothiazide": {
+    "name": "Hydrochlorothiazide",
+    "what": "Un comprimé qui fait uriner (diurétique thiazidique) et aide les reins à éliminer l'excès de sel et d'eau. Il traite l'hypertension (tension artérielle élevée) et le gonflement dû à l'eau.",
+    "take": [
+      "Prenez-le le matin pour ne pas avoir à vous lever la nuit pour uriner.",
+      "Vous pouvez le prendre pendant ou en dehors des repas.",
+      "Buvez normalement ; ne réduisez pas l'eau, sauf si votre médecin le dit.",
+      "Votre médecin peut contrôler vos sels, votre sucre et votre acide urique par des analyses de sang."
+    ],
+    "se": [
+      "Envie d'uriner plus souvent",
+      "Vertiges en se levant",
+      "Crampes ou faiblesse des muscles (potassium bas)",
+      "Glycémie (taux de sucre dans le sang) ou acide urique plus élevé",
+      "Nausées ou maux d'estomac"
+    ],
+    "serious": [
+      "Douleur soudaine dans l'œil ou vision floue (un type de glaucome) : demandez de l'aide dans les heures qui suivent",
+      "Confusion, faiblesse intense ou crampes musculaires intenses (taux de sels très bas)",
+      "Essoufflement soudain et intense",
+      "Gonflement du visage, des lèvres ou de la gorge, ou éruption grave (allergie)"
+    ],
+    "avoid": [
+      "Absence totale d'urines (anurie)",
+      "Allergie aux médicaments à base de sulfamides (sulfonamides)",
+      "Potassium ou sodium bas, ou calcium élevé, non traités",
+      "Maladie d'Addison, goutte ou diabète : prévenez d'abord votre médecin"
+    ],
+    "bf": "Les faibles doses sont en général considérées comme acceptables pendant l'allaitement. Des doses plus élevées peuvent réduire la production de lait ; demandez conseil à votre médecin.",
+    "ix": [
+      "Lithium : le taux de lithium peut monter jusqu'à un niveau toxique.",
+      "Digoxine : un potassium bas rend les troubles du rythme du cœur plus probables.",
+      "Antidouleurs AINS (ibuprofène, diclofénac) : effet moins fort et risque d'atteinte des reins."
+    ],
+    "missed": "Prenez-le dès que vous y pensez, sauf s'il est déjà tard dans l'après-midi ou le soir. Dans ce cas, ne le prenez pas, pour ne pas vous lever la nuit, et prenez la dose suivante à l'heure habituelle. Ne prenez jamais deux doses à la fois.",
+    "store": null,
+    "faq": [
+      { "q": "Va-t-il me faire uriner toute la journée ?", "a": "Surtout pendant les premières heures après la prise. Le prendre le matin aide." }
+    ]
+  },
+  "furosemide": {
+    "name": "Furosémide",
+    "what": "Un comprimé puissant qui fait uriner (diurétique de l'anse) et pousse les reins à éliminer l'excès de liquide. Il traite le gonflement dû à l'eau (œdème) et l'accumulation de liquide dans l'insuffisance cardiaque.",
+    "take": [
+      "Prenez-le le matin ; il commence à agir en environ une heure et dure environ 6 heures.",
+      "Si vous prenez une deuxième dose, prenez-la en début d'après-midi pour ne pas vous lever la nuit.",
+      "Vous pouvez le prendre pendant ou en dehors des repas.",
+      "Pesez-vous régulièrement si votre médecin vous le demande ; signalez toute prise ou perte de poids soudaine."
+    ],
+    "se": [
+      "Urines abondantes",
+      "Vertiges ou sensation de tête vide, surtout en se levant",
+      "Soif ou bouche sèche",
+      "Crampes musculaires (potassium ou sodium bas)",
+      "Mal de tête"
+    ],
+    "serious": [
+      "Bourdonnements dans les oreilles ou perte de l'audition",
+      "Bouche très sèche, très peu d'urines, confusion ou évanouissement (déshydratation sévère)",
+      "Éruption cutanée grave avec cloques ou décollement de la peau",
+      "Douleur intense au ventre qui irradie dans le dos (pancréatite)"
+    ],
+    "avoid": [
+      "Absence totale d'urines (anurie)",
+      "Déshydratation sévère ou sodium ou potassium très bas",
+      "Maladie grave du foie avec confusion (encéphalopathie hépatique)",
+      "Difficulté à uriner à cause d'une grosse prostate, goutte ou diabète : prévenez d'abord votre médecin"
+    ],
+    "bf": "De petites quantités passent dans le lait maternel. Il peut réduire la production de lait ; demandez conseil à votre médecin.",
+    "ix": [
+      "Lithium : le taux de lithium peut monter jusqu'à un niveau toxique.",
+      "Gentamicine et antibiotiques injectables similaires : risque plus élevé d'atteinte des oreilles et des reins.",
+      "Digoxine : un potassium bas rend les troubles du rythme du cœur plus probables.",
+      "Antidouleurs AINS (ibuprofène, diclofénac) : effet moins fort et risque d'atteinte des reins."
+    ],
+    "missed": "Prenez-le dès que vous y pensez, s'il est encore le matin ou le début d'après-midi. S'il est plus tard, ne le prenez pas, pour ne pas vous lever la nuit, et prenez la dose suivante à l'heure habituelle. Ne prenez jamais deux doses à la fois.",
+    "store": null,
+    "faq": [
+      { "q": "Puis-je l'utiliser pour maigrir ?", "a": "Non. Il n'élimine que de l'eau, pas de la graisse. Utilisé sans besoin, il peut provoquer une déshydratation et des troubles des sels dangereux." }
+    ]
+  },
+  "spironolactone": {
+    "name": "Spironolactone",
+    "what": "Un comprimé qui fait uriner tout en gardant le potassium dans le corps (diurétique épargneur de potassium). Il traite l'insuffisance cardiaque, le gonflement dû à l'eau et le liquide dans le ventre dû à une maladie du foie.",
+    "take": [
+      "Prenez-le une fois par jour pendant un repas, à la même heure chaque jour.",
+      "N'utilisez pas de substituts de sel ni de suppléments de potassium, sauf si votre médecin est d'accord.",
+      "Votre médecin contrôlera votre potassium et vos reins par des analyses de sang, surtout au début."
+    ],
+    "se": [
+      "Seins gonflés ou douloureux (chez les hommes et chez les femmes)",
+      "Nausées ou maux d'estomac",
+      "Vertiges",
+      "Fatigue ou crampes dans les jambes",
+      "Changements des règles",
+      "Potassium élevé dans le sang (découvert par des analyses de sang)"
+    ],
+    "serious": [
+      "Battements du cœur très irréguliers ou lents, faiblesse des muscles ou fourmillements (potassium élevé possible)",
+      "Confusion ou somnolence inhabituelle, surtout en cas de maladie du foie",
+      "Urines beaucoup moins abondantes que d'habitude",
+      "Éruption cutanée grave avec cloques ou décollement de la peau"
+    ],
+    "avoid": [
+      "Potassium élevé dans le sang",
+      "Maladie d'Addison",
+      "Absence totale d'urines (anurie) ou problèmes graves des reins",
+      "Prise d'éplérénone"
+    ],
+    "bf": "Seules de petites quantités d'un produit de sa dégradation passent dans le lait, et il est en général considéré comme acceptable. Demandez conseil à votre médecin.",
+    "ix": [
+      "Inhibiteurs de l'enzyme de conversion (IEC, ramipril) ou antagonistes des récepteurs de l'angiotensine (ARA II, losartan) : le potassium peut devenir trop élevé ; ils sont souvent utilisés ensemble, mais des analyses de sang sont nécessaires.",
+      "Suppléments de potassium et substituts de sel : potassium élevé dangereux.",
+      "Cotrimoxazole (triméthoprime) : le potassium peut devenir trop élevé.",
+      "Antidouleurs AINS (ibuprofène, diclofénac) : risque de potassium élevé et d'atteinte des reins."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Pourquoi mes seins sont-ils douloureux ou gonflés ?", "a": "C'est un effet connu de la spironolactone. Dites-le à votre médecin ; cela s'améliore en général si la dose est réduite ou si le médicament est changé. Ne l'arrêtez pas de votre propre initiative." }
+    ]
+  },
+  "atorvastatin": {
+    "name": "Atorvastatine",
+    "what": "Une statine qui fait baisser le cholestérol. Elle aide à prévenir la crise cardiaque et l'accident vasculaire cérébral (AVC).",
+    "take": [
+      "Prenez-la une fois par jour, à n'importe quelle heure, mais à la même heure chaque jour.",
+      "Vous pouvez la prendre pendant ou en dehors des repas.",
+      "Continuez à manger sainement et à rester actif(ve) ; le médicament agit en complément.",
+      "On la prend en général au long cours ; parlez-en à votre médecin avant de l'arrêter."
+    ],
+    "se": [
+      "Mal de tête",
+      "Douleurs musculaires ou articulaires",
+      "Nausées, mauvaise digestion (dyspepsie), gaz, constipation ou diarrhée",
+      "Mal de gorge ou nez bouché",
+      "Glycémie (taux de sucre dans le sang) légèrement plus élevée"
+    ],
+    "serious": [
+      "Douleur, sensibilité ou faiblesse des muscles sans explication, surtout avec de la fièvre ou des urines foncées",
+      "Peau ou yeux jaunes (problème de foie)",
+      "Douleur intense au ventre qui irradie dans le dos (pancréatite)",
+      "Gonflement du visage, des lèvres ou de la gorge, ou difficulté à respirer (allergie)"
+    ],
+    "avoid": [
+      "Maladie active du foie",
+      "Allaitement : prévenez d'abord votre médecin",
+      "Consommation importante d'alcool : prévenez votre médecin",
+      "Thyroïde paresseuse ou problèmes musculaires passés avec une statine : prévenez d'abord votre médecin"
+    ],
+    "bf": "Elle n'est pas recommandée pendant l'allaitement. Dites à votre médecin si vous allaitez ou si vous prévoyez de le faire ; il la suspendra en général jusqu'à l'arrêt de l'allaitement.",
+    "ix": [
+      "Acide fusidique (comprimés ou injection) : ne doivent pas être pris ensemble ; la statine est suspendue (risque d'atteinte grave des muscles).",
+      "Clarithromycine et certains antifongiques (itraconazole) : augmentent le taux d'atorvastatine ; la statine peut être suspendue.",
+      "Ciclosporine, gemfibrozil et certains médicaments contre le VIH ou l'hépatite C : risque plus élevé d'atteinte des muscles."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Dois-je la prendre le soir ?", "a": "L'atorvastatine agit de la même façon à n'importe quelle heure de la journée. Choisissez une heure dont vous vous souviendrez." },
+      { "q": "Puis-je l'arrêter quand mon cholestérol est normal ?", "a": "En général non ; le cholestérol remonte après l'arrêt. Parlez-en à votre médecin avant d'arrêter." }
+    ]
+  },
+  "rosuvastatin": {
+    "name": "Rosuvastatine",
+    "what": "Une statine qui fait baisser le cholestérol. Elle aide à prévenir la crise cardiaque et l'accident vasculaire cérébral (AVC).",
+    "take": [
+      "Prenez-la une fois par jour, à n'importe quelle heure, mais à la même heure chaque jour.",
+      "Vous pouvez la prendre pendant ou en dehors des repas.",
+      "Si vous utilisez un antiacide, prenez-le au moins 2 heures après la rosuvastatine.",
+      "On la prend en général au long cours ; parlez-en à votre médecin avant de l'arrêter."
+    ],
+    "se": [
+      "Mal de tête",
+      "Douleurs musculaires",
+      "Mal au ventre, nausées ou constipation",
+      "Vertiges",
+      "Faiblesse",
+      "Glycémie (taux de sucre dans le sang) légèrement plus élevée"
+    ],
+    "serious": [
+      "Douleur, sensibilité ou faiblesse des muscles sans explication, surtout avec de la fièvre ou des urines foncées",
+      "Peau ou yeux jaunes (problème de foie)",
+      "Gonflement du visage, des lèvres ou de la gorge, ou difficulté à respirer (allergie)"
+    ],
+    "avoid": [
+      "Maladie active du foie",
+      "Allaitement : prévenez d'abord votre médecin",
+      "Prise de ciclosporine",
+      "Thyroïde paresseuse, consommation importante d'alcool ou problèmes musculaires passés avec une statine : prévenez d'abord votre médecin"
+    ],
+    "bf": "Elle n'est pas recommandée pendant l'allaitement. Dites à votre médecin si vous allaitez ou si vous prévoyez de le faire ; il la suspendra en général jusqu'à l'arrêt de l'allaitement.",
+    "ix": [
+      "Ciclosporine : ne doivent pas être prises ensemble (taux beaucoup plus élevés, atteinte des muscles).",
+      "Gemfibrozil et autres fibrates : risque plus élevé d'atteinte des muscles.",
+      "Acide fusidique (comprimés ou injection) : la statine est suspendue (risque d'atteinte grave des muscles).",
+      "Warfarine : l'INR peut augmenter ; votre centre de suivi doit contrôler l'INR quand la rosuvastatine est commencée ou modifiée."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Est-elle plus forte que l'atorvastatine ?", "a": "De plus petites quantités de rosuvastatine font baisser le cholestérol autant que de plus grandes quantités d'atorvastatine. Votre médecin choisit celle qui vous convient." }
+    ]
+  },
+  "clopidogrel": {
+    "name": "Clopidogrel",
+    "what": "Un antiagrégant plaquettaire qui empêche les plaquettes de s'agglutiner pour former des caillots. Il aide à prévenir la crise cardiaque et l'accident vasculaire cérébral (AVC), et évite qu'un stent (ressort placé dans une artère du cœur) ne se bouche.",
+    "take": [
+      "Prenez-le une fois par jour, à la même heure chaque jour, pendant ou en dehors des repas.",
+      "Après la pose d'un stent, l'arrêter trop tôt peut boucher le stent et provoquer une crise cardiaque.",
+      "Parlez-en à votre cardiologue avant de l'arrêter, même pour une opération ou une extraction dentaire."
+    ],
+    "se": [
+      "Bleus qui apparaissent facilement",
+      "Saignements de nez",
+      "Coupures qui saignent plus longtemps",
+      "Mal au ventre, mauvaise digestion (dyspepsie) ou diarrhée"
+    ],
+    "serious": [
+      "Selles noires comme du goudron ou vomissements de sang (saignement de l'estomac)",
+      "Sang dans les urines, ou saignement qui ne s'arrête pas",
+      "Mal de tête soudain et intense, faiblesse d'un côté du corps ou difficulté à parler",
+      "Taches violettes sur la peau avec fièvre, fatigue ou confusion (une maladie rare du sang)",
+      "Gonflement du visage, des lèvres ou de la gorge, ou difficulté à respirer (allergie)"
+    ],
+    "avoid": [
+      "Saignement en cours, comme un ulcère de l'estomac qui saigne ou un saignement dans le cerveau",
+      "Ulcère de l'estomac ou problème de saignement dans le passé : prévenez d'abord votre médecin",
+      "Toute opération ou soin dentaire prévu : dites au médecin ou au dentiste que vous le prenez"
+    ],
+    "bf": "On ne sait pas s'il passe dans le lait maternel. Il n'est en général pas recommandé pendant l'allaitement ; demandez conseil à votre médecin.",
+    "ix": [
+      "Warfarine ou autres médicaments qui fluidifient le sang : risque de saignement beaucoup plus élevé.",
+      "Antidouleurs AINS (ibuprofène, diclofénac) : risque plus élevé de saignement de l'estomac.",
+      "Antidépresseurs ISRS (sertraline, fluoxétine, escitalopram) : risque de saignement plus élevé."
+    ],
+    "missed": "Si vous y pensez dans les 12 heures, prenez-le maintenant. Si plus de 12 heures se sont écoulées, ne le prenez pas et prenez la dose suivante à l'heure habituelle. Ne prenez jamais deux doses à la fois.",
+    "store": null,
+    "faq": [
+      { "q": "Puis-je le prendre avec de l'aspirine ?", "a": "Après une crise cardiaque ou la pose d'un stent, les médecins prescrivent souvent les deux pendant un temps. Ne prenez les deux que si votre médecin le dit." },
+      { "q": "Quel antidouleur est le plus sûr avec ce médicament ?", "a": "Le paracétamol est en général le choix le plus sûr. Évitez l'ibuprofène et les antidouleurs similaires, sauf si votre médecin est d'accord." }
+    ]
+  },
+  "warfarin": {
+    "name": "Warfarine",
+    "what": "Un médicament qui fluidifie le sang (anticoagulant) en ralentissant la coagulation. Il prévient et traite les caillots de sang, notamment dans la fibrillation auriculaire et en cas de valve cardiaque mécanique.",
+    "take": [
+      "Prenez-la une fois par jour à la même heure, en général le soir.",
+      "La dose change souvent selon le résultat de votre INR ; vérifiez le dosage imprimé sur chaque comprimé.",
+      "Gardez sur vous une carte ou une note indiquant que vous prenez de la warfarine.",
+      "Prévenez le centre de suivi avant de commencer ou d'arrêter un médicament, y compris les remèdes à base de plantes."
+    ],
+    "se": [
+      "Bleus qui apparaissent facilement",
+      "Gencives qui saignent au brossage",
+      "Saignements de nez",
+      "Règles plus abondantes ou plus longues"
+    ],
+    "serious": [
+      "Selles noires comme du goudron, urines rouges ou brun foncé, ou vomissements ou crachats de sang",
+      "Saignement qui ne s'arrête pas après 10 minutes de pression",
+      "Mal de tête intense, chute ou coup à la tête",
+      "Grands bleus sans explication",
+      "Plaques violettes ou foncées et douloureuses sur la peau ou les orteils"
+    ],
+    "avoid": [
+      "Saignement en cours ou ulcère de l'estomac qui saigne",
+      "Hypertension (tension artérielle élevée) très élevée et non contrôlée",
+      "Accident vasculaire cérébral (AVC) ou opération récents : prévenez d'abord votre médecin",
+      "Chirurgie ou extraction dentaire prévue : le centre de suivi doit planifier votre dose à l'avance"
+    ],
+    "bf": "La warfarine ne passe pas dans le lait maternel en quantités nocives pour le bébé. Elle peut être utilisée pendant l'allaitement.",
+    "ix": [
+      "Antibiotiques et antifongiques (métronidazole, cotrimoxazole, ciprofloxacine, clarithromycine, fluconazole) : peuvent augmenter l'INR et provoquer des saignements ; faites contrôler votre INR.",
+      "Carbamazépine et rifampicine : peuvent diminuer l'INR et augmenter le risque de caillot.",
+      "Amiodarone : augmente l'INR ; la dose de warfarine doit en général être réduite.",
+      "Clopidogrel et autres antiagrégants plaquettaires : risque de saignement beaucoup plus élevé."
+    ],
+    "missed": "Si vous oubliez, prenez-la dès que vous y pensez le même jour. Si vous n'y pensez que le lendemain, ne prenez pas la dose oubliée. Ne prenez jamais une double dose. Notez-le et dites-le au centre de suivi lors de votre prochain contrôle de l'INR.",
+    "store": null,
+    "faq": [
+      { "q": "Puis-je prendre du paracétamol contre la douleur ?", "a": "Oui, le paracétamol est le choix habituel. Si vous en prenez régulièrement pendant plusieurs jours, dites-le à votre centre de suivi, car l'INR peut augmenter." },
+      { "q": "Puis-je manger des légumes verts à feuilles (shak) ?", "a": "Oui. Gardez à peu près la même quantité chaque semaine, afin que votre INR reste stable." }
+    ]
+  }
+}

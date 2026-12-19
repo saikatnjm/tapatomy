@@ -1,0 +1,517 @@
+{
+  "cetirizine": {
+    "name": "Setirizin",
+    "what": "Az uyku yapan bir antihistaminik. Hapşırmayı, burun akıntısını veya kaşıntısını, gözlerde kaşıntı ve sulanmayı ve kaşıntılı deri döküntülerini (ürtiker) hafifletir.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alın.",
+      "Tableti bir bardak suyla yutun.",
+      "Sizi uykulu yapıyorsa akşam alın.",
+      "Genellikle bir saat içinde etki etmeye başlar."
+    ],
+    "se": [
+      "Uyku hali veya yorgunluk",
+      "Baş ağrısı",
+      "Ağız kuruluğu",
+      "Baş dönmesi",
+      "Bulantı"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı (alerjik reaksiyon)",
+      "İdrar yapamama",
+      "Nöbet (havale)"
+    ],
+    "avoid": [
+      "Setirizin, levosetirizin veya hidroksizine alerjiniz var",
+      "Ciddi böbrek hastalığınız var: önce doktorunuza söyleyin",
+      "Epilepsiniz var veya nöbet geçirdiniz: önce doktorunuza söyleyin",
+      "İdrar yapmakta zorlanıyorsunuz (örneğin prostat büyümesi): önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne az miktarda geçer. Ara sıra kullanım genellikle kabul edilebilir sayılır, ancak özellikle her gün kullanımda önce doktorunuza sorun ve bebeği uyku hali açısından izleyin.",
+    "ix": [
+      "Alkol, uyku ilaçları veya uykuya neden olan diğer ilaçlar: uyku hali artabilir"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Uyku ilacı mıdır?",
+        "a": "Hayır. Bir alerji ilacıdır. Bazı kişiler kullanırken uykulu hisseder, ancak uyumak için değildir."
+      },
+      {
+        "q": "Parasetamolle birlikte alabilir miyim?",
+        "a": "Evet. Örneğin soğuk algınlığında birlikte alınmalarında bilinen bir sorun yoktur."
+      }
+    ]
+  },
+  "levocetirizine": {
+    "name": "Levosetirizin",
+    "what": "Az uyku yapan bir antihistaminik. Hapşırmayı, burun akıntısını veya kaşıntısını, gözlerde kaşıntıyı ve kaşıntılı deri döküntülerini (ürtiker) hafifletir.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alın.",
+      "Tableti bir bardak suyla bütün olarak yutun.",
+      "Sizi uykulu yapıyorsa akşam alın."
+    ],
+    "se": [
+      "Uyku hali veya yorgunluk",
+      "Baş ağrısı",
+      "Ağız kuruluğu"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı (alerjik reaksiyon)",
+      "İdrar yapamama",
+      "Nöbet (havale)"
+    ],
+    "avoid": [
+      "Levosetirizin, setirizin veya hidroksizine alerjiniz var",
+      "Çok ağır böbrek yetmezliğiniz var: kullanılmamalıdır",
+      "Epilepsiniz var veya nöbet geçirdiniz: önce doktorunuza söyleyin",
+      "İdrar yapmakta zorlanıyorsunuz (örneğin prostat büyümesi): önce doktorunuza söyleyin"
+    ],
+    "bf": "Setirizin gibi anne sütüne geçmesi olasıdır. Önce doktorunuza sorun ve bebeği uyku hali açısından izleyin.",
+    "ix": [
+      "Alkol, uyku ilaçları veya uykuya neden olan diğer ilaçlar: uyku hali artabilir"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Setirizinden farkı var mı?",
+        "a": "Setirizinin etkin yarısıdır, bu yüzden daha küçük dozda aynı şekilde çalışır. İkisini birlikte almayın."
+      },
+      {
+        "q": "Uyku ilacı mıdır?",
+        "a": "Hayır. Bir alerji ilacıdır. Bazı kişiler kullanırken uykulu hisseder, ancak uyumak için değildir."
+      }
+    ]
+  },
+  "fexofenadine": {
+    "name": "Feksofenadin",
+    "what": "Nadiren uyku yapan bir antihistaminik. Saman nezlesi belirtilerini (hapşırma, burun akıntısı, gözlerde kaşıntı) ve kaşıntılı deri döküntülerini (ürtiker) hafifletir.",
+    "take": [
+      "Bir bardak suyla, yemekten önce alın.",
+      "Tableti bütün olarak yutun.",
+      "Portakal, elma veya greyfurt suyu gibi meyve suyuyla almayın."
+    ],
+    "se": [
+      "Baş ağrısı",
+      "Uyku hali",
+      "Baş dönmesi",
+      "Bulantı"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı (alerjik reaksiyon)",
+      "Göğüste sıkışma, hızlı veya düzensiz kalp atışı"
+    ],
+    "avoid": [
+      "Feksofenadin veya terfenadine alerjiniz var",
+      "Kalp hastalığınız veya düzensiz kalp atışınız var: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne yalnızca az miktarda geçer ve bebeğe zarar vermesi beklenmez. Yine de önce doktorunuza sorun.",
+    "ix": [
+      "Alüminyum veya magnezyum içeren hazımsızlık ilaçları (antasitler): emilimi azaltır; en az 2 saat arayla alın"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Uykulu yapar mı?",
+        "a": "Genellikle hayır. En az uyku yapan alerji ilaçlarından biridir."
+      },
+      {
+        "q": "Çay veya sütle alabilir miyim?",
+        "a": "En iyisi sudur. İlacın iyi emilmesini engellediği için meyve suyundan kaçının."
+      }
+    ]
+  },
+  "loratadine": {
+    "name": "Loratadin",
+    "what": "Nadiren uyku yapan bir antihistaminik. Hapşırmayı, burun akıntısını veya kaşıntısını, gözlerde kaşıntıyı ve kaşıntılı deri döküntülerini (ürtiker) hafifletir.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alın.",
+      "Tableti bir bardak suyla yutun.",
+      "Her gün yaklaşık aynı saatte alın."
+    ],
+    "se": [
+      "Baş ağrısı",
+      "Yorgunluk veya uyku hali",
+      "Ağız kuruluğu"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı (alerjik reaksiyon)",
+      "Hızlı veya güçlü çarpıntı",
+      "Nöbet (havale)"
+    ],
+    "avoid": [
+      "Loratadin veya desloratadine alerjiniz var",
+      "Ciddi karaciğer hastalığınız var: önce doktorunuza söyleyin",
+      "Alerji deri testi yaptıracaksınız: doktorunuzun önerdiği gibi testten en az 2 gün önce bırakın"
+    ],
+    "bf": "Anne sütüne yalnızca az miktarda geçer. Emzirirken tercih edilen antihistaminiklerden biridir, ancak önce doktorunuza sorun.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Uykulu yapar mı?",
+        "a": "Genellikle hayır. Yalnızca birkaç kişi kullanırken uykulu hisseder."
+      },
+      {
+        "q": "Parasetamolle birlikte alabilir miyim?",
+        "a": "Evet. Birlikte alınmalarında bilinen bir sorun yoktur."
+      }
+    ]
+  },
+  "desloratadine": {
+    "name": "Desloratadin",
+    "what": "Nadiren uyku yapan bir antihistaminik. Hapşırmayı, burun akıntısını veya kaşıntısını, gözlerde kaşıntıyı ve kaşıntılı deri döküntülerini (ürtiker) hafifletir.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alın.",
+      "Tableti bir bardak suyla bütün olarak yutun.",
+      "Her gün yaklaşık aynı saatte alın."
+    ],
+    "se": [
+      "Baş ağrısı",
+      "Yorgunluk",
+      "Ağız kuruluğu"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı (alerjik reaksiyon)",
+      "Hızlı veya güçlü çarpıntı",
+      "Nöbet (havale)"
+    ],
+    "avoid": [
+      "Desloratadin veya loratadine alerjiniz var",
+      "Epilepsiniz var veya nöbet geçirdiniz: önce doktorunuza söyleyin",
+      "Ciddi böbrek hastalığınız var: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne geçer. Emzirirken kullanmadan önce doktorunuza sorun.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Loratadinle aynı mı?",
+        "a": "Vücudunuz loratadini desloratadine dönüştürür, bu yüzden aynı şekilde çalışırlar. İkisini birlikte almayın."
+      }
+    ]
+  },
+  "chlorphenamine": {
+    "name": "Klorfenamin",
+    "what": "Uyku yapan, daha eski bir antihistaminik. Hapşırmayı, burun akıntısını, gözlerde kaşıntıyı, kaşıntılı deri döküntülerini (ürtiker) ve böcek ısırıklarındaki kaşıntıyı hafifletir.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alın.",
+      "Tableti bir bardak suyla yutun.",
+      "Genellikle 30 ila 60 dakika içinde etki etmeye başlar."
+    ],
+    "se": [
+      "Uyku hali ve dikkat dağınıklığı",
+      "Ağız kuruluğu",
+      "Baş dönmesi veya baş ağrısı",
+      "Bulanık görme",
+      "Bulantı veya mide bozukluğu"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı (alerjik reaksiyon)",
+      "İdrar yapamama",
+      "Zihin karışıklığı veya olmayan şeyleri görme, özellikle yaşlılarda",
+      "Hızlı veya düzensiz kalp atışı"
+    ],
+    "avoid": [
+      "Son 14 gün içinde MAO inhibitörü bir antidepresan kullandınız: almayın",
+      "Glokomunuz var (göz tansiyonu yüksek): önce doktorunuza söyleyin",
+      "İdrar yapmakta zorlanıyorsunuz veya prostatınız büyümüş: önce doktorunuza söyleyin",
+      "Epilepsiniz var: önce doktorunuza söyleyin",
+      "Yaşlısınız: zihin karışıklığına ve düşmelere yol açma olasılığı daha yüksektir"
+    ],
+    "bf": "Bebeği uykulu yapabilir ve süt miktarını azaltabilir. Genellikle uyku yapmayan bir antihistaminik daha iyidir; önce doktorunuza sorun.",
+    "ix": [
+      "Uyku ilaçları, güçlü ağrı kesiciler (opioidler), anksiyete ilaçları veya alkol: uyku hali çok daha fazla artar",
+      "MAO inhibitörü antidepresanlar: birlikte almayın",
+      "Fenitoin (bir epilepsi ilacı): kandaki düzeyi yükselebilir; ikisini birlikte almadan önce doktorunuza söyleyin"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Uyku ilacı mıdır?",
+        "a": "Hayır. Yan etki olarak uyku hali yapan bir alerji ilacıdır. Doktorunuza sormadan uyumak için kullanmayın."
+      },
+      {
+        "q": "Setirizinle birlikte alabilir miyim?",
+        "a": "Doktor önerisi olmadan hayır. İki antihistaminiği birlikte almak yan etkileri artırır."
+      }
+    ]
+  },
+  "ketotifen": {
+    "name": "Ketotifen",
+    "what": "Alerji maddelerini salgılayan hücreleri de sakinleştiren bir antihistaminik. Zamanla alerji belirtilerini ve astım ataklarını önlemek için kullanılır.",
+    "take": [
+      "Kendinizi iyi hissetseniz bile her gün aynı saatlerde yemekle birlikte alın.",
+      "Tam etkisini göstermesi birkaç hafta sürebilir.",
+      "Doktorunuz söylemedikçe diğer astım ilaçlarınızı, özellikle steroidleri bırakmayın.",
+      "Birden bırakmayın: bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Uyku hali, çoğunlukla ilk günlerde",
+      "Huzursuzluk, sinirlilik veya uyku sorunu, özellikle çocuklarda",
+      "Ağız kuruluğu",
+      "Baş dönmesi",
+      "İştah artışı ve kilo alma"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı (alerjik reaksiyon)",
+      "Nöbet (havale)",
+      "Alışılmadık morarma veya kanama",
+      "Gözlerde veya ciltte sarılık"
+    ],
+    "avoid": [
+      "Epilepsiniz var veya nöbet geçirdiniz: önce doktorunuza söyleyin",
+      "Diyabet tabletleri kullanıyorsunuz: önce doktorunuza söyleyin",
+      "Astım atağını durdurmasını bekliyorsunuz: durduramaz; rahatlatıcı inhalerinizi kullanın"
+    ],
+    "bf": "Anne sütüne geçebilir ve üretici kullanırken emzirmeyi önermez. Doktorunuza sorun.",
+    "ix": [
+      "Diyabet tabletleri: nadiren trombosit sayısı düşebilir (trombositopeni); doktorunuz bu karışımdan kaçınabilir veya kanınızı kontrol edebilir",
+      "Alkol, uyku ilaçları veya uykuya neden olan diğer ilaçlar: uyku hali artar"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Hemen etki eder mi?",
+        "a": "Hayır. Önleyici bir ilaçtır, bu yüzden haftalar içinde yavaş yavaş etkisini gösterir. Doktorunuzun söylediği gibi almaya devam edin."
+      },
+      {
+        "q": "Neden daha çok acıkıyorum?",
+        "a": "İştah artışı bu ilacın bilinen bir etkisidir. Kilo alma sizi endişelendiriyorsa doktorunuza söyleyin."
+      }
+    ]
+  },
+  "montelukast": {
+    "name": "Montelukast",
+    "what": "Astım için önleyici bir tablet. Hava yollarını daraltan maddeleri (lökotrienler) engeller ve saman nezlesi belirtilerini de hafifletir.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alın.",
+      "Hiç belirtiniz olmasa bile her gün alın.",
+      "Doktorunuzun söylediği gibi diğer astım inhalerlerinizi kullanmaya devam edin.",
+      "Ani ataklar için rahatlatıcı inhalerinizi her zaman yanınızda taşıyın."
+    ],
+    "se": [
+      "Baş ağrısı",
+      "Karın ağrısı, ishal veya bulantı",
+      "Soğuk algınlığı benzeri belirtiler (üst solunum yolu enfeksiyonu)",
+      "Ateş",
+      "Deri döküntüsü"
+    ],
+    "serious": [
+      "Huzursuzluk, uyurgezerlik, depresyon veya kendinize zarar verme düşünceleri",
+      "Grip benzeri hastalık ve kötüleşen solunumla birlikte kol ve bacaklarda karıncalanma veya uyuşma",
+      "Yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı (alerjik reaksiyon)",
+      "Gözlerde veya ciltte sarılık (karaciğer sorunu)"
+    ],
+    "avoid": [
+      "Hiç depresyon veya başka bir ruh sağlığı sorunu yaşadınız: önce doktorunuza söyleyin",
+      "Astımınız aspirin veya ibuprofen gibi ağrı kesicilerle kötüleşiyor: bunlardan kaçınmaya devam edin",
+      "Fenilketonürinz var: çiğneme tabletleri aspartam içerir"
+    ],
+    "bf": "Anne sütüne yalnızca az miktarda geçmesi olasıdır. Kullanmadan önce doktorunuza sorun.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Steroid midir?",
+        "a": "Hayır. Farklı türde bir astım önleyicisidir. Doktorunuz söylemedikçe steroid inhalerin yerini almaz."
+      },
+      {
+        "q": "İnhalerimi şimdi bırakabilir miyim?",
+        "a": "Hiçbir astım ilacını kendi başınıza bırakmayın. Önce doktorunuzla konuşun."
+      }
+    ]
+  },
+  "salbutamol": {
+    "name": "Salbutamol",
+    "what": "Hava yollarını hızla açan, rahatlatıcı bir ilaç. Astım ve KOAH'taki hırıltılı solunumu ve nefes darlığını hafifletir.",
+    "take": [
+      "İnhaler: çalkalayın, nefesinizi verin, sonra yavaş ve derin nefes alırken bir kez basın. Nefesinizi yaklaşık 10 saniye tutun.",
+      "Bir ara aparat (spacer) ilacın daha fazlasının akciğerlere ulaşmasına yardımcı olur.",
+      "İnhaler birkaç dakika içinde etki etmeye başlar.",
+      "Tabletler yemekle birlikte veya yemeksiz alınabilir."
+    ],
+    "se": [
+      "Ellerde titreme (tremor)",
+      "Baş ağrısı",
+      "Hızlı kalp atışı veya çarpıntı",
+      "Kas krampları",
+      "Gergin veya huzursuz hissetme"
+    ],
+    "serious": [
+      "İnhaleri kullandıktan hemen sonra hırıltılı solunumun kötüleşmesi",
+      "Göğüs ağrısı veya düzensiz kalp atışı",
+      "Çok sayıda dozdan sonra kas güçsüzlüğü veya kramplar (düşük potasyum)",
+      "Yüzde, dudaklarda veya dilde şişlik (alerjik reaksiyon)"
+    ],
+    "avoid": [
+      "Kalp hastalığınız veya düzensiz kalp atışınız var: önce doktorunuza söyleyin",
+      "Tiroidiniz fazla çalışıyor: önce doktorunuza söyleyin",
+      "Diyabetiniz var: doktorunuza söyleyin, çünkü yüksek dozlar kan şekerini yükseltebilir",
+      "Potasyumunuz düşük: önce doktorunuza söyleyin"
+    ],
+    "bf": "Süte çok az geçtiği için inhaler emzirirken genellikle güvenli kabul edilir. Tabletler hakkında doktorunuza sorun.",
+    "ix": [
+      "Propranolol gibi beta blokerler: salbutamolü engelleyebilir ve astımı kötüleştirebilir; astımı olanlar genellikle bunları kullanmamalıdır",
+      "Steroidler, idrar söktürücü tabletler (diüretikler) veya teofilin: yüksek dozlarda potasyum çok düşebilir"
+    ],
+    "missed": "İnhaler yalnızca gerektiğinde kullanıldığı için unutulan doz yoktur. Tabletleri belirli saatlerde alıyorsanız, unutulan dozu aklınıza geldiğinde alın; ancak bir sonraki doz yaklaşmışsa almayın. Asla iki dozu bir arada almayın.",
+    "store": "30 °C'nin altında, güneş ışığından ve sıcaktan uzakta, çocukların ulaşamayacağı yerde saklayın. İnhaleri, boş olsa bile delmeyin veya yakmayın. Dondurmayın. Son kullanma tarihinden sonra kullanmayın.",
+    "faq": [
+      {
+        "q": "İnhaler alışkanlık yapar mı?",
+        "a": "Hayır. Ona bağımlı olmazsınız. Ancak sık gerekmesi, astımınızın daha iyi kontrol edilmesi gerektiği anlamına gelir."
+      },
+      {
+        "q": "İnhaler mi tablet mi daha iyi?",
+        "a": "İnhaler daha hızlı etki eder ve daha az yan etkiye yol açar. Tabletler daha seyrek kullanılır."
+      }
+    ]
+  },
+  "ambroxol": {
+    "name": "Ambroksol",
+    "what": "Mukus inceltici. Koyu balgamı gevşetir, böylece daha kolay öksürerek çıkarılır.",
+    "take": [
+      "Tabletleri bir bardak suyla yutun.",
+      "Gün boyunca bol su için; mukusun incelmesine yardımcı olur.",
+      "Öksürük 2 haftadan uzun sürerse doktora gidin."
+    ],
+    "se": [
+      "Bulantı",
+      "Tat değişikliği",
+      "Ağızda veya boğazda uyuşma",
+      "Mide bozukluğu veya ishal",
+      "Ağız kuruluğu"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı (alerjik reaksiyon)",
+      "Ateşle birlikte deri soyulması veya ağızda, gözlerde ya da genital bölgede yaralar"
+    ],
+    "avoid": [
+      "Ambroksol veya bromheksine alerjiniz var",
+      "Kanlı balgam öksürüyorsunuz ya da göğüs ağrınız veya yüksek ateşiniz var: doktora gidin",
+      "Böbrek veya karaciğer hastalığınız var: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne geçer ve üretici emzirirken kullanılmasını önermez. Doktorunuza sorun.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Antibiyotik midir?",
+        "a": "Hayır. Yalnızca mukusu gevşetir. Mikropları öldürmez."
+      },
+      {
+        "q": "Parasetamolle birlikte alabilir miyim?",
+        "a": "Evet. Birlikte alınmalarında bilinen bir sorun yoktur."
+      }
+    ]
+  },
+  "prednisolone": {
+    "name": "Prednizolon",
+    "what": "Şişliği ve aşırı çalışan bağışıklık sistemini yatıştıran bir steroid tablet. Astım ataklarında, ağır alerjide ve birçok iltihabi hastalıkta kullanılır.",
+    "take": [
+      "Günde bir kez sabah, kahvaltıyla birlikte veya kahvaltıdan sonra alın.",
+      "Tableti bir bardak suyla yutun.",
+      "Birden bırakmayın: bırakmadan önce doktorunuzla konuşun.",
+      "Uzun süre kullanıyorsanız yanınızda bir steroid kartı veya not taşıyın."
+    ],
+    "se": [
+      "Hazımsızlık veya mide yanması",
+      "İştah artışı ve kilo alma",
+      "Uyku sorunu",
+      "Ruh hali değişiklikleri veya huzursuzluk",
+      "Kan şekerinde yükselme"
+    ],
+    "serious": [
+      "Siyah dışkı veya kanlı kusma (mide kanaması)",
+      "Ateş, titreme veya başka enfeksiyon belirtileri",
+      "Şiddetli ruh hali değişikliği, zihin karışıklığı veya kendinize zarar verme düşünceleri",
+      "Bulanık görme veya göz ağrısı",
+      "Şiddetli karın ağrısı"
+    ],
+    "avoid": [
+      "Tedavi edilmeyen ciddi bir enfeksiyonunuz var: önce doktorunuza söyleyin",
+      "Canlı aşı olmanız gerekiyor: önce doktorunuza söyleyin",
+      "Diyabetiniz, yüksek tansiyonunuz, mide ülseriniz var ya da geçmişte tüberküloz geçirdiniz: doktorunuza söyleyin",
+      "Glokomunuz (göz tansiyonu), zayıf kemikleriniz (osteoporoz) var ya da geçmişte ruhsal hastalık geçirdiniz: doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne az miktarda geçer. Olağan dozların emzirirken genellikle güvenli olduğu düşünülür, ancak özellikle yüksek dozlarda doktorunuza sorun.",
+    "ix": [
+      "İbuprofen, diklofenak veya aspirin gibi ağrı kesiciler: mide ülseri ve kanama riski artar",
+      "Diyabet ilaçları: kan şekeri yükselebilir; şekerinizi daha sık kontrol edin",
+      "Varfarin: etkisi değişebilir; INR'nin kontrol edilmesi gerekir",
+      "Canlı aşılar: yüksek dozdayken kaçının",
+      "Rifampisin, karbamazepin veya fenitoin: steroidin etkisi zayıflayabilir"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Neden sabah alınır?",
+        "a": "Vücut kendi steroidini sabahları üretir. Sabah dozu buna uyar ve uykuyu daha az bozar."
+      },
+      {
+        "q": "Ağrı kesici midir?",
+        "a": "Hayır. Şişliği ve alerjiyi azaltır, bu da ağrıyı hafifletebilir, ancak ağrı kesici değildir."
+      }
+    ]
+  },
+  "dexamethasone": {
+    "name": "Deksametazon",
+    "what": "Güçlü, uzun etkili bir steroid. Ağır alerjide ve birçok iltihabi hastalıkta şişliği ve bağışıklık sistemini yatıştırır.",
+    "take": [
+      "Sabah, yemekle birlikte veya yemekten sonra alın.",
+      "Tableti bir bardak suyla yutun.",
+      "Birden bırakmayın: bırakmadan önce doktorunuzla konuşun.",
+      "Uzun süre kullanıyorsanız yanınızda bir steroid kartı veya not taşıyın."
+    ],
+    "se": [
+      "Hazımsızlık veya mide yanması",
+      "İştah artışı ve kilo alma",
+      "Uyku sorunu",
+      "Ruh hali değişiklikleri veya huzursuzluk",
+      "Kan şekerinde yükselme"
+    ],
+    "serious": [
+      "Siyah dışkı veya kanlı kusma (mide kanaması)",
+      "Ateş, titreme veya başka enfeksiyon belirtileri",
+      "Şiddetli ruh hali değişikliği, zihin karışıklığı veya kendinize zarar verme düşünceleri",
+      "Bulanık görme veya göz ağrısı",
+      "Bacaklarda şişlik veya ani kilo alma"
+    ],
+    "avoid": [
+      "Tedavi edilmeyen ciddi bir enfeksiyonunuz var: önce doktorunuza söyleyin",
+      "Canlı aşı olmanız gerekiyor: önce doktorunuza söyleyin",
+      "Diyabetiniz, yüksek tansiyonunuz, mide ülseriniz var ya da geçmişte tüberküloz geçirdiniz: doktorunuza söyleyin",
+      "Glokomunuz (göz tansiyonu), zayıf kemikleriniz (osteoporoz) var ya da geçmişte ruhsal hastalık geçirdiniz: doktorunuza söyleyin"
+    ],
+    "bf": "Deksametazonun anne sütündeki düzeyi hakkında az bilgi vardır. Emzirirken kullanmadan önce doktorunuza sorun.",
+    "ix": [
+      "İbuprofen, diklofenak veya aspirin gibi ağrı kesiciler: mide ülseri ve kanama riski artar",
+      "Diyabet ilaçları: kan şekeri yükselebilir; şekerinizi daha sık kontrol edin",
+      "Varfarin: etkisi değişebilir; INR'nin kontrol edilmesi gerekir",
+      "Canlı aşılar: yüksek dozdayken kaçının",
+      "Rifampisin, karbamazepin veya fenitoin: steroidin etkisi çok daha zayıflayabilir"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Kilo almak veya vücut ağrıları için alınabilir mi?",
+        "a": "Hayır. Bu şekilde kullanmak tehlikelidir. Diyabete, yüksek tansiyona, kemik zayıflığına ve enfeksiyonlara yol açabilir."
+      },
+      {
+        "q": "Prednizolondan daha güçlü mü?",
+        "a": "Evet. Miligram başına birkaç kat daha güçlüdür ve etkisi daha uzun sürer. Yalnızca doktorunuzun reçete ettiği gibi alın."
+      }
+    ]
+  }
+}

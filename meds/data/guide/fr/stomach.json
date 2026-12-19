@@ -1,0 +1,532 @@
+{
+  "omeprazole": {
+    "name": "Oméprazole",
+    "what": "Un médicament qui diminue l'acide fabriqué par votre estomac (inhibiteur de la pompe à protons, IPP). Il traite le reflux acide et les brûlures d'estomac, la mauvaise digestion (dyspepsie) et les ulcères de l'estomac ou du duodénum.",
+    "take": [
+      "Prenez-le une fois par jour avant le petit-déjeuner, à jeun.",
+      "Avalez la gélule entière avec de l'eau ; ne la croquez pas et ne l'écrasez pas.",
+      "Il commence en général à soulager en 2 à 3 jours, mais l'effet complet peut demander jusqu'à 4 semaines."
+    ],
+    "se": [
+      "Mal de tête",
+      "Douleur d'estomac",
+      "Diarrhée ou constipation",
+      "Nausées ou vomissements",
+      "Gaz (flatulences)"
+    ],
+    "serious": [
+      "Allergie : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer",
+      "Diarrhée aqueuse sévère ou qui dure, parfois avec du sang ou de la fièvre",
+      "Peau ou yeux jaunes (problème de foie)",
+      "Urines beaucoup moins abondantes, ou sang dans les urines (problème de reins)",
+      "Éruption cutanée, surtout sur les zones exposées au soleil, avec des douleurs articulaires"
+    ],
+    "avoid": [
+      "Vous êtes allergique à l'oméprazole ou à un médicament similaire (autres IPP).",
+      "Vous prenez du nelfinavir ou de l'atazanavir (médicaments contre le VIH).",
+      "Prévenez d'abord votre médecin si vous avez du mal à avaler, si vous vomissez du sang, si vous avez des selles noires ou si vous perdez du poids sans le vouloir.",
+      "Prévenez votre médecin si vous avez des os fragiles (ostéoporose) ou un taux de magnésium bas."
+    ],
+    "bf": "Seules de petites quantités passent dans le lait maternel et on ne sait pas qu'il soit nocif. Il est en général considéré comme acceptable, mais dites à votre médecin que vous allaitez.",
+    "ix": [
+      "Clopidogrel : l'oméprazole peut diminuer son efficacité ; votre médecin peut choisir un autre médicament contre l'acidité.",
+      "Médicaments contre le VIH (atazanavir, nelfinavir, rilpivirine) : leur effet est réduit ; ne les prenez pas ensemble.",
+      "Méthotrexate (à forte dose) : son taux peut augmenter ; prévenez votre médecin."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Est-ce un médicament contre les gaz ?", "a": "Il diminue l'acidité de l'estomac. Il soulage les brûlures, les renvois acides et la douleur de l'ulcère. Il ne supprime pas les gaz (flatulences) eux-mêmes." },
+      { "q": "Puis-je le prendre tous les jours pendant des années ?", "a": "Seulement si votre médecin le dit. Une utilisation prolongée comporte des risques ; demandez donc régulièrement à votre médecin si vous en avez encore besoin." }
+    ]
+  },
+  "esomeprazole": {
+    "name": "Ésoméprazole",
+    "what": "Un médicament qui diminue l'acide fabriqué par votre estomac (inhibiteur de la pompe à protons, IPP). Il traite le reflux acide et les brûlures d'estomac, la mauvaise digestion (dyspepsie) et les ulcères de l'estomac ou du duodénum.",
+    "take": [
+      "Prenez-le une fois par jour avant le petit-déjeuner, à jeun.",
+      "Avalez le comprimé ou la gélule entier(ère) avec de l'eau ; ne le/la croquez pas et ne l'écrasez pas.",
+      "Le soulagement commence souvent en quelques jours ; la cicatrisation d'un ulcère ou de l'œsophage (le tube qui mène à l'estomac) prend des semaines."
+    ],
+    "se": [
+      "Mal de tête",
+      "Douleur d'estomac",
+      "Diarrhée ou constipation",
+      "Nausées ou vomissements",
+      "Gaz (flatulences)"
+    ],
+    "serious": [
+      "Allergie : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer",
+      "Diarrhée aqueuse sévère ou qui dure, parfois avec du sang ou de la fièvre",
+      "Peau ou yeux jaunes (problème de foie)",
+      "Éruption cutanée, surtout sur les zones exposées au soleil, avec des douleurs articulaires"
+    ],
+    "avoid": [
+      "Vous êtes allergique à l'ésoméprazole, à l'oméprazole ou à un autre IPP.",
+      "Vous prenez du nelfinavir ou de l'atazanavir (médicaments contre le VIH).",
+      "Prévenez d'abord votre médecin si vous avez du mal à avaler, si vous vomissez du sang, si vous avez des selles noires ou si vous perdez du poids sans le vouloir.",
+      "Prévenez votre médecin si vous avez des os fragiles (ostéoporose) ou un taux de magnésium bas."
+    ],
+    "bf": "On dispose de peu d'informations sur l'allaitement, c'est pourquoi les fabricants déconseillent de l'utiliser dans ce cas. Son proche parent, l'oméprazole, ne passe dans le lait qu'en petites quantités. Demandez conseil à votre médecin avant de le prendre.",
+    "ix": [
+      "Clopidogrel : l'ésoméprazole peut diminuer son efficacité ; votre médecin peut choisir un autre médicament contre l'acidité.",
+      "Médicaments contre le VIH (atazanavir, nelfinavir, rilpivirine) : leur effet est réduit ; ne les prenez pas ensemble.",
+      "Méthotrexate (à forte dose) : son taux peut augmenter ; prévenez votre médecin."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Est-il différent de l'oméprazole ?", "a": "C'est une forme très proche de l'oméprazole et il agit de la même façon. Ne prenez pas les deux ensemble." }
+    ]
+  },
+  "pantoprazole": {
+    "name": "Pantoprazole",
+    "what": "Un médicament qui diminue l'acide fabriqué par votre estomac (inhibiteur de la pompe à protons, IPP). Il traite le reflux acide et les brûlures d'estomac, la mauvaise digestion (dyspepsie) et les ulcères de l'estomac ou du duodénum.",
+    "take": [
+      "Prenez-le une fois par jour avant le petit-déjeuner, à jeun.",
+      "Avalez le comprimé entier avec de l'eau ; ne le croquez pas, ne l'écrasez pas et ne le cassez pas.",
+      "Le soulagement commence souvent en quelques jours ; l'effet complet peut demander quelques semaines."
+    ],
+    "se": [
+      "Mal de tête",
+      "Douleur d'estomac ou ballonnements",
+      "Diarrhée ou constipation",
+      "Nausées",
+      "Gaz (flatulences)"
+    ],
+    "serious": [
+      "Allergie : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer",
+      "Diarrhée aqueuse sévère ou qui dure, parfois avec du sang ou de la fièvre",
+      "Peau ou yeux jaunes (problème de foie)",
+      "Éruption cutanée, surtout sur les zones exposées au soleil, avec des douleurs articulaires"
+    ],
+    "avoid": [
+      "Vous êtes allergique au pantoprazole ou à un autre IPP.",
+      "Vous prenez de l'atazanavir (médicament contre le VIH).",
+      "Prévenez d'abord votre médecin si vous avez du mal à avaler, si vous vomissez du sang, si vous avez des selles noires ou si vous perdez du poids sans le vouloir.",
+      "Prévenez votre médecin si vous avez des os fragiles (ostéoporose) ou un taux de magnésium bas."
+    ],
+    "bf": "Seules de petites quantités passent dans le lait maternel et il ne devrait pas nuire au bébé. Dites tout de même à votre médecin que vous allaitez.",
+    "ix": [
+      "Médicaments contre le VIH (atazanavir, rilpivirine) : leur effet est réduit ; ne les prenez pas ensemble.",
+      "Warfarine : le test de coagulation du sang (INR) peut changer ; votre médecin peut le contrôler plus souvent.",
+      "Méthotrexate (à forte dose) : son taux peut augmenter ; prévenez votre médecin."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Lequel est le meilleur, le pantoprazole ou l'oméprazole ?", "a": "Ils agissent de la même façon. Votre médecin en choisit un selon vos autres médicaments et vos besoins. N'en prenez pas deux ensemble." }
+    ]
+  },
+  "rabeprazole": {
+    "name": "Rabéprazole",
+    "what": "Un médicament qui diminue l'acide fabriqué par votre estomac (inhibiteur de la pompe à protons, IPP). Il traite le reflux acide et les brûlures d'estomac et les ulcères de l'estomac ou du duodénum.",
+    "take": [
+      "Prenez-le une fois par jour avant le petit-déjeuner, à jeun.",
+      "Avalez le comprimé entier avec de l'eau ; ne le croquez pas et ne l'écrasez pas.",
+      "Le soulagement commence souvent en quelques jours ; la cicatrisation prend quelques semaines."
+    ],
+    "se": [
+      "Mal de tête",
+      "Douleur d'estomac",
+      "Diarrhée ou constipation",
+      "Nausées ou vomissements",
+      "Gaz (flatulences)",
+      "Toux ou mal de gorge"
+    ],
+    "serious": [
+      "Allergie : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer",
+      "Diarrhée aqueuse sévère ou qui dure, parfois avec du sang ou de la fièvre",
+      "Peau ou yeux jaunes (problème de foie)",
+      "Éruption cutanée avec cloques, ou éruption sur les zones exposées au soleil avec des douleurs articulaires"
+    ],
+    "avoid": [
+      "Vous êtes allergique au rabéprazole ou à un autre IPP.",
+      "Vous prenez de l'atazanavir (médicament contre le VIH).",
+      "Prévenez d'abord votre médecin si vous avez du mal à avaler, si vous vomissez du sang, si vous avez des selles noires ou si vous perdez du poids sans le vouloir.",
+      "Prévenez votre médecin si vous avez des os fragiles (ostéoporose) ou un taux de magnésium bas."
+    ],
+    "bf": "Les fabricants déconseillent de l'utiliser pendant l'allaitement, faute d'informations sur sa sécurité. Demandez conseil à votre médecin ; un autre médicament contre l'acidité peut être choisi.",
+    "ix": [
+      "Médicaments contre le VIH (atazanavir, rilpivirine) : leur effet est réduit ; ne les prenez pas ensemble.",
+      "Méthotrexate (à forte dose) : son taux peut augmenter ; prévenez votre médecin."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Puis-je le prendre avec un antiacide ?", "a": "Oui, un antiacide peut être utilisé pour un soulagement rapide. Il ne change pas la façon dont agit le rabéprazole." }
+    ]
+  },
+  "famotidine": {
+    "name": "Famotidine",
+    "what": "Un médicament qui diminue l'acidité de l'estomac (anti-H2). Il traite les brûlures d'estomac, le reflux acide, la mauvaise digestion (dyspepsie) et les ulcères de l'estomac ou du duodénum.",
+    "take": [
+      "Vous pouvez le prendre pendant ou en dehors des repas.",
+      "Si vous le prenez une fois par jour, prenez-le au coucher.",
+      "Avalez le comprimé avec un verre d'eau.",
+      "Il commence à soulager les brûlures d'estomac en une heure environ."
+    ],
+    "se": [
+      "Mal de tête",
+      "Vertiges",
+      "Constipation",
+      "Diarrhée"
+    ],
+    "serious": [
+      "Allergie : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer",
+      "Confusion ou hallucinations (voir des choses qui n'existent pas), surtout chez les personnes âgées ou en cas de problème de reins",
+      "Battements du cœur rapides ou irréguliers",
+      "Peau ou yeux jaunes"
+    ],
+    "avoid": [
+      "Vous êtes allergique à la famotidine ou à un autre anti-H2.",
+      "Prévenez votre médecin si vous avez une maladie des reins.",
+      "Prévenez d'abord votre médecin si vous avez du mal à avaler, si vous vomissez du sang, si vous avez des selles noires ou si vous perdez du poids sans le vouloir."
+    ],
+    "bf": "De petites quantités passent dans le lait maternel, moins qu'avec des médicaments similaires. Il est en général considéré comme acceptable, mais demandez conseil à votre médecin.",
+    "ix": [
+      "Certains antifongiques (itraconazole, kétoconazole, posaconazole) : la famotidine réduit la quantité absorbée.",
+      "Atazanavir (médicament contre le VIH) : son effet est réduit ; votre médecin vous conseillera sur les horaires de prise."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Est-ce la même chose que l'oméprazole ?", "a": "Non. Les deux diminuent l'acidité, mais de façon différente. L'oméprazole est en général plus puissant ; la famotidine agit plus vite." }
+    ]
+  },
+  "antacid": {
+    "name": "Antiacide (hydroxyde d'aluminium + hydroxyde de magnésium)",
+    "what": "Un médicament qui neutralise l'acidité de l'estomac (antiacide). Il soulage rapidement les brûlures d'estomac, l'acidité et la mauvaise digestion (dyspepsie).",
+    "take": [
+      "Prenez-le entre les repas et au coucher, ou dès que les symptômes apparaissent.",
+      "Agitez bien le liquide avant l'emploi ; croquez bien les comprimés avant de les avaler.",
+      "Espacez-le d'au moins 2 heures de vos autres médicaments.",
+      "Il agit en quelques minutes, mais son effet est de courte durée."
+    ],
+    "se": [
+      "Diarrhée (due au magnésium)",
+      "Constipation (due à l'aluminium)"
+    ],
+    "serious": [
+      "Vomissements de sang ou selles noires comme du goudron",
+      "Douleur d'estomac intense qui ne passe pas",
+      "Allergie : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer"
+    ],
+    "avoid": [
+      "Prévenez d'abord votre médecin si vous avez une maladie des reins ; le magnésium et l'aluminium peuvent s'accumuler.",
+      "Prévenez votre médecin si vous avez un taux de phosphate bas dans le sang.",
+      "Consultez un médecin si vous en avez besoin pendant plus de 2 semaines, ou si vous avez du mal à avaler ou si vous perdez du poids."
+    ],
+    "bf": "Très peu est absorbé par l'organisme ; il est donc considéré comme sûr pendant l'allaitement.",
+    "ix": [
+      "Certains antibiotiques (ciprofloxacine, lévofloxacine, doxycycline) : l'antiacide bloque leur absorption ; espacez-les bien.",
+      "Fer et lévothyroxine : l'absorption est réduite ; espacez-les d'au moins 2 heures (4 heures pour la lévothyroxine).",
+      "Certains médicaments contre le VIH (dolutégravir et similaires) : l'absorption est réduite ; demandez conseil sur les horaires de prise."
+    ],
+    "missed": "Vous ne le prenez qu'en cas de besoin, il n'y a donc pas de dose oubliée.",
+    "store": null,
+    "faq": [
+      { "q": "Puis-je le prendre avec de l'oméprazole ?", "a": "Oui. Un antiacide peut soulager rapidement pendant que l'oméprazole agit. Espacez-le de 2 heures de vos autres médicaments." },
+      { "q": "Puis-je le prendre à jeun ?", "a": "Oui. On le prend souvent entre les repas, quand l'acidité est forte et qu'il n'y a pas d'aliments pour la neutraliser." }
+    ]
+  },
+  "domperidone": {
+    "name": "Dompéridone",
+    "what": "Un médicament contre les nausées et les vomissements (antiémétique). Il aide aussi l'estomac à se vider plus vite.",
+    "take": [
+      "Prenez-le avant les repas, environ 15 à 30 minutes avant de manger.",
+      "Avalez le comprimé avec de l'eau.",
+      "Utilisez-le le moins longtemps possible ; dites à votre médecin si vous en avez encore besoin après une semaine."
+    ],
+    "se": [
+      "Bouche sèche",
+      "Moins souvent : mal de tête, somnolence ou diarrhée",
+      "Moins souvent : douleur des seins ou écoulement de lait des seins"
+    ],
+    "serious": [
+      "Battements du cœur rapides ou irréguliers, évanouissement ou convulsions",
+      "Allergie : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer",
+      "Mouvements anormaux du visage, des yeux ou du cou"
+    ],
+    "avoid": [
+      "Vous avez un trouble du rythme du cœur, une insuffisance cardiaque ou une maladie du cœur.",
+      "Vous avez une maladie modérée ou grave du foie.",
+      "Vous avez une tumeur qui produit de la prolactine (prolactinome).",
+      "Vous avez un saignement, une obstruction ou une déchirure de l'estomac ou de l'intestin.",
+      "Prévenez votre médecin si vous avez un taux de potassium ou de magnésium bas."
+    ],
+    "bf": "De petites quantités passent dans le lait maternel, et un risque pour le cœur du bébé ne peut pas être exclu. Ne l'utilisez que si votre médecin le conseille.",
+    "ix": [
+      "Kétoconazole, itraconazole, clarithromycine, érythromycine et certains médicaments contre le VIH : ils augmentent le taux de dompéridone et le risque de trouble du rythme du cœur ; ne les prenez pas ensemble.",
+      "Autres médicaments qui affectent le rythme du cœur (allongement de l'intervalle QT), comme l'amiodarone, le citalopram ou l'escitalopram : ne les prenez pas ensemble.",
+      "Certains médicaments contre les crampes de l'intestin (antimuscariniques, comme le butylbromure de scopolamine) : ils peuvent réduire l'effet de la dompéridone sur l'estomac ; demandez à votre médecin si on vous donne les deux."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Est-ce un médicament contre les gaz ou l'acidité ?", "a": "Non. Il traite les nausées et les vomissements. Contre l'acidité, un médecin peut donner un médicament qui diminue l'acidité, comme l'oméprazole." },
+      { "q": "Puis-je le prendre avec de l'oméprazole ?", "a": "Oui, ils sont souvent donnés ensemble. On ne connaît pas d'interaction nocive entre eux." }
+    ]
+  },
+  "ondansetron": {
+    "name": "Ondansétron",
+    "what": "Un médicament qui prévient et traite les nausées et les vomissements (antiémétique). Il est souvent utilisé pendant une chimiothérapie, après une opération ou en cas de vomissements importants.",
+    "take": [
+      "Vous pouvez le prendre pendant ou en dehors des repas.",
+      "Avalez le comprimé avec de l'eau. Un comprimé orodispersible se pose sur la langue et fond ; il n'y a pas besoin d'eau."
+    ],
+    "se": [
+      "Mal de tête",
+      "Constipation",
+      "Sensation de chaleur ou bouffée de chaleur",
+      "Fatigue"
+    ],
+    "serious": [
+      "Battements du cœur rapides ou irréguliers, douleur dans la poitrine ou évanouissement",
+      "Allergie : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer",
+      "Agitation, fièvre, transpiration, tremblements ou secousses musculaires, surtout avec des antidépresseurs (syndrome sérotoninergique)"
+    ],
+    "avoid": [
+      "Vous prenez de l'apomorphine (un médicament contre la maladie de Parkinson).",
+      "Vous avez un trouble du rythme du cœur ou des antécédents familiaux de ce type de trouble.",
+      "Prévenez votre médecin si vous avez une maladie du foie, un taux de potassium ou de magnésium bas, ou une obstruction de l'intestin."
+    ],
+    "bf": "On ne sait pas quelle quantité passe dans le lait maternel. Demandez conseil à votre médecin avant de l'utiliser pendant l'allaitement.",
+    "ix": [
+      "Apomorphine : tension artérielle très basse et évanouissement ; ne les prenez jamais ensemble.",
+      "Antidépresseurs comme la sertraline, l'escitalopram ou la fluoxétine : risque de syndrome sérotoninergique ; surveillez les signes décrits plus haut.",
+      "Autres médicaments qui affectent le rythme du cœur (allongement de l'intervalle QT) : les risques s'additionnent ; prévenez votre médecin.",
+      "Tramadol : l'ondansétron peut diminuer l'efficacité de cet antidouleur."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Puis-je le prendre contre le mal des transports ?", "a": "Ce n'est pas le choix habituel contre le mal des transports. Demandez à un pharmacien ou à un médecin un médicament mieux adapté." }
+    ]
+  },
+  "metoclopramide": {
+    "name": "Métoclopramide",
+    "what": "Un médicament contre les nausées et les vomissements (antiémétique). Il aide aussi l'estomac à se vider plus vite.",
+    "take": [
+      "Avalez le comprimé avec de l'eau, pendant ou en dehors des repas.",
+      "Laissez au moins 6 heures entre deux prises, même si vous vomissez une dose.",
+      "Utilisez-le seulement pendant quelques jours ; il n'est pas destiné à un usage prolongé.",
+      "Il peut donner sommeil ; ne conduisez pas si c'est le cas."
+    ],
+    "se": [
+      "Somnolence ou fatigue",
+      "Diarrhée",
+      "Agitation",
+      "Humeur basse",
+      "Tension artérielle basse, sensation de vertige"
+    ],
+    "serious": [
+      "Mouvements incontrôlés : cou qui se tord, yeux qui se révulsent, spasme de la mâchoire ou de la langue",
+      "Forte fièvre avec muscles raides, transpiration et confusion",
+      "Battements du cœur rapides ou irréguliers, ou évanouissement",
+      "Allergie : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer"
+    ],
+    "avoid": [
+      "Vous avez de l'épilepsie (convulsions) ou la maladie de Parkinson.",
+      "Vous avez un saignement, une obstruction ou une déchirure de l'estomac ou de l'intestin.",
+      "Vous avez déjà eu des mouvements anormaux (dyskinésie tardive) à cause d'un médicament.",
+      "Vous avez une tumeur de la glande surrénale (phéochromocytome)."
+    ],
+    "bf": "Il passe dans le lait maternel et peut affecter le bébé. Demandez conseil à votre médecin avant de l'utiliser pendant l'allaitement.",
+    "ix": [
+      "Lévodopa et autres médicaments contre la maladie de Parkinson : ils agissent en sens opposé ; ne les prenez pas ensemble.",
+      "Antipsychotiques (comme l'olanzapine) : risque plus élevé de mouvements anormaux.",
+      "Alcool, somnifères et autres médicaments qui donnent sommeil : somnolence accrue.",
+      "Antidépresseurs comme la sertraline ou la fluoxétine : risque de syndrome sérotoninergique (agitation, fièvre, tremblements)."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Pourquoi seulement quelques jours ?", "a": "Une utilisation plus longue augmente le risque de mouvements anormaux qui peuvent ne pas disparaître. Demandez à votre médecin si les vomissements continuent." }
+    ]
+  },
+  "loperamide": {
+    "name": "Lopéramide",
+    "what": "Un médicament qui ralentit l'intestin pour soulager une diarrhée de courte durée (antidiarrhéique). Il ne soigne pas la cause.",
+    "take": [
+      "Prenez une dose après chaque selle liquide, et non à heures fixes.",
+      "Avalez la gélule ou le comprimé avec de l'eau.",
+      "Buvez beaucoup de liquides, idéalement une solution de réhydratation orale (SRO), pour remplacer l'eau et les sels perdus.",
+      "Arrêtez-le dès que vos selles redeviennent normales, ou si vous devenez constipé(e)."
+    ],
+    "se": [
+      "Constipation",
+      "Mal de tête",
+      "Gaz et ballonnements",
+      "Nausées",
+      "Vertiges"
+    ],
+    "serious": [
+      "Ventre gonflé, dur et douloureux, ou absence totale de selles",
+      "Évanouissement ou battements du cœur rapides ou irréguliers",
+      "Allergie : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer",
+      "Diarrhée qui ne s'est pas améliorée au bout de 48 heures"
+    ],
+    "avoid": [
+      "Vous avez de la diarrhée pendant ou après un traitement antibiotique ; consultez un médecin.",
+      "Vous avez une poussée de rectocolite hémorragique.",
+      "Vous êtes constipé(e) ou ballonné(e), ou vous avez une obstruction de l'intestin.",
+      "Prévenez votre médecin si vous avez une maladie du foie."
+    ],
+    "bf": "Très peu passe dans le lait maternel. Une courte utilisation est en général considérée comme acceptable, mais demandez conseil à votre médecin.",
+    "ix": [
+      "Certains antifongiques (itraconazole, kétoconazole), certains médicaments contre le VIH (ritonavir) et le gemfibrozil : ils augmentent le taux de lopéramide ; ne dépassez jamais la dose indiquée."
+    ],
+    "missed": "Vous ne le prenez qu'après une selle liquide, il n'y a donc pas de dose oubliée.",
+    "store": null,
+    "faq": [
+      { "q": "Tue-t-il les microbes ?", "a": "Non. Ce n'est pas un antibiotique. Il ralentit l'intestin. La SRO est plus importante pour éviter la déshydratation." },
+      { "q": "Puis-je le prendre avec une SRO ?", "a": "Oui. Continuez à boire de la SRO après chaque selle liquide pendant que vous le prenez." }
+    ]
+  },
+  "ors": {
+    "name": "Sels de réhydratation orale (SRO)",
+    "what": "Un mélange de sels et de glucose que vous dissolvez dans de l'eau propre. Il remplace l'eau et les sels perdus à cause d'une diarrhée ou de vomissements et prévient la déshydratation.",
+    "take": [
+      "Mélangez un sachet exactement dans la quantité d'eau propre indiquée sur l'emballage. N'ajoutez ni sucre, ni sel, ni jus.",
+      "Utilisez de l'eau potable ; l'eau bouillie doit d'abord refroidir.",
+      "Buvez à petites gorgées. Si vous vomissez, attendez 10 minutes, puis recommencez à boire, encore plus lentement.",
+      "Continuez à manger normalement, et continuez à allaiter les bébés."
+    ],
+    "se": [
+      "Vomissements, si vous buvez trop vite",
+      "Paupières gonflées, si vous en prenez trop ; faites alors une pause et buvez de l'eau simple"
+    ],
+    "serious": [
+      "Vomissements si fréquents que vous ne gardez aucun liquide",
+      "Somnolence inhabituelle, faiblesse ou évanouissement",
+      "Pas d'urine pendant de nombreuses heures malgré la SRO"
+    ],
+    "avoid": [
+      "Prévenez d'abord votre médecin si vous avez une maladie des reins ou une insuffisance cardiaque, ou si on vous a dit de limiter les liquides.",
+      "Ne l'utilisez pas pour une personne qui ne peut pas avaler ou qui est inconsciente ; demandez une aide médicale."
+    ],
+    "bf": "Sans danger pendant l'allaitement. Continuez à allaiter, et buvez suffisamment vous-même.",
+    "ix": [],
+    "missed": "Il n'y a pas d'horaire fixe. Buvez-en après chaque selle liquide et chaque fois que vous avez soif.",
+    "store": "Gardez les sachets fermés au sec, en dessous de 30 °C et à l'abri de la lumière du soleil. Une fois la solution préparée, gardez-la couverte et utilisez-la dans le délai indiqué sur l'emballage (en général 12 à 24 heures) ; jetez ensuite le reste.",
+    "faq": [
+      { "q": "Puis-je en boire comme tonique quand je me sens faible ou que j'ai chaud ?", "a": "Elle sert à remplacer les liquides perdus à cause d'une diarrhée ou de vomissements. Ce n'est pas un tonique. Si vous allez bien, l'eau simple et les repas suffisent." },
+      { "q": "Puis-je la rendre plus forte en ajoutant moins d'eau ?", "a": "Non. Un mélange incorrect peut être nocif. Utilisez toujours exactement la quantité d'eau écrite sur l'emballage." }
+    ]
+  },
+  "metronidazole": {
+    "name": "Métronidazole",
+    "what": "Un antibiotique qui tue certaines bactéries et certains parasites. Il traite la dysenterie amibienne, la giardiase, certaines infections de l'intestin, des dents et du bassin, et la vaginose bactérienne.",
+    "take": [
+      "Prenez-le pendant ou juste après un repas pour limiter les maux d'estomac.",
+      "Avalez le comprimé entier avec un grand verre d'eau ; ne le croquez pas (il a un goût amer).",
+      "Ne buvez pas d'alcool pendant le traitement et pendant 48 heures après.",
+      "Terminez le traitement complet, même si vous vous sentez mieux."
+    ],
+    "se": [
+      "Nausées, perte d'appétit",
+      "Goût amer ou métallique",
+      "Maux d'estomac ou diarrhée",
+      "Mal de tête",
+      "Urines foncées ou brun-rouge (sans danger)"
+    ],
+    "serious": [
+      "Engourdissement, fourmillements ou douleur dans les mains ou les pieds",
+      "Convulsions, confusion, démarche instable ou difficulté à parler",
+      "Diarrhée aqueuse sévère ou avec du sang",
+      "Peau ou yeux jaunes",
+      "Éruption grave avec cloques ou décollement de la peau, ou gonflement du visage, des lèvres ou de la langue"
+    ],
+    "avoid": [
+      "Vous êtes allergique au métronidazole ou au tinidazole.",
+      "Vous avez pris du disulfirame (un médicament contre l'alcoolisme) au cours des 2 dernières semaines.",
+      "Vous avez le syndrome de Cockayne (risque d'atteinte grave du foie).",
+      "Prévenez votre médecin si vous avez une maladie du foie, de l'épilepsie, ou une maladie des nerfs ou du sang."
+    ],
+    "bf": "Il passe dans le lait maternel et peut lui donner un goût amer. Demandez conseil à votre médecin ; après une seule dose élevée, on interrompt souvent l'allaitement pendant 12 à 24 heures.",
+    "ix": [
+      "Alcool : nausées intenses, bouffées de chaleur et battements du cœur rapides ; évitez-le pendant le traitement et 48 heures après.",
+      "Warfarine : risque de saignement plus élevé ; votre médecin contrôlera votre INR.",
+      "Lithium : le taux de lithium peut augmenter ; votre médecin peut le contrôler.",
+      "Disulfirame : confusion et troubles mentaux ; ne les prenez pas ensemble."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Dois-je en prendre pour chaque diarrhée ?", "a": "Non. La plupart des diarrhées n'ont pas besoin d'antibiotique. La SRO est le traitement principal. Ne prenez du métronidazole que si un médecin trouve une cause qu'il soigne." },
+      { "q": "Pourquoi mes urines sont-elles foncées ?", "a": "Le métronidazole peut rendre les urines foncées ou brun-rouge. Ce n'est pas dangereux et cela disparaît après le traitement." }
+    ]
+  },
+  "lactulose": {
+    "name": "Lactulose",
+    "what": "Un laxatif liquide qui attire l'eau dans l'intestin et ramollit les selles. On l'utilise contre la constipation.",
+    "take": [
+      "Vous pouvez le prendre pendant ou en dehors des repas, à la même heure chaque jour.",
+      "Vous pouvez le mélanger à de l'eau ou à du jus si vous n'aimez pas le goût.",
+      "Buvez beaucoup de liquides pendant la journée.",
+      "Il faut en général 2 à 3 jours pour qu'il agisse."
+    ],
+    "se": [
+      "Gaz (flatulences) et ballonnements",
+      "Crampes d'estomac",
+      "Diarrhée, si la dose est trop élevée",
+      "Nausées"
+    ],
+    "serious": [
+      "Diarrhée sévère avec vertiges ou faiblesse",
+      "Douleur intense au ventre, ou impossibilité d'aller à la selle ou d'évacuer des gaz",
+      "Allergie : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer"
+    ],
+    "avoid": [
+      "Vous avez une galactosémie (une maladie héréditaire rare du sucre).",
+      "Vous avez une obstruction ou une perforation de l'intestin.",
+      "Prévenez votre médecin si vous avez une intolérance au lactose ou du diabète ; il contient de petites quantités de sucres."
+    ],
+    "bf": "Très peu est absorbé par l'organisme ; il est donc considéré comme sûr pendant l'allaitement.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Une personne diabétique peut-elle le prendre ?", "a": "En général oui, aux doses utilisées contre la constipation. Il contient un peu de sucre ; dites donc à votre médecin que vous avez du diabète." },
+      { "q": "Puis-je le prendre longtemps ?", "a": "Consultez un médecin si la constipation dure plus de quelques semaines. Votre médecin cherchera la cause." }
+    ]
+  },
+  "hyoscine-butylbromide": {
+    "name": "Butylbromure de scopolamine (hyoscine)",
+    "what": "Un médicament qui détend les muscles de l'intestin et de la vessie (antispasmodique). Il soulage les crampes d'estomac, les coliques et les douleurs de spasmes du syndrome de l'intestin irritable (SII).",
+    "take": [
+      "Vous pouvez le prendre pendant ou en dehors des repas.",
+      "Avalez le comprimé entier avec de l'eau.",
+      "On peut le prendre dès que les crampes commencent, ou régulièrement si votre médecin le dit."
+    ],
+    "se": [
+      "Bouche sèche",
+      "Constipation",
+      "Battements du cœur rapides",
+      "Vision floue"
+    ],
+    "serious": [
+      "Allergie : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer",
+      "Œil rouge et douloureux avec vision floue ou halos autour des lumières",
+      "Impossibilité totale d'uriner",
+      "Douleur au ventre qui s'aggrave, ou qui s'accompagne de fièvre, de vomissements ou de sang dans les selles"
+    ],
+    "avoid": [
+      "Vous avez une myasthénie (une maladie qui cause une faiblesse des muscles).",
+      "Vous avez une obstruction de l'intestin ou un intestin très dilaté (mégacôlon).",
+      "Prévenez d'abord votre médecin si vous avez des battements du cœur rapides (tachycardie) ou un problème de cœur."
+    ],
+    "bf": "Très peu passe dans le sang à partir des comprimés ; on ne s'attend donc pas à ce qu'il passe beaucoup dans le lait. Les données sont limitées, demandez donc conseil à votre médecin.",
+    "ix": [
+      "Autres médicaments aux effets similaires (amitriptyline, chlorphénamine, certains antipsychotiques) : bouche plus sèche, constipation et troubles urinaires.",
+      "Dompéridone et métoclopramide : ces médicaments et la scopolamine peuvent affaiblir mutuellement leur effet sur l'intestin ; demandez à votre médecin si on vous donne les deux."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Est-ce un antidouleur ?", "a": "Pas exactement. Il détend les muscles de l'intestin pour soulager la douleur des crampes. On peut le prendre avec du paracétamol." },
+      { "q": "Est-ce un médicament contre le mal des transports ou un somnifère ?", "a": "Non. Un médicament apparenté (le bromhydrate de scopolamine) est utilisé contre le mal des transports. Celui-ci agit sur l'intestin et donne rarement sommeil." }
+    ]
+  }
+}

@@ -1,0 +1,598 @@
+{
+  "omeprazole": {
+    "name": "Omeprazol",
+    "what": "Um remédio que reduz o ácido produzido pelo estômago (inibidor da bomba de prótons, IBP). Trata refluxo ácido e azia, indigestão e úlceras do estômago ou do duodeno.",
+    "take": [
+      "Tome uma vez ao dia antes do café da manhã, em jejum.",
+      "Engula a cápsula inteira com água; não mastigue nem triture.",
+      "Geralmente começa a ajudar em 2 a 3 dias, mas o efeito completo pode levar até 4 semanas."
+    ],
+    "se": [
+      "Dor de cabeça",
+      "Dor de estômago",
+      "Diarreia ou prisão de ventre",
+      "Enjoo ou vômito",
+      "Gases"
+    ],
+    "serious": [
+      "Alergia: inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar",
+      "Diarreia aquosa intensa ou prolongada, às vezes com sangue ou febre",
+      "Pele ou olhos amarelados (problema no fígado)",
+      "Urinar bem menos, ou sangue na urina (problema nos rins)",
+      "Erupção na pele, principalmente em áreas expostas ao sol, com dor nas articulações"
+    ],
+    "avoid": [
+      "Você tem alergia ao omeprazol ou a um remédio semelhante (outros IBPs).",
+      "Você toma nelfinavir ou atazanavir (remédios para HIV).",
+      "Avise seu médico antes se você tem dificuldade para engolir, vomita sangue, tem fezes pretas ou está perdendo peso sem querer.",
+      "Avise seu médico se você tem ossos fracos (osteoporose) ou magnésio baixo."
+    ],
+    "bf": "Só pequenas quantidades passam para o leite materno e não se sabe que sejam prejudiciais. Geralmente é considerado aceitável, mas avise seu médico que você está amamentando.",
+    "ix": [
+      "Clopidogrel: o omeprazol pode fazê-lo funcionar pior; seu médico pode escolher outro remédio para o ácido.",
+      "Remédios para HIV (atazanavir, nelfinavir, rilpivirina): o efeito deles diminui; não tome juntos.",
+      "Metotrexato (dose alta): o nível dele pode aumentar; avise seu médico."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "É um remédio para gases?",
+        "a": "Ele reduz o ácido do estômago. Ajuda contra queimação, arrotos azedos e dor de úlcera. Ele mesmo não elimina os gases."
+      },
+      {
+        "q": "Posso tomar todos os dias por anos?",
+        "a": "Somente se o seu médico indicar. O uso prolongado tem riscos, por isso pergunte ao seu médico com regularidade se ainda precisa."
+      }
+    ]
+  },
+  "esomeprazole": {
+    "name": "Esomeprazol",
+    "what": "Um remédio que reduz o ácido produzido pelo estômago (inibidor da bomba de prótons, IBP). Trata refluxo ácido e azia, indigestão e úlceras do estômago ou do duodeno.",
+    "take": [
+      "Tome uma vez ao dia antes do café da manhã, em jejum.",
+      "Engula o comprimido ou a cápsula inteiro com água; não mastigue nem triture.",
+      "O alívio muitas vezes começa em poucos dias; a cicatrização de uma úlcera ou do esôfago leva semanas."
+    ],
+    "se": [
+      "Dor de cabeça",
+      "Dor de estômago",
+      "Diarreia ou prisão de ventre",
+      "Enjoo ou vômito",
+      "Gases"
+    ],
+    "serious": [
+      "Alergia: inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar",
+      "Diarreia aquosa intensa ou prolongada, às vezes com sangue ou febre",
+      "Pele ou olhos amarelados (problema no fígado)",
+      "Erupção na pele, principalmente em áreas expostas ao sol, com dor nas articulações"
+    ],
+    "avoid": [
+      "Você tem alergia ao esomeprazol, ao omeprazol ou a outro IBP.",
+      "Você toma nelfinavir ou atazanavir (remédios para HIV).",
+      "Avise seu médico antes se você tem dificuldade para engolir, vomita sangue, tem fezes pretas ou está perdendo peso sem querer.",
+      "Avise seu médico se você tem ossos fracos (osteoporose) ou magnésio baixo."
+    ],
+    "bf": "Há poucas informações sobre a amamentação, por isso os fabricantes desaconselham o uso nesse período. O omeprazol, muito parecido, passa para o leite apenas em pequenas quantidades. Pergunte ao seu médico antes de usar.",
+    "ix": [
+      "Clopidogrel: o esomeprazol pode fazê-lo funcionar pior; seu médico pode escolher outro remédio para o ácido.",
+      "Remédios para HIV (atazanavir, nelfinavir, rilpivirina): o efeito deles diminui; não tome juntos.",
+      "Metotrexato (dose alta): o nível dele pode aumentar; avise seu médico."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "É diferente do omeprazol?",
+        "a": "É uma forma muito próxima do omeprazol e age do mesmo jeito. Não tome os dois juntos."
+      }
+    ]
+  },
+  "pantoprazole": {
+    "name": "Pantoprazol",
+    "what": "Um remédio que reduz o ácido produzido pelo estômago (inibidor da bomba de prótons, IBP). Trata refluxo ácido e azia, indigestão e úlceras do estômago ou do duodeno.",
+    "take": [
+      "Tome uma vez ao dia antes do café da manhã, em jejum.",
+      "Engula o comprimido inteiro com água; não mastigue, não triture nem parta.",
+      "O alívio muitas vezes começa em poucos dias; o efeito completo pode levar algumas semanas."
+    ],
+    "se": [
+      "Dor de cabeça",
+      "Dor de estômago ou barriga inchada",
+      "Diarreia ou prisão de ventre",
+      "Enjoo",
+      "Gases"
+    ],
+    "serious": [
+      "Alergia: inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar",
+      "Diarreia aquosa intensa ou prolongada, às vezes com sangue ou febre",
+      "Pele ou olhos amarelados (problema no fígado)",
+      "Erupção na pele, principalmente em áreas expostas ao sol, com dor nas articulações"
+    ],
+    "avoid": [
+      "Você tem alergia ao pantoprazol ou a outro IBP.",
+      "Você toma atazanavir (remédio para HIV).",
+      "Avise seu médico antes se você tem dificuldade para engolir, vomita sangue, tem fezes pretas ou está perdendo peso sem querer.",
+      "Avise seu médico se você tem ossos fracos (osteoporose) ou magnésio baixo."
+    ],
+    "bf": "Só pequenas quantidades passam para o leite materno e não se espera que prejudiquem o bebê. Mesmo assim, avise seu médico que você está amamentando.",
+    "ix": [
+      "Remédios para HIV (atazanavir, rilpivirina): o efeito deles diminui; não tome juntos.",
+      "Varfarina: o exame de coagulação do sangue (INR) pode mudar; seu médico pode conferi-lo com mais frequência.",
+      "Metotrexato (dose alta): o nível dele pode aumentar; avise seu médico."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Qual é melhor, pantoprazol ou omeprazol?",
+        "a": "Agem do mesmo jeito. Seu médico escolhe um conforme seus outros remédios e suas necessidades. Não tome os dois juntos."
+      }
+    ]
+  },
+  "rabeprazole": {
+    "name": "Rabeprazol",
+    "what": "Um remédio que reduz o ácido produzido pelo estômago (inibidor da bomba de prótons, IBP). Trata refluxo ácido e azia e úlceras do estômago ou do duodeno.",
+    "take": [
+      "Tome uma vez ao dia antes do café da manhã, em jejum.",
+      "Engula o comprimido inteiro com água; não mastigue nem triture.",
+      "O alívio muitas vezes começa em poucos dias; a cicatrização leva algumas semanas."
+    ],
+    "se": [
+      "Dor de cabeça",
+      "Dor de estômago",
+      "Diarreia ou prisão de ventre",
+      "Enjoo ou vômito",
+      "Gases",
+      "Tosse ou dor de garganta"
+    ],
+    "serious": [
+      "Alergia: inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar",
+      "Diarreia aquosa intensa ou prolongada, às vezes com sangue ou febre",
+      "Pele ou olhos amarelados (problema no fígado)",
+      "Erupção na pele com bolhas, ou erupção em áreas expostas ao sol com dor nas articulações"
+    ],
+    "avoid": [
+      "Você tem alergia ao rabeprazol ou a outro IBP.",
+      "Você toma atazanavir (remédio para HIV).",
+      "Avise seu médico antes se você tem dificuldade para engolir, vomita sangue, tem fezes pretas ou está perdendo peso sem querer.",
+      "Avise seu médico se você tem ossos fracos (osteoporose) ou magnésio baixo."
+    ],
+    "bf": "Os fabricantes desaconselham o uso durante a amamentação, pois não há informações de segurança. Pergunte ao seu médico; pode ser escolhido outro remédio para o ácido.",
+    "ix": [
+      "Remédios para HIV (atazanavir, rilpivirina): o efeito deles diminui; não tome juntos.",
+      "Metotrexato (dose alta): o nível dele pode aumentar; avise seu médico."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Posso tomar junto com um antiácido?",
+        "a": "Sim, um antiácido pode ser usado para alívio rápido. Ele não muda o modo como o rabeprazol age."
+      }
+    ]
+  },
+  "famotidine": {
+    "name": "Famotidina",
+    "what": "Um remédio que reduz o ácido do estômago (bloqueador H2). Trata azia, refluxo ácido, indigestão e úlceras do estômago ou do duodeno.",
+    "take": [
+      "Você pode tomar com ou sem alimentos.",
+      "Se tomar uma vez ao dia, tome na hora de dormir.",
+      "Engula o comprimido com um copo de água.",
+      "Começa a aliviar a azia em cerca de uma hora."
+    ],
+    "se": [
+      "Dor de cabeça",
+      "Tontura",
+      "Prisão de ventre",
+      "Diarreia"
+    ],
+    "serious": [
+      "Alergia: inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar",
+      "Confusão ou ver coisas que não existem, principalmente em idosos ou com problemas nos rins",
+      "Batimentos do coração rápidos ou irregulares",
+      "Pele ou olhos amarelados"
+    ],
+    "avoid": [
+      "Você tem alergia à famotidina ou a outro bloqueador H2.",
+      "Avise seu médico se você tem doença nos rins.",
+      "Avise seu médico antes se você tem dificuldade para engolir, vomita sangue, tem fezes pretas ou está perdendo peso sem querer."
+    ],
+    "bf": "Pequenas quantidades passam para o leite materno, menos do que com remédios semelhantes. Geralmente é considerado aceitável, mas pergunte ao seu médico.",
+    "ix": [
+      "Alguns antifúngicos (itraconazol, cetoconazol, posaconazol): a famotidina reduz a quantidade absorvida.",
+      "Atazanavir (remédio para HIV): o efeito dele diminui; seu médico vai orientar sobre os horários."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "É o mesmo que o omeprazol?",
+        "a": "Não. Os dois reduzem o ácido, mas de jeitos diferentes. O omeprazol geralmente é mais forte; a famotidina age mais rápido."
+      }
+    ]
+  },
+  "antacid": {
+    "name": "Antiácido (Hidróxido de alumínio + Hidróxido de magnésio)",
+    "what": "Um remédio que neutraliza o ácido do estômago (antiácido). Dá alívio rápido para azia, acidez e indigestão.",
+    "take": [
+      "Tome entre as refeições e na hora de dormir, ou quando os sintomas começarem.",
+      "Agite bem o líquido antes de usar; mastigue bem os comprimidos antes de engolir.",
+      "Mantenha pelo menos 2 horas de intervalo entre ele e os outros remédios.",
+      "Age em minutos, mas o efeito é curto."
+    ],
+    "se": [
+      "Diarreia (por causa do magnésio)",
+      "Prisão de ventre (por causa do alumínio)"
+    ],
+    "serious": [
+      "Vômito com sangue ou fezes pretas, parecidas com piche",
+      "Dor de estômago intensa que não passa",
+      "Alergia: inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar"
+    ],
+    "avoid": [
+      "Avise seu médico antes se você tem doença nos rins; magnésio e alumínio podem se acumular.",
+      "Avise seu médico se você tem fosfato baixo no sangue.",
+      "Procure um médico se precisar dele por mais de 2 semanas, ou se tiver dificuldade para engolir ou perda de peso."
+    ],
+    "bf": "Muito pouco é absorvido pelo corpo, por isso é considerado seguro durante a amamentação.",
+    "ix": [
+      "Alguns antibióticos (ciprofloxacino, levofloxacino, doxiciclina): o antiácido bloqueia a absorção deles; mantenha bem separados.",
+      "Ferro e levotiroxina: a absorção diminui; mantenha pelo menos 2 horas de intervalo (4 horas para a levotiroxina).",
+      "Alguns remédios para HIV (dolutegravir e semelhantes): a absorção diminui; pergunte sobre os horários."
+    ],
+    "missed": "Você toma apenas quando precisa, então não existe dose esquecida.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Posso tomar junto com omeprazol?",
+        "a": "Sim. Um antiácido pode dar alívio rápido enquanto o omeprazol faz efeito. Mantenha 2 horas de intervalo entre o antiácido e os outros remédios."
+      },
+      {
+        "q": "Posso tomar com o estômago vazio?",
+        "a": "Sim. Costuma-se tomar entre as refeições, quando o ácido está alto e não há comida para amortecê-lo."
+      }
+    ]
+  },
+  "domperidone": {
+    "name": "Domperidona",
+    "what": "Um remédio para enjoo (náusea) e vômito (antiemético). Também ajuda o estômago a esvaziar mais rápido.",
+    "take": [
+      "Tome antes das refeições, cerca de 15 a 30 minutos antes de comer.",
+      "Engula o comprimido com água.",
+      "Use pelo menor tempo possível; avise seu médico se ainda precisar dele depois de uma semana."
+    ],
+    "se": [
+      "Boca seca",
+      "Menos comum: dor de cabeça, sonolência ou diarreia",
+      "Menos comum: dor nas mamas ou saída de leite pelas mamas"
+    ],
+    "serious": [
+      "Batimentos do coração rápidos ou irregulares, desmaio ou convulsões",
+      "Alergia: inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar",
+      "Movimentos anormais do rosto, dos olhos ou do pescoço"
+    ],
+    "avoid": [
+      "Você tem problema no ritmo do coração, insuficiência cardíaca ou doença do coração.",
+      "Você tem doença moderada ou grave no fígado.",
+      "Você tem um tumor que libera prolactina (prolactinoma).",
+      "Você tem sangramento, obstrução ou rasgo no estômago ou no intestino.",
+      "Avise seu médico se você tem potássio ou magnésio baixo."
+    ],
+    "bf": "Pequenas quantidades passam para o leite materno, e não é possível descartar o risco para o coração do bebê. Use apenas se o seu médico indicar.",
+    "ix": [
+      "Cetoconazol, itraconazol, claritromicina, eritromicina e alguns remédios para HIV: aumentam os níveis de domperidona e o risco para o ritmo do coração; não tome juntos.",
+      "Outros remédios que afetam o ritmo do coração (prolongamento do QT), como amiodarona, citalopram ou escitalopram: não tome juntos.",
+      "Alguns remédios para cólica intestinal (antimuscarínicos, como a butilescopolamina): podem reduzir o efeito da domperidona no estômago; pergunte ao seu médico se receber os dois."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "É um remédio para gases ou acidez?",
+        "a": "Não. Trata enjoo e vômito. Para a acidez, o médico pode indicar um remédio que reduz o ácido, como o omeprazol."
+      },
+      {
+        "q": "Posso tomar junto com omeprazol?",
+        "a": "Sim, muitas vezes são receitados juntos. Não se conhece interação prejudicial entre eles."
+      }
+    ]
+  },
+  "ondansetron": {
+    "name": "Ondansetrona",
+    "what": "Um remédio que previne e trata enjoo (náusea) e vômito (antiemético). É muito usado com quimioterapia, depois de cirurgias ou em vômitos fortes.",
+    "take": [
+      "Você pode tomar com ou sem alimentos.",
+      "Engula o comprimido com água. O comprimido que derrete na boca vai sobre a língua e se dissolve; não precisa de água."
+    ],
+    "se": [
+      "Dor de cabeça",
+      "Prisão de ventre",
+      "Sensação de calor ou de rosto quente e vermelho",
+      "Cansaço"
+    ],
+    "serious": [
+      "Batimentos do coração rápidos ou irregulares, dor no peito ou desmaio",
+      "Alergia: inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar",
+      "Agitação, febre, suor, tremores ou espasmos musculares, principalmente com antidepressivos (síndrome serotoninérgica)"
+    ],
+    "avoid": [
+      "Você toma apomorfina (um remédio para Parkinson).",
+      "Você tem problema no ritmo do coração ou histórico familiar disso.",
+      "Avise seu médico se você tem doença no fígado, potássio ou magnésio baixo, ou intestino obstruído."
+    ],
+    "bf": "Não se sabe quanto passa para o leite materno. Pergunte ao seu médico antes de usar durante a amamentação.",
+    "ix": [
+      "Apomorfina: pressão muito baixa e desmaio; nunca tome juntos.",
+      "Antidepressivos como sertralina, escitalopram ou fluoxetina: risco de síndrome serotoninérgica; fique atento(a) aos sinais acima.",
+      "Outros remédios que afetam o ritmo do coração (prolongamento do QT): os riscos se somam; avise seu médico.",
+      "Tramadol: a ondansetrona pode fazer o analgésico funcionar pior."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Posso tomar para enjoo de viagem?",
+        "a": "Não é a escolha habitual para enjoo de movimento. Pergunte a um farmacêutico ou médico por um remédio mais adequado."
+      }
+    ]
+  },
+  "metoclopramide": {
+    "name": "Metoclopramida",
+    "what": "Um remédio para enjoo (náusea) e vômito (antiemético). Também ajuda o estômago a esvaziar mais rápido.",
+    "take": [
+      "Engula o comprimido com água, com ou sem alimentos.",
+      "Mantenha pelo menos 6 horas entre as doses, mesmo que você vomite uma dose.",
+      "Use apenas por poucos dias; não é para uso prolongado.",
+      "Pode causar sono; não dirija se isso acontecer."
+    ],
+    "se": [
+      "Sonolência ou cansaço",
+      "Diarreia",
+      "Inquietação",
+      "Humor baixo",
+      "Pressão baixa, sensação de tontura"
+    ],
+    "serious": [
+      "Movimentos incontroláveis: pescoço torcido, olhos virados para cima, espasmo da mandíbula ou da língua",
+      "Febre alta com músculos rígidos, suor e confusão",
+      "Batimentos do coração rápidos ou irregulares ou desmaio",
+      "Alergia: inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar"
+    ],
+    "avoid": [
+      "Você tem epilepsia (convulsões) ou doença de Parkinson.",
+      "Você tem sangramento, obstrução ou rasgo no estômago ou no intestino.",
+      "Você já teve movimentos anormais (discinesia tardia) causados por um remédio.",
+      "Você tem um tumor da glândula adrenal (feocromocitoma)."
+    ],
+    "bf": "Passa para o leite materno e pode afetar o bebê. Pergunte ao seu médico antes de usar durante a amamentação.",
+    "ix": [
+      "Levodopa e outros remédios para Parkinson: um atrapalha o efeito do outro; não tome juntos.",
+      "Antipsicóticos (como olanzapina): maior risco de movimentos anormais.",
+      "Álcool, remédios para dormir e outros remédios que dão sono: mais sonolência.",
+      "Antidepressivos como sertralina ou fluoxetina: risco de síndrome serotoninérgica (agitação, febre, tremores)."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Por que só por alguns dias?",
+        "a": "O uso mais longo aumenta o risco de movimentos anormais que podem não desaparecer. Pergunte ao seu médico se o vômito continuar."
+      }
+    ]
+  },
+  "loperamide": {
+    "name": "Loperamida",
+    "what": "Um remédio que desacelera o intestino para aliviar diarreia de curta duração (antidiarreico). Não cura a causa.",
+    "take": [
+      "Tome uma dose depois de cada evacuação mole, e não em horário fixo.",
+      "Engula a cápsula ou o comprimido com água.",
+      "Beba bastante líquido, de preferência soro de reidratação oral (SRO), para repor a água e os sais perdidos.",
+      "Pare de tomar quando as fezes voltarem ao normal, ou se você ficar com prisão de ventre."
+    ],
+    "se": [
+      "Prisão de ventre",
+      "Dor de cabeça",
+      "Gases e barriga inchada",
+      "Enjoo",
+      "Tontura"
+    ],
+    "serious": [
+      "Barriga inchada, dura e dolorida, ou nenhuma evacuação",
+      "Desmaio ou batimentos do coração rápidos ou irregulares",
+      "Alergia: inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar",
+      "Diarreia que não melhorou depois de 48 horas"
+    ],
+    "avoid": [
+      "Você tem diarreia durante ou depois de um tratamento com antibióticos; procure um médico.",
+      "Você está com uma crise de retocolite ulcerativa.",
+      "Você está com prisão de ventre, barriga inchada ou intestino obstruído.",
+      "Avise seu médico se você tem doença no fígado."
+    ],
+    "bf": "Muito pouco passa para o leite materno. O uso por pouco tempo geralmente é considerado aceitável, mas pergunte ao seu médico.",
+    "ix": [
+      "Alguns antifúngicos (itraconazol, cetoconazol), alguns remédios para HIV (ritonavir) e genfibrozila: aumentam os níveis de loperamida; nunca ultrapasse a dose indicada."
+    ],
+    "missed": "Você toma apenas depois de uma evacuação mole, então não existe dose esquecida.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Ela mata os germes?",
+        "a": "Não. Não é um antibiótico. Ela desacelera o intestino. O SRO é mais importante para prevenir a desidratação."
+      },
+      {
+        "q": "Posso tomar junto com SRO?",
+        "a": "Sim. Continue bebendo SRO depois de cada evacuação mole enquanto estiver tomando."
+      }
+    ]
+  },
+  "ors": {
+    "name": "Sais de reidratação oral (SRO)",
+    "what": "Uma mistura de sais e glicose que você dissolve em água limpa. Repõe a água e os sais perdidos na diarreia ou no vômito e previne a desidratação.",
+    "take": [
+      "Misture um sachê exatamente na quantidade de água limpa indicada na embalagem. Não acrescente açúcar, sal nem suco.",
+      "Use água potável; a água fervida deve esfriar antes.",
+      "Beba em golinhos. Se vomitar, espere 10 minutos e continue com golinhos ainda mais devagar.",
+      "Continue comendo alimentos normais e continue amamentando os bebês."
+    ],
+    "se": [
+      "Vômito, se for bebido rápido demais",
+      "Pálpebras inchadas, se tomar demais; então faça uma pausa e beba água pura"
+    ],
+    "serious": [
+      "Vomitar tanto que você não consegue reter nenhum líquido",
+      "Sonolência incomum, fraqueza ou desmaio",
+      "Nenhuma urina por muitas horas apesar de beber SRO"
+    ],
+    "avoid": [
+      "Avise seu médico antes se você tem doença nos rins ou insuficiência cardíaca, ou se foi orientado(a) a limitar líquidos.",
+      "Não use em uma pessoa que não consegue engolir ou está inconsciente; procure ajuda médica."
+    ],
+    "bf": "É seguro durante a amamentação. Continue amamentando e beba líquidos suficientes.",
+    "ix": [],
+    "missed": "Não há horário fixo. Beba depois de cada evacuação mole e sempre que tiver sede.",
+    "store": "Guarde os sachês fechados em local seco, abaixo de 30 °C e longe da luz do sol. Depois de misturado, mantenha coberto e use dentro do prazo indicado na embalagem (geralmente 12 a 24 horas); depois jogue o resto fora.",
+    "faq": [
+      {
+        "q": "Posso beber como tônico quando me sinto fraco(a) ou com calor?",
+        "a": "É para repor o líquido perdido na diarreia ou no vômito. Não é um tônico. Se você está bem, água pura e comida bastam."
+      },
+      {
+        "q": "Posso deixar mais forte usando menos água?",
+        "a": "Não. Uma mistura errada pode fazer mal. Use sempre exatamente a quantidade de água escrita na embalagem."
+      }
+    ]
+  },
+  "metronidazole": {
+    "name": "Metronidazol",
+    "what": "Um antibiótico que mata certas bactérias e parasitas. Trata disenteria amebiana, giardíase, algumas infecções do intestino, dos dentes e da pelve, e vaginose bacteriana.",
+    "take": [
+      "Tome com alimentos ou logo depois para reduzir o mal-estar no estômago.",
+      "Engula o comprimido inteiro com um copo cheio de água; não mastigue (tem gosto amargo).",
+      "Não beba álcool enquanto estiver tomando e por 48 horas depois.",
+      "Termine o tratamento completo, mesmo que se sinta melhor."
+    ],
+    "se": [
+      "Enjoo, perda de apetite",
+      "Gosto amargo ou metálico",
+      "Mal-estar no estômago ou diarreia",
+      "Dor de cabeça",
+      "Urina escura ou marrom-avermelhada (inofensivo)"
+    ],
+    "serious": [
+      "Dormência, formigamento ou dor nas mãos ou nos pés",
+      "Convulsões, confusão, andar instável ou dificuldade para falar",
+      "Diarreia aquosa intensa ou com sangue",
+      "Pele ou olhos amarelados",
+      "Erupção intensa na pele com bolhas ou descamação, ou inchaço no rosto, nos lábios ou na língua"
+    ],
+    "avoid": [
+      "Você tem alergia ao metronidazol ou ao tinidazol.",
+      "Você tomou dissulfiram (um remédio contra o álcool) nas últimas 2 semanas.",
+      "Você tem síndrome de Cockayne (risco de dano grave ao fígado).",
+      "Avise seu médico se você tem doença no fígado, epilepsia ou doença dos nervos ou do sangue."
+    ],
+    "bf": "Passa para o leite materno e pode deixá-lo com gosto amargo. Pergunte ao seu médico; depois de uma única dose alta, a amamentação costuma ser pausada por 12 a 24 horas.",
+    "ix": [
+      "Álcool: enjoo intenso, rosto quente e vermelho e batimentos rápidos do coração; evite durante o tratamento e por 48 horas depois.",
+      "Varfarina: maior risco de sangramento; seu médico vai conferir o INR.",
+      "Lítio: o nível de lítio pode aumentar; seu médico pode conferi-lo.",
+      "Dissulfiram: confusão e alteração mental; não tome juntos."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Devo tomar para qualquer diarreia?",
+        "a": "Não. A maioria das diarreias não precisa de antibiótico. O SRO é o principal tratamento. Tome metronidazol apenas se um médico encontrar uma causa que ele trate."
+      },
+      {
+        "q": "Por que minha urina está escura?",
+        "a": "O metronidazol pode deixar a urina escura ou marrom-avermelhada. É inofensivo e passa depois do tratamento."
+      }
+    ]
+  },
+  "lactulose": {
+    "name": "Lactulose",
+    "what": "Um laxante líquido que atrai água para o intestino e amolece as fezes. É usado para prisão de ventre.",
+    "take": [
+      "Você pode tomar com ou sem alimentos, sempre no mesmo horário.",
+      "Pode misturar com água ou suco se não gostar do sabor.",
+      "Beba bastante líquido durante o dia.",
+      "Geralmente leva 2 a 3 dias para fazer efeito."
+    ],
+    "se": [
+      "Gases e barriga inchada",
+      "Cólicas no estômago",
+      "Diarreia, se a dose for alta demais",
+      "Enjoo"
+    ],
+    "serious": [
+      "Diarreia intensa com tontura ou fraqueza",
+      "Dor intensa na barriga, ou você não consegue eliminar fezes nem gases",
+      "Alergia: inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar"
+    ],
+    "avoid": [
+      "Você tem galactosemia (um raro distúrbio hereditário do açúcar).",
+      "Você tem intestino obstruído ou perfurado.",
+      "Avise seu médico se você tem intolerância à lactose ou diabetes; contém pequenas quantidades de açúcares."
+    ],
+    "bf": "Muito pouco é absorvido pelo corpo, por isso é considerado seguro durante a amamentação.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Uma pessoa com diabetes pode tomar?",
+        "a": "Geralmente sim, nas doses usadas para prisão de ventre. Contém um pouco de açúcar, por isso avise seu médico que você tem diabetes."
+      },
+      {
+        "q": "Posso tomar por muito tempo?",
+        "a": "Procure um médico se a prisão de ventre durar mais de duas semanas. Seu médico vai procurar a causa."
+      }
+    ]
+  },
+  "hyoscine-butylbromide": {
+    "name": "Butilescopolamina",
+    "what": "Um remédio que relaxa os músculos do intestino e da bexiga (antiespasmódico). Alivia cólicas no estômago, cólicas intestinais e dor de espasmo na síndrome do intestino irritável (SII).",
+    "take": [
+      "Você pode tomar com ou sem alimentos.",
+      "Engula o comprimido inteiro com água.",
+      "Pode ser tomado quando as cólicas começam, ou com regularidade se o seu médico indicar."
+    ],
+    "se": [
+      "Boca seca",
+      "Prisão de ventre",
+      "Batimentos do coração rápidos",
+      "Visão embaçada"
+    ],
+    "serious": [
+      "Alergia: inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar",
+      "Olho vermelho e dolorido com visão embaçada ou círculos de luz ao redor das luzes",
+      "Você não consegue urinar de jeito nenhum",
+      "Dor na barriga que piora, ou vem com febre, vômito ou sangue nas fezes"
+    ],
+    "avoid": [
+      "Você tem miastenia gravis (uma doença de fraqueza muscular).",
+      "Você tem intestino obstruído ou muito dilatado (megacólon).",
+      "Avise seu médico antes se você tem batimentos do coração rápidos (taquicardia) ou problema no coração."
+    ],
+    "bf": "Muito pouco chega ao sangue a partir dos comprimidos, então pouco deve chegar ao leite. Os dados são limitados, por isso pergunte ao seu médico.",
+    "ix": [
+      "Outros remédios com efeitos parecidos (amitriptilina, clorfeniramina, alguns antipsicóticos): mais boca seca, prisão de ventre e problemas para urinar.",
+      "Domperidona e metoclopramida: elas e a escopolamina podem enfraquecer o efeito uma da outra no intestino; pergunte ao seu médico se receber os dois."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "É um analgésico?",
+        "a": "Não exatamente. Relaxa o músculo do intestino para aliviar a dor da cólica. Pode ser tomado com paracetamol."
+      },
+      {
+        "q": "É um remédio para enjoo de viagem ou para dormir?",
+        "a": "Não. Um remédio parecido (bromidrato de escopolamina) é usado para enjoo de viagem. Este age no intestino e raramente causa sono."
+      }
+    ]
+  }
+}

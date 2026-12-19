@@ -1,0 +1,598 @@
+{
+  "omeprazole": {
+    "name": "Omeprazol",
+    "what": "Midenizin ürettiği asidi azaltan bir ilaç (proton pompası inhibitörü, PPI). Asit reflüsünü ve mide yanmasını, hazımsızlığı ve mide veya onikiparmak bağırsağı ülserlerini tedavi eder.",
+    "take": [
+      "Günde bir kez, kahvaltıdan önce, aç karnına alın.",
+      "Kapsülü su ile bütün olarak yutun; çiğnemeyin veya ezmeyin.",
+      "Genellikle 2–3 günde yardımcı olmaya başlar, ancak tam etki 4 haftaya kadar sürebilir."
+    ],
+    "se": [
+      "Baş ağrısı",
+      "Mide ağrısı",
+      "İshal veya kabızlık",
+      "Bulantı veya kusma",
+      "Gaz"
+    ],
+    "serious": [
+      "Alerji: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı",
+      "Şiddetli veya uzun süren sulu ishal, bazen kanlı ya da ateşli",
+      "Ciltte veya gözlerde sarılık (karaciğer sorunu)",
+      "İdrarın belirgin biçimde azalması veya idrarda kan (böbrek sorunu)",
+      "Deri döküntüsü, özellikle güneş gören ciltte, eklem ağrısıyla birlikte"
+    ],
+    "avoid": [
+      "Omeprazole veya benzer bir ilaca (diğer PPI'lar) alerjiniz var.",
+      "Nelfinavir veya atazanavir (HIV ilaçları) kullanıyorsunuz.",
+      "Yutma güçlüğünüz, kanlı kusmanız, siyah dışkınız veya istemeden kilo kaybınız varsa önce doktorunuza söyleyin.",
+      "Kemikleriniz zayıfsa (osteoporoz) veya magnezyumunuz düşükse doktorunuza söyleyin."
+    ],
+    "bf": "Anne sütüne yalnızca az miktarda geçer ve zararlı olduğu bilinmiyor. Genellikle kabul edilebilir sayılır, ancak doktorunuza emzirdiğinizi söyleyin.",
+    "ix": [
+      "Klopidogrel: omeprazol etkisini azaltabilir; doktorunuz başka bir asit ilacı seçebilir.",
+      "HIV ilaçları (atazanavir, nelfinavir, rilpivirin): etkileri azalır; birlikte almayın.",
+      "Metotreksat (yüksek doz): düzeyi yükselebilir; doktorunuza söyleyin."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Gaz ilacı mıdır?",
+        "a": "Mide asidini azaltır. Yanmaya, ekşi geğirmeye ve ülser ağrısına iyi gelir. Gazın kendisini gidermez."
+      },
+      {
+        "q": "Yıllarca her gün alabilir miyim?",
+        "a": "Yalnızca doktorunuz söylerse. Uzun süreli kullanımın riskleri vardır; bu yüzden hâlâ ihtiyacınız olup olmadığını doktorunuza düzenli sorun."
+      }
+    ]
+  },
+  "esomeprazole": {
+    "name": "Esomeprazol",
+    "what": "Midenizin ürettiği asidi azaltan bir ilaç (proton pompası inhibitörü, PPI). Asit reflüsünü ve mide yanmasını, hazımsızlığı ve mide veya onikiparmak bağırsağı ülserlerini tedavi eder.",
+    "take": [
+      "Günde bir kez, kahvaltıdan önce, aç karnına alın.",
+      "Tableti veya kapsülü su ile bütün olarak yutun; çiğnemeyin veya ezmeyin.",
+      "Rahatlama çoğu zaman birkaç gün içinde başlar; ülserin veya yemek borusunun iyileşmesi haftalar sürer."
+    ],
+    "se": [
+      "Baş ağrısı",
+      "Mide ağrısı",
+      "İshal veya kabızlık",
+      "Bulantı veya kusma",
+      "Gaz"
+    ],
+    "serious": [
+      "Alerji: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı",
+      "Şiddetli veya uzun süren sulu ishal, bazen kanlı ya da ateşli",
+      "Ciltte veya gözlerde sarılık (karaciğer sorunu)",
+      "Deri döküntüsü, özellikle güneş gören ciltte, eklem ağrısıyla birlikte"
+    ],
+    "avoid": [
+      "Esomeprazole, omeprazole veya başka bir PPI'ya alerjiniz var.",
+      "Nelfinavir veya atazanavir (HIV ilaçları) kullanıyorsunuz.",
+      "Yutma güçlüğünüz, kanlı kusmanız, siyah dışkınız veya istemeden kilo kaybınız varsa önce doktorunuza söyleyin.",
+      "Kemikleriniz zayıfsa (osteoporoz) veya magnezyumunuz düşükse doktorunuza söyleyin."
+    ],
+    "bf": "Emzirme dönemine ait bilgi azdır, bu yüzden üreticiler o dönemde kullanılmamasını önerir. Yakın akrabası omeprazol süte yalnızca az miktarda geçer. Kullanmadan önce doktorunuza sorun.",
+    "ix": [
+      "Klopidogrel: esomeprazol etkisini azaltabilir; doktorunuz başka bir asit ilacı seçebilir.",
+      "HIV ilaçları (atazanavir, nelfinavir, rilpivirin): etkileri azalır; birlikte almayın.",
+      "Metotreksat (yüksek doz): düzeyi yükselebilir; doktorunuza söyleyin."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Omeprazolden farkı var mı?",
+        "a": "Omeprazolün çok yakın bir biçimidir ve aynı şekilde çalışır. İkisini birlikte almayın."
+      }
+    ]
+  },
+  "pantoprazole": {
+    "name": "Pantoprazol",
+    "what": "Midenizin ürettiği asidi azaltan bir ilaç (proton pompası inhibitörü, PPI). Asit reflüsünü ve mide yanmasını, hazımsızlığı ve mide veya onikiparmak bağırsağı ülserlerini tedavi eder.",
+    "take": [
+      "Günde bir kez, kahvaltıdan önce, aç karnına alın.",
+      "Tableti su ile bütün olarak yutun; çiğnemeyin, ezmeyin veya bölmeyin.",
+      "Rahatlama çoğu zaman birkaç gün içinde başlar; tam etki birkaç hafta sürebilir."
+    ],
+    "se": [
+      "Baş ağrısı",
+      "Mide ağrısı veya şişkinlik",
+      "İshal veya kabızlık",
+      "Bulantı",
+      "Gaz"
+    ],
+    "serious": [
+      "Alerji: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı",
+      "Şiddetli veya uzun süren sulu ishal, bazen kanlı ya da ateşli",
+      "Ciltte veya gözlerde sarılık (karaciğer sorunu)",
+      "Deri döküntüsü, özellikle güneş gören ciltte, eklem ağrısıyla birlikte"
+    ],
+    "avoid": [
+      "Pantoprazole veya başka bir PPI'ya alerjiniz var.",
+      "Atazanavir (HIV ilacı) kullanıyorsunuz.",
+      "Yutma güçlüğünüz, kanlı kusmanız, siyah dışkınız veya istemeden kilo kaybınız varsa önce doktorunuza söyleyin.",
+      "Kemikleriniz zayıfsa (osteoporoz) veya magnezyumunuz düşükse doktorunuza söyleyin."
+    ],
+    "bf": "Anne sütüne yalnızca az miktarda geçer ve bebeğe zarar vermesi beklenmez. Yine de doktorunuza emzirdiğinizi söyleyin.",
+    "ix": [
+      "HIV ilaçları (atazanavir, rilpivirin): etkileri azalır; birlikte almayın.",
+      "Varfarin: kan pıhtılaşma testi (INR) değişebilir; doktorunuz daha sık kontrol edebilir.",
+      "Metotreksat (yüksek doz): düzeyi yükselebilir; doktorunuza söyleyin."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Pantoprazol mü omeprazol mü daha iyi?",
+        "a": "İkisi aynı şekilde çalışır. Doktorunuz, kullandığınız diğer ilaçlara ve ihtiyaçlarınıza göre birini seçer. İkisini birlikte almayın."
+      }
+    ]
+  },
+  "rabeprazole": {
+    "name": "Rabeprazol",
+    "what": "Midenizin ürettiği asidi azaltan bir ilaç (proton pompası inhibitörü, PPI). Asit reflüsünü ve mide yanmasını ve mide veya onikiparmak bağırsağı ülserlerini tedavi eder.",
+    "take": [
+      "Günde bir kez, kahvaltıdan önce, aç karnına alın.",
+      "Tableti su ile bütün olarak yutun; çiğnemeyin veya ezmeyin.",
+      "Rahatlama çoğu zaman birkaç gün içinde başlar; iyileşme birkaç hafta sürer."
+    ],
+    "se": [
+      "Baş ağrısı",
+      "Mide ağrısı",
+      "İshal veya kabızlık",
+      "Bulantı veya kusma",
+      "Gaz",
+      "Öksürük veya boğaz ağrısı"
+    ],
+    "serious": [
+      "Alerji: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı",
+      "Şiddetli veya uzun süren sulu ishal, bazen kanlı ya da ateşli",
+      "Ciltte veya gözlerde sarılık (karaciğer sorunu)",
+      "Kabarcıklı deri döküntüsü veya güneş gören ciltte eklem ağrısıyla birlikte döküntü"
+    ],
+    "avoid": [
+      "Rabeprazole veya başka bir PPI'ya alerjiniz var.",
+      "Atazanavir (HIV ilacı) kullanıyorsunuz.",
+      "Yutma güçlüğünüz, kanlı kusmanız, siyah dışkınız veya istemeden kilo kaybınız varsa önce doktorunuza söyleyin.",
+      "Kemikleriniz zayıfsa (osteoporoz) veya magnezyumunuz düşükse doktorunuza söyleyin."
+    ],
+    "bf": "Güvenlik bilgisi bulunmadığı için üreticiler emzirirken kullanılmamasını önerir. Doktorunuza sorun; başka bir asit ilacı seçilebilir.",
+    "ix": [
+      "HIV ilaçları (atazanavir, rilpivirin): etkileri azalır; birlikte almayın.",
+      "Metotreksat (yüksek doz): düzeyi yükselebilir; doktorunuza söyleyin."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Antasitle birlikte alabilir miyim?",
+        "a": "Evet, hızlı rahatlama için antasit kullanılabilir. Rabeprazolün çalışma şeklini değiştirmez."
+      }
+    ]
+  },
+  "famotidine": {
+    "name": "Famotidin",
+    "what": "Mide asidini azaltan bir ilaç (H2 blokeri). Mide yanmasını, asit reflüsünü, hazımsızlığı ve mide veya onikiparmak bağırsağı ülserlerini tedavi eder.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alabilirsiniz.",
+      "Günde bir kez alıyorsanız yatmadan önce alın.",
+      "Tableti bir bardak suyla yutun.",
+      "Mide yanmasını yaklaşık bir saat içinde hafifletmeye başlar."
+    ],
+    "se": [
+      "Baş ağrısı",
+      "Baş dönmesi",
+      "Kabızlık",
+      "İshal"
+    ],
+    "serious": [
+      "Alerji: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı",
+      "Zihin karışıklığı veya olmayan şeyleri görme, özellikle yaşlılarda veya böbrek sorunu olanlarda",
+      "Hızlı veya düzensiz kalp atışı",
+      "Ciltte veya gözlerde sarılık"
+    ],
+    "avoid": [
+      "Famotidine veya başka bir H2 blokerine alerjiniz var.",
+      "Böbrek hastalığınız varsa doktorunuza söyleyin.",
+      "Yutma güçlüğünüz, kanlı kusmanız, siyah dışkınız veya istemeden kilo kaybınız varsa önce doktorunuza söyleyin."
+    ],
+    "bf": "Anne sütüne az miktarda geçer, benzer ilaçlara göre daha az. Genellikle kabul edilebilir sayılır, ancak doktorunuza sorun.",
+    "ix": [
+      "Bazı antifungaller (itrakonazol, ketokonazol, posakonazol): famotidin bunların emilen miktarını azaltır.",
+      "Atazanavir (HIV ilacı): etkisi azalır; doktorunuz zamanlama konusunda sizi yönlendirir."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Omeprazolle aynı mı?",
+        "a": "Hayır. İkisi de asidi azaltır, ancak farklı şekillerde. Omeprazol genellikle daha güçlüdür; famotidin daha hızlı etki eder."
+      }
+    ]
+  },
+  "antacid": {
+    "name": "Antasit (Alüminyum Hidroksit + Magnezyum Hidroksit)",
+    "what": "Mide asidini nötralize eden bir ilaç (antasit). Mide yanmasında, ekşimede ve hazımsızlıkta hızlı rahatlama sağlar.",
+    "take": [
+      "Öğünler arasında ve yatmadan önce veya belirtiler başladığında alın.",
+      "Sıvı olanı kullanmadan önce iyice çalkalayın; tabletleri yutmadan önce iyice çiğneyin.",
+      "Diğer ilaçları bundan en az 2 saat arayla alın.",
+      "Dakikalar içinde etki eder, ancak etkisi kısa sürer."
+    ],
+    "se": [
+      "İshal (magnezyumdan)",
+      "Kabızlık (alüminyumdan)"
+    ],
+    "serious": [
+      "Kanlı kusma veya siyah, katran gibi dışkı",
+      "Geçmeyen şiddetli mide ağrısı",
+      "Alerji: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı"
+    ],
+    "avoid": [
+      "Böbrek hastalığınız varsa önce doktorunuza söyleyin; magnezyum ve alüminyum vücutta birikebilir.",
+      "Kanınızda fosfat düşükse doktorunuza söyleyin.",
+      "2 haftadan uzun süre ihtiyaç duyuyorsanız ya da yutma güçlüğünüz veya kilo kaybınız varsa doktora gidin."
+    ],
+    "bf": "Vücuda çok az emilir, bu yüzden emzirirken güvenli kabul edilir.",
+    "ix": [
+      "Bazı antibiyotikler (siprofloksasin, levofloksasin, doksisiklin): antasit bunların emilimini engeller; aralarında iyice zaman bırakın.",
+      "Demir ve levotiroksin: emilim azalır; en az 2 saat arayla alın (levotiroksin için 4 saat).",
+      "Bazı HIV ilaçları (dolutegravir ve benzerleri): emilim azalır; zamanlamayı sorun."
+    ],
+    "missed": "Yalnızca gerektiğinde aldığınız için unutulan doz yoktur.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Omeprazolle birlikte alabilir miyim?",
+        "a": "Evet. Omeprazol etki ederken antasit hızlı rahatlama sağlayabilir. Diğer ilaçları antasitten 2 saat arayla alın."
+      },
+      {
+        "q": "Aç karnına alabilir miyim?",
+        "a": "Evet. Çoğu zaman öğünler arasında, asit yüksekken ve onu tamponlayacak yemek yokken alınır."
+      }
+    ]
+  },
+  "domperidone": {
+    "name": "Domperidon",
+    "what": "Bulantı ve kusma için kullanılan bir ilaç (antiemetik). Midenin daha hızlı boşalmasına da yardımcı olur.",
+    "take": [
+      "Yemekten önce, yemekten yaklaşık 15–30 dakika önce alın.",
+      "Tableti su ile yutun.",
+      "En kısa süre kullanın; bir hafta sonra hâlâ ihtiyacınız varsa doktorunuza söyleyin."
+    ],
+    "se": [
+      "Ağız kuruluğu",
+      "Daha seyrek: baş ağrısı, uyku hali veya ishal",
+      "Daha seyrek: meme ağrısı veya memelerden süt gelmesi"
+    ],
+    "serious": [
+      "Hızlı veya düzensiz kalp atışı, bayılma veya nöbet",
+      "Alerji: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı",
+      "Yüzde, gözlerde veya boyunda anormal hareketler"
+    ],
+    "avoid": [
+      "Kalp ritmi sorununuz, kalp yetmezliğiniz veya bir kalp hastalığınız var.",
+      "Orta veya ağır karaciğer hastalığınız var.",
+      "Prolaktin salgılayan bir tümörünüz var (prolaktinoma).",
+      "Midenizde veya bağırsağınızda kanama, tıkanıklık ya da yırtık var.",
+      "Potasyumunuz veya magnezyumunuz düşükse doktorunuza söyleyin."
+    ],
+    "bf": "Anne sütüne az miktarda geçer ve bebeğin kalbi için riskin olmadığı söylenemez. Yalnızca doktorunuz önerirse kullanın.",
+    "ix": [
+      "Ketokonazol, itrakonazol, klaritromisin, eritromisin ve bazı HIV ilaçları: domperidon düzeylerini ve kalp ritmi riskini artırır; birlikte almayın.",
+      "Kalp ritmini etkileyen diğer ilaçlar (QT uzaması), örneğin amiodaron, sitalopram veya essitalopram: birlikte almayın.",
+      "Bağırsak kramplarına verilen bazı ilaçlar (antimuskarinikler, örneğin hiyosin butilbromür): domperidonun mideye etkisini azaltabilir; ikisi birden verilirse doktorunuza sorun."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Gaz veya asit ilacı mıdır?",
+        "a": "Hayır. Bulantı ve kusmayı tedavi eder. Asit için doktor omeprazol gibi asit azaltan bir ilaç verebilir."
+      },
+      {
+        "q": "Omeprazolle birlikte alabilir miyim?",
+        "a": "Evet, çoğu zaman birlikte verilirler. İkisi arasında bilinen zararlı bir etkileşim yoktur."
+      }
+    ]
+  },
+  "ondansetron": {
+    "name": "Ondansetron",
+    "what": "Bulantıyı ve kusmayı önleyen ve tedavi eden bir ilaç (antiemetik). Çoğu zaman kemoterapi ile birlikte, ameliyattan sonra veya şiddetli kusmada kullanılır.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alabilirsiniz.",
+      "Tableti su ile yutun. Ağızda eriyen tablet dilin üzerine konur ve erir; su gerekmez."
+    ],
+    "se": [
+      "Baş ağrısı",
+      "Kabızlık",
+      "Sıcak basması veya kızarma hissi",
+      "Yorgunluk"
+    ],
+    "serious": [
+      "Hızlı veya düzensiz kalp atışı, göğüs ağrısı veya bayılma",
+      "Alerji: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı",
+      "Huzursuzluk, ateş, terleme, titreme veya kas sıçramaları, özellikle antidepresanlarla (serotonin sendromu)"
+    ],
+    "avoid": [
+      "Apomorfin (bir Parkinson ilacı) kullanıyorsunuz.",
+      "Kalp ritmi sorununuz veya ailenizde böyle bir sorun var.",
+      "Karaciğer hastalığınız, düşük potasyum veya magnezyumunuz ya da tıkalı bir bağırsağınız varsa doktorunuza söyleyin."
+    ],
+    "bf": "Anne sütüne ne kadar geçtiği bilinmiyor. Emzirirken kullanmadan önce doktorunuza sorun.",
+    "ix": [
+      "Apomorfin: çok düşük tansiyon ve bayılma; asla birlikte almayın.",
+      "Sertralin, essitalopram veya fluoksetin gibi antidepresanlar: serotonin sendromu riski; yukarıdaki belirtilere dikkat edin.",
+      "Kalp ritmini etkileyen diğer ilaçlar (QT uzaması): risk birbirine eklenir; doktorunuza söyleyin.",
+      "Tramadol: ondansetron ağrı kesicinin daha az etki etmesine yol açabilir."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Yolculukta olan bulantı için alabilir miyim?",
+        "a": "Hareket tutması için olağan seçim değildir. Daha uygun bir ilaç için eczacıya veya doktora sorun."
+      }
+    ]
+  },
+  "metoclopramide": {
+    "name": "Metoklopramid",
+    "what": "Bulantı ve kusma için kullanılan bir ilaç (antiemetik). Midenin daha hızlı boşalmasına da yardımcı olur.",
+    "take": [
+      "Tableti su ile, yemekle birlikte veya yemeksiz yutun.",
+      "Dozlar arasında en az 6 saat bırakın; bir dozu kussanız bile.",
+      "Yalnızca birkaç gün kullanın; uzun süreli kullanım için değildir.",
+      "Uykulu yapabilir; yaparsa araç kullanmayın."
+    ],
+    "se": [
+      "Uyku hali veya yorgunluk",
+      "İshal",
+      "Huzursuzluk",
+      "Keyifsizlik",
+      "Düşük tansiyon, baş dönmesi hissi"
+    ],
+    "serious": [
+      "Kontrol edilemeyen hareketler: boynun bükülmesi, gözlerin yukarı kayması, çene veya dilde kasılma",
+      "Yüksek ateşle birlikte sert kaslar, terleme ve zihin karışıklığı",
+      "Hızlı veya düzensiz kalp atışı ya da bayılma",
+      "Alerji: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı"
+    ],
+    "avoid": [
+      "Epilepsiniz (nöbet) veya Parkinson hastalığınız var.",
+      "Midenizde veya bağırsağınızda kanama, tıkanıklık ya da yırtık var.",
+      "Bir ilaç yüzünden hiç anormal hareketler (tardif diskinezi) yaşadınız.",
+      "Böbrek üstü bezinde tümörünüz var (feokromositoma)."
+    ],
+    "bf": "Anne sütüne geçer ve bebeği etkileyebilir. Emzirirken kullanmadan önce doktorunuza sorun.",
+    "ix": [
+      "Levodopa ve diğer Parkinson ilaçları: birbirlerinin etkisini bozarlar; birlikte almayın.",
+      "Antipsikotikler (olanzapin gibi): anormal hareket riski artar.",
+      "Alkol, uyku ilaçları ve diğer sakinleştirici ilaçlar: uyku hali artar.",
+      "Sertralin veya fluoksetin gibi antidepresanlar: serotonin sendromu riski (huzursuzluk, ateş, titreme)."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Neden yalnızca birkaç gün?",
+        "a": "Daha uzun kullanım, geçmeyebilecek anormal hareketler riskini artırır. Kusma sürerse doktorunuza sorun."
+      }
+    ]
+  },
+  "loperamide": {
+    "name": "Loperamid",
+    "what": "Kısa süreli ishali hafifletmek için bağırsağı yavaşlatan bir ilaç (ishal ilacı). Nedeni tedavi etmez.",
+    "take": [
+      "Belirli bir düzene göre değil, her sulu dışkıdan sonra bir doz alın.",
+      "Kapsülü veya tableti su ile yutun.",
+      "Kaybedilen su ve tuzları yerine koymak için bol sıvı içiniz, tercihen ORS.",
+      "Dışkınız normale döndüğünde veya kabız olduğunuzda almayı bırakın."
+    ],
+    "se": [
+      "Kabızlık",
+      "Baş ağrısı",
+      "Gaz ve şişkinlik",
+      "Bulantı",
+      "Baş dönmesi"
+    ],
+    "serious": [
+      "Şişmiş, sert, ağrılı karın ya da hiç dışkı yapamama",
+      "Bayılma veya hızlı ya da düzensiz kalp atışı",
+      "Alerji: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı",
+      "48 saat sonra düzelmeyen ishal"
+    ],
+    "avoid": [
+      "Antibiyotik kürü sırasında veya sonrasında ishaliniz var; doktora gidin.",
+      "Ülseratif kolit alevlenmeniz var.",
+      "Kabızsınız, şişkinsiniz veya bağırsağınız tıkalı.",
+      "Karaciğer hastalığınız varsa doktorunuza söyleyin."
+    ],
+    "bf": "Anne sütüne çok az geçer. Kısa süreli kullanım genellikle kabul edilebilir sayılır, ancak doktorunuza sorun.",
+    "ix": [
+      "Bazı antifungaller (itrakonazol, ketokonazol), bazı HIV ilaçları (ritonavir) ve gemfibrozil: loperamid düzeylerini yükseltir; belirtilen dozu asla aşmayın."
+    ],
+    "missed": "Yalnızca sulu dışkıdan sonra aldığınız için unutulan doz yoktur.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Mikropları öldürür mü?",
+        "a": "Hayır. Antibiyotik değildir. Bağırsağı yavaşlatır. Susuz kalmayı önlemek için ORS daha önemlidir."
+      },
+      {
+        "q": "ORS ile birlikte alabilir miyim?",
+        "a": "Evet. Kullanırken her sulu dışkıdan sonra ORS içmeye devam edin."
+      }
+    ]
+  },
+  "ors": {
+    "name": "Oral Rehidrasyon Tuzları (ORS)",
+    "what": "Temiz suda çözdüğünüz tuz ve glukoz karışımı. İshal veya kusma ile kaybedilen su ve tuzları yerine koyar ve susuz kalmayı önler.",
+    "take": [
+      "Bir poşeti, paketin üzerinde yazan miktarda temiz suda tam olarak karıştırın. Şeker, tuz veya meyve suyu eklemeyin.",
+      "İçme suyu kullanın; kaynatılmış su önce soğutulmalıdır.",
+      "Yavaş yavaş yudumlayın. Kusarsanız 10 dakika bekleyin, sonra daha yavaş yudumlamaya devam edin.",
+      "Normal yemeye devam edin ve bebekleri emzirmeye devam edin."
+    ],
+    "se": [
+      "Çok hızlı içilirse kusma",
+      "Çok fazla alınırsa göz kapaklarında şişlik; o zaman ara verin ve sade su içiniz"
+    ],
+    "serious": [
+      "O kadar çok kusma ki hiç sıvı tutamıyorsunuz",
+      "Alışılmadık uyku hali, halsizlik veya bayılma",
+      "ORS içmenize rağmen saatlerce idrar yapmama"
+    ],
+    "avoid": [
+      "Böbrek hastalığınız veya kalp yetmezliğiniz varsa ya da sıvıyı kısıtlamanız söylendiyse önce doktorunuza söyleyin.",
+      "Yutamayan veya bilinci kapalı birine vermeyin; tıbbi yardım alın."
+    ],
+    "bf": "Emzirirken güvenlidir. Emzirmeye devam edin ve kendiniz de yeterince sıvı içiniz.",
+    "ix": [],
+    "missed": "Sabit bir düzeni yoktur. Her sulu dışkıdan sonra ve susadığınızda içiniz.",
+    "store": "Açılmamış poşetleri kuru, 30 °C'nin altında ve güneş ışığından uzakta saklayın. Karıştırdıktan sonra üzerini kapalı tutun ve paketin üzerinde yazan süre içinde (genellikle 12–24 saat) kullanın; sonra kalanı dökün.",
+    "faq": [
+      {
+        "q": "Halsiz hissettiğimde veya sıcak bastığında tonik gibi içebilir miyim?",
+        "a": "İshal veya kusma ile kaybedilen sıvı içindir. Tonik değildir. İyiyseniz sade su ve yemek yeterlidir."
+      },
+      {
+        "q": "Daha az su ekleyerek daha güçlü yapabilir miyim?",
+        "a": "Hayır. Yanlış karışım zararlı olabilir. Her zaman paketin üzerinde yazan miktarda su kullanın."
+      }
+    ]
+  },
+  "metronidazole": {
+    "name": "Metronidazol",
+    "what": "Bazı bakterileri ve parazitleri öldüren bir antibiyotik. Amipli dizanteriyi, giardiyazı, bazı bağırsak, diş ve pelvik enfeksiyonlarını ve bakteriyel vajinozu tedavi eder.",
+    "take": [
+      "Mide bulantısını azaltmak için yemekle birlikte veya yemekten hemen sonra alın.",
+      "Tableti dolu bir bardak suyla bütün olarak yutun; çiğnemeyin (acıdır).",
+      "Kullanırken ve bıraktıktan sonra 48 saat boyunca alkol almayın.",
+      "Kendinizi iyi hissetseniz bile kürü tamamlayın."
+    ],
+    "se": [
+      "Bulantı, iştahsızlık",
+      "Acı veya metalik tat",
+      "Mide bozukluğu veya ishal",
+      "Baş ağrısı",
+      "Koyu veya kırmızımsı kahverengi idrar (zararsız)"
+    ],
+    "serious": [
+      "Ellerde veya ayaklarda uyuşma, karıncalanma veya ağrı",
+      "Nöbet, zihin karışıklığı, dengesiz yürüme veya konuşma güçlüğü",
+      "Şiddetli sulu veya kanlı ishal",
+      "Ciltte veya gözlerde sarılık",
+      "Kabarcıklı veya soyulan şiddetli döküntü ya da yüzde, dudaklarda veya dilde şişlik"
+    ],
+    "avoid": [
+      "Metronidazole veya tinidazole alerjiniz var.",
+      "Son 2 hafta içinde disülfiram (alkol karşıtı ilaç) kullandınız.",
+      "Cockayne sendromunuz var (ağır karaciğer hasarı riski).",
+      "Karaciğer hastalığınız, epilepsiniz veya bir sinir ya da kan hastalığınız varsa doktorunuza söyleyin."
+    ],
+    "bf": "Anne sütüne geçer ve tadını acılaştırabilir. Doktorunuza sorun; tek bir yüksek dozdan sonra emzirmeye çoğu zaman 12–24 saat ara verilir.",
+    "ix": [
+      "Alkol: şiddetli bulantı, kızarma ve hızlı kalp atışı; kullanırken ve bıraktıktan sonra 48 saat boyunca kaçının.",
+      "Varfarin: kanama riski artar; doktorunuz INR'nizi kontrol eder.",
+      "Lityum: lityum düzeyi yükselebilir; doktorunuz kontrol edebilir.",
+      "Disülfiram: zihin karışıklığı ve ruhsal bozukluk; birlikte almayın."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Her sulu dışkıda almalı mıyım?",
+        "a": "Hayır. Çoğu ishal antibiyotik gerektirmez. Başlıca tedavi ORS'dir. Metronidazolü yalnızca doktor onun tedavi ettiği bir neden bulursa alın."
+      },
+      {
+        "q": "İdrarım neden koyu?",
+        "a": "Metronidazol idrarı koyu veya kırmızımsı kahverengi yapabilir. Bu zararsızdır ve kür bitince geçer."
+      }
+    ]
+  },
+  "lactulose": {
+    "name": "Laktüloz",
+    "what": "Bağırsağa su çeken ve dışkıyı yumuşatan sıvı bir laksatif. Kabızlıkta kullanılır.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz, her gün aynı saatte alabilirsiniz.",
+      "Tadını sevmiyorsanız su veya meyve suyuyla karıştırabilirsiniz.",
+      "Gün boyunca bol sıvı içiniz.",
+      "Etki etmesi genellikle 2–3 gün sürer."
+    ],
+    "se": [
+      "Gaz ve şişkinlik",
+      "Mide krampları",
+      "Doz çok yüksekse ishal",
+      "Bulantı"
+    ],
+    "serious": [
+      "Baş dönmesi veya halsizlikle birlikte şiddetli ishal",
+      "Şiddetli karın ağrısı veya dışkı ya da gaz çıkaramama",
+      "Alerji: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı"
+    ],
+    "avoid": [
+      "Galaktozemiz var (nadir, kalıtsal bir şeker hastalığı).",
+      "Bağırsağınız tıkalı veya yırtılmış.",
+      "Laktoz intoleransınız veya diyabetiniz varsa doktorunuza söyleyin; az miktarda şeker içerir."
+    ],
+    "bf": "Vücuda çok az emilir, bu yüzden emzirirken güvenli kabul edilir.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Diyabetli biri alabilir mi?",
+        "a": "Genellikle evet, kabızlık için kullanılan dozlarda. Biraz şeker içerir, bu yüzden doktorunuza diyabetiniz olduğunu söyleyin."
+      },
+      {
+        "q": "Uzun süre alabilir miyim?",
+        "a": "Kabızlık birkaç haftadan uzun sürerse doktora gidin. Doktorunuz nedenini araştıracaktır."
+      }
+    ]
+  },
+  "hyoscine-butylbromide": {
+    "name": "Hiyosin Butilbromür",
+    "what": "Bağırsak ve mesane kaslarını gevşeten bir ilaç (antispazmodik). Mide kramplarını, kolik ağrısını ve irritabl bağırsak sendromundaki (IBS) spazm ağrısını hafifletir.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alabilirsiniz.",
+      "Tableti su ile bütün olarak yutun.",
+      "Kramplar başladığında alınabilir veya doktorunuz söylerse düzenli alınabilir."
+    ],
+    "se": [
+      "Ağız kuruluğu",
+      "Kabızlık",
+      "Hızlı kalp atışı",
+      "Bulanık görme"
+    ],
+    "serious": [
+      "Alerji: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı",
+      "Bulanık görme veya ışık çevresinde halka görmeyle birlikte ağrılı kırmızı göz",
+      "Hiç idrar yapamama",
+      "Kötüleşen ya da ateş, kusma veya dışkıda kanla birlikte gelen karın ağrısı"
+    ],
+    "avoid": [
+      "Miyasteni gravisiniz var (kas güçsüzlüğü hastalığı).",
+      "Bağırsağınız tıkalı veya çok şişmiş (megakolon).",
+      "Hızlı kalp atışınız (taşikardi) veya bir kalp sorununuz varsa önce doktorunuza söyleyin."
+    ],
+    "bf": "Tabletlerden kana çok az geçer, bu yüzden süte az geçmesi beklenir. Veriler sınırlıdır, bu yüzden doktorunuza sorun.",
+    "ix": [
+      "Benzer etkili diğer ilaçlar (amitriptilin, klorfenamin, bazı antipsikotikler): ağız kuruluğu, kabızlık ve idrar sorunları artar.",
+      "Domperidon ve metoklopramid: bunlar ve hiyosin birbirlerinin bağırsak üzerindeki etkisini zayıflatabilir; ikisi birden verilirse doktorunuza sorun."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Ağrı kesici midir?",
+        "a": "Tam olarak değil. Kramp ağrısını hafifletmek için bağırsak kasını gevşetir. Parasetamolle birlikte alınabilir."
+      },
+      {
+        "q": "Yolculuk tutması veya uyku ilacı mıdır?",
+        "a": "Hayır. İlişkili bir ilaç (hiyosin hidrobromür) yolculuk tutmasında kullanılır. Bu ilaç bağırsağa etki eder ve nadiren uyku hali yapar."
+      }
+    ]
+  }
+}

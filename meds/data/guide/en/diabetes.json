@@ -1,0 +1,434 @@
+{
+  "metformin": {
+    "name": "Metformin",
+    "what": "A diabetes medicine (biguanide) that lowers blood sugar in type 2 diabetes. It helps the body use its own insulin better and makes the liver release less sugar.",
+    "take": [
+      "Take it with a meal or just after, to reduce stomach upset.",
+      "Swallow slow-release (extended-release) tablets whole; do not crush or chew them.",
+      "Keep taking it even when you feel well; diabetes often has no symptoms.",
+      "Talk to your doctor before stopping it."
+    ],
+    "se": [
+      "Feeling sick (nausea) or being sick",
+      "Diarrhoea",
+      "Stomach ache",
+      "Loss of appetite",
+      "Metallic taste in the mouth"
+    ],
+    "serious": [
+      "Signs of acid build-up in the blood (lactic acidosis): severe vomiting, stomach pain, muscle cramps, fast or deep breathing, feeling very weak, cold or drowsy",
+      "Allergy: face, lip or tongue swelling, or trouble breathing"
+    ],
+    "avoid": [
+      "Severe kidney disease, or a kidney test that is getting worse",
+      "Liver disease or heavy drinking of alcohol",
+      "A serious infection, severe dehydration, shock or a very recent heart attack",
+      "Diabetic ketoacidosis (very high sugar with ketones)",
+      "Tell your doctor before any scan or X-ray with dye injected into a vein"
+    ],
+    "bf": "Only small amounts pass into breast milk, and it is generally considered acceptable while breastfeeding. Tell your doctor you are breastfeeding.",
+    "ix": [
+      "Alcohol: raises the risk of lactic acidosis, especially with heavy or binge drinking; avoid drinking too much.",
+      "X-ray dye injected into a vein (iodinated contrast): metformin is usually paused before and for a short time after; follow your doctor's advice."
+    ],
+    "missed": "Skip the missed dose and take the next one at the usual time with your meal. Never take two doses at once.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Does metformin damage the kidneys?",
+        "a": "No, it does not harm healthy kidneys. The kidneys clear it from the body, so your doctor checks kidney blood tests and may lower the dose or stop it if they weaken."
+      },
+      {
+        "q": "Can I fast in Ramadan while taking it?",
+        "a": "Many people can. On its own it rarely causes low sugar. Talk to your doctor before fasting; the timing is often moved to iftar and sehri. Break the fast if you feel shaky, sweaty or confused."
+      }
+    ],
+    "rel": ["gliclazide", "sitagliptin", "empagliflozin", "glimepiride"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  },
+  "gliclazide": {
+    "name": "Gliclazide",
+    "what": "A diabetes medicine (sulfonylurea) that lowers blood sugar in type 2 diabetes. It makes the pancreas release more insulin.",
+    "take": [
+      "Take it with breakfast, or with meals if you take it twice a day.",
+      "Always eat a meal after taking it; skipping food can make your sugar drop too low.",
+      "Swallow modified-release tablets whole; do not crush or chew them.",
+      "Carry sugar, glucose or sweets with you in case your sugar goes low."
+    ],
+    "se": [
+      "Low blood sugar (hypoglycaemia): sweating, shaking, hunger, fast heartbeat, dizziness, confusion",
+      "Stomach ache or indigestion",
+      "Feeling sick (nausea)",
+      "Diarrhoea or constipation"
+    ],
+    "serious": [
+      "Low sugar that does not get better after taking sugar, or drowsiness, fits or fainting: get emergency help",
+      "Yellow skin or eyes, or dark urine",
+      "Severe skin rash, blisters or peeling skin",
+      "Allergy: face, lip or tongue swelling, or trouble breathing"
+    ],
+    "avoid": [
+      "Type 1 diabetes or diabetic ketoacidosis",
+      "Severe kidney or liver disease",
+      "Allergy to sulfonylureas or sulfa (sulfonamide) medicines",
+      "G6PD deficiency (it can break down red blood cells)",
+      "Tell your doctor if you are elderly, eat irregularly, or drink alcohol"
+    ],
+    "bf": "Not recommended while breastfeeding, as it may lower the baby's blood sugar. Ask your doctor about a different medicine.",
+    "ix": [
+      "Miconazole (antifungal tablets or mouth gel): can cause severe low sugar; do not take together.",
+      "Fluconazole: can raise gliclazide levels and cause low sugar; your doctor may check your sugar more often.",
+      "Alcohol: raises the risk of low sugar and can hide its signs.",
+      "Beta blockers (such as propranolol): can hide the warning signs of low sugar."
+    ],
+    "missed": "Skip the missed dose and take the next one at the usual time with your meal. Never take two doses at once, as this can make your sugar go too low.",
+    "store": null,
+    "faq": [
+      {
+        "q": "What should I do if my sugar goes low?",
+        "a": "Take fast-acting sugar at once: 3–4 teaspoons of sugar in water, or a glass of fruit juice. Check your sugar again after 15 minutes; if it is still low, take the sugar again. When you feel better, eat bread, biscuits or your next meal. Low sugar from this medicine can come back within hours, so keep checking and tell your doctor. If the person is drowsy or cannot swallow, give nothing by mouth and get emergency help."
+      },
+      {
+        "q": "Can I fast in Ramadan while taking it?",
+        "a": "Talk to your doctor before fasting. This medicine can cause low sugar while fasting, so the dose or timing often needs changing. Break the fast at once if you feel shaky, sweaty or confused."
+      }
+    ],
+    "rel": ["glimepiride", "metformin", "sitagliptin"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "glimepiride": {
+    "name": "Glimepiride",
+    "what": "A diabetes medicine (sulfonylurea) that lowers blood sugar in type 2 diabetes. It makes the pancreas release more insulin.",
+    "take": [
+      "Take it once a day with breakfast or the first main meal.",
+      "Swallow it with water; do not skip the meal after taking it.",
+      "Carry sugar, glucose or sweets with you in case your sugar goes low.",
+      "Talk to your doctor before stopping it."
+    ],
+    "se": [
+      "Low blood sugar (hypoglycaemia): sweating, shaking, hunger, fast heartbeat, dizziness, confusion",
+      "Feeling sick (nausea), stomach ache or a full feeling",
+      "Diarrhoea",
+      "Blurred vision for a short time at the start, as sugar levels change"
+    ],
+    "serious": [
+      "Low sugar that does not get better after taking sugar, or drowsiness, fits or fainting: get emergency help",
+      "Yellow skin or eyes, or dark urine",
+      "Unusual bruising or bleeding",
+      "Allergy: rash with face, lip or tongue swelling, or trouble breathing"
+    ],
+    "avoid": [
+      "Type 1 diabetes or diabetic ketoacidosis",
+      "Severe kidney or liver disease",
+      "Allergy to sulfonylureas or sulfa (sulfonamide) medicines",
+      "G6PD deficiency (it can break down red blood cells)",
+      "Tell your doctor if you are elderly, eat irregularly, or drink alcohol"
+    ],
+    "bf": "Not recommended while breastfeeding: it may pass into milk and lower the baby's blood sugar. Ask your doctor about a different medicine.",
+    "ix": [
+      "Miconazole (antifungal tablets or mouth gel): can raise glimepiride levels and cause low sugar; tell your doctor or pharmacist before using it.",
+      "Fluconazole: can raise glimepiride levels and cause low sugar.",
+      "Alcohol: raises the risk of low sugar and can hide its signs.",
+      "Beta blockers (such as propranolol): can hide the warning signs of low sugar."
+    ],
+    "missed": "Skip the missed dose and take the next one at the usual time with your meal. Never take two doses at once, as this can make your sugar go too low.",
+    "store": null,
+    "faq": [
+      {
+        "q": "What should I do if my sugar goes low?",
+        "a": "Take fast-acting sugar at once: 3–4 teaspoons of sugar in water, or a glass of fruit juice. Check your sugar again after 15 minutes; if it is still low, take the sugar again. When you feel better, eat bread, biscuits or your next meal. Low sugar from this medicine can come back within hours, so keep checking and tell your doctor. If the person is drowsy or cannot swallow, give nothing by mouth and get emergency help."
+      },
+      {
+        "q": "Can I fast in Ramadan while taking it?",
+        "a": "Talk to your doctor before fasting. This medicine can cause low sugar while fasting, so the dose or timing often needs changing. Break the fast at once if you feel shaky, sweaty or confused."
+      }
+    ],
+    "rel": ["gliclazide", "metformin", "linagliptin"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "sitagliptin": {
+    "name": "Sitagliptin",
+    "what": "A diabetes medicine (DPP-4 inhibitor, a 'gliptin') that lowers blood sugar in type 2 diabetes. It helps the body release insulin after meals.",
+    "take": [
+      "Take it once a day, with or without food.",
+      "Take it at the same time each day.",
+      "It is often taken together with metformin.",
+      "Talk to your doctor before stopping it."
+    ],
+    "se": [
+      "Headache",
+      "Stuffy or runny nose and sore throat",
+      "Low blood sugar when taken with a sulfonylurea (such as gliclazide) or insulin"
+    ],
+    "serious": [
+      "Severe stomach pain that does not go away, may spread to the back, with or without vomiting (possible pancreatitis)",
+      "Allergy: face, lip or tongue swelling, rash or trouble breathing",
+      "Blisters or peeling skin"
+    ],
+    "avoid": [
+      "Type 1 diabetes or diabetic ketoacidosis",
+      "Past inflammation of the pancreas (pancreatitis)",
+      "Tell your doctor about kidney disease; the dose may need changing",
+      "Tell your doctor if you have gallstones or drink a lot of alcohol"
+    ],
+    "bf": "There is no information on use while breastfeeding, so it is usually not recommended. Ask your doctor.",
+    "ix": [
+      "Sulfonylureas (such as gliclazide or glimepiride) or insulin: more risk of low sugar; the doctor may lower their dose."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Does it cause low sugar?",
+        "a": "On its own or with metformin, low sugar is uncommon. The risk rises when it is taken with gliclazide, glimepiride or insulin."
+      },
+      {
+        "q": "Can I fast in Ramadan while taking it?",
+        "a": "It has a low risk of low sugar, so many people can fast. Still, talk to your doctor before fasting, especially if you take other diabetes medicines. Break the fast if you feel shaky, sweaty or confused."
+      }
+    ],
+    "rel": ["vildagliptin", "linagliptin", "metformin"],
+    "src": ["bnf", "nhs", "smpc", "fda"]
+  },
+  "vildagliptin": {
+    "name": "Vildagliptin",
+    "what": "A diabetes medicine (DPP-4 inhibitor, a 'gliptin') that lowers blood sugar in type 2 diabetes. It helps the body release insulin after meals.",
+    "take": [
+      "Take it in the morning and evening, with or without food.",
+      "It is often taken together with metformin.",
+      "Your doctor will check liver blood tests, especially in the first year.",
+      "Talk to your doctor before stopping it."
+    ],
+    "se": [
+      "Dizziness",
+      "Headache",
+      "Shaking (tremor)",
+      "Feeling sick (nausea)",
+      "Low blood sugar when taken with a sulfonylurea (such as gliclazide) or insulin"
+    ],
+    "serious": [
+      "Yellow skin or eyes, dark urine, or nausea with unusual tiredness (possible liver problem)",
+      "Severe stomach pain that does not go away, may spread to the back (possible pancreatitis)",
+      "Allergy: face, lip or tongue swelling, or trouble breathing",
+      "Blisters or peeling skin"
+    ],
+    "avoid": [
+      "Liver disease, or raised liver tests in the past",
+      "Type 1 diabetes or diabetic ketoacidosis",
+      "Past inflammation of the pancreas (pancreatitis)",
+      "Severe heart failure"
+    ],
+    "bf": "It is not known whether it passes into breast milk, so it is not recommended while breastfeeding. Ask your doctor.",
+    "ix": [
+      "Sulfonylureas (such as gliclazide or glimepiride) or insulin: more risk of low sugar; the doctor may lower their dose.",
+      "ACE inhibitors (such as ramipril): rarely, face or lip swelling (angioedema) may be a little more likely; get medical help if it happens."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Does it cause low sugar?",
+        "a": "On its own or with metformin, low sugar is uncommon. The risk rises when it is taken with gliclazide, glimepiride or insulin."
+      },
+      {
+        "q": "Can I fast in Ramadan while taking it?",
+        "a": "It has a low risk of low sugar, so many people can fast. Talk to your doctor before fasting; the doses are usually taken at iftar and sehri. Break the fast if you feel shaky, sweaty or confused."
+      }
+    ],
+    "rel": ["sitagliptin", "linagliptin", "metformin"],
+    "src": ["bnf", "smpc"]
+  },
+  "linagliptin": {
+    "name": "Linagliptin",
+    "what": "A diabetes medicine (DPP-4 inhibitor, a 'gliptin') that lowers blood sugar in type 2 diabetes. It helps the body release insulin after meals.",
+    "take": [
+      "Take it once a day, with or without food.",
+      "Take it at the same time each day.",
+      "It is often taken together with metformin.",
+      "Talk to your doctor before stopping it."
+    ],
+    "se": [
+      "Low blood sugar when taken with a sulfonylurea (such as gliclazide) or insulin",
+      "Stuffy or runny nose and sore throat",
+      "Cough"
+    ],
+    "serious": [
+      "Severe stomach pain that does not go away, may spread to the back (possible pancreatitis)",
+      "Allergy: face, lip or tongue swelling, or trouble breathing",
+      "Blisters or peeling skin"
+    ],
+    "avoid": [
+      "Type 1 diabetes or diabetic ketoacidosis",
+      "Past inflammation of the pancreas (pancreatitis)",
+      "Tell your doctor if you have gallstones or drink a lot of alcohol"
+    ],
+    "bf": "It is not known whether it is safe for a breastfed baby, so it is usually not recommended. Ask your doctor.",
+    "ix": [
+      "Sulfonylureas (such as gliclazide or glimepiride) or insulin: more risk of low sugar; the doctor may lower their dose.",
+      "Rifampicin (TB medicine): can make linagliptin work less well."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Can I take it if I have kidney disease?",
+        "a": "Yes, usually. Unlike most gliptins, its dose does not need to change for weak kidneys. Your doctor will still check your kidney tests."
+      },
+      {
+        "q": "Can I fast in Ramadan while taking it?",
+        "a": "It has a low risk of low sugar, so many people can fast. Still, talk to your doctor before fasting, especially if you take other diabetes medicines. Break the fast if you feel shaky, sweaty or confused."
+      }
+    ],
+    "rel": ["sitagliptin", "vildagliptin", "metformin", "empagliflozin"],
+    "src": ["bnf", "smpc", "fda"]
+  },
+  "empagliflozin": {
+    "name": "Empagliflozin",
+    "what": "A medicine for type 2 diabetes (SGLT2 inhibitor, a 'gliflozin') that removes extra sugar through the urine. It is also used for heart failure and long-term kidney disease, even without diabetes.",
+    "take": [
+      "Take it once a day, usually in the morning, with or without food.",
+      "Drink enough water through the day, especially in hot weather.",
+      "Wash and dry the genital area daily to help prevent infection.",
+      "Talk to your doctor before stopping it."
+    ],
+    "se": [
+      "Passing more urine than usual and feeling thirsty",
+      "Thrush (yeast infection) of the genitals: itching, soreness or discharge",
+      "Urine infection: burning or pain when passing urine",
+      "Itching",
+      "Low blood sugar when taken with a sulfonylurea (such as gliclazide) or insulin"
+    ],
+    "serious": [
+      "Signs of ketoacidosis, even if your sugar is not very high: nausea or vomiting, stomach pain, great thirst, fast deep breathing, confusion, unusual sleepiness, sweet-smelling breath",
+      "Pain, redness or swelling of the genitals or the area behind them, with fever (a rare, serious infection)",
+      "Fever with back or side pain and painful urination (kidney infection)",
+      "Dizziness or fainting from dehydration",
+      "Allergy: face, lip or tongue swelling, or trouble breathing"
+    ],
+    "avoid": [
+      "Type 1 diabetes",
+      "Past diabetic ketoacidosis",
+      "Tell your doctor if you often get urine or genital infections",
+      "Tell your doctor if you are elderly, have low blood pressure, or drink a lot of alcohol",
+      "Tell your doctor if you follow a very low-carbohydrate diet"
+    ],
+    "bf": "It is not known whether it passes into breast milk, so it is not recommended while breastfeeding. Ask your doctor.",
+    "ix": [
+      "Water tablets (diuretics, such as furosemide): more risk of dehydration and low blood pressure.",
+      "Sulfonylureas (such as gliclazide) or insulin: more risk of low sugar; the doctor may lower their dose."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Why does my urine test show sugar?",
+        "a": "This is expected. The medicine works by passing sugar out in the urine. Urine sugar tests cannot be used to check your diabetes; use blood tests instead."
+      },
+      {
+        "q": "Can I fast in Ramadan while taking it?",
+        "a": "Talk to your doctor before fasting. Fasting with this medicine can cause dehydration, so drink plenty of water between iftar and sehri. Break the fast if you feel dizzy, very thirsty, shaky or unwell."
+      }
+    ],
+    "rel": ["dapagliflozin", "metformin", "linagliptin", "furosemide"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "dapagliflozin": {
+    "name": "Dapagliflozin",
+    "what": "A medicine for type 2 diabetes (SGLT2 inhibitor, a 'gliflozin') that removes extra sugar through the urine. It is also used for heart failure and long-term kidney disease, even without diabetes.",
+    "take": [
+      "Take it once a day at the same time, with or without food.",
+      "Swallow the tablet whole with water.",
+      "Drink enough water through the day, especially in hot weather.",
+      "Wash and dry the genital area daily to help prevent infection."
+    ],
+    "se": [
+      "Passing more urine than usual",
+      "Thrush (yeast infection) of the genitals: itching, soreness or discharge",
+      "Urine infection: burning or pain when passing urine",
+      "Back pain",
+      "Dizziness",
+      "Low blood sugar when taken with a sulfonylurea (such as gliclazide) or insulin"
+    ],
+    "serious": [
+      "Signs of ketoacidosis, even if your sugar is not very high: nausea or vomiting, stomach pain, great thirst, fast deep breathing, confusion, unusual sleepiness, sweet-smelling breath",
+      "Pain, redness or swelling of the genitals or the area behind them, with fever (a rare, serious infection)",
+      "Fever with back or side pain and painful urination (kidney infection)",
+      "Dizziness or fainting from dehydration",
+      "Allergy: face, lip or tongue swelling, or trouble breathing"
+    ],
+    "avoid": [
+      "Type 1 diabetes",
+      "Past diabetic ketoacidosis",
+      "Tell your doctor if you often get urine or genital infections",
+      "Tell your doctor if you are elderly, have low blood pressure, or drink a lot of alcohol",
+      "Tell your doctor if you follow a very low-carbohydrate diet"
+    ],
+    "bf": "It is not known whether it passes into breast milk, so it is not recommended while breastfeeding. Ask your doctor.",
+    "ix": [
+      "Water tablets (diuretics, such as furosemide): more risk of dehydration and low blood pressure.",
+      "Sulfonylureas (such as gliclazide) or insulin: more risk of low sugar; the doctor may lower their dose."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Why does my urine test show sugar?",
+        "a": "This is expected. The medicine works by passing sugar out in the urine. Urine sugar tests cannot be used to check your diabetes; use blood tests instead."
+      },
+      {
+        "q": "Can I fast in Ramadan while taking it?",
+        "a": "Talk to your doctor before fasting. Fasting with this medicine can cause dehydration, so drink plenty of water between iftar and sehri. Break the fast if you feel dizzy, very thirsty, shaky or unwell."
+      }
+    ],
+    "rel": ["empagliflozin", "metformin", "sitagliptin", "furosemide"],
+    "src": ["bnf", "nhs", "smpc"]
+  },
+  "levothyroxine": {
+    "name": "Levothyroxine",
+    "what": "A thyroid hormone tablet. It replaces the hormone your body is not making enough of when the thyroid is underactive (hypothyroidism).",
+    "take": [
+      "Take it once a day on an empty stomach, with a glass of water, before breakfast.",
+      "Take it at the same time every day.",
+      "It takes a few weeks to feel better; regular blood tests check the dose.",
+      "It is usually needed for life; talk to your doctor before stopping it."
+    ],
+    "se": [
+      "Few side effects when the dose is right",
+      "Signs the dose may be too high: fast or pounding heartbeat, shaking, sweating, feeling hot",
+      "Diarrhoea, weight loss or trouble sleeping (dose may be too high)",
+      "Headache or feeling restless",
+      "Signs the dose may be too low: tiredness, feeling cold, constipation, weight gain"
+    ],
+    "serious": [
+      "Chest pain (angina)",
+      "Very fast or irregular heartbeat",
+      "Allergy: face, lip or tongue swelling, rash or trouble breathing"
+    ],
+    "avoid": [
+      "Overactive thyroid (hyperthyroidism) that is not treated",
+      "A weak adrenal gland (adrenal insufficiency) that is not treated",
+      "A recent heart attack or heart inflammation",
+      "Tell your doctor if you have heart disease, high blood pressure or diabetes"
+    ],
+    "bf": "Safe while breastfeeding. It replaces a hormone the body normally makes; keep taking it.",
+    "ix": [
+      "Warfarin: its blood-thinning effect can get stronger; you may need more INR blood tests.",
+      "Diabetes medicines: blood sugar can change when levothyroxine is started or changed; check your sugar.",
+      "Carbamazepine (epilepsy medicine): can make levothyroxine work less well; the dose may need to go up."
+    ],
+    "missed": null,
+    "store": "Below 25 °C, in the original pack, away from light and damp, out of reach of children; do not use after the expiry date.",
+    "faq": [
+      {
+        "q": "Can I take it with tea or coffee?",
+        "a": "No. Take it with plain water only. Wait 30–60 minutes before tea, coffee, milk or breakfast, as they reduce how much is absorbed."
+      },
+      {
+        "q": "Will I need it for life?",
+        "a": "Usually yes, if your thyroid is underactive. The dose may change over time, so keep up your thyroid blood tests (TSH)."
+      }
+    ],
+    "rel": ["calcium-d3", "iron", "antacid"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  }
+}

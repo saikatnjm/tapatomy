@@ -1,0 +1,582 @@
+{
+  "paracetamol": {
+    "name": "Paracetamol",
+    "what": "Un analgésico (medicamento para el dolor) común que también baja la fiebre. Se usa para el dolor leve o moderado y para la fiebre.",
+    "take": [
+      "Puede tomarlo con o sin comida.",
+      "Trague la tableta con un vaso de agua.",
+      "Deje pasar al menos 4 horas entre una dosis y otra.",
+      "Suele empezar a hacer efecto en 30 a 60 minutos."
+    ],
+    "se": [
+      "Los efectos secundarios son raros con la dosis habitual.",
+      "Erupción o picazón en la piel (poco frecuente)."
+    ],
+    "serious": [
+      "Ha tomado más de la dosis máxima, aunque se sienta bien: el daño al hígado puede aparecer días después.",
+      "Hinchazón de la cara, los labios o la lengua, o dificultad para respirar (alergia).",
+      "Piel roja con ampollas o descamación (reacción grave de la piel).",
+      "Ojos o piel amarillos, u orina oscura."
+    ],
+    "avoid": [
+      "Tiene una enfermedad del hígado.",
+      "Bebe alcohol con regularidad o en grandes cantidades.",
+      "Pesa menos de 50 kg, come muy poco o está deshidratado: el médico puede bajar la dosis.",
+      "Tiene una enfermedad grave de los riñones."
+    ],
+    "bf": "El paracetamol se usa con frecuencia durante la lactancia. Solo pasa una cantidad muy pequeña a la leche materna.",
+    "ix": [
+      "Otros medicamentos que contienen paracetamol (muchos productos para el resfriado y la gripe): riesgo de sobredosis; revise todas las etiquetas.",
+      "Warfarina: tomar paracetamol con regularidad durante varios días puede subir el INR; avise a su médico."
+    ],
+    "missed": "Lo toma solo cuando lo necesita, así que no hay dosis olvidada. Deje al menos 4 horas entre una dosis y otra.",
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Puedo tomarlo con el estómago vacío?",
+        "a": "Sí. El paracetamol no suele molestar al estómago."
+      },
+      {
+        "q": "¿Puedo tomarlo junto con ibuprofeno?",
+        "a": "Sí, los adultos suelen poder tomar ambos a la vez si uno solo no basta. Respete la dosis de cada uno."
+      }
+    ]
+  },
+  "paracetamol-caffeine": {
+    "name": "Paracetamol + Cafeína",
+    "what": "Un analgésico que combina paracetamol con cafeína. La cafeína añade un poco más de efecto para el dolor de cabeza y otros dolores leves o moderados.",
+    "take": [
+      "Puede tomarlo con o sin comida.",
+      "Trague las tabletas con un vaso de agua.",
+      "Deje pasar al menos 4 horas entre una dosis y otra.",
+      "Evite tomarlo tarde por la noche, porque la cafeína puede quitarle el sueño."
+    ],
+    "se": [
+      "Dificultad para dormir.",
+      "Sentirse inquieto, nervioso o con temblores.",
+      "Latidos rápidos o fuertes, sobre todo si toma mucho té o café.",
+      "Malestar de estómago."
+    ],
+    "serious": [
+      "Ha tomado más de la dosis máxima, aunque se sienta bien: el daño al hígado puede aparecer días después.",
+      "Hinchazón de la cara, los labios o la lengua, o dificultad para respirar (alergia).",
+      "Piel roja con ampollas o descamación (reacción grave de la piel).",
+      "Ojos o piel amarillos, u orina oscura."
+    ],
+    "avoid": [
+      "Tiene una enfermedad del hígado o bebe alcohol con regularidad.",
+      "Tiene una enfermedad grave de los riñones.",
+      "Pesa menos de 50 kg o come muy poco."
+    ],
+    "bf": "El paracetamol es compatible con la lactancia, pero la cafeína pasa a la leche y puede inquietar al bebé. Consulte a su médico; el paracetamol solo suele ser una mejor opción.",
+    "ix": [
+      "Otros medicamentos que contienen paracetamol (muchos productos para el resfriado y la gripe): riesgo de sobredosis; revise todas las etiquetas.",
+      "Warfarina: tomar paracetamol con regularidad durante varios días puede subir el INR; avise a su médico."
+    ],
+    "missed": "Lo toma solo cuando lo necesita, así que no hay dosis olvidada. Deje al menos 4 horas entre una dosis y otra.",
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Puedo tomar té o café con este medicamento?",
+        "a": "Limite el té, el café y la cola a una cantidad pequeña. Demasiada cafeína puede causar temblores y latidos rápidos."
+      },
+      {
+        "q": "¿Es diferente del paracetamol solo?",
+        "a": "Cada tableta tiene el mismo paracetamol más cafeína. No tome nunca los dos productos a la vez."
+      }
+    ]
+  },
+  "ibuprofen": {
+    "name": "Ibuprofeno",
+    "what": "Un analgésico antiinflamatorio (AINE/NSAID). Alivia el dolor, la fiebre, el dolor menstrual y el dolor de las articulaciones con hinchazón.",
+    "take": [
+      "Tómelo con la comida, o justo después, o con leche, para proteger el estómago.",
+      "Trague la tableta entera con un vaso de agua.",
+      "Use la dosis más baja que le sirva, durante el menor tiempo posible.",
+      "Para el dolor, empieza a hacer efecto en unos 20 a 30 minutos."
+    ],
+    "se": [
+      "Indigestión o dolor de estómago.",
+      "Náuseas o vómitos.",
+      "Gases o diarrea.",
+      "Dolor de cabeza o mareo."
+    ],
+    "serious": [
+      "Heces negras como alquitrán, o sangre en el vómito (hemorragia del estómago).",
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (alergia).",
+      "Dolor de pecho, o debilidad repentina en un lado del cuerpo.",
+      "Orina muy poco, o tiene los tobillos hinchados y falta de aire."
+    ],
+    "avoid": [
+      "Tiene o ha tenido una úlcera de estómago o una hemorragia del estómago.",
+      "La aspirina u otro AINE le ha causado alguna vez una alergia o un ataque de asma.",
+      "Tiene insuficiencia cardíaca grave, o una enfermedad grave de los riñones o del hígado.",
+      "Tiene la presión alta o una enfermedad del corazón.",
+      "Está deshidratado, por ejemplo por vómitos o diarrea."
+    ],
+    "bf": "El ibuprofeno es uno de los analgésicos preferidos durante la lactancia. Solo pasa una cantidad muy pequeña a la leche materna.",
+    "ix": [
+      "Medicamentos que diluyen la sangre (warfarina, clopidogrel): mayor riesgo de hemorragia; consulte antes a su médico.",
+      "Aspirina en dosis bajas para el corazón: el ibuprofeno puede debilitar su protección y aumentar el riesgo de hemorragia; consulte a su médico.",
+      "Medicamentos para la presión y diuréticos (ramipril, losartán, furosemida): hacen menos efecto y se pueden dañar los riñones.",
+      "Corticoides en tabletas (prednisolona) o antidepresivos (ISRS/SSRI): mayor riesgo de hemorragia del estómago.",
+      "Otros AINE (diclofenaco, naproxeno y similares): no tome dos a la vez."
+    ],
+    "missed": "Si lo toma solo cuando lo necesita, no hay dosis olvidada. Si un médico le indicó tomarlo con regularidad, tómelo cuando se acuerde, pero nunca tome dos dosis a la vez.",
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Puedo tomarlo con el estómago vacío?",
+        "a": "Es mejor no hacerlo. Tómelo con la comida o después de comer para proteger el estómago."
+      },
+      {
+        "q": "¿Puedo tomarlo junto con paracetamol?",
+        "a": "Sí, los adultos pueden tomar ambos a la vez. Son medicamentos distintos. Respete la dosis de cada uno."
+      }
+    ]
+  },
+  "naproxen": {
+    "name": "Naproxeno",
+    "what": "Un analgésico antiinflamatorio (AINE/NSAID). Se usa para el dolor, el dolor menstrual y el dolor de las articulaciones con hinchazón (artritis).",
+    "take": [
+      "Tómelo con la comida o justo después.",
+      "Trague la tableta entera con un vaso de agua; no la mastique.",
+      "Su efecto dura más, por eso se toma normalmente dos veces al día.",
+      "Use la dosis más baja que le sirva, durante el menor tiempo posible."
+    ],
+    "se": [
+      "Indigestión, ardor de estómago o dolor de estómago.",
+      "Náuseas.",
+      "Dolor de cabeza.",
+      "Mareo o somnolencia.",
+      "Zumbido en los oídos."
+    ],
+    "serious": [
+      "Heces negras como alquitrán, o sangre en el vómito (hemorragia del estómago).",
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (alergia).",
+      "Dolor de pecho, o debilidad repentina en un lado del cuerpo.",
+      "Orina muy poco, o tiene los tobillos hinchados y falta de aire."
+    ],
+    "avoid": [
+      "Tiene o ha tenido una úlcera de estómago o una hemorragia del estómago.",
+      "La aspirina u otro AINE le ha causado alguna vez una alergia o un ataque de asma.",
+      "Tiene insuficiencia cardíaca grave, o una enfermedad grave de los riñones o del hígado.",
+      "Tiene la presión alta, una enfermedad del corazón o ha sufrido un ictus.",
+      "Tiene inflamación del intestino (colitis ulcerosa o enfermedad de Crohn)."
+    ],
+    "bf": "Pasa una pequeña cantidad a la leche materna. El uso de corta duración suele ser aceptable, pero a menudo se prefiere el ibuprofeno, sobre todo en un recién nacido o un bebé prematuro. Consulte a su médico.",
+    "ix": [
+      "Medicamentos que diluyen la sangre (warfarina, clopidogrel): mayor riesgo de hemorragia; consulte antes a su médico.",
+      "Aspirina en dosis bajas para el corazón: mayor riesgo de hemorragia del estómago; consulte a su médico.",
+      "Medicamentos para la presión y diuréticos (ramipril, losartán, furosemida): hacen menos efecto y se pueden dañar los riñones.",
+      "Corticoides en tabletas (prednisolona) o antidepresivos (ISRS/SSRI): mayor riesgo de hemorragia del estómago.",
+      "Otros AINE (ibuprofeno, diclofenaco y similares): no tome dos a la vez."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Puedo tomarlo con el estómago vacío?",
+        "a": "Es mejor no hacerlo. Tómelo con la comida o después de comer para proteger el estómago."
+      },
+      {
+        "q": "¿Puedo tomarlo junto con paracetamol?",
+        "a": "Sí, los adultos pueden tomar ambos a la vez. No lo tome con otro AINE, como el ibuprofeno."
+      }
+    ]
+  },
+  "diclofenac": {
+    "name": "Diclofenaco",
+    "what": "Un analgésico antiinflamatorio (AINE/NSAID). Se usa para el dolor, el dolor menstrual y el dolor de las articulaciones con hinchazón (artritis).",
+    "take": [
+      "Tómelo con la comida o justo después.",
+      "Trague la tableta entera con un vaso de agua; no la triture ni la mastique.",
+      "Use la dosis más baja que le sirva, durante el menor tiempo posible."
+    ],
+    "se": [
+      "Indigestión o dolor de estómago.",
+      "Náuseas o vómitos.",
+      "Diarrea o gases.",
+      "Dolor de cabeza o mareo.",
+      "Erupción en la piel."
+    ],
+    "serious": [
+      "Heces negras como alquitrán, o sangre en el vómito (hemorragia del estómago).",
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (alergia).",
+      "Dolor de pecho, o debilidad repentina en un lado del cuerpo.",
+      "Ojos o piel amarillos, u orina oscura (problema del hígado).",
+      "Orina muy poco, o tiene los tobillos hinchados."
+    ],
+    "avoid": [
+      "Tiene o ha tenido una úlcera de estómago o una hemorragia del estómago.",
+      "La aspirina u otro AINE le ha causado alguna vez una alergia o un ataque de asma.",
+      "Tiene una enfermedad grave de los riñones o del hígado.",
+      "Tiene la presión alta, el colesterol alto, diabetes o fuma: su riesgo para el corazón puede ser mayor.",
+      "Tiene inflamación del intestino (colitis ulcerosa o enfermedad de Crohn)."
+    ],
+    "bf": "Solo pasa una pequeña cantidad a la leche materna, y no se espera que el uso de corta duración dañe al bebé. Consulte a su médico; a menudo se prefiere el ibuprofeno.",
+    "ix": [
+      "Medicamentos que diluyen la sangre (warfarina, clopidogrel): mayor riesgo de hemorragia; consulte antes a su médico.",
+      "Aspirina en dosis bajas para el corazón: mayor riesgo de hemorragia del estómago; consulte a su médico.",
+      "Medicamentos para la presión y diuréticos (ramipril, losartán, furosemida): hacen menos efecto y se pueden dañar los riñones.",
+      "Corticoides en tabletas (prednisolona) o antidepresivos (ISRS/SSRI): mayor riesgo de hemorragia del estómago.",
+      "Otros AINE (ibuprofeno, naproxeno y similares): no tome dos a la vez."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿El gel de diclofenaco es más seguro que la tableta?",
+        "a": "El gel que se frota sobre la piel pasa mucho menos medicamento a la sangre. A menudo se prueba primero para esguinces o dolor de rodilla."
+      },
+      {
+        "q": "¿Puedo tomarlo junto con paracetamol?",
+        "a": "Sí, los adultos pueden tomar ambos a la vez. No lo tome con otro AINE, como el ibuprofeno."
+      }
+    ]
+  },
+  "aceclofenac": {
+    "name": "Aceclofenaco",
+    "what": "Un analgésico antiinflamatorio (AINE/NSAID), muy parecido al diclofenaco. Se usa para el dolor y para el dolor de las articulaciones con hinchazón (artritis).",
+    "take": [
+      "Tómelo con la comida o justo después.",
+      "Trague la tableta entera con un vaso de agua; no la triture ni la mastique.",
+      "Use la dosis más baja que le sirva, durante el menor tiempo posible."
+    ],
+    "se": [
+      "Indigestión o dolor de estómago.",
+      "Náuseas.",
+      "Diarrea.",
+      "Mareo."
+    ],
+    "serious": [
+      "Heces negras como alquitrán, o sangre en el vómito (hemorragia del estómago).",
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (alergia).",
+      "Dolor de pecho, o debilidad repentina en un lado del cuerpo.",
+      "Ojos o piel amarillos, u orina oscura (problema del hígado).",
+      "Orina muy poco, o tiene los tobillos hinchados."
+    ],
+    "avoid": [
+      "Tiene o ha tenido una úlcera de estómago o una hemorragia del estómago.",
+      "La aspirina u otro AINE le ha causado alguna vez una alergia o un ataque de asma.",
+      "Tiene una enfermedad grave de los riñones o del hígado.",
+      "Tiene la presión alta, el colesterol alto, diabetes o fuma: su riesgo para el corazón puede ser mayor.",
+      "Tiene inflamación del intestino (colitis ulcerosa o enfermedad de Crohn)."
+    ],
+    "bf": "No hay buena información sobre el aceclofenaco durante la lactancia, y los fabricantes no lo recomiendan. Consulte a su médico; normalmente se elige otro analgésico.",
+    "ix": [
+      "Medicamentos que diluyen la sangre (warfarina, clopidogrel): mayor riesgo de hemorragia; consulte antes a su médico.",
+      "Aspirina en dosis bajas para el corazón: mayor riesgo de hemorragia del estómago; consulte a su médico.",
+      "Medicamentos para la presión y diuréticos (ramipril, losartán, furosemida): hacen menos efecto y se pueden dañar los riñones.",
+      "Corticoides en tabletas (prednisolona) o antidepresivos (ISRS/SSRI): mayor riesgo de hemorragia del estómago.",
+      "Otros AINE (diclofenaco, ibuprofeno y similares): no tome dos a la vez."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es lo mismo que el diclofenaco?",
+        "a": "No, pero está muy relacionado y tiene riesgos parecidos. No tome los dos juntos."
+      },
+      {
+        "q": "¿Puedo tomarlo junto con paracetamol?",
+        "a": "Sí, los adultos pueden tomar ambos a la vez. No lo tome con otro AINE."
+      }
+    ]
+  },
+  "mefenamic-acid": {
+    "name": "Ácido mefenámico",
+    "what": "Un analgésico antiinflamatorio (AINE/NSAID). Se usa sobre todo para el dolor menstrual, y también para otros dolores leves o moderados.",
+    "take": [
+      "Tómelo con la comida o justo después.",
+      "Tráguelo con un vaso de agua.",
+      "Para el dolor menstrual, empiece cuando comience el dolor o el sangrado.",
+      "Normalmente se toma durante unos pocos días seguidos."
+    ],
+    "se": [
+      "Diarrea.",
+      "Indigestión o dolor de estómago.",
+      "Náuseas o vómitos.",
+      "Somnolencia o mareo."
+    ],
+    "serious": [
+      "Heces negras como alquitrán, o sangre en el vómito o en las heces.",
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (alergia).",
+      "Dolor de garganta, fiebre, moretones inusuales o piel muy pálida (problema de la sangre).",
+      "Orina muy poco."
+    ],
+    "avoid": [
+      "Tiene o ha tenido una úlcera de estómago o una hemorragia del estómago.",
+      "Tiene inflamación del intestino (colitis ulcerosa o enfermedad de Crohn).",
+      "La aspirina u otro AINE le ha causado alguna vez una alergia o un ataque de asma.",
+      "Tiene una enfermedad del corazón, insuficiencia cardíaca o la presión alta.",
+      "Tiene epilepsia (convulsiones)."
+    ],
+    "bf": "Solo pasa una pequeña cantidad a la leche materna, pero los fabricantes no lo recomiendan. Consulte a su médico; a menudo se prefiere el ibuprofeno.",
+    "ix": [
+      "Medicamentos que diluyen la sangre (warfarina, clopidogrel): mayor riesgo de hemorragia; consulte antes a su médico.",
+      "Medicamentos para la presión y diuréticos (ramipril, losartán, furosemida): hacen menos efecto y se pueden dañar los riñones.",
+      "Corticoides en tabletas (prednisolona) o antidepresivos (ISRS/SSRI): mayor riesgo de hemorragia del estómago.",
+      "Otros AINE (ibuprofeno, diclofenaco y similares): no tome dos a la vez."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Puedo tomarlo con el estómago vacío?",
+        "a": "Es mejor no hacerlo. Tómelo con la comida o después de comer para proteger el estómago."
+      },
+      {
+        "q": "¿Puedo tomarlo junto con paracetamol?",
+        "a": "Sí, los adultos pueden tomar ambos a la vez. No lo tome con otro AINE, como el ibuprofeno."
+      }
+    ]
+  },
+  "ketorolac": {
+    "name": "Ketorolaco",
+    "what": "Un analgésico antiinflamatorio (AINE/NSAID) potente. Se usa solo durante unos pocos días, para el dolor de moderado a intenso, a menudo después de una operación.",
+    "take": [
+      "Tómelo con la comida o después de comer.",
+      "Trague la tableta con un vaso de agua.",
+      "Úselo solo los pocos días que indique su médico; nunca más tiempo.",
+      "Beba suficiente agua mientras lo toma."
+    ],
+    "se": [
+      "Indigestión o dolor de estómago.",
+      "Náuseas.",
+      "Dolor de cabeza.",
+      "Mareo o somnolencia.",
+      "Hinchazón de los tobillos (retención de líquido)."
+    ],
+    "serious": [
+      "Heces negras como alquitrán, o sangre en el vómito (hemorragia del estómago).",
+      "Una hemorragia que no para, o moretones inusuales.",
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (alergia).",
+      "Orina muy poco.",
+      "Dolor de pecho, o debilidad repentina en un lado del cuerpo."
+    ],
+    "avoid": [
+      "Tiene o ha tenido una úlcera de estómago o una hemorragia del estómago.",
+      "Tiene un problema de coagulación, o ha tenido una hemorragia en el cerebro.",
+      "La aspirina u otro AINE le ha causado alguna vez una alergia o un ataque de asma.",
+      "Tiene insuficiencia cardíaca.",
+      "Está deshidratado, por ejemplo por vómitos o diarrea."
+    ],
+    "bf": "La información del producto del Reino Unido no recomienda el ketorolaco durante la lactancia. Consulte a su médico, que puede elegir otro analgésico.",
+    "ix": [
+      "Aspirina o cualquier otro AINE (ibuprofeno, diclofenaco y similares): no deben tomarse juntos.",
+      "Anticoagulantes (warfarina, heparina): no deben tomarse juntos; riesgo grave de hemorragia.",
+      "Clopidogrel: mayor riesgo de hemorragia; consulte antes a su médico.",
+      "Medicamentos para la presión y diuréticos (ramipril, losartán, furosemida): se pueden dañar los riñones.",
+      "Corticoides en tabletas (prednisolona) o antidepresivos (ISRS/SSRI): mayor riesgo de hemorragia del estómago."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Por qué solo unos pocos días?",
+        "a": "El riesgo de hemorragia del estómago y de daño a los riñones aumenta rápidamente con un uso más largo."
+      },
+      {
+        "q": "¿Puedo tomarlo junto con paracetamol?",
+        "a": "Sí, los adultos pueden tomar paracetamol con este medicamento. No añada nunca otro AINE."
+      }
+    ]
+  },
+  "etoricoxib": {
+    "name": "Etoricoxib",
+    "what": "Un analgésico antiinflamatorio (inhibidor de la COX-2). Se usa para la artritis y, en tratamientos cortos, para un ataque de gota.",
+    "take": [
+      "Tómelo una vez al día, con o sin comida.",
+      "Trague la tableta con un vaso de agua.",
+      "Hágase controlar la presión arterial, sobre todo en las primeras semanas.",
+      "Use la dosis más baja que le sirva, durante el menor tiempo posible."
+    ],
+    "se": [
+      "Hinchazón de los tobillos o las piernas (retención de líquido).",
+      "Aumento de la presión arterial.",
+      "Indigestión, ardor de estómago o dolor de estómago.",
+      "Dolor de cabeza o mareo.",
+      "Cansancio."
+    ],
+    "serious": [
+      "Dolor de pecho, o debilidad repentina en un lado del cuerpo o dificultad para hablar.",
+      "Heces negras como alquitrán, o sangre en el vómito (hemorragia del estómago).",
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (alergia).",
+      "Falta de aire repentina o hinchazón de las piernas que empeora rápido."
+    ],
+    "avoid": [
+      "Tiene la presión alta que no está bien controlada.",
+      "Tiene una enfermedad del corazón, insuficiencia cardíaca, mala circulación en las piernas o ha sufrido un ictus.",
+      "Tiene una úlcera de estómago activa o una hemorragia del estómago.",
+      "La aspirina u otro AINE le ha causado alguna vez una alergia o un ataque de asma.",
+      "Tiene inflamación del intestino (colitis ulcerosa o enfermedad de Crohn)."
+    ],
+    "bf": "No se sabe si pasa a la leche humana. Los fabricantes indican que no debe dar el pecho mientras lo toma. Consulte a su médico; normalmente se elige otro analgésico.",
+    "ix": [
+      "Warfarina: la sangre puede volverse demasiado fluida; hay que controlar el INR.",
+      "Aspirina en dosis bajas para el corazón: mayor riesgo de úlceras y hemorragia del estómago.",
+      "Medicamentos para la presión y diuréticos (ramipril, losartán, furosemida): hacen menos efecto y se pueden dañar los riñones.",
+      "Otros AINE (ibuprofeno, diclofenaco y similares): no tome dos a la vez."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es más suave con el estómago que otros analgésicos?",
+        "a": "Causa menos úlceras de estómago que los AINE más antiguos, pero aun así pueden aparecer úlceras y hemorragias."
+      },
+      {
+        "q": "¿Puedo tomarlo junto con paracetamol?",
+        "a": "Sí, los adultos pueden tomar ambos a la vez. No lo tome con otro AINE."
+      }
+    ]
+  },
+  "celecoxib": {
+    "name": "Celecoxib",
+    "what": "Un analgésico antiinflamatorio (inhibidor de la COX-2). Se usa para la artritis y para otros dolores leves o moderados.",
+    "take": [
+      "Puede tomarlo con o sin comida.",
+      "Trague la cápsula entera con un vaso de agua.",
+      "Use la dosis más baja que le sirva, durante el menor tiempo posible."
+    ],
+    "se": [
+      "Indigestión, gases o dolor de estómago.",
+      "Diarrea.",
+      "Hinchazón de los tobillos (retención de líquido).",
+      "Aumento de la presión arterial.",
+      "Mareo o dificultad para dormir."
+    ],
+    "serious": [
+      "Dolor de pecho, o debilidad repentina en un lado del cuerpo o dificultad para hablar.",
+      "Heces negras como alquitrán, o sangre en el vómito (hemorragia del estómago).",
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (alergia).",
+      "Erupción en la piel con ampollas o descamación (reacción grave de la piel)."
+    ],
+    "avoid": [
+      "Tiene una enfermedad del corazón, insuficiencia cardíaca, mala circulación en las piernas o ha sufrido un ictus.",
+      "Tiene una úlcera de estómago activa o una hemorragia del estómago.",
+      "La aspirina u otro AINE le ha causado alguna vez una alergia o un ataque de asma.",
+      "Tiene inflamación del intestino (colitis ulcerosa o enfermedad de Crohn).",
+      "Tiene la presión alta."
+    ],
+    "bf": "Solo pasa una cantidad muy pequeña a la leche materna, pero los fabricantes no lo recomiendan. Consulte a su médico.",
+    "ix": [
+      "Warfarina: mayor riesgo de hemorragia; hay que controlar el INR.",
+      "Fluconazol: sube el nivel de celecoxib; el médico puede bajar la dosis.",
+      "Aspirina en dosis bajas para el corazón: mayor riesgo de úlceras y hemorragia del estómago.",
+      "Medicamentos para la presión y diuréticos (ramipril, losartán, furosemida): hacen menos efecto y se pueden dañar los riñones.",
+      "Otros AINE (ibuprofeno, diclofenaco y similares): no tome dos a la vez."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es más suave con el estómago que otros analgésicos?",
+        "a": "Causa menos úlceras de estómago que los AINE más antiguos, pero aun así pueden aparecer úlceras y hemorragias."
+      },
+      {
+        "q": "¿Puedo tomarlo junto con paracetamol?",
+        "a": "Sí, los adultos pueden tomar ambos a la vez. No lo tome con otro AINE."
+      }
+    ]
+  },
+  "tramadol": {
+    "name": "Tramadol",
+    "what": "Un analgésico opioide potente. Se usa para el dolor de moderado a intenso, con receta médica.",
+    "take": [
+      "Puede tomarlo con o sin comida.",
+      "Trague la tableta o la cápsula entera; no triture ni mastique las de acción prolongada.",
+      "No beba alcohol mientras lo toma.",
+      "Si lo ha tomado durante semanas, hable con su médico antes de dejarlo; suspenderlo de golpe puede causar síndrome de abstinencia."
+    ],
+    "se": [
+      "Náuseas o vómitos.",
+      "Estreñimiento.",
+      "Mareo o somnolencia.",
+      "Dolor de cabeza.",
+      "Boca seca o sudoración."
+    ],
+    "serious": [
+      "Respiración lenta o superficial, o mucho sueño y es difícil despertarlo.",
+      "Una convulsión (ataque epiléptico).",
+      "Agitación, fiebre, temblores, sudoración y latidos rápidos a la vez (síndrome serotoninérgico).",
+      "Hinchazón de la cara, los labios o la lengua, o dificultad para respirar (alergia)."
+    ],
+    "avoid": [
+      "Tiene epilepsia o ha tenido convulsiones.",
+      "Tiene problemas para respirar, como asma grave o EPOC, o apnea del sueño.",
+      "Ha sufrido un golpe reciente en la cabeza.",
+      "Ha tenido alguna vez problemas con el alcohol o con el abuso de drogas.",
+      "Ha tomado un antidepresivo IMAO en las últimas 2 semanas."
+    ],
+    "bf": "El tramadol pasa a la leche materna y puede dar mucho sueño al bebé o afectar su respiración. Normalmente no se recomienda; consulte a su médico.",
+    "ix": [
+      "Pastillas para dormir y medicamentos calmantes (clonazepam, diazepam), gabapentina, pregabalina o alcohol: la respiración puede hacerse peligrosamente lenta.",
+      "Antidepresivos (sertralina, fluoxetina, escitalopram, amitriptilina): riesgo de síndrome serotoninérgico y de convulsiones.",
+      "Antidepresivos IMAO: no deben tomarse juntos.",
+      "Carbamazepina: hace que el tramadol haga menos efecto.",
+      "Warfarina: la sangre puede volverse demasiado fluida; hay que controlar el INR."
+    ],
+    "missed": "Si lo toma solo cuando lo necesita, no hay dosis olvidada. Si lo toma a horas fijas, tómelo cuando se acuerde, salvo que ya se acerque la siguiente dosis. No tome nunca dos dosis a la vez.",
+    "store": "Por debajo de 30 °C, en un lugar seco y protegido de la luz del sol. Manténgalo bajo llave y fuera del alcance de los niños: una sola tableta puede ser peligrosa para un niño. No lo use después de la fecha de caducidad.",
+    "faq": [
+      {
+        "q": "¿Es una pastilla para dormir?",
+        "a": "No, es un analgésico. Puede dar sueño, pero no debe usarse para dormir."
+      },
+      {
+        "q": "¿Puede crear hábito?",
+        "a": "Sí. Puede causar dependencia y a menudo se usa de forma indebida. Tómelo solo como se lo recetaron y nunca lo comparta."
+      }
+    ]
+  },
+  "aspirin": {
+    "name": "Aspirina",
+    "what": "En dosis baja, la aspirina vuelve la sangre más fluida (antiagregante plaquetario). Ayuda a prevenir infartos e ictus, por indicación del médico.",
+    "take": [
+      "Tómela una vez al día, con la comida o justo después.",
+      "Tómela a la misma hora cada día.",
+      "Trague las tabletas con cubierta entérica enteras; las tabletas dispersables se pueden disolver en agua.",
+      "Hable con su médico antes de dejarla; suspenderla de golpe puede aumentar el riesgo de infarto o de ictus."
+    ],
+    "se": [
+      "Indigestión o malestar de estómago.",
+      "Moretones con más facilidad.",
+      "Las heridas sangran más tiempo de lo normal.",
+      "Hemorragias nasales o sangrado de las encías."
+    ],
+    "serious": [
+      "Heces negras como alquitrán, o sangre en el vómito (hemorragia del estómago).",
+      "Una hemorragia que no para.",
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (alergia).",
+      "Dolor de cabeza intenso y repentino, confusión o debilidad (posible hemorragia en el cerebro)."
+    ],
+    "avoid": [
+      "Tiene o ha tenido una úlcera de estómago o una hemorragia del estómago.",
+      "Tiene un trastorno de la coagulación, como la hemofilia.",
+      "La aspirina u otro AINE le ha causado alguna vez una alergia o un ataque de asma.",
+      "Tiene gota: en algunas personas la aspirina puede empeorarla.",
+      "Tiene la presión muy alta y sin controlar."
+    ],
+    "bf": "La aspirina en dosis bajas se puede usar durante la lactancia si su médico lo indica; solo pasa una pequeña cantidad a la leche. Se evitan las dosis más altas que se usan como analgésico.",
+    "ix": [
+      "Otros medicamentos que diluyen la sangre (warfarina, clopidogrel): mayor riesgo de hemorragia; tómelos juntos solo si su médico lo planeó.",
+      "Ibuprofeno y otros AINE: mayor riesgo de hemorragia del estómago; el ibuprofeno también puede debilitar la protección de la aspirina para el corazón.",
+      "Antidepresivos (ISRS/SSRI) o corticoides en tabletas (prednisolona): mayor riesgo de hemorragia del estómago.",
+      "Metotrexato: la aspirina puede subir su nivel; avise a su médico."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Puedo tomar esta aspirina en dosis baja para el dolor de cabeza?",
+        "a": "No. Esta dosis es para el corazón y casi no sirve para el dolor. Pregunte al farmacéutico por el paracetamol."
+      },
+      {
+        "q": "¿Debo dejarla antes de una extracción dental o de una operación?",
+        "a": "No la deje por su cuenta. Avise al dentista o al cirujano; su médico decidirá."
+      }
+    ]
+  }
+}

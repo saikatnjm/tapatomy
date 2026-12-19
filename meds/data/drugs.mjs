@@ -233,4 +233,26 @@ export const DRUGS = [
     d: [{ a: "80 mg", f: "od", m: "120 mg" }], p: "avoid", r: "caution", l: "caution", x: ["notForAttack", "febuxHeart", "goutFlare"] },
   { id: "colchicine", n: "Colchicine", c: "antigout", u: ["gout"],
     d: [{ a: "500 mcg", f: "bd_qid", for: "gout", o: ["maxCourse6mg"] }], p: "avoid", r: "avoidSevere", l: "caution", x: ["stopDiarrhoea", "interactions", "overdose"] },
+
+  // ---------- added 2026-12-19 with the medicine guide: zinc, contraception, period delay, nifedipine, mirtazapine
+  // ---------- vitamins, minerals
+  { id: "zinc", n: "Zinc Sulfate", a: ["Zinc Sulphate", "Zinc Sulfate Monohydrate", "Zinc Sulphate Monohydrate"], c: "supplement", u: ["zincLow", "childDiarrhoeaZinc"],
+    d: [{ a: "45–50 mg (as elemental zinc)", f: "od_tds", for: "zincLow", o: ["food", "byResponse"] }], p: "ask", r: "caution", l: "none", x: ["zincChild", "spacingZinc", "zincCopper"] },
+
+  // ---------- women's health
+  { id: "levonorgestrel", n: "Levonorgestrel", c: "emergencyContra", u: ["emergencyContra"],
+    d: [{ a: "1.5 mg (one 1.5 mg tablet, or two 0.75 mg tablets taken together)", f: "single", o: ["within72h"] }], p: "notInPregnancy", r: "none", l: "avoidSevere", x: ["ecVomit", "ecNotRegular", "ecPeriodLate", "ecDouble"] },
+  { id: "ethinylestradiol-levonorgestrel", n: "Ethinylestradiol + Levonorgestrel", a: ["Levonorgestrel + Ethinylestradiol"],
+    k: ["Ethinylestradiol|Ethinyl Estradiol|Ethinyloestradiol|Ethinyl Oestradiol", "Levonorgestrel|Norgestrel"], c: "coc", u: ["contraception"],
+    d: [{ a: "1 active tablet (usually 30 mcg ethinylestradiol + 150 mcg levonorgestrel, the same as 300 mcg norgestrel)", f: "od", o: ["sameTime", "followPack"] }], p: "notInPregnancy", r: "none", l: "avoidSevere", x: ["cocRisk", "clotSigns", "cocMissed", "enzymeInd", "noSti"] },
+  { id: "norethisterone", n: "Norethisterone", a: ["Norethindrone", "Norethisterone Acetate"], c: "progestogen", u: ["periodDelay", "heavyPeriods"],
+    d: [{ a: "5 mg", f: "tds", for: "periodDelay", o: ["start3days"] }, { a: "5 mg", f: "tds", for: "heavyPeriods", days: 10 }], p: "avoid", r: "caution", l: "avoidSevere", x: ["clotHistory", "clotSigns", "notContra"] },
+
+  // ---------- heart and blood pressure
+  { id: "nifedipine", n: "Nifedipine", c: "ccb", u: ["htn", "angina"],
+    d: [{ a: "10–40 mg (twice-daily modified-release)", f: "bd", o: ["swallowWhole"] }, { a: "20–90 mg (once-daily modified-release)", f: "od", o: ["swallowWhole"] }], p: "doctorOnly", r: "none", l: "caution", x: ["nifMR", "ankleSwelling", "nifChestPain", "grapefruit", "dontStop"] },
+
+  // ---------- brain and mind
+  { id: "mirtazapine", n: "Mirtazapine", c: "nassa", u: ["depression"],
+    d: [{ a: "15–30 mg to start; up to 45 mg", f: "hs" }], p: "ask", r: "caution", l: "caution", x: ["drowsy", "appetite", "weeks", "youngMood", "taper", "bloodSigns", "noAlcohol"] },
 ];

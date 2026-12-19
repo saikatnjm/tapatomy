@@ -1,0 +1,647 @@
+{
+  "amitriptyline": {
+    "name": "Amitriptilina",
+    "what": "Um antidepressivo mais antigo (tricíclico). Em doses baixas é usado principalmente para dor nos nervos e para prevenir enxaqueca; doses mais altas tratam depressão.",
+    "take": [
+      "Tome uma vez ao dia, à noite ou na hora de dormir, pois dá sono.",
+      "Você pode tomar com ou sem alimentos. Engula com água.",
+      "Para dor nos nervos ou enxaqueca, pode levar algumas semanas para ajudar. Para depressão, pode levar mais tempo.",
+      "Não pare de repente. Converse com seu médico antes de parar."
+    ],
+    "se": [
+      "Sonolência ou cansaço, às vezes na manhã seguinte",
+      "Boca seca",
+      "Prisão de ventre",
+      "Tontura, principalmente ao se levantar",
+      "Dor de cabeça",
+      "Ganho de peso"
+    ],
+    "serious": [
+      "Batimentos do coração rápidos, fortes ou irregulares, ou desmaio",
+      "Dor nos olhos ou visão embaçada repentina",
+      "Você não consegue urinar de jeito nenhum",
+      "Pensamentos de se machucar: procure ajuda na hora",
+      "Alguém tomou comprimidos demais: vá ao hospital na hora, mesmo que a pessoa pareça bem"
+    ],
+    "avoid": [
+      "Você teve um infarto recentemente, ou tem problema no ritmo do coração (bloqueio cardíaco)",
+      "Você tomou um antidepressivo IMAO nas últimas 2 semanas",
+      "Você tem transtorno bipolar (episódios de mania)",
+      "Você tem epilepsia, diabetes ou tireoide hiperativa: avise seu médico antes"
+    ],
+    "bf": "Só pequenas quantidades passam para o leite materno, e geralmente pode ser usada durante a amamentação se seu médico concordar. Observe se o bebê fica com sonolência incomum.",
+    "ix": [
+      "Antidepressivos IMAO: perigosos juntos; não combine",
+      "Tramadol: maior risco de convulsões e de síndrome serotoninérgica (febre, tremores, agitação)",
+      "Fluoxetina e alguns outros antidepressivos: aumentam o nível de amitriptilina; a dose pode precisar mudar",
+      "Álcool, remédios para dormir e outros remédios que dão sono: muito mais sonolência"
+    ],
+    "missed": "Se esquecer a dose da hora de dormir, não tome na manhã seguinte. Pule e tome a próxima dose no horário habitual. Nunca tome duas doses de uma vez.",
+    "store": null,
+    "faq": [
+      {
+        "q": "É um remédio para dormir?",
+        "a": "Não. É um antidepressivo que também causa sonolência. Tome apenas pelo motivo para o qual seu médico receitou."
+      },
+      {
+        "q": "Meu médico receitou para dor. Isso significa que tenho depressão?",
+        "a": "Não. Em doses baixas, ele acalma os sinais de dor dos nervos e ajuda a prevenir enxaqueca. É um uso comum e separado."
+      }
+    ]
+  },
+  "sertraline": {
+    "name": "Sertralina",
+    "what": "Um antidepressivo (ISRS). Trata depressão, ansiedade, transtorno do pânico e transtorno obsessivo-compulsivo (TOC).",
+    "take": [
+      "Tome uma vez ao dia, sempre no mesmo horário, de manhã ou à noite.",
+      "Você pode tomar com ou sem alimentos.",
+      "Leva algumas semanas para fazer efeito. Continue tomando mesmo que não sinta mudança no início.",
+      "Não pare de repente. Seu médico vai reduzir a dose devagar na hora de parar."
+    ],
+    "se": [
+      "Enjoo (náusea) ou diarreia",
+      "Dor de cabeça",
+      "Dificuldade para dormir, ou sonolência",
+      "Tontura",
+      "Suor",
+      "Menos interesse por sexo ou orgasmo demorado"
+    ],
+    "serious": [
+      "Pensamentos de machucar a si mesmo(a) ou se matar: procure ajuda na hora, avise alguém próximo e vá a um médico ou hospital",
+      "Febre alta, tremores ou espasmos, batimentos do coração rápidos e confusão (síndrome serotoninérgica)",
+      "Fezes pretas, vômito com sangue, ou sangramento ou manchas roxas incomuns",
+      "Confusão, fraqueza intensa ou convulsões, principalmente em idosos (sódio baixo)",
+      "Inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar (alergia)"
+    ],
+    "avoid": [
+      "Você tomou um antidepressivo IMAO nas últimas 2 semanas",
+      "Você tem epilepsia",
+      "Você tem transtorno bipolar (episódios de mania)",
+      "Você tem problema de sangramento ou glaucoma: avise seu médico antes"
+    ],
+    "bf": "Só quantidades muito pequenas passam para o leite materno. É um dos antidepressivos que os médicos costumam preferir durante a amamentação; pergunte ao seu médico.",
+    "ix": [
+      "Antidepressivos IMAO: perigosos juntos; não combine",
+      "Tramadol, triptanos e outros antidepressivos: risco de síndrome serotoninérgica (febre, tremores, agitação)",
+      "Aspirina, analgésicos AINEs, varfarina ou clopidogrel: maior risco de sangramento",
+      "Álcool: melhor evitar; pode piorar o humor baixo e a sonolência"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Vicia, como um remédio para dormir?",
+        "a": "Não causa dependência. Mas parar de repente pode causar tontura, irritabilidade ou sensação de choque elétrico, por isso pare apenas com seu médico."
+      },
+      {
+        "q": "Por quanto tempo vou precisar tomar?",
+        "a": "Geralmente por pelo menos 6 meses depois que você se sentir melhor, para evitar que a doença volte. Seu médico vai decidir junto com você."
+      }
+    ]
+  },
+  "escitalopram": {
+    "name": "Escitalopram",
+    "what": "Um antidepressivo (ISRS). Trata depressão, ansiedade e transtorno do pânico.",
+    "take": [
+      "Tome uma vez ao dia, sempre no mesmo horário, de manhã ou à noite.",
+      "Você pode tomar com ou sem alimentos. Engula com água.",
+      "Leva algumas semanas para fazer efeito. Continue tomando mesmo que não sinta mudança no início.",
+      "Não pare de repente. Seu médico vai reduzir a dose devagar na hora de parar."
+    ],
+    "se": [
+      "Enjoo (náusea)",
+      "Dor de cabeça",
+      "Dificuldade para dormir, ou sonolência",
+      "Suor",
+      "Sensação de inquietação ou ansiedade no início",
+      "Menos interesse por sexo ou orgasmo demorado"
+    ],
+    "serious": [
+      "Pensamentos de machucar a si mesmo(a) ou se matar: procure ajuda na hora, avise alguém próximo e vá a um médico ou hospital",
+      "Desmaio, ou batimentos do coração rápidos ou irregulares",
+      "Febre alta, tremores ou espasmos, batimentos do coração rápidos e confusão (síndrome serotoninérgica)",
+      "Fezes pretas, vômito com sangue, ou sangramento ou manchas roxas incomuns",
+      "Inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar (alergia)"
+    ],
+    "avoid": [
+      "Você tomou um antidepressivo IMAO nas últimas 2 semanas",
+      "Você nasceu com, ou foi informado(a) de que tem, um ritmo do coração com QT longo",
+      "Você tem epilepsia ou transtorno bipolar (episódios de mania)",
+      "Você tem problema de sangramento ou glaucoma: avise seu médico antes"
+    ],
+    "bf": "Pequenas quantidades passam para o leite materno. Muitas vezes é considerado aceitável, mas pergunte ao seu médico e observe se o bebê fica sonolento ou mama mal.",
+    "ix": [
+      "Antidepressivos IMAO: perigosos juntos; não combine",
+      "Outros remédios que afetam o ritmo do coração (prolongamento do QT), como alguns antibióticos e antipsicóticos: avise seu médico",
+      "Tramadol, triptanos e outros antidepressivos: risco de síndrome serotoninérgica (febre, tremores, agitação)",
+      "Aspirina, analgésicos AINEs, varfarina ou clopidogrel: maior risco de sangramento"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Vicia, como um remédio para dormir?",
+        "a": "Não causa dependência. Mas parar de repente pode causar tontura, irritabilidade ou sensação de choque elétrico, por isso pare apenas com seu médico."
+      },
+      {
+        "q": "Posso tomar junto com paracetamol?",
+        "a": "Sim, o paracetamol não tem problema com ele. Pergunte antes de tomar analgésicos AINEs, como o ibuprofeno, com regularidade."
+      }
+    ]
+  },
+  "fluoxetine": {
+    "name": "Fluoxetina",
+    "what": "Um antidepressivo (ISRS). Trata depressão, transtorno obsessivo-compulsivo (TOC) e bulimia.",
+    "take": [
+      "Tome uma vez ao dia, geralmente de manhã, pois pode atrapalhar o sono.",
+      "Você pode tomar com ou sem alimentos. Engula a cápsula inteira com água.",
+      "Leva algumas semanas para fazer efeito. Continue tomando mesmo que não sinta mudança no início.",
+      "Não pare por conta própria. Converse com seu médico antes de parar."
+    ],
+    "se": [
+      "Enjoo (náusea) ou diarreia",
+      "Dor de cabeça",
+      "Dificuldade para dormir",
+      "Sensação de cansaço, inquietação ou ansiedade",
+      "Menos apetite",
+      "Menos interesse por sexo ou orgasmo demorado"
+    ],
+    "serious": [
+      "Pensamentos de machucar a si mesmo(a) ou se matar: procure ajuda na hora, avise alguém próximo e vá a um médico ou hospital",
+      "Febre alta, tremores ou espasmos, batimentos do coração rápidos e confusão (síndrome serotoninérgica)",
+      "Fezes pretas, vômito com sangue, ou sangramento ou manchas roxas incomuns",
+      "Erupção na pele com febre ou articulações inchadas, ou inchaço no rosto e nos lábios (alergia)",
+      "Convulsões"
+    ],
+    "avoid": [
+      "Você tomou um antidepressivo IMAO nas últimas 2 semanas",
+      "Você tem epilepsia",
+      "Você tem transtorno bipolar (episódios de mania)",
+      "Você tem diabetes, problema no ritmo do coração ou problema de sangramento: avise seu médico antes"
+    ],
+    "bf": "Passa para o leite materno mais do que alguns outros antidepressivos, por isso os médicos muitas vezes preferem outro durante a amamentação. Pergunte ao seu médico e não pare por conta própria.",
+    "ix": [
+      "Antidepressivos IMAO: perigosos juntos; depois de parar a fluoxetina, espere pelo menos 5 semanas antes de começar um",
+      "Tramadol, triptanos e outros antidepressivos: risco de síndrome serotoninérgica (febre, tremores, agitação)",
+      "Aspirina, analgésicos AINEs, varfarina ou clopidogrel: maior risco de sangramento",
+      "Tamoxifeno: a fluoxetina pode fazê-lo funcionar pior",
+      "Muitos outros remédios: ela fica no corpo por semanas, por isso avise todos os médicos que você toma"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Vicia, como um remédio para dormir?",
+        "a": "Não causa dependência. Sai devagar do corpo, mas mesmo assim você deve parar apenas com a orientação do seu médico."
+      },
+      {
+        "q": "Posso tomar junto com paracetamol?",
+        "a": "Sim, o paracetamol não tem problema com ela. Pergunte antes de tomar analgésicos AINEs, como o ibuprofeno, com regularidade."
+      }
+    ]
+  },
+  "clonazepam": {
+    "name": "Clonazepam",
+    "what": "Um calmante (benzodiazepínico). Trata transtorno do pânico e alguns tipos de epilepsia.",
+    "take": [
+      "Tome exatamente como foi receitado; não tome a mais.",
+      "Você pode tomar com ou sem alimentos.",
+      "Para pânico, geralmente é indicado só por pouco tempo.",
+      "Não pare de repente, pois isso pode causar abstinência ou convulsões. Seu médico vai reduzir a dose devagar."
+    ],
+    "se": [
+      "Sonolência e cansaço",
+      "Tontura",
+      "Sensação de instabilidade ou falta de jeito",
+      "Memória ou concentração ruins",
+      "Humor baixo"
+    ],
+    "serious": [
+      "Respiração muito lenta ou superficial, ou muita dificuldade para acordar: procure ajuda de emergência",
+      "Agitação, agressividade, confusão ou comportamento estranho",
+      "Pensamentos de se machucar: procure ajuda na hora",
+      "Inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar (alergia)"
+    ],
+    "avoid": [
+      "Você tem problemas graves de respiração ou apneia do sono (parar de respirar durante o sono)",
+      "Você tem miastenia gravis (fraqueza muscular grave)",
+      "Você já teve dependência de álcool ou drogas",
+      "Você tem depressão: avise seu médico antes",
+      "Você é idoso(a): quedas são mais prováveis"
+    ],
+    "bf": "Passa para o leite materno e pode deixar o bebê sonolento ou fazê-lo mamar mal. Geralmente é evitado, se possível; pergunte ao seu médico e não pare de repente por conta própria.",
+    "ix": [
+      "Analgésicos opioides como tramadol ou codeína: a respiração pode ficar perigosamente lenta",
+      "Álcool, remédios para dormir, anti-histamínicos que dão sono, gabapentina ou pregabalina: muito mais sonolência e respiração lenta",
+      "Carbamazepina e alguns outros remédios anticonvulsivantes: podem mudar o nível de clonazepam"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "É um remédio para dormir?",
+        "a": "Pertence à mesma família de muitos remédios para dormir e causa sonolência. Não é para uso prolongado só para dormir."
+      },
+      {
+        "q": "Posso ficar dependente dele?",
+        "a": "Sim, com o uso regular por mais de algumas semanas. Tome apenas como foi receitado e pare devagar, com seu médico."
+      }
+    ]
+  },
+  "diazepam": {
+    "name": "Diazepam",
+    "what": "Um calmante (benzodiazepínico). É usado por pouco tempo para ansiedade intensa e para relaxar espasmos musculares.",
+    "take": [
+      "Tome exatamente como foi receitado, geralmente só por pouco tempo.",
+      "Você pode tomar com ou sem alimentos. Engula com água.",
+      "Depois do uso regular, não pare de repente. Seu médico vai reduzir a dose devagar."
+    ],
+    "se": [
+      "Sonolência e cansaço",
+      "Sensação de instabilidade ou falta de jeito",
+      "Fraqueza muscular",
+      "Memória ruim ou confusão, principalmente em idosos",
+      "Tontura"
+    ],
+    "serious": [
+      "Respiração muito lenta ou superficial, ou muita dificuldade para acordar: procure ajuda de emergência",
+      "Agitação, agressividade, confusão ou comportamento estranho",
+      "Pensamentos de se machucar: procure ajuda na hora",
+      "Inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar (alergia)"
+    ],
+    "avoid": [
+      "Você tem problemas graves de respiração ou apneia do sono (parar de respirar durante o sono)",
+      "Você tem miastenia gravis (fraqueza muscular grave)",
+      "Você já teve dependência de álcool ou drogas",
+      "Você tem depressão: avise seu médico antes",
+      "Você é idoso(a): quedas são mais prováveis"
+    ],
+    "bf": "Passa para o leite materno e pode se acumular no bebê, causando sonolência e dificuldade para mamar. Geralmente é evitado; pergunte ao seu médico.",
+    "ix": [
+      "Analgésicos opioides como tramadol ou codeína: a respiração pode ficar perigosamente lenta",
+      "Álcool, remédios para dormir, anti-histamínicos que dão sono, gabapentina ou pregabalina: muito mais sonolência e respiração lenta"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "É um remédio para dormir?",
+        "a": "Causa sonolência e é da mesma família de muitos remédios para dormir. Não é para uso prolongado só para dormir."
+      },
+      {
+        "q": "Posso ficar dependente dele?",
+        "a": "Sim, mesmo depois de algumas semanas de uso regular. Tome apenas como foi receitado e pare devagar, com seu médico."
+      }
+    ]
+  },
+  "olanzapine": {
+    "name": "Olanzapina",
+    "what": "Um antipsicótico. Trata esquizofrenia e transtorno bipolar, e ajuda a manter a mente estável.",
+    "take": [
+      "Tome uma vez ao dia, sempre no mesmo horário; muitas pessoas tomam à noite, pois causa sonolência.",
+      "Você pode tomar com ou sem alimentos. O comprimido que derrete na boca vai sobre a língua para se dissolver.",
+      "Seu médico vai conferir seu peso, o açúcar no sangue e o colesterol de tempos em tempos.",
+      "Não pare por conta própria, mesmo que se sinta bem. Converse antes com seu médico."
+    ],
+    "se": [
+      "Sonolência",
+      "Mais apetite e ganho de peso",
+      "Tontura ao se levantar",
+      "Boca seca",
+      "Prisão de ventre",
+      "Tornozelos inchados"
+    ],
+    "serious": [
+      "Febre alta, músculos rígidos, suor e confusão (síndrome neuroléptica maligna): procure ajuda de emergência",
+      "Espasmos ou movimentos do rosto, da língua ou do corpo que você não consegue controlar",
+      "Muita sede e urinar muito (açúcar alto no sangue)",
+      "Perna dolorida e inchada, dor no peito ou falta de ar repentina (coágulo de sangue)",
+      "Convulsões ou desmaio"
+    ],
+    "avoid": [
+      "Você tem glaucoma de ângulo estreito",
+      "Você tem diabetes, doença do coração ou já teve um AVC: avise seu médico antes",
+      "Você tem epilepsia, doença de Parkinson ou próstata aumentada: avise seu médico antes"
+    ],
+    "bf": "Pequenas quantidades passam para o leite materno. Pergunte ao seu médico; se for usada, observe se o bebê fica sonolento ou mama mal.",
+    "ix": [
+      "Álcool e outros remédios que dão sono: muito mais sonolência e tontura",
+      "Carbamazepina: reduz o nível de olanzapina; a dose pode precisar mudar",
+      "Cigarro: reduz o nível de olanzapina; avise seu médico se começar ou parar de fumar",
+      "Remédios para Parkinson (levodopa): um pode enfraquecer o efeito do outro"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "É um remédio para dormir?",
+        "a": "Não. Trata doenças como esquizofrenia e transtorno bipolar. A sonolência é um efeito colateral."
+      },
+      {
+        "q": "Por quanto tempo vou precisar tomar?",
+        "a": "Muitas vezes por bastante tempo, para evitar que os sintomas voltem. Seu médico vai decidir junto com você."
+      }
+    ]
+  },
+  "gabapentin": {
+    "name": "Gabapentina",
+    "what": "Um remédio para dor nos nervos e epilepsia (gabapentinoide). Acalma sinais nervosos hiperativos.",
+    "take": [
+      "Você pode tomar com ou sem alimentos. Engula com água.",
+      "A dose é aumentada devagar ao longo de dias. Distribua as doses ao longo do dia.",
+      "Se você toma um antiácido, tome a gabapentina pelo menos 2 horas depois dele.",
+      "Não pare de repente. Seu médico vai reduzir a dose devagar."
+    ],
+    "se": [
+      "Sonolência e cansaço",
+      "Tontura",
+      "Sensação de instabilidade",
+      "Mãos, pés ou tornozelos inchados",
+      "Ganho de peso",
+      "Visão embaçada"
+    ],
+    "serious": [
+      "Respiração muito lenta ou superficial, ou muita dificuldade para acordar: procure ajuda de emergência",
+      "Pensamentos de se machucar: procure ajuda na hora",
+      "Erupção na pele com febre e ínguas inchadas, ou inchaço no rosto e nos lábios (alergia)"
+    ],
+    "avoid": [
+      "Você já teve dependência de álcool ou drogas",
+      "Você tem doença nos pulmões ou problemas de respiração: avise seu médico antes",
+      "Você é idoso(a): tontura e quedas são mais prováveis"
+    ],
+    "bf": "Passa para o leite materno. Pergunte ao seu médico; se for usada, observe se o bebê fica sonolento ou mama mal.",
+    "ix": [
+      "Analgésicos opioides como tramadol ou morfina: a respiração pode ficar perigosamente lenta",
+      "Álcool, remédios para dormir e outros remédios que dão sono: muito mais sonolência",
+      "Antiácidos: absorve-se menos gabapentina; tome a gabapentina pelo menos 2 horas depois do antiácido"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Funciona para dores comuns, como dor de cabeça?",
+        "a": "Não. É para dor nos nervos, como dor em queimação, em choque ou com formigamento. Não ajuda em dores comuns."
+      },
+      {
+        "q": "É um remédio para dormir?",
+        "a": "Não, embora possa dar sono. Trata dor nos nervos e convulsões."
+      }
+    ]
+  },
+  "pregabalin": {
+    "name": "Pregabalina",
+    "what": "Um remédio para dor nos nervos, ansiedade e epilepsia (gabapentinoide). Acalma sinais nervosos hiperativos.",
+    "take": [
+      "Você pode tomar com ou sem alimentos. Engula com água.",
+      "A dose é aumentada devagar. Tome sempre nos mesmos horários todos os dias.",
+      "Não pare de repente. Seu médico vai reduzir a dose devagar, ao longo de pelo menos uma semana."
+    ],
+    "se": [
+      "Sonolência e tontura",
+      "Visão embaçada",
+      "Mais apetite e ganho de peso",
+      "Boca seca ou prisão de ventre",
+      "Mãos, pés ou tornozelos inchados",
+      "Equilíbrio ou concentração ruins"
+    ],
+    "serious": [
+      "Respiração muito lenta ou superficial, ou muita dificuldade para acordar: procure ajuda de emergência",
+      "Inchaço no rosto, nos lábios ou na língua, ou dificuldade para respirar (alergia)",
+      "Pensamentos de se machucar: procure ajuda na hora",
+      "Pele com bolhas ou descamação"
+    ],
+    "avoid": [
+      "Você já teve dependência de álcool ou drogas",
+      "Você tem insuficiência cardíaca: avise seu médico antes",
+      "Você tem doença nos pulmões ou problemas de respiração: avise seu médico antes",
+      "Você é idoso(a): tontura e quedas são mais prováveis"
+    ],
+    "bf": "Passa para o leite materno e geralmente não é recomendada durante a amamentação. Pergunte ao seu médico.",
+    "ix": [
+      "Analgésicos opioides como tramadol ou morfina: a respiração pode ficar perigosamente lenta",
+      "Álcool, remédios para dormir e outros remédios que dão sono: muito mais sonolência"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "É um remédio para dormir?",
+        "a": "Não, embora muitas vezes dê sono. Trata dor nos nervos, ansiedade e convulsões."
+      },
+      {
+        "q": "Pode causar dependência?",
+        "a": "Sim, algumas pessoas fazem uso indevido. Tome apenas a quantidade receitada e nunca compartilhe."
+      }
+    ]
+  },
+  "flunarizine": {
+    "name": "Flunarizina",
+    "what": "Um bloqueador dos canais de cálcio que age no cérebro. Ajuda a prevenir crises de enxaqueca e trata alguns tipos de vertigem (tontura com sensação de rodar).",
+    "take": [
+      "Tome uma vez ao dia, à noite, pois dá sono.",
+      "Na enxaqueca, previne as crises; não interrompe uma crise que já começou.",
+      "Seu médico geralmente vai reavaliar depois de cerca de 2 meses."
+    ],
+    "se": [
+      "Sonolência e cansaço",
+      "Mais apetite e ganho de peso",
+      "Desconforto no estômago ou enjoo",
+      "Humor baixo"
+    ],
+    "serious": [
+      "Tremores, rigidez ou movimentos lentos (como no Parkinson)",
+      "Movimentos do rosto, da boca ou do corpo que você não consegue controlar",
+      "Humor muito baixo ou pensamentos de se machucar: procure ajuda na hora"
+    ],
+    "avoid": [
+      "Você tem, ou já teve, depressão",
+      "Você tem doença de Parkinson ou outro distúrbio do movimento",
+      "Você é idoso(a): os efeitos colaterais no movimento são mais prováveis"
+    ],
+    "bf": "Não é recomendada durante a amamentação. Pergunte ao seu médico.",
+    "ix": [
+      "Álcool, remédios para dormir e outros remédios que dão sono: muito mais sonolência"
+    ],
+    "missed": "Se esquecer a dose da noite, não tome na manhã seguinte. Pule e tome a próxima dose no horário habitual. Nunca tome duas doses de uma vez.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Posso tomar durante uma crise de enxaqueca?",
+        "a": "Não. É tomada todos os dias para tornar as crises menos frequentes. Para uma crise, use o remédio para dor que seu médico indicou."
+      }
+    ]
+  },
+  "betahistine": {
+    "name": "Betaistina",
+    "what": "Um remédio contra vertigem. Trata a doença de Ménière: tontura com sensação de rodar, zumbido nos ouvidos e perda de audição.",
+    "take": [
+      "Tome com alimentos ou depois deles; isso diminui o mal-estar no estômago.",
+      "Distribua as doses ao longo do dia.",
+      "Pode levar algumas semanas para ver todo o benefício."
+    ],
+    "se": [
+      "Enjoo (náusea)",
+      "Indigestão ou desconforto no estômago",
+      "Dor de cabeça"
+    ],
+    "serious": [
+      "Inchaço no rosto, nos lábios ou na língua, erupção espalhada pelo corpo ou dificuldade para respirar (alergia)"
+    ],
+    "avoid": [
+      "Você tem feocromocitoma (um tumor raro da glândula adrenal)",
+      "Você já teve úlcera no estômago ou tem asma: avise seu médico antes"
+    ],
+    "bf": "Não se sabe se passa para o leite materno. Pergunte ao seu médico.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "É um remédio para dormir?",
+        "a": "Não. Geralmente não dá sono."
+      },
+      {
+        "q": "Funciona para qualquer tipo de tontura?",
+        "a": "É principalmente para a doença de Ménière. Outras tonturas têm outras causas, por isso peça ao seu médico que avalie."
+      }
+    ]
+  },
+  "valproate": {
+    "name": "Valproato de sódio",
+    "what": "Um remédio anticonvulsivante (antiepiléptico). Trata epilepsia e também transtorno bipolar.",
+    "take": [
+      "Tome com alimentos ou depois deles.",
+      "Engula os comprimidos revestidos ou de liberação lenta inteiros; não triture nem mastigue.",
+      "Você vai precisar de exames de sangue, principalmente nos primeiros meses.",
+      "Não pare de repente, pois as convulsões podem voltar. Converse antes com seu médico."
+    ],
+    "se": [
+      "Enjoo ou dor de estômago",
+      "Diarreia",
+      "Tremor nas mãos",
+      "Ganho de peso",
+      "Cabelo ralo ou queda de cabelo",
+      "Sonolência"
+    ],
+    "serious": [
+      "Pele ou olhos amarelados, vômitos repetidos, ou inchaço nas pernas ou na barriga (problema no fígado)",
+      "Dor de estômago intensa que se espalha para as costas (pancreatite)",
+      "Manchas roxas ou sangramento incomuns",
+      "Confusão, sonolência incomum ou convulsões piorando",
+      "Pensamentos de se machucar: procure ajuda na hora"
+    ],
+    "avoid": [
+      "Você tem doença no fígado, ou um parente próximo teve problemas graves no fígado",
+      "Você tem porfiria ou um distúrbio mitocondrial (doenças hereditárias raras)",
+      "Você tem um distúrbio do ciclo da ureia (uma doença hereditária rara)",
+      "Você tem lúpus ou problema de sangramento: avise seu médico antes"
+    ],
+    "bf": "Só pequenas quantidades passam para o leite materno, e geralmente é possível amamentar. Pergunte ao seu médico e observe se o bebê tem pele amarelada ou manchas roxas incomuns. O alerta sobre a gravidez continua valendo: use um método contraceptivo confiável.",
+    "ix": [
+      "Meropenem e antibióticos semelhantes (carbapenêmicos): o nível de valproato cai muito e as convulsões podem voltar",
+      "Lamotrigina: o valproato aumenta o nível dela; as doses precisam ser ajustadas (risco de erupção grave na pele)",
+      "Aspirina em doses de analgésico: pode aumentar o nível de valproato; pergunte antes ao seu médico",
+      "Carbamazepina e outros anticonvulsivantes: os níveis mudam; o médico vai ajustar as doses"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Vou precisar de exames de sangue?",
+        "a": "Sim. Seu médico vai conferir seu fígado e o hemograma, principalmente nos primeiros 6 meses."
+      },
+      {
+        "q": "Posso tomar junto com paracetamol?",
+        "a": "Sim, o paracetamol não tem problema com ele. Não use aspirina como analgésico sem perguntar ao seu médico. Se seu médico receitou aspirina, continue tomando."
+      }
+    ]
+  },
+  "carbamazepine": {
+    "name": "Carbamazepina",
+    "what": "Um remédio anticonvulsivante (antiepiléptico). Trata epilepsia, neuralgia do trigêmeo (dor aguda no rosto) e transtorno bipolar.",
+    "take": [
+      "Você pode tomar com ou sem alimentos. Não triture nem mastigue os comprimidos de liberação lenta.",
+      "A dose é aumentada devagar para reduzir os efeitos colaterais.",
+      "Evite toranja e suco de toranja; eles aumentam o nível do remédio.",
+      "Não pare de repente, pois as convulsões podem voltar. Converse antes com seu médico."
+    ],
+    "se": [
+      "Tontura e sensação de instabilidade",
+      "Sonolência",
+      "Enjoo ou vômito",
+      "Visão dupla ou embaçada",
+      "Boca seca",
+      "Erupção na pele com coceira"
+    ],
+    "serious": [
+      "Erupção com bolhas, descamação da pele, ou feridas na boca ou nos olhos: pare e procure ajuda na hora",
+      "Febre, dor de garganta, feridas na boca ou manchas roxas fáceis (problema no sangue)",
+      "Pele ou olhos amarelados (problema no fígado)",
+      "Confusão, dor de cabeça ou mais convulsões (sódio baixo)",
+      "Pensamentos de se machucar: procure ajuda na hora"
+    ],
+    "avoid": [
+      "Você tem problema na condução do coração (bloqueio cardíaco)",
+      "Você já teve problemas na medula óssea ou problemas graves no sangue",
+      "Você tem porfiria (uma doença hereditária rara)",
+      "Você tomou um antidepressivo IMAO nas últimas 2 semanas"
+    ],
+    "bf": "Pequenas quantidades passam para o leite materno, e geralmente é considerada aceitável. Pergunte ao seu médico e observe se o bebê fica sonolento, mama mal ou tem pele amarelada.",
+    "ix": [
+      "Pílulas e implantes anticoncepcionais (e pílulas de emergência): podem não funcionar; pergunte ao seu médico sobre um método mais confiável",
+      "Varfarina: funciona pior; são necessários mais exames de sangue",
+      "Claritromicina e eritromicina: aumentam o nível de carbamazepina (tontura, visão dupla)",
+      "Outros anticonvulsivantes, alguns antidepressivos e remédios para HIV: os níveis mudam; avise seu médico tudo o que você toma"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Por que um teste genético pode ser feito antes?",
+        "a": "Algumas pessoas de origem asiática têm um gene (HLA-B*1502) que aumenta o risco de uma reação grave na pele. O teste verifica isso."
+      },
+      {
+        "q": "É um analgésico?",
+        "a": "Não um comum. Alivia a dor nos nervos da neuralgia do trigêmeo, mas não ajuda em dor de cabeça nem dores no corpo."
+      }
+    ]
+  },
+  "levetiracetam": {
+    "name": "Levetiracetam",
+    "what": "Um remédio anticonvulsivante (antiepiléptico). Trata vários tipos de epilepsia.",
+    "take": [
+      "Tome duas vezes ao dia, com cerca de 12 horas de intervalo.",
+      "Você pode tomar com ou sem alimentos. Engula com água.",
+      "Não pare de repente, pois as convulsões podem voltar. Converse antes com seu médico."
+    ],
+    "se": [
+      "Sonolência e cansaço",
+      "Dor de cabeça",
+      "Tontura",
+      "Sensação de irritação, tristeza ou ansiedade",
+      "Menos apetite",
+      "Sintomas de resfriado (coriza, dor de garganta)"
+    ],
+    "serious": [
+      "Pensamentos de se machucar: procure ajuda na hora",
+      "Agressividade, agitação ou ver ou ouvir coisas que não existem",
+      "Erupção espalhada pelo corpo, bolhas ou descamação da pele",
+      "Convulsões mais frequentes ou mais graves"
+    ],
+    "avoid": [
+      "Você já teve depressão, outros problemas de saúde mental ou pensamentos de suicídio: avise seu médico antes",
+      "Você tem alergia ao levetiracetam"
+    ],
+    "bf": "Passa para o leite materno, mas muitas vezes é considerado aceitável. Pergunte ao seu médico e observe se o bebê fica sonolento ou mama mal.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Tem interação com muitos remédios?",
+        "a": "Tem poucas interações importantes em comparação com outros anticonvulsivantes. Mesmo assim, avise seu médico tudo o que você toma."
+      }
+    ]
+  }
+}

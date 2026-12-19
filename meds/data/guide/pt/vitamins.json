@@ -1,0 +1,402 @@
+{
+  "calcium-d3": {
+    "name": "Carbonato de cálcio + Vitamina D3",
+    "what": "Um suplemento de cálcio e vitamina D para os ossos. É usado para a saúde dos ossos na perda de massa óssea (osteoporose) e quando você recebe pouco cálcio da alimentação.",
+    "take": [
+      "Tome com uma refeição ou logo depois; o cálcio é mais bem absorvido com alimentos.",
+      "Os comprimidos mastigáveis devem ser mastigados; engula os outros comprimidos com um copo de água.",
+      "Se tomar duas vezes ao dia, distribua as doses em refeições diferentes.",
+      "Mantenha algumas horas de intervalo dos comprimidos para a tireoide, do ferro e de alguns antibióticos."
+    ],
+    "se": [
+      "Prisão de ventre",
+      "Gases ou barriga inchada",
+      "Dor de estômago",
+      "Enjoo (náusea)"
+    ],
+    "serious": [
+      "Sinais de cálcio demais no sangue: muita sede, urinar muito, vômito, confusão ou cansaço intenso",
+      "Dor intensa no flanco ou nas costas, ou sangue na urina (possível pedra nos rins)",
+      "Reação alérgica: inchaço no rosto, nos lábios ou na garganta, ou dificuldade para respirar"
+    ],
+    "avoid": [
+      "Você tem cálcio alto no sangue ou na urina",
+      "Você tem doença grave nos rins",
+      "Você tem sarcoidose",
+      "Você já toma outro produto de vitamina D ou de cálcio"
+    ],
+    "bf": "Pode ser tomado durante a amamentação. A vitamina D passa para o leite materno, por isso avise seu médico se o bebê também recebe gotas de vitamina D.",
+    "ix": [
+      "Diuréticos como a hidroclorotiazida (diuréticos tiazídicos): o cálcio no sangue pode ficar alto demais; seu médico pode conferir",
+      "Doxiciclina, ciprofloxacino, levofloxacino: o cálcio bloqueia a absorção deles; tome-os pelo menos 2 horas antes do cálcio",
+      "Levotiroxina: o cálcio reduz o efeito dela; mantenha pelo menos 4 horas de intervalo",
+      "Comprimidos de ferro: o cálcio reduz a absorção do ferro; tome em horários diferentes",
+      "Digoxina: cálcio alto aumenta o risco de problemas no ritmo do coração; seu médico pode conferir seu sangue"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Posso tomar junto com um comprimido separado de vitamina D?",
+        "a": "Somente se seu médico disser. Este comprimido já tem vitamina D3, e vitamina D demais aumenta o cálcio no sangue."
+      }
+    ]
+  },
+  "cholecalciferol": {
+    "name": "Colecalciferol (Vitamina D3)",
+    "what": "Vitamina D3. Ajuda o corpo a absorver cálcio para ossos fortes. É usada para prevenir e tratar a vitamina D baixa (deficiência de vitamina D).",
+    "take": [
+      "Tome com uma refeição; é mais bem absorvida com alimentos.",
+      "Engula as cápsulas ou os comprimidos inteiros com água.",
+      "Se tomar uma dose semanal, tome no mesmo dia de cada semana, não com mais frequência.",
+      "Não tome outros produtos de vitamina D ao mesmo tempo, a menos que seu médico diga."
+    ],
+    "se": [
+      "Os efeitos colaterais são incomuns nas doses habituais",
+      "Coceira ou erupção na pele",
+      "Mal-estar no estômago, enjoo ou prisão de ventre (geralmente sinal de excesso)"
+    ],
+    "serious": [
+      "Sinais de vitamina D demais (cálcio alto no sangue): muita sede, urinar muito, vômito, perda de apetite, confusão ou fraqueza muscular",
+      "Dor intensa no flanco ou nas costas, ou sangue na urina (possível pedra nos rins)",
+      "Reação alérgica: inchaço no rosto, nos lábios ou na garganta, ou dificuldade para respirar"
+    ],
+    "avoid": [
+      "Você tem cálcio alto no sangue ou na urina",
+      "Você já teve pedras nos rins ou tem doença grave nos rins",
+      "Você tem sarcoidose",
+      "Você já toma cálcio com vitamina D ou um multivitamínico"
+    ],
+    "bf": "Pode ser tomada durante a amamentação nas doses habituais. Pergunte ao seu médico se o bebê também precisa de gotas de vitamina D.",
+    "ix": [
+      "Diuréticos como a hidroclorotiazida (diuréticos tiazídicos): o cálcio no sangue pode ficar alto demais; seu médico pode conferir",
+      "Digoxina: cálcio alto aumenta o risco de problemas no ritmo do coração; seu médico pode conferir seu sangue",
+      "Carbamazepina, fenitoína, fenobarbital e corticoides como a prednisolona: reduzem os níveis de vitamina D; você pode precisar de mais, pergunte ao seu médico"
+    ],
+    "missed": "Se você toma todos os dias, tome quando lembrar, a menos que esteja quase na hora da próxima dose. Se toma semanalmente, tome assim que lembrar e depois tome a próxima dose no seu dia habitual; se seu dia habitual estiver chegando, pule a dose esquecida. Nunca tome duas doses de uma vez.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Preciso fazer um exame de sangue antes de tomar?",
+        "a": "Para uma dose diária pequena, geralmente não. As doses semanais altas só devem ser tomadas depois de um exame de sangue e da orientação de um médico."
+      },
+      {
+        "q": "A luz do sol pode substituir?",
+        "a": "A luz do sol na pele produz vitamina D. Mas se o seu nível estiver baixo, seu médico ainda pode indicar comprimidos."
+      }
+    ]
+  },
+  "iron": {
+    "name": "Sulfato ferroso (Ferro)",
+    "what": "Um suplemento de ferro. Trata e previne a anemia causada por ferro baixo, e muitas vezes é indicado antes e durante a gravidez.",
+    "take": [
+      "Funciona melhor em jejum. Se irritar o estômago, tome com alimentos ou depois deles.",
+      "Engula o comprimido inteiro com água ou um copo de suco de laranja (a vitamina C ajuda na absorção).",
+      "Mantenha 2 horas de intervalo de chá, café, leite, antiácidos e cálcio.",
+      "Continue tomando pelo tempo indicado; geralmente continua por cerca de 3 meses depois que o hemograma normaliza, para reabastecer os estoques de ferro."
+    ],
+    "se": [
+      "Enjoo (náusea) ou dor de estômago",
+      "Prisão de ventre ou diarreia",
+      "Fezes escuras ou pretas (isso é inofensivo)",
+      "Azia",
+      "O ferro líquido pode manchar os dentes"
+    ],
+    "serious": [
+      "Sangue vermelho nas fezes ou no vômito, ou fezes pretas com dor de estômago intensa",
+      "Reação alérgica: inchaço no rosto, nos lábios ou na garganta, ou dificuldade para respirar",
+      "Uma criança engoliu comprimidos de ferro: vá ao hospital na hora, mesmo que a criança pareça bem"
+    ],
+    "avoid": [
+      "Sua anemia não é causada por ferro baixo, por exemplo talassemia: o excesso de ferro pode se acumular no corpo",
+      "Você tem ferro demais no corpo (sobrecarga de ferro, hemocromatose)",
+      "Você faz transfusões de sangue com frequência",
+      "Você tem úlcera no estômago ou doença do intestino (como retocolite ulcerativa ou doença de Crohn)"
+    ],
+    "bf": "Geralmente pode ser tomado durante a amamentação.",
+    "ix": [
+      "Doxiciclina, ciprofloxacino, levofloxacino: o ferro bloqueia a absorção deles; tome-os pelo menos 2 horas antes do ferro",
+      "Levotiroxina: o ferro reduz o efeito dela; mantenha pelo menos 4 horas de intervalo",
+      "Antiácidos, suplementos de cálcio e de zinco: reduzem a absorção do ferro; mantenha 2 horas de intervalo do ferro"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Posso tomar junto com ácido fólico?",
+        "a": "Sim. O ferro e o ácido fólico muitas vezes são dados juntos, principalmente na gravidez."
+      },
+      {
+        "q": "Em quanto tempo vai funcionar?",
+        "a": "Muitas pessoas se sentem melhor em algumas semanas. Seu médico pode repetir o exame de sangue depois de cerca de um mês para conferir."
+      }
+    ]
+  },
+  "folic-acid": {
+    "name": "Ácido fólico",
+    "what": "Uma vitamina do complexo B (vitamina B9). É tomada antes e no início da gravidez para reduzir o risco de defeitos da coluna e do cérebro do bebê (defeitos do tubo neural). Também trata anemia causada por folato baixo.",
+    "take": [
+      "Tome com ou sem alimentos, sempre no mesmo horário.",
+      "Engula o comprimido com um copo de água.",
+      "Para a gravidez, o melhor é começar antes de tentar engravidar. Se você já está grávida e não começou, comece imediatamente.",
+      "Para anemia, continue tomando pelo tempo que seu médico indicar."
+    ],
+    "se": [
+      "Os efeitos colaterais são raros",
+      "Enjoo (náusea) ou perda de apetite",
+      "Gases ou barriga inchada"
+    ],
+    "serious": [
+      "Reação alérgica: erupção, inchaço no rosto, nos lábios ou na garganta, ou dificuldade para respirar"
+    ],
+    "avoid": [
+      "Sua anemia ainda não foi diagnosticada corretamente",
+      "Você tem vitamina B12 baixa ou anemia perniciosa sem tratamento",
+      "Você tem câncer: avise seu médico antes de tomar"
+    ],
+    "bf": "Geralmente pode ser tomado durante a amamentação.",
+    "ix": [
+      "Fenitoína, fenobarbital, primidona (remédios para epilepsia): o ácido fólico pode reduzir os níveis deles; seu médico pode conferir",
+      "Metotrexato: o ácido fólico muitas vezes é dado junto, em dias determinados; siga exatamente o esquema do seu médico"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Quem precisa de um comprimido de ácido fólico mais forte antes da gravidez?",
+        "a": "Mulheres que têm diabetes ou tomam remédios para epilepsia. Também se você, seu parceiro, uma gravidez anterior ou um parente próximo já teve um defeito do tubo neural. Seu médico vai decidir."
+      },
+      {
+        "q": "Posso tomar junto com ferro?",
+        "a": "Sim. Muitas vezes são dados juntos."
+      }
+    ]
+  },
+  "tranexamic-acid": {
+    "name": "Ácido tranexâmico",
+    "what": "Um remédio contra sangramento. Ajuda os coágulos de sangue a se manterem no lugar, e é usado para menstruação intensa e outros problemas de sangramento.",
+    "take": [
+      "Para menstruação intensa, comece quando a menstruação começar e tome apenas nos dias de fluxo intenso.",
+      "Tome com ou sem alimentos. Engula o comprimido inteiro com água.",
+      "Procure seu médico se a menstruação não melhorar depois de 3 ciclos."
+    ],
+    "se": [
+      "Enjoo (náusea)",
+      "Vômito",
+      "Diarreia"
+    ],
+    "serious": [
+      "Inchaço doloroso ou vermelhidão em uma perna (possível coágulo de sangue)",
+      "Dor no peito ou falta de ar repentina",
+      "Rosto caído, fraqueza no braço ou dificuldade para falar (possível AVC)",
+      "Alterações na visão ou na percepção das cores",
+      "Reação alérgica: inchaço no rosto, nos lábios ou na garganta, ou dificuldade para respirar"
+    ],
+    "avoid": [
+      "Você tem sangue na urina",
+      "Você já teve convulsões",
+      "Você tem doença nos rins",
+      "Você toma pílula anticoncepcional combinada"
+    ],
+    "bf": "Só pequenas quantidades passam para o leite materno. Pergunte ao seu médico antes de usar durante a amamentação.",
+    "ix": [
+      "Pílula anticoncepcional combinada ou outro estrogênio: maior risco de coágulos de sangue; avise seu médico"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Vai interromper ou atrasar minha menstruação?",
+        "a": "Não. Só reduz o sangramento. Não muda quando a menstruação vem."
+      },
+      {
+        "q": "É um hormônio ou um anticoncepcional?",
+        "a": "Não. Não contém hormônios e não previne a gravidez."
+      }
+    ]
+  },
+  "tamsulosin": {
+    "name": "Tansulosina",
+    "what": "Um alfabloqueador. Relaxa os músculos da próstata e do colo da bexiga, facilitando a saída da urina quando a próstata está aumentada.",
+    "take": [
+      "Tome depois da mesma refeição todos os dias.",
+      "Engula a cápsula inteira com água. Não abra, não triture nem mastigue.",
+      "Sente-se ou deite-se se sentir tontura, principalmente depois das primeiras doses.",
+      "Pode levar algumas semanas para sentir todo o benefício."
+    ],
+    "se": [
+      "Tontura, principalmente ao se levantar",
+      "Menos sêmen ou nenhum na ejaculação (inofensivo)"
+    ],
+    "serious": [
+      "Desmaio",
+      "Reação alérgica: inchaço no rosto, nos lábios ou na garganta, ou dificuldade para respirar",
+      "Ereção dolorosa que dura mais de 4 horas (priapismo)",
+      "Erupção intensa na pele com bolhas ou descamação"
+    ],
+    "avoid": [
+      "Você já desmaiou ou fica tonto ao se levantar (pressão baixa)",
+      "Você tem doença grave nos rins",
+      "Você tem alergia à tansulosina"
+    ],
+    "bf": "Não é usada em mulheres, por isso não se aplica.",
+    "ix": [
+      "Outros alfabloqueadores como prazosina ou doxazosina: a pressão pode cair demais; não tome juntos",
+      "Cetoconazol, itraconazol, claritromicina: aumentam os níveis de tansulosina; pergunte ao seu médico",
+      "Sildenafila ou tadalafila: tontura e pressão baixa; pergunte ao seu médico"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Vai diminuir minha próstata?",
+        "a": "Não. Relaxa os músculos para que a urina flua melhor. Não diminui a próstata."
+      },
+      {
+        "q": "Posso tomar junto com remédios para pressão?",
+        "a": "Muitas vezes sim, mas sua pressão pode cair mais. Avise seu médico sobre todos os seus remédios."
+      }
+    ]
+  },
+  "allopurinol": {
+    "name": "Alopurinol",
+    "what": "Um remédio que reduz o ácido úrico. É tomado todos os dias para prevenir crises de gota.",
+    "take": [
+      "Tome depois de comer, com um copo cheio de água.",
+      "Tome todos os dias, a longo prazo. Age devagar, ao longo de semanas a meses.",
+      "Geralmente é iniciado depois que uma crise se acalmou. Se você já toma, continue tomando durante uma crise.",
+      "Converse com seu médico antes de parar."
+    ],
+    "se": [
+      "Mais crises de gota nos primeiros meses",
+      "Enjoo (náusea), vômito ou diarreia",
+      "Erupção na pele: pare de tomar e procure um médico imediatamente"
+    ],
+    "serious": [
+      "Qualquer erupção na pele, principalmente com febre, bolhas, descamação da pele ou feridas na boca",
+      "Febre com ínguas inchadas",
+      "Olhos ou pele amarelados",
+      "Manchas roxas ou sangramento incomuns, dor de garganta ou infecções frequentes",
+      "Urinar muito menos, ou sangue na urina"
+    ],
+    "avoid": [
+      "Você já teve erupção ou alergia com o alopurinol",
+      "Você tem doença nos rins ou no fígado",
+      "Você toma azatioprina ou mercaptopurina",
+      "Você está com uma crise de gota agora e ainda não começou a tomá-lo"
+    ],
+    "bf": "Passa para o leite materno. Não se sabe que prejudique o bebê, mas as informações são limitadas. Pergunte ao seu médico antes de usar durante a amamentação.",
+    "ix": [
+      "Azatioprina, mercaptopurina: os níveis delas sobem a níveis perigosos (dano à medula óssea); o médico precisa reduzir muito a dose delas",
+      "Varfarina: o risco de sangramento pode aumentar; seu INR pode precisar ser conferido",
+      "Amoxicilina ou ampicilina: maior chance de erupção na pele",
+      "Ramipril e remédios semelhantes (inibidores da ECA): maior risco de reações alérgicas, principalmente com doença nos rins"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "É um analgésico?",
+        "a": "Não. Não alivia a dor de uma crise. Reduz o ácido úrico para que as crises aconteçam com menos frequência."
+      },
+      {
+        "q": "Posso tomar junto com colchicina?",
+        "a": "Sim. Os médicos muitas vezes dão colchicina nos primeiros meses para prevenir crises enquanto o alopurinol começa a fazer efeito."
+      }
+    ]
+  },
+  "febuxostat": {
+    "name": "Febuxostate",
+    "what": "Um remédio que reduz o ácido úrico. É tomado todos os dias para prevenir crises de gota.",
+    "take": [
+      "Tome com ou sem alimentos, sempre no mesmo horário.",
+      "Tome todos os dias, a longo prazo. Age devagar, ao longo de semanas a meses.",
+      "É iniciado depois que uma crise passou completamente. Seu médico pode dar outro remédio para prevenir crises nos primeiros meses.",
+      "Converse com seu médico antes de parar."
+    ],
+    "se": [
+      "Mais crises de gota nos primeiros meses",
+      "Dor de cabeça",
+      "Diarreia ou enjoo",
+      "Erupção na pele",
+      "Inchaço nos tornozelos ou nas pernas",
+      "Alterações nos exames de sangue do fígado"
+    ],
+    "serious": [
+      "Dor no peito ou falta de ar repentina",
+      "Rosto caído, fraqueza no braço ou dificuldade para falar (possível AVC)",
+      "Erupção intensa com febre, bolhas ou descamação da pele",
+      "Reação alérgica: inchaço no rosto, nos lábios ou na garganta, ou dificuldade para respirar",
+      "Olhos ou pele amarelados, ou urina escura"
+    ],
+    "avoid": [
+      "Você toma azatioprina ou mercaptopurina",
+      "Você já teve uma reação alérgica grave ao alopurinol",
+      "Você tem problemas na tireoide",
+      "Você está com uma crise de gota agora e ainda não começou a tomá-lo"
+    ],
+    "bf": "Não há informações de segurança suficientes, por isso geralmente não é usado durante a amamentação. Pergunte ao seu médico.",
+    "ix": [
+      "Azatioprina, mercaptopurina: os níveis delas sobem a níveis perigosos (dano à medula óssea); geralmente não são tomadas juntas"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "É melhor que o alopurinol?",
+        "a": "Os dois reduzem o ácido úrico. Geralmente o alopurinol é tentado primeiro; o febuxostate é usado quando o alopurinol não é adequado."
+      },
+      {
+        "q": "Posso tomar junto com colchicina?",
+        "a": "Sim. Os médicos muitas vezes dão colchicina nos primeiros meses para prevenir crises."
+      }
+    ]
+  },
+  "colchicine": {
+    "name": "Colchicina",
+    "what": "Um remédio para gota. Acalma o inchaço e a dor de uma crise de gota.",
+    "take": [
+      "Comece assim que uma crise começar; funciona melhor cedo.",
+      "Tome com ou sem alimentos, com água.",
+      "Em uma crise, pare quando a dor aliviar ou quando o tratamento receitado terminar. Se começar diarreia ou vômito, pare na hora e procure orientação médica.",
+      "Nunca tome mais do que o receitado; demais é perigoso. Evite suco de toranja."
+    ],
+    "se": [
+      "Diarreia",
+      "Enjoo (náusea)",
+      "Vômito",
+      "Dor de estômago"
+    ],
+    "serious": [
+      "Diarreia intensa ou com sangue, ou vômito que não para",
+      "Dor ou fraqueza muscular",
+      "Manchas roxas ou sangramento incomuns, dor de garganta ou febre",
+      "Dormência ou formigamento nas mãos ou nos pés",
+      "Você tomou mais do que o receitado: vá ao hospital na hora, mesmo que se sinta bem"
+    ],
+    "avoid": [
+      "Você tem um distúrbio do sangue",
+      "Você tem doença nos rins ou no fígado",
+      "Você toma claritromicina, eritromicina ou alguns antifúngicos",
+      "Você é idoso(a) ou frágil: avise seu médico antes"
+    ],
+    "bf": "Passa para o leite materno. Pergunte ao seu médico antes de usar durante a amamentação.",
+    "ix": [
+      "Claritromicina, eritromicina: a colchicina se acumula e pode ser fatal; evite juntas",
+      "Cetoconazol, itraconazol, verapamil, diltiazem, ciclosporina: os níveis de colchicina sobem; pergunte ao seu médico",
+      "Atorvastatina, rosuvastatina e outras estatinas: maior risco de dano aos músculos; avise se tiver dor muscular"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "É um analgésico?",
+        "a": "Não é um analgésico geral. Age apenas na gota e em alguns outros problemas de inflamação."
+      },
+      {
+        "q": "Posso tomar junto com paracetamol?",
+        "a": "Sim. Não há problema conhecido em tomar os dois juntos."
+      }
+    ]
+  }
+}

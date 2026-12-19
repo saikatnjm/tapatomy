@@ -1,0 +1,748 @@
+{
+  "omeprazole": {
+    "name": "Omeprazole",
+    "what": "A medicine that lowers the acid your stomach makes (proton pump inhibitor, PPI). It treats acid reflux and heartburn, indigestion and stomach or duodenal ulcers.",
+    "take": [
+      "Take it once a day before breakfast, on an empty stomach.",
+      "Swallow the capsule whole with water; do not chew or crush it.",
+      "It usually starts to help in 2–3 days, but full effect can take up to 4 weeks."
+    ],
+    "se": [
+      "Headache",
+      "Stomach pain",
+      "Diarrhoea or constipation",
+      "Feeling sick or vomiting",
+      "Wind (gas)"
+    ],
+    "serious": [
+      "Allergy: swelling of the face, lips or tongue, or trouble breathing",
+      "Severe or long-lasting watery diarrhoea, sometimes with blood or fever",
+      "Yellow skin or eyes (liver problem)",
+      "Passing much less urine, or blood in the urine (kidney problem)",
+      "A skin rash, especially on sun-exposed skin, with joint pain"
+    ],
+    "avoid": [
+      "You are allergic to omeprazole or a similar medicine (other PPIs).",
+      "You take nelfinavir or atazanavir (HIV medicines).",
+      "Tell your doctor first if you have trouble swallowing, vomit blood, have black stools or are losing weight without trying.",
+      "Tell your doctor if you have weak bones (osteoporosis) or low magnesium."
+    ],
+    "bf": "Only small amounts pass into breast milk and it is not known to be harmful. It is usually considered acceptable, but tell your doctor you are breastfeeding.",
+    "ix": [
+      "Clopidogrel: omeprazole can make it work less well; your doctor may choose another acid medicine.",
+      "HIV medicines (atazanavir, nelfinavir, rilpivirine): their effect is reduced; do not take together.",
+      "Methotrexate (high dose): its level can rise; tell your doctor."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it a gas medicine?",
+        "a": "It lowers stomach acid. It helps burning, sour belching and ulcer pain. It does not remove wind (gas) itself."
+      },
+      {
+        "q": "Can I take it every day for years?",
+        "a": "Only if your doctor says so. Long use has risks, so ask your doctor regularly whether you still need it."
+      }
+    ],
+    "rel": [
+      "esomeprazole",
+      "pantoprazole",
+      "famotidine",
+      "antacid"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc",
+      "lactmed"
+    ]
+  },
+  "esomeprazole": {
+    "name": "Esomeprazole",
+    "what": "A medicine that lowers the acid your stomach makes (proton pump inhibitor, PPI). It treats acid reflux and heartburn, indigestion and stomach or duodenal ulcers.",
+    "take": [
+      "Take it once a day before breakfast, on an empty stomach.",
+      "Swallow the tablet or capsule whole with water; do not chew or crush it.",
+      "Relief often starts within a few days; healing an ulcer or the food pipe takes weeks."
+    ],
+    "se": [
+      "Headache",
+      "Stomach pain",
+      "Diarrhoea or constipation",
+      "Feeling sick or vomiting",
+      "Wind (gas)"
+    ],
+    "serious": [
+      "Allergy: swelling of the face, lips or tongue, or trouble breathing",
+      "Severe or long-lasting watery diarrhoea, sometimes with blood or fever",
+      "Yellow skin or eyes (liver problem)",
+      "A skin rash, especially on sun-exposed skin, with joint pain"
+    ],
+    "avoid": [
+      "You are allergic to esomeprazole, omeprazole or another PPI.",
+      "You take nelfinavir or atazanavir (HIV medicines).",
+      "Tell your doctor first if you have trouble swallowing, vomit blood, have black stools or are losing weight without trying.",
+      "Tell your doctor if you have weak bones (osteoporosis) or low magnesium."
+    ],
+    "bf": "There is little information for breastfeeding, so the makers advise not using it then. Its close relative omeprazole passes into milk only in small amounts. Ask your doctor before using it.",
+    "ix": [
+      "Clopidogrel: esomeprazole can make it work less well; your doctor may choose another acid medicine.",
+      "HIV medicines (atazanavir, nelfinavir, rilpivirine): their effect is reduced; do not take together.",
+      "Methotrexate (high dose): its level can rise; tell your doctor."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it different from omeprazole?",
+        "a": "It is a very close form of omeprazole and works the same way. Do not take both together."
+      }
+    ],
+    "rel": [
+      "omeprazole",
+      "pantoprazole",
+      "rabeprazole",
+      "famotidine"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc",
+      "lactmed"
+    ]
+  },
+  "pantoprazole": {
+    "name": "Pantoprazole",
+    "what": "A medicine that lowers the acid your stomach makes (proton pump inhibitor, PPI). It treats acid reflux and heartburn, indigestion and stomach or duodenal ulcers.",
+    "take": [
+      "Take it once a day before breakfast, on an empty stomach.",
+      "Swallow the tablet whole with water; do not chew, crush or break it.",
+      "Relief often starts within a few days; full effect can take a few weeks."
+    ],
+    "se": [
+      "Headache",
+      "Stomach pain or bloating",
+      "Diarrhoea or constipation",
+      "Feeling sick",
+      "Wind (gas)"
+    ],
+    "serious": [
+      "Allergy: swelling of the face, lips or tongue, or trouble breathing",
+      "Severe or long-lasting watery diarrhoea, sometimes with blood or fever",
+      "Yellow skin or eyes (liver problem)",
+      "A skin rash, especially on sun-exposed skin, with joint pain"
+    ],
+    "avoid": [
+      "You are allergic to pantoprazole or another PPI.",
+      "You take atazanavir (HIV medicine).",
+      "Tell your doctor first if you have trouble swallowing, vomit blood, have black stools or are losing weight without trying.",
+      "Tell your doctor if you have weak bones (osteoporosis) or low magnesium."
+    ],
+    "bf": "Only small amounts pass into breast milk and it is not expected to harm the baby. Still, tell your doctor you are breastfeeding.",
+    "ix": [
+      "HIV medicines (atazanavir, rilpivirine): their effect is reduced; do not take together.",
+      "Warfarin: blood clotting test (INR) may change; your doctor may check it more often.",
+      "Methotrexate (high dose): its level can rise; tell your doctor."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Which is better, pantoprazole or omeprazole?",
+        "a": "They work in the same way. Your doctor chooses one based on your other medicines and needs. Do not take two together."
+      }
+    ],
+    "rel": [
+      "omeprazole",
+      "esomeprazole",
+      "rabeprazole",
+      "famotidine"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc",
+      "lactmed"
+    ]
+  },
+  "rabeprazole": {
+    "name": "Rabeprazole",
+    "what": "A medicine that lowers the acid your stomach makes (proton pump inhibitor, PPI). It treats acid reflux and heartburn and stomach or duodenal ulcers.",
+    "take": [
+      "Take it once a day before breakfast, on an empty stomach.",
+      "Swallow the tablet whole with water; do not chew or crush it.",
+      "Relief often starts within a few days; healing takes a few weeks."
+    ],
+    "se": [
+      "Headache",
+      "Stomach pain",
+      "Diarrhoea or constipation",
+      "Feeling sick or vomiting",
+      "Wind (gas)",
+      "Cough or sore throat"
+    ],
+    "serious": [
+      "Allergy: swelling of the face, lips or tongue, or trouble breathing",
+      "Severe or long-lasting watery diarrhoea, sometimes with blood or fever",
+      "Yellow skin or eyes (liver problem)",
+      "A skin rash with blisters, or a rash on sun-exposed skin with joint pain"
+    ],
+    "avoid": [
+      "You are allergic to rabeprazole or another PPI.",
+      "You take atazanavir (HIV medicine).",
+      "Tell your doctor first if you have trouble swallowing, vomit blood, have black stools or are losing weight without trying.",
+      "Tell your doctor if you have weak bones (osteoporosis) or low magnesium."
+    ],
+    "bf": "The makers advise not to use it while breastfeeding, as there is no safety information. Ask your doctor; another acid medicine may be chosen.",
+    "ix": [
+      "HIV medicines (atazanavir, rilpivirine): their effect is reduced; do not take together.",
+      "Methotrexate (high dose): its level can rise; tell your doctor."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Can I take it with an antacid?",
+        "a": "Yes, an antacid can be used for quick relief. It does not change how rabeprazole works."
+      }
+    ],
+    "rel": [
+      "omeprazole",
+      "esomeprazole",
+      "pantoprazole",
+      "famotidine"
+    ],
+    "src": [
+      "bnf",
+      "smpc"
+    ]
+  },
+  "famotidine": {
+    "name": "Famotidine",
+    "what": "A medicine that lowers stomach acid (H2 blocker). It treats heartburn, acid reflux, indigestion and stomach or duodenal ulcers.",
+    "take": [
+      "You can take it with or without food.",
+      "If you take it once a day, take it at bedtime.",
+      "Swallow the tablet with a glass of water.",
+      "It starts to ease heartburn within about an hour."
+    ],
+    "se": [
+      "Headache",
+      "Dizziness",
+      "Constipation",
+      "Diarrhoea"
+    ],
+    "serious": [
+      "Allergy: swelling of the face, lips or tongue, or trouble breathing",
+      "Confusion or seeing things that are not there, especially in older people or with kidney problems",
+      "A fast or irregular heartbeat",
+      "Yellow skin or eyes"
+    ],
+    "avoid": [
+      "You are allergic to famotidine or another H2 blocker.",
+      "Tell your doctor if you have kidney disease.",
+      "Tell your doctor first if you have trouble swallowing, vomit blood, have black stools or are losing weight without trying."
+    ],
+    "bf": "Small amounts pass into breast milk, less than with similar medicines. It is usually considered acceptable, but ask your doctor.",
+    "ix": [
+      "Some antifungals (itraconazole, ketoconazole, posaconazole): famotidine reduces how much is absorbed.",
+      "Atazanavir (HIV medicine): its effect is reduced; your doctor will advise on timing."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it the same as omeprazole?",
+        "a": "No. Both lower acid, but in different ways. Omeprazole is usually stronger; famotidine works faster."
+      }
+    ],
+    "rel": [
+      "omeprazole",
+      "pantoprazole",
+      "antacid",
+      "esomeprazole"
+    ],
+    "src": [
+      "bnf",
+      "fda",
+      "smpc",
+      "lactmed"
+    ]
+  },
+  "antacid": {
+    "name": "Antacid (Aluminium Hydroxide + Magnesium Hydroxide)",
+    "what": "A medicine that neutralises stomach acid (antacid). It gives quick relief from heartburn, acidity and indigestion.",
+    "take": [
+      "Take it between meals and at bedtime, or when symptoms start.",
+      "Shake the liquid well before use; chew tablets well before swallowing.",
+      "Keep other medicines at least 2 hours apart from it.",
+      "It works within minutes, but the effect is short."
+    ],
+    "se": [
+      "Diarrhoea (from the magnesium)",
+      "Constipation (from the aluminium)"
+    ],
+    "serious": [
+      "Vomiting blood or black, tarry stools",
+      "Severe stomach pain that does not go away",
+      "Allergy: swelling of the face, lips or tongue, or trouble breathing"
+    ],
+    "avoid": [
+      "Tell your doctor first if you have kidney disease; magnesium and aluminium can build up.",
+      "Tell your doctor if you have low phosphate in the blood.",
+      "See a doctor if you need it for more than 2 weeks, or have trouble swallowing or weight loss."
+    ],
+    "bf": "Very little is absorbed into the body, so it is considered safe while breastfeeding.",
+    "ix": [
+      "Some antibiotics (ciprofloxacin, levofloxacin, doxycycline): antacid blocks their absorption; keep them well apart.",
+      "Iron and levothyroxine: absorption is reduced; keep at least 2 hours apart (4 hours for levothyroxine).",
+      "Some HIV medicines (dolutegravir and similar): absorption is reduced; ask about timing."
+    ],
+    "missed": "You take it only when you need it, so there is no missed dose.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Can I take it with omeprazole?",
+        "a": "Yes. An antacid can give quick relief while omeprazole works. Keep other medicines 2 hours apart from the antacid."
+      },
+      {
+        "q": "Can I take it on an empty stomach?",
+        "a": "Yes. It is often taken between meals, when acid is high and food is not there to buffer it."
+      }
+    ],
+    "rel": [
+      "famotidine",
+      "omeprazole",
+      "pantoprazole"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc"
+    ]
+  },
+  "domperidone": {
+    "name": "Domperidone",
+    "what": "A medicine for feeling sick (nausea) and vomiting (antiemetic). It also helps the stomach empty faster.",
+    "take": [
+      "Take it before meals, about 15–30 minutes before eating.",
+      "Swallow the tablet with water.",
+      "Use it for the shortest time; tell your doctor if you still need it after a week."
+    ],
+    "se": [
+      "Dry mouth",
+      "Less often: headache, sleepiness or diarrhoea",
+      "Less often: breast pain or milk leaking from the breasts"
+    ],
+    "serious": [
+      "A fast or irregular heartbeat, fainting or fits",
+      "Allergy: swelling of the face, lips or tongue, or trouble breathing",
+      "Abnormal movements of the face, eyes or neck"
+    ],
+    "avoid": [
+      "You have a heart rhythm problem, heart failure or a heart disease.",
+      "You have moderate or severe liver disease.",
+      "You have a prolactin-releasing tumour (prolactinoma).",
+      "You have bleeding, a blockage or a tear in the stomach or bowel.",
+      "Tell your doctor if you have low potassium or magnesium."
+    ],
+    "bf": "Small amounts pass into breast milk, and the risk to the baby's heart cannot be ruled out. Use it only if your doctor advises.",
+    "ix": [
+      "Ketoconazole, itraconazole, clarithromycin, erythromycin and some HIV medicines: they raise domperidone levels and heart-rhythm risk; do not take together.",
+      "Other medicines that affect heart rhythm (QT prolongation), such as amiodarone, citalopram or escitalopram: do not take together.",
+      "Some medicines for bowel cramps (antimuscarinics, such as hyoscine butylbromide): they can reduce the effect of domperidone on the stomach; ask your doctor if you are given both."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it a gas or acidity medicine?",
+        "a": "No. It treats nausea and vomiting. For acidity a doctor may give an acid-lowering medicine such as omeprazole."
+      },
+      {
+        "q": "Can I take it with omeprazole?",
+        "a": "Yes, they are often given together. No harmful interaction between them is known."
+      }
+    ],
+    "rel": [
+      "ondansetron",
+      "metoclopramide",
+      "omeprazole"
+    ],
+    "src": [
+      "bnf",
+      "smpc",
+      "lactmed"
+    ]
+  },
+  "ondansetron": {
+    "name": "Ondansetron",
+    "what": "A medicine that prevents and treats feeling sick (nausea) and vomiting (antiemetic). It is often used with chemotherapy, after surgery or for bad vomiting.",
+    "take": [
+      "You can take it with or without food.",
+      "Swallow the tablet with water. A melt-in-the-mouth tablet goes on the tongue and dissolves; no water is needed."
+    ],
+    "se": [
+      "Headache",
+      "Constipation",
+      "A warm or flushed feeling",
+      "Tiredness"
+    ],
+    "serious": [
+      "A fast or irregular heartbeat, chest pain or fainting",
+      "Allergy: swelling of the face, lips or tongue, or trouble breathing",
+      "Agitation, fever, sweating, shaking or muscle jerks, mainly with antidepressants (serotonin syndrome)"
+    ],
+    "avoid": [
+      "You take apomorphine (a Parkinson's medicine).",
+      "You have a heart rhythm problem or a family history of it.",
+      "Tell your doctor if you have liver disease, low potassium or magnesium, or a blocked bowel."
+    ],
+    "bf": "It is not known how much passes into breast milk. Ask your doctor before using it while breastfeeding.",
+    "ix": [
+      "Apomorphine: very low blood pressure and fainting; never take together.",
+      "Antidepressants such as sertraline, escitalopram or fluoxetine: risk of serotonin syndrome; watch for the signs above.",
+      "Other medicines that affect heart rhythm (QT prolongation): risk adds up; tell your doctor.",
+      "Tramadol: ondansetron may make the painkiller work less well."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Can I take it for travel sickness?",
+        "a": "It is not the usual choice for motion sickness. Ask a pharmacist or doctor for a better-suited medicine."
+      }
+    ],
+    "rel": [
+      "domperidone",
+      "metoclopramide"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc",
+      "lactmed"
+    ]
+  },
+  "metoclopramide": {
+    "name": "Metoclopramide",
+    "what": "A medicine for feeling sick (nausea) and vomiting (antiemetic). It also helps the stomach empty faster.",
+    "take": [
+      "Swallow the tablet with water, with or without food.",
+      "Keep at least 6 hours between doses, even if you vomit a dose.",
+      "Use it only for a few days; it is not for long-term use.",
+      "It may make you sleepy; do not drive if it does."
+    ],
+    "se": [
+      "Drowsiness or tiredness",
+      "Diarrhoea",
+      "Restlessness",
+      "Low mood",
+      "Low blood pressure, feeling dizzy"
+    ],
+    "serious": [
+      "Uncontrolled movements: twisting of the neck, eyes rolling up, jaw or tongue spasm",
+      "High fever with stiff muscles, sweating and confusion",
+      "A fast or irregular heartbeat or fainting",
+      "Allergy: swelling of the face, lips or tongue, or trouble breathing"
+    ],
+    "avoid": [
+      "You have epilepsy (fits) or Parkinson's disease.",
+      "You have bleeding, a blockage or a tear in the stomach or bowel.",
+      "You have ever had abnormal movements (tardive dyskinesia) from a medicine.",
+      "You have an adrenal tumour (phaeochromocytoma)."
+    ],
+    "bf": "It passes into breast milk and may affect the baby. Ask your doctor before using it while breastfeeding.",
+    "ix": [
+      "Levodopa and other Parkinson's medicines: they work against each other; do not take together.",
+      "Antipsychotics (such as olanzapine): higher risk of abnormal movements.",
+      "Alcohol, sleeping pills and other sedating medicines: more drowsiness.",
+      "Antidepressants such as sertraline or fluoxetine: risk of serotonin syndrome (agitation, fever, shaking)."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Why only for a few days?",
+        "a": "Longer use raises the risk of abnormal movements that may not go away. Ask your doctor if vomiting continues."
+      }
+    ],
+    "rel": [
+      "domperidone",
+      "ondansetron"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc"
+    ]
+  },
+  "loperamide": {
+    "name": "Loperamide",
+    "what": "A medicine that slows the bowel to ease short-term diarrhoea (antidiarrhoeal). It does not cure the cause.",
+    "take": [
+      "Take a dose after each loose stool, not on a fixed schedule.",
+      "Swallow the capsule or tablet with water.",
+      "Drink plenty of fluids, ideally ORS, to replace lost water and salts.",
+      "Stop taking it once your stools are normal, or if you become constipated."
+    ],
+    "se": [
+      "Constipation",
+      "Headache",
+      "Wind and bloating",
+      "Feeling sick",
+      "Dizziness"
+    ],
+    "serious": [
+      "A swollen, hard, painful belly, or no stools at all",
+      "Fainting or a fast or irregular heartbeat",
+      "Allergy: swelling of the face, lips or tongue, or trouble breathing",
+      "Diarrhoea that has not improved after 48 hours"
+    ],
+    "avoid": [
+      "You have diarrhoea during or after a course of antibiotics; see a doctor.",
+      "You have a flare of ulcerative colitis.",
+      "You are constipated, bloated or have a blocked bowel.",
+      "Tell your doctor if you have liver disease."
+    ],
+    "bf": "Very little passes into breast milk. Short use is usually considered acceptable, but ask your doctor.",
+    "ix": [
+      "Some antifungals (itraconazole, ketoconazole), some HIV medicines (ritonavir) and gemfibrozil: they raise loperamide levels; never exceed the stated dose."
+    ],
+    "missed": "You take it only after a loose stool, so there is no missed dose.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Does it kill the germs?",
+        "a": "No. It is not an antibiotic. It slows the bowel. ORS is more important to prevent dehydration."
+      },
+      {
+        "q": "Can I take it with ORS?",
+        "a": "Yes. Keep drinking ORS after each loose stool while you take it."
+      }
+    ],
+    "rel": [
+      "ors",
+      "metronidazole",
+      "hyoscine-butylbromide"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc",
+      "lactmed"
+    ]
+  },
+  "ors": {
+    "name": "Oral Rehydration Salts (ORS)",
+    "what": "A mix of salts and glucose that you dissolve in clean water. It replaces water and salts lost through diarrhoea or vomiting and prevents dehydration.",
+    "take": [
+      "Mix one sachet exactly in the amount of clean water printed on the pack. Do not add sugar, salt or juice.",
+      "Use drinking water; boiled water must be cooled first.",
+      "Sip slowly. If you vomit, wait 10 minutes, then keep sipping more slowly.",
+      "Keep eating normal food, and keep breastfeeding babies."
+    ],
+    "se": [
+      "Vomiting, if drunk too quickly",
+      "Puffy eyelids, if too much is taken; then pause and drink plain water"
+    ],
+    "serious": [
+      "Vomiting so much that you cannot keep any fluid down",
+      "Unusual sleepiness, weakness or fainting",
+      "No urine for many hours despite drinking ORS"
+    ],
+    "avoid": [
+      "Tell your doctor first if you have kidney disease or heart failure, or have been told to limit fluids.",
+      "Do not use it for a person who cannot swallow or is unconscious; get medical help."
+    ],
+    "bf": "Safe while breastfeeding. Keep breastfeeding, and drink enough fluids yourself.",
+    "ix": [],
+    "missed": "There is no fixed schedule. Drink it after each loose stool and whenever you are thirsty.",
+    "store": "Keep unopened sachets dry, below 30 °C and away from sunlight. Once mixed, keep it covered and use it within the time on the pack (usually 12–24 hours); then throw the rest away.",
+    "faq": [
+      {
+        "q": "Can I drink it as a tonic when I feel weak or hot?",
+        "a": "It is for fluid lost through diarrhoea or vomiting. It is not a tonic. If you are well, plain water and food are enough."
+      },
+      {
+        "q": "Can I make it stronger by adding less water?",
+        "a": "No. A wrong mix can be harmful. Always use exactly the amount of water written on the pack."
+      }
+    ],
+    "rel": [
+      "loperamide",
+      "metronidazole",
+      "ondansetron"
+    ],
+    "src": [
+      "who",
+      "dghs",
+      "bnf",
+      "nhs"
+    ]
+  },
+  "metronidazole": {
+    "name": "Metronidazole",
+    "what": "An antibiotic that kills certain bacteria and parasites. It treats amoebic dysentery, giardia, some gut, tooth and pelvic infections and bacterial vaginosis.",
+    "take": [
+      "Take it with or just after food to reduce stomach upset.",
+      "Swallow the tablet whole with a full glass of water; do not chew it (it tastes bitter).",
+      "Do not drink alcohol while taking it and for 48 hours after.",
+      "Finish the full course, even if you feel better."
+    ],
+    "se": [
+      "Feeling sick, loss of appetite",
+      "Bitter or metallic taste",
+      "Stomach upset or diarrhoea",
+      "Headache",
+      "Dark or reddish-brown urine (harmless)"
+    ],
+    "serious": [
+      "Numbness, tingling or pain in the hands or feet",
+      "Fits, confusion, unsteady walking or trouble speaking",
+      "Severe watery or bloody diarrhoea",
+      "Yellow skin or eyes",
+      "A severe rash with blisters or peeling, or swelling of the face, lips or tongue"
+    ],
+    "avoid": [
+      "You are allergic to metronidazole or tinidazole.",
+      "You have taken disulfiram (an anti-alcohol medicine) in the last 2 weeks.",
+      "You have Cockayne syndrome (risk of severe liver damage).",
+      "Tell your doctor if you have liver disease, epilepsy or a nerve or blood disorder."
+    ],
+    "bf": "It passes into breast milk and may make it taste bitter. Ask your doctor; after a single large dose, breastfeeding is often paused for 12–24 hours.",
+    "ix": [
+      "Alcohol: severe sickness, flushing and fast heartbeat; avoid during and for 48 hours after.",
+      "Warfarin: higher bleeding risk; your doctor will check your INR.",
+      "Lithium: lithium level can rise; your doctor may check it.",
+      "Disulfiram: confusion and mental disturbance; do not take together."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Should I take it for every loose motion?",
+        "a": "No. Most diarrhoea does not need an antibiotic. ORS is the main treatment. Take metronidazole only if a doctor finds a cause it treats."
+      },
+      {
+        "q": "Why is my urine dark?",
+        "a": "Metronidazole can turn urine dark or reddish-brown. This is harmless and goes away after the course."
+      }
+    ],
+    "rel": [
+      "ors",
+      "loperamide",
+      "ciprofloxacin",
+      "albendazole"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc",
+      "lactmed"
+    ]
+  },
+  "lactulose": {
+    "name": "Lactulose",
+    "what": "A liquid laxative that draws water into the bowel and softens stools. It is used for constipation.",
+    "take": [
+      "You can take it with or without food, at the same time each day.",
+      "You can mix it with water or juice if you dislike the taste.",
+      "Drink plenty of fluids during the day.",
+      "It usually takes 2–3 days to work."
+    ],
+    "se": [
+      "Wind (gas) and bloating",
+      "Stomach cramps",
+      "Diarrhoea, if the dose is too high",
+      "Feeling sick"
+    ],
+    "serious": [
+      "Severe diarrhoea with dizziness or weakness",
+      "Severe belly pain, or you cannot pass stool or wind",
+      "Allergy: swelling of the face, lips or tongue, or trouble breathing"
+    ],
+    "avoid": [
+      "You have galactosaemia (a rare inherited sugar disorder).",
+      "You have a blocked or torn bowel.",
+      "Tell your doctor if you have lactose intolerance or diabetes; it contains small amounts of sugars."
+    ],
+    "bf": "Very little is absorbed into the body, so it is considered safe while breastfeeding.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Can a person with diabetes take it?",
+        "a": "Usually yes, at the doses used for constipation. It contains a little sugar, so tell your doctor you have diabetes."
+      },
+      {
+        "q": "Can I take it for a long time?",
+        "a": "See a doctor if constipation lasts more than a couple of weeks. Your doctor will look for the cause."
+      }
+    ],
+    "rel": [
+      "hyoscine-butylbromide",
+      "loperamide"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc"
+    ]
+  },
+  "hyoscine-butylbromide": {
+    "name": "Hyoscine Butylbromide",
+    "what": "A medicine that relaxes the muscles of the gut and bladder (antispasmodic). It eases stomach cramps, colic and spasm pain in irritable bowel syndrome (IBS).",
+    "take": [
+      "You can take it with or without food.",
+      "Swallow the tablet whole with water.",
+      "It can be taken when cramps start, or regularly if your doctor says so."
+    ],
+    "se": [
+      "Dry mouth",
+      "Constipation",
+      "Fast heartbeat",
+      "Blurred vision"
+    ],
+    "serious": [
+      "Allergy: swelling of the face, lips or tongue, or trouble breathing",
+      "A painful red eye with blurred vision or seeing haloes",
+      "You cannot pass urine at all",
+      "Belly pain that gets worse, or comes with fever, vomiting or blood in the stool"
+    ],
+    "avoid": [
+      "You have myasthenia gravis (a muscle-weakness disease).",
+      "You have a blocked or very swollen bowel (megacolon).",
+      "Tell your doctor first if you have a fast heartbeat (tachycardia) or a heart problem."
+    ],
+    "bf": "Very little gets into the blood from tablets, so little is expected to reach milk. Data are limited, so ask your doctor.",
+    "ix": [
+      "Other medicines with similar effects (amitriptyline, chlorphenamine, some antipsychotics): more dry mouth, constipation and urine problems.",
+      "Domperidone and metoclopramide: they and hyoscine can weaken each other's effect on the gut; ask your doctor if you are given both."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it a painkiller?",
+        "a": "Not exactly. It relaxes the gut muscle to ease cramping pain. It can be taken with paracetamol."
+      },
+      {
+        "q": "Is it a travel sickness or sleeping pill?",
+        "a": "No. A related medicine (hyoscine hydrobromide) is used for travel sickness. This one acts on the gut and rarely causes sleepiness."
+      }
+    ],
+    "rel": [
+      "paracetamol",
+      "mefenamic-acid",
+      "lactulose"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc"
+    ]
+  }
+}

@@ -1,0 +1,402 @@
+{
+  "calcium-d3": {
+    "name": "Kalsiyum Karbonat + D3 Vitamini",
+    "what": "Kemikler için bir kalsiyum ve D vitamini takviyesi. İnceleyen kemiklerde (osteoporoz) kemik sağlığı için ve yiyeceklerden çok az kalsiyum aldığınızda kullanılır.",
+    "take": [
+      "Yemekle birlikte veya yemekten hemen sonra alın; kalsiyum yemekle daha iyi emilir.",
+      "Çiğneme tabletleri çiğnenmelidir; diğer tabletleri bir bardak suyla yutun.",
+      "Günde iki kez alıyorsanız, dozları farklı öğünlerle yayın.",
+      "Tiroid tabletlerinden, demirden ve bazı antibiyotiklerden birkaç saat arayla alın."
+    ],
+    "se": [
+      "Kabızlık",
+      "Gaz veya şişkinlik",
+      "Karın ağrısı",
+      "Bulantı"
+    ],
+    "serious": [
+      "Kanda çok fazla kalsiyum belirtileri: aşırı susuzluk, çok idrar yapma, kusma, zihin karışıklığı veya şiddetli yorgunluk",
+      "Yanda veya sırtta şiddetli ağrı ya da idrarda kan (olası böbrek taşı)",
+      "Alerjik reaksiyon: yüzde, dudaklarda veya boğazda şişlik ya da nefes darlığı"
+    ],
+    "avoid": [
+      "Kanınızda veya idrarınızda kalsiyum yüksek",
+      "Ağır böbrek hastalığınız var",
+      "Sarkoidozunuz var",
+      "Zaten başka bir D vitamini veya kalsiyum ürünü kullanıyorsunuz"
+    ],
+    "bf": "Emzirirken alınabilir. D vitamini anne sütüne geçer, bu yüzden bebeğinize de D vitamini damlası veriliyorsa doktorunuza söyleyin.",
+    "ix": [
+      "Hidroklorotiyazid gibi idrar söktürücü tabletler (tiyazid diüretikler): kandaki kalsiyum çok yükselebilir; doktorunuz kontrol edebilir",
+      "Doksisiklin, siprofloksasin, levofloksasin: kalsiyum bunların emilimini engeller; kalsiyumdan en az 2 saat önce alın",
+      "Levotiroksin: kalsiyum etkisini azaltır; aralarında en az 4 saat bırakın",
+      "Demir tabletleri: kalsiyum demir emilimini azaltır; farklı zamanlarda alın",
+      "Digoksin: yüksek kalsiyum kalp ritmi sorunları riskini artırır; doktorunuz kanınızı kontrol edebilir"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Ayrı bir D vitamini tabletiyle birlikte alabilir miyim?",
+        "a": "Yalnızca doktorunuz söylerse. Bu tablette zaten D3 vitamini vardır ve çok fazla D vitamini kan kalsiyumunu yükseltir."
+      }
+    ]
+  },
+  "cholecalciferol": {
+    "name": "Kolekalsiferol (D3 Vitamini)",
+    "what": "D3 vitamini. Vücudun güçlü kemikler için kalsiyum almasına yardımcı olur. Düşük D vitamini düzeyini (D vitamini eksikliği) önlemek ve tedavi etmek için kullanılır.",
+    "take": [
+      "Yemekle birlikte alın; yemekle daha iyi emilir.",
+      "Kapsülleri veya tabletleri su ile bütün olarak yutun.",
+      "Haftalık doz alıyorsanız, her hafta aynı günde alın; daha sık almayın.",
+      "Doktorunuz söylemedikçe aynı anda başka D vitamini ürünleri almayın."
+    ],
+    "se": [
+      "Olağan dozlarda yan etkiler seyrektir",
+      "Kaşıntı veya deri döküntüsü",
+      "Mide bozukluğu, bulantı veya kabızlık (genellikle fazla alındığının belirtisi)"
+    ],
+    "serious": [
+      "Çok fazla D vitamini belirtileri (yüksek kan kalsiyumu): aşırı susuzluk, çok idrar yapma, kusma, iştah kaybı, zihin karışıklığı veya kas güçsüzlüğü",
+      "Yanda veya sırtta şiddetli ağrı ya da idrarda kan (olası böbrek taşı)",
+      "Alerjik reaksiyon: yüzde, dudaklarda veya boğazda şişlik ya da nefes darlığı"
+    ],
+    "avoid": [
+      "Kanınızda veya idrarınızda kalsiyum yüksek",
+      "Böbrek taşı geçirdiniz veya ağır böbrek hastalığınız var",
+      "Sarkoidozunuz var",
+      "Zaten D vitaminli kalsiyum veya bir multivitamin kullanıyorsunuz"
+    ],
+    "bf": "Olağan dozlarda emzirirken alınabilir. Bebeğinizin de D vitamini damlasına ihtiyacı olup olmadığını doktorunuza sorun.",
+    "ix": [
+      "Hidroklorotiyazid gibi idrar söktürücü tabletler (tiyazid diüretikler): kandaki kalsiyum çok yükselebilir; doktorunuz kontrol edebilir",
+      "Digoksin: yüksek kalsiyum kalp ritmi sorunları riskini artırır; doktorunuz kanınızı kontrol edebilir",
+      "Karbamazepin, fenitoin, fenobarbital ve prednizolon gibi steroidler: D vitamini düzeylerini düşürür; daha fazlasına ihtiyacınız olabilir, doktorunuza sorun"
+    ],
+    "missed": "Her gün alıyorsanız, bir sonraki doz yaklaşmadıysa aklınıza geldiğinde alın. Haftalık alıyorsanız, aklınıza geldiği anda alın, sonra bir sonraki dozu olağan gününüzde alın; olağan gününüz yaklaşmışsa unutulan dozu atlayın. Asla iki dozu bir arada almayın.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Almadan önce kan testi gerekir mi?",
+        "a": "Küçük günlük dozlar için genellikle hayır. Yüksek haftalık dozlar yalnızca kan testi ve doktor önerisinden sonra alınmalıdır."
+      },
+      {
+        "q": "Güneş ışığı bunun yerini tutabilir mi?",
+        "a": "Cilde vuran güneş ışığı D vitamini üretir. Ancak düzeyiniz düşükse doktorunuz yine de tablet önerebilir."
+      }
+    ]
+  },
+  "iron": {
+    "name": "Demir (II) Sülfat (Demir)",
+    "what": "Bir demir takviyesi. Düşük demire bağlı kansızlığı (anemi) tedavi eder ve önler; çoğu zaman gebelikten önce ve gebelik sırasında verilir.",
+    "take": [
+      "En iyi aç karnına etki eder. Midenizi rahatsız ediyorsa yemekle birlikte veya yemekten sonra alın.",
+      "Tableti su veya bir bardak portakal suyuyla bütün olarak yutun (C vitamini emilime yardımcı olur).",
+      "Çay, kahve, süt, antasitler ve kalsiyumdan 2 saat arayla alın.",
+      "Önerildiği süre boyunca almaya devam edin; demir depolarını yeniden doldurmak için genellikle kan sayımınız normale döndükten sonra yaklaşık 3 ay daha sürdürülür."
+    ],
+    "se": [
+      "Bulantı veya karın ağrısı",
+      "Kabızlık veya ishal",
+      "Koyu veya siyah dışkı (bu zararsızdır)",
+      "Mide yanması",
+      "Sıvı demir dişleri lekeleyebilir"
+    ],
+    "serious": [
+      "Dışkıda veya kusmukta kırmızı kan ya da şiddetli karın ağrısıyla birlikte siyah dışkı",
+      "Alerjik reaksiyon: yüzde, dudaklarda veya boğazda şişlik ya da nefes darlığı",
+      "Bir çocuk demir tableti yuttu: iyi görünse bile hemen hastaneye gidin"
+    ],
+    "avoid": [
+      "Kansızlığınızın nedeni düşük demir değil, örneğin talasemi: fazladan demir vücutta birikebilir",
+      "Vücudunuzda çok fazla demir var (demir yüklenmesi, hemokromatoz)",
+      "Sık kan nakli yapılıyor",
+      "Mide ülseriniz veya bağırsak hastalığınız var (ülseratif kolit veya Crohn hastalığı gibi)"
+    ],
+    "bf": "Emzirirken genellikle alınabilir.",
+    "ix": [
+      "Doksisiklin, siprofloksasin, levofloksasin: demir bunların emilimini engeller; demirden en az 2 saat önce alın",
+      "Levotiroksin: demir etkisini azaltır; aralarında en az 4 saat bırakın",
+      "Antasitler, kalsiyum ve çinko takviyeleri: demir emilimini azaltır; demirden 2 saat arayla alın"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Folik asitle birlikte alabilir miyim?",
+        "a": "Evet. Demir ve folik asit, özellikle gebelikte çoğu zaman birlikte verilir."
+      },
+      {
+        "q": "Ne kadar sürede etki eder?",
+        "a": "Birçok kişi birkaç hafta içinde daha iyi hisseder. Doktorunuz kontrol için yaklaşık bir ay sonra kan testini tekrarlayabilir."
+      }
+    ]
+  },
+  "folic-acid": {
+    "name": "Folik Asit",
+    "what": "Bir B vitamini (B9 vitamini). Bebekte omurga ve beyin kusurları (nöral tüp defektleri) riskini azaltmak için gebelikten önce ve gebeliğin erken döneminde alınır. Düşük folata bağlı kansızlığı da tedavi eder.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz, her gün aynı saatte alın.",
+      "Tableti bir bardak suyla yutun.",
+      "Gebelik için en iyisi, gebe kalmaya çalışmadan önce başlamaktır. Zaten gebeyseniz ve başlamadıysanız hemen başlayın.",
+      "Kansızlık için doktorunuzun önerdiği süre boyunca almaya devam edin."
+    ],
+    "se": [
+      "Yan etkiler seyrektir",
+      "Bulantı veya iştah kaybı",
+      "Gaz veya şişkinlik"
+    ],
+    "serious": [
+      "Alerjik reaksiyon: döküntü, yüzde, dudaklarda veya boğazda şişlik ya da nefes darlığı"
+    ],
+    "avoid": [
+      "Kansızlığınızın tanısı henüz doğru konmadı",
+      "Tedavi edilmeyen düşük B12 vitamini veya pernisiyöz anemi (kötü huylu kansızlık) var",
+      "Kanseriniz var: almadan önce doktorunuza söyleyin"
+    ],
+    "bf": "Emzirirken genellikle alınabilir.",
+    "ix": [
+      "Fenitoin, fenobarbital, primidon (epilepsi ilaçları): folik asit bunların düzeylerini düşürebilir; doktorunuz kontrol edebilir",
+      "Metotreksat: folik asit çoğu zaman belirli günlerde onunla birlikte verilir; doktorunuzun programına tam olarak uyun"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Gebelikten önce kimin daha güçlü bir folik asit tabletine ihtiyacı vardır?",
+        "a": "Diyabeti olan veya epilepsi ilaçları kullanan kadınların. Ayrıca siz, eşiniz, geçmiş bir gebelik ya da yakın bir aile üyesi nöral tüp defekti yaşadıysa. Doktorunuz karar verecektir."
+      },
+      {
+        "q": "Demirle birlikte alabilir miyim?",
+        "a": "Evet. Çoğu zaman birlikte verilirler."
+      }
+    ]
+  },
+  "tranexamic-acid": {
+    "name": "Traneksamik Asit",
+    "what": "Kanamayı önleyen bir ilaç. Kan pıhtılarının yerinde kalmasına yardımcı olur ve yoğun adet kanamasında ve bazı diğer kanama sorunlarında kullanılır.",
+    "take": [
+      "Yoğun adet kanamasında, adetiniz başladığında başlayın ve yalnızca yoğun günlerde alın.",
+      "Yemekle birlikte veya yemeksiz alabilirsiniz. Tableti su ile bütün olarak yutun.",
+      "3 adet döngüsünden sonra adetleriniz düzelmediyse doktorunuza gidin."
+    ],
+    "se": [
+      "Bulantı",
+      "Kusma",
+      "İshal"
+    ],
+    "serious": [
+      "Bir bacakta ağrılı şişlik veya kızarıklık (olası kan pıhtısı)",
+      "Göğüs ağrısı veya ani nefes darlığı",
+      "Yüzde sarkma, kolda güçsüzlük veya konuşma güçlüğü (olası inme)",
+      "Görmenizde veya renk görmenizde değişiklikler",
+      "Alerjik reaksiyon: yüzde, dudaklarda veya boğazda şişlik ya da nefes darlığı"
+    ],
+    "avoid": [
+      "İdrarınızda kan var",
+      "Nöbet (havale) geçirdiniz",
+      "Böbrek hastalığınız var",
+      "Kombine doğum kontrol hapı kullanıyorsunuz"
+    ],
+    "bf": "Anne sütüne yalnızca az miktarda geçer. Emzirirken kullanmadan önce doktorunuza sorun.",
+    "ix": [
+      "Kombine doğum kontrol hapı veya diğer östrojenler: kan pıhtısı riski artar; doktorunuza söyleyin"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Adetimi durdurur veya geciktirir mi?",
+        "a": "Hayır. Yalnızca kanamayı azaltır. Adetinizin ne zaman geleceğini değiştirmez."
+      },
+      {
+        "q": "Hormon veya doğum kontrol yöntemi midir?",
+        "a": "Hayır. Hormon içermez ve gebeliği önlemez."
+      }
+    ]
+  },
+  "tamsulosin": {
+    "name": "Tamsulosin",
+    "what": "Bir alfa bloker. Prostat ve mesane boynundaki kasları gevşeterek prostat büyüdüğünde idrar yapmayı kolaylaştırır.",
+    "take": [
+      "Her gün aynı öğünden sonra alın.",
+      "Kapsülü su ile bütün olarak yutun. Açmayın, ezmeyin veya çiğnemeyin.",
+      "Özellikle ilk dozlardan sonra baş dönmesi hissederseniz oturun veya uzanın.",
+      "Tam yararı görmek birkaç hafta sürebilir."
+    ],
+    "se": [
+      "Baş dönmesi, esas olarak ayağa kalkarken",
+      "Boşalma sırasında daha az semen gelmesi veya hiç gelmemesi (zararsız)"
+    ],
+    "serious": [
+      "Bayılma",
+      "Alerjik reaksiyon: yüzde, dudaklarda veya boğazda şişlik ya da nefes darlığı",
+      "4 saatten uzun süren ağrılı ereksiyon (priapizm)",
+      "Kabarcıklı veya soyulan şiddetli deri döküntüsü"
+    ],
+    "avoid": [
+      "Daha önce bayıldınız veya ayağa kalkınca baş dönmesi yaşıyorsunuz (düşük tansiyon)",
+      "Ağır böbrek hastalığınız var",
+      "Tamsulosine alerjiniz var"
+    ],
+    "bf": "Kadınlarda kullanılmaz, bu yüzden geçerli değildir.",
+    "ix": [
+      "Prazosin veya doksazosin gibi diğer alfa blokerler: tansiyon çok düşebilir; birlikte almayın",
+      "Ketokonazol, itrakonazol, klaritromisin: tamsulosin düzeylerini yükseltir; doktorunuza sorun",
+      "Sildenafil veya tadalafil: baş dönmesi ve düşük tansiyon; doktorunuza sorun"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Prostatımı küçültür mü?",
+        "a": "Hayır. İdrarın daha iyi akması için kasları gevşetir. Prostatı küçültmez."
+      },
+      {
+        "q": "Tansiyon ilaçlarıyla birlikte alabilir miyim?",
+        "a": "Çoğu zaman evet, ancak tansiyonunuz daha fazla düşebilir. Tüm ilaçlarınızı doktorunuza söyleyin."
+      }
+    ]
+  },
+  "allopurinol": {
+    "name": "Allopürinol",
+    "what": "Ürik asidi düşüren bir ilaç. Gut ataklarını önlemek için her gün alınır.",
+    "take": [
+      "Yemekten sonra dolu bir bardak suyla alın.",
+      "Her gün, uzun süre alın. Haftalar ile aylar içinde yavaş yavaş etki eder.",
+      "Genellikle bir atak yatıştıktan sonra başlanır. Zaten kullanıyorsanız atak sırasında da almaya devam edin.",
+      "Bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "İlk aylarda daha fazla gut atağı",
+      "Bulantı, kusma veya ishal",
+      "Deri döküntüsü: almayı bırakın ve hemen bir doktora gidin"
+    ],
+    "serious": [
+      "Herhangi bir deri döküntüsü, özellikle ateş, kabarcıklar, soyulan deri veya ağız yaralarıyla birlikte",
+      "Şiş bezlerle birlikte ateş",
+      "Gözlerde veya ciltte sarılık",
+      "Alışılmadık morarma veya kanama, boğaz ağrısı veya sık enfeksiyonlar",
+      "İdrarın çok azalması veya idrarda kan"
+    ],
+    "avoid": [
+      "Daha önce allopürinolle döküntü veya alerji yaşadınız",
+      "Böbrek veya karaciğer hastalığınız var",
+      "Azatioprin veya merkaptopurin kullanıyorsunuz",
+      "Şu anda gut atağı geçiriyorsunuz ve henüz kullanmaya başlamadınız"
+    ],
+    "bf": "Anne sütüne geçer. Bebeğe zarar verdiği bilinmiyor, ancak bilgi sınırlıdır. Emzirirken kullanmadan önce doktorunuza sorun.",
+    "ix": [
+      "Azatioprin, merkaptopurin: düzeyleri tehlikeli düzeylere yükselir (kemik iliği hasarı); doktorun dozlarını büyük ölçüde düşürmesi gerekir",
+      "Varfarin: kanama riski artabilir; INR'nizin kontrol edilmesi gerekebilir",
+      "Amoksisilin veya ampisilin: deri döküntüsü olasılığı artar",
+      "Ramipril ve benzeri ilaçlar (ADE inhibitörleri): alerjik reaksiyon riski artar, esas olarak böbrek hastalığında"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Ağrı kesici midir?",
+        "a": "Hayır. Bir atağın ağrısını hafifletmez. Ürik asidi düşürür, böylece ataklar daha seyrek olur."
+      },
+      {
+        "q": "Kolşisinle birlikte alabilir miyim?",
+        "a": "Evet. Doktorlar, allopürinol etki etmeye başlarken atakları önlemek için çoğu zaman ilk aylarda kolşisin verir."
+      }
+    ]
+  },
+  "febuxostat": {
+    "name": "Febuksostat",
+    "what": "Ürik asidi düşüren bir ilaç. Gut ataklarını önlemek için her gün alınır.",
+    "take": [
+      "Her gün aynı saatte, yemekle birlikte veya yemeksiz alın.",
+      "Her gün, uzun süre alın. Haftalar ile aylar içinde yavaş yavaş etki eder.",
+      "Bir atak tamamen yatıştıktan sonra başlanır. Doktorunuz ilk aylarda atakları önlemek için başka bir ilaç verebilir.",
+      "Bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "İlk aylarda daha fazla gut atağı",
+      "Baş ağrısı",
+      "İshal veya bulantı",
+      "Deri döküntüsü",
+      "Ayak bileklerinde veya bacaklarda şişlik",
+      "Karaciğer kan testlerinde değişiklikler"
+    ],
+    "serious": [
+      "Göğüs ağrısı veya ani nefes darlığı",
+      "Yüzde sarkma, kolda güçsüzlük veya konuşma güçlüğü (olası inme)",
+      "Ateş, kabarcıklar veya soyulan deriyle birlikte şiddetli döküntü",
+      "Alerjik reaksiyon: yüzde, dudaklarda veya boğazda şişlik ya da nefes darlığı",
+      "Gözlerde veya ciltte sarılık ya da koyu renkli idrar"
+    ],
+    "avoid": [
+      "Azatioprin veya merkaptopurin kullanıyorsunuz",
+      "Allopürinole karşı ciddi bir alerjik reaksiyon yaşadınız",
+      "Tiroid sorunlarınız var",
+      "Şu anda gut atağı geçiriyorsunuz ve henüz kullanmaya başlamadınız"
+    ],
+    "bf": "Yeterli güvenlik bilgisi olmadığı için emzirirken genellikle kullanılmaz. Doktorunuza sorun.",
+    "ix": [
+      "Azatioprin, merkaptopurin: düzeyleri tehlikeli düzeylere yükselir (kemik iliği hasarı); genellikle birlikte alınmaz"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Allopürinolden daha mı iyi?",
+        "a": "İkisi de ürik asidi düşürür. Genellikle önce allopürinol denenir; febuksostat allopürinol uygun olmadığında kullanılır."
+      },
+      {
+        "q": "Kolşisinle birlikte alabilir miyim?",
+        "a": "Evet. Doktorlar atakları önlemek için çoğu zaman ilk aylarda kolşisin verir."
+      }
+    ]
+  },
+  "colchicine": {
+    "name": "Kolşisin",
+    "what": "Bir gut ilacı. Gut atağının şişliğini ve ağrısını yatıştırır.",
+    "take": [
+      "Bir atak başlar başlamaz almaya başlayın; erken alındığında en iyi etki eder.",
+      "Yemekle birlikte veya yemeksiz, su ile alın.",
+      "Atakta, ağrı hafiflediğinde veya reçete edilen kür bittiğinde bırakın. İshal veya kusma başlarsa hemen bırakın ve tıbbi tavsiye alın.",
+      "Reçete edilenden asla fazla almayın; fazlası tehlikelidir. Greyfurt suyundan kaçının."
+    ],
+    "se": [
+      "İshal",
+      "Bulantı",
+      "Kusma",
+      "Karın ağrısı"
+    ],
+    "serious": [
+      "Şiddetli veya kanlı ishal ya da durmayan kusma",
+      "Kas ağrısı veya güçsüzlük",
+      "Alışılmadık morarma veya kanama, boğaz ağrısı veya ateş",
+      "Ellerde veya ayaklarda uyuşma veya karıncalanma",
+      "Reçete edilenden fazla aldınız: kendinizi iyi hissetseniz bile hemen hastaneye gidin"
+    ],
+    "avoid": [
+      "Bir kan hastalığınız var",
+      "Böbrek veya karaciğer hastalığınız var",
+      "Klaritromisin, eritromisin veya bazı antifungal ilaçlar kullanıyorsunuz",
+      "Yaşlısınız veya halsizsiniz: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne geçer. Emzirirken kullanmadan önce doktorunuza sorun.",
+    "ix": [
+      "Klaritromisin, eritromisin: kolşisin birikir ve ölümcül olabilir; birlikte almaktan kaçının",
+      "Ketokonazol, itrakonazol, verapamil, diltiazem, siklosporin: kolşisin düzeyleri yükselir; doktorunuza sorun",
+      "Atorvastatin, rosuvastatin ve diğer statinler: kas hasarı riski artar; kas ağrısını bildirin"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Ağrı kesici midir?",
+        "a": "Genel bir ağrı kesici değildir. Yalnızca gutta ve birkaç diğer iltihap sorununda etki eder."
+      },
+      {
+        "q": "Parasetamolle birlikte alabilir miyim?",
+        "a": "Evet. Birlikte alınmalarında bilinen bir sorun yoktur."
+      }
+    ]
+  }
+}

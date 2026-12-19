@@ -1,0 +1,598 @@
+{
+  "omeprazole": {
+    "name": "Omeprazol",
+    "what": "Un medicamento que reduce el ácido que produce el estómago (inhibidor de la bomba de protones, IBP/PPI). Trata el reflujo ácido y la acidez, la indigestión y las úlceras de estómago o de duodeno.",
+    "take": [
+      "Tómelo una vez al día antes del desayuno, con el estómago vacío.",
+      "Trague la cápsula entera con agua; no la mastique ni la triture.",
+      "Suele empezar a ayudar en 2 a 3 días, pero el efecto completo puede tardar hasta 4 semanas."
+    ],
+    "se": [
+      "Dolor de cabeza",
+      "Dolor de estómago",
+      "Diarrea o estreñimiento",
+      "Náuseas o vómitos",
+      "Gases"
+    ],
+    "serious": [
+      "Alergia: hinchazón de la cara, los labios o la lengua, o dificultad para respirar",
+      "Diarrea acuosa intensa o que dura mucho, a veces con sangre o fiebre",
+      "Piel u ojos amarillos (problema del hígado)",
+      "Orina mucho menos, o hay sangre en la orina (problema de los riñones)",
+      "Una erupción en la piel, sobre todo en zonas expuestas al sol, con dolor en las articulaciones"
+    ],
+    "avoid": [
+      "Es alérgico al omeprazol o a un medicamento parecido (otros IBP).",
+      "Toma nelfinavir o atazanavir (medicamentos para el VIH).",
+      "Avise primero a su médico si tiene dificultad para tragar, vomita sangre, tiene heces negras o está perdiendo peso sin proponérselo.",
+      "Avise a su médico si tiene los huesos débiles (osteoporosis) o el magnesio bajo."
+    ],
+    "bf": "Solo pasan pequeñas cantidades a la leche materna y no se sabe que sean dañinas. Normalmente se considera aceptable, pero avise a su médico de que está dando el pecho.",
+    "ix": [
+      "Clopidogrel: el omeprazol puede hacer que actúe peor; su médico puede elegir otro medicamento para el ácido.",
+      "Medicamentos para el VIH (atazanavir, nelfinavir, rilpivirina): se reduce su efecto; no los tome juntos.",
+      "Metotrexato (dosis alta): su nivel puede subir; avise a su médico."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es un medicamento para los gases?",
+        "a": "Reduce el ácido del estómago. Ayuda con el ardor, los eructos agrios y el dolor de la úlcera. No elimina los gases por sí mismo."
+      },
+      {
+        "q": "¿Puedo tomarlo todos los días durante años?",
+        "a": "Solo si su médico lo indica. El uso prolongado tiene riesgos, así que pregunte a su médico con regularidad si todavía lo necesita."
+      }
+    ]
+  },
+  "esomeprazole": {
+    "name": "Esomeprazol",
+    "what": "Un medicamento que reduce el ácido que produce el estómago (inhibidor de la bomba de protones, IBP/PPI). Trata el reflujo ácido y la acidez, la indigestión y las úlceras de estómago o de duodeno.",
+    "take": [
+      "Tómelo una vez al día antes del desayuno, con el estómago vacío.",
+      "Trague la tableta o la cápsula entera con agua; no la mastique ni la triture.",
+      "El alivio suele empezar en unos pocos días; la cicatrización de una úlcera o del esófago (el tubo por el que pasa la comida) lleva semanas."
+    ],
+    "se": [
+      "Dolor de cabeza",
+      "Dolor de estómago",
+      "Diarrea o estreñimiento",
+      "Náuseas o vómitos",
+      "Gases"
+    ],
+    "serious": [
+      "Alergia: hinchazón de la cara, los labios o la lengua, o dificultad para respirar",
+      "Diarrea acuosa intensa o que dura mucho, a veces con sangre o fiebre",
+      "Piel u ojos amarillos (problema del hígado)",
+      "Una erupción en la piel, sobre todo en zonas expuestas al sol, con dolor en las articulaciones"
+    ],
+    "avoid": [
+      "Es alérgico al esomeprazol, al omeprazol o a otro IBP.",
+      "Toma nelfinavir o atazanavir (medicamentos para el VIH).",
+      "Avise primero a su médico si tiene dificultad para tragar, vomita sangre, tiene heces negras o está perdiendo peso sin proponérselo.",
+      "Avise a su médico si tiene los huesos débiles (osteoporosis) o el magnesio bajo."
+    ],
+    "bf": "Hay poca información sobre su uso durante la lactancia, por lo que los fabricantes no recomiendan usarlo en ese período. Su pariente cercano, el omeprazol, pasa a la leche solo en pequeñas cantidades. Consulte a su médico antes de usarlo.",
+    "ix": [
+      "Clopidogrel: el esomeprazol puede hacer que actúe peor; su médico puede elegir otro medicamento para el ácido.",
+      "Medicamentos para el VIH (atazanavir, nelfinavir, rilpivirina): se reduce su efecto; no los tome juntos.",
+      "Metotrexato (dosis alta): su nivel puede subir; avise a su médico."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es diferente del omeprazol?",
+        "a": "Es una forma muy cercana al omeprazol y actúa de la misma manera. No tome los dos a la vez."
+      }
+    ]
+  },
+  "pantoprazole": {
+    "name": "Pantoprazol",
+    "what": "Un medicamento que reduce el ácido que produce el estómago (inhibidor de la bomba de protones, IBP/PPI). Trata el reflujo ácido y la acidez, la indigestión y las úlceras de estómago o de duodeno.",
+    "take": [
+      "Tómelo una vez al día antes del desayuno, con el estómago vacío.",
+      "Trague la tableta entera con agua; no la mastique, no la triture ni la parta.",
+      "El alivio suele empezar en unos pocos días; el efecto completo puede tardar unas semanas."
+    ],
+    "se": [
+      "Dolor de cabeza",
+      "Dolor o hinchazón de estómago",
+      "Diarrea o estreñimiento",
+      "Náuseas",
+      "Gases"
+    ],
+    "serious": [
+      "Alergia: hinchazón de la cara, los labios o la lengua, o dificultad para respirar",
+      "Diarrea acuosa intensa o que dura mucho, a veces con sangre o fiebre",
+      "Piel u ojos amarillos (problema del hígado)",
+      "Una erupción en la piel, sobre todo en zonas expuestas al sol, con dolor en las articulaciones"
+    ],
+    "avoid": [
+      "Es alérgico al pantoprazol o a otro IBP.",
+      "Toma atazanavir (medicamento para el VIH).",
+      "Avise primero a su médico si tiene dificultad para tragar, vomita sangre, tiene heces negras o está perdiendo peso sin proponérselo.",
+      "Avise a su médico si tiene los huesos débiles (osteoporosis) o el magnesio bajo."
+    ],
+    "bf": "Solo pasan pequeñas cantidades a la leche materna y no se espera que dañen al bebé. Aun así, avise a su médico de que está dando el pecho.",
+    "ix": [
+      "Medicamentos para el VIH (atazanavir, rilpivirina): se reduce su efecto; no los tome juntos.",
+      "Warfarina: la prueba de coagulación de la sangre (INR) puede cambiar; su médico puede controlarla con más frecuencia.",
+      "Metotrexato (dosis alta): su nivel puede subir; avise a su médico."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Cuál es mejor, el pantoprazol o el omeprazol?",
+        "a": "Actúan de la misma manera. Su médico elige uno según sus otros medicamentos y sus necesidades. No tome dos a la vez."
+      }
+    ]
+  },
+  "rabeprazole": {
+    "name": "Rabeprazol",
+    "what": "Un medicamento que reduce el ácido que produce el estómago (inhibidor de la bomba de protones, IBP/PPI). Trata el reflujo ácido y la acidez, y las úlceras de estómago o de duodeno.",
+    "take": [
+      "Tómelo una vez al día antes del desayuno, con el estómago vacío.",
+      "Trague la tableta entera con agua; no la mastique ni la triture.",
+      "El alivio suele empezar en unos pocos días; la cicatrización lleva unas semanas."
+    ],
+    "se": [
+      "Dolor de cabeza",
+      "Dolor de estómago",
+      "Diarrea o estreñimiento",
+      "Náuseas o vómitos",
+      "Gases",
+      "Tos o dolor de garganta"
+    ],
+    "serious": [
+      "Alergia: hinchazón de la cara, los labios o la lengua, o dificultad para respirar",
+      "Diarrea acuosa intensa o que dura mucho, a veces con sangre o fiebre",
+      "Piel u ojos amarillos (problema del hígado)",
+      "Una erupción en la piel con ampollas, o una erupción en zonas expuestas al sol con dolor en las articulaciones"
+    ],
+    "avoid": [
+      "Es alérgico al rabeprazol o a otro IBP.",
+      "Toma atazanavir (medicamento para el VIH).",
+      "Avise primero a su médico si tiene dificultad para tragar, vomita sangre, tiene heces negras o está perdiendo peso sin proponérselo.",
+      "Avise a su médico si tiene los huesos débiles (osteoporosis) o el magnesio bajo."
+    ],
+    "bf": "Los fabricantes no recomiendan usarlo durante la lactancia, porque no hay información sobre su seguridad. Consulte a su médico; puede elegirse otro medicamento para el ácido.",
+    "ix": [
+      "Medicamentos para el VIH (atazanavir, rilpivirina): se reduce su efecto; no los tome juntos.",
+      "Metotrexato (dosis alta): su nivel puede subir; avise a su médico."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Puedo tomarlo con un antiácido?",
+        "a": "Sí, se puede usar un antiácido para un alivio rápido. No cambia la forma en que actúa el rabeprazol."
+      }
+    ]
+  },
+  "famotidine": {
+    "name": "Famotidina",
+    "what": "Un medicamento que reduce el ácido del estómago (bloqueador H2). Trata el ardor de estómago, el reflujo ácido, la indigestión y las úlceras de estómago o de duodeno.",
+    "take": [
+      "Puede tomarlo con o sin comida.",
+      "Si lo toma una vez al día, tómelo al acostarse.",
+      "Trague la tableta con un vaso de agua.",
+      "Empieza a aliviar el ardor en aproximadamente una hora."
+    ],
+    "se": [
+      "Dolor de cabeza",
+      "Mareo",
+      "Estreñimiento",
+      "Diarrea"
+    ],
+    "serious": [
+      "Alergia: hinchazón de la cara, los labios o la lengua, o dificultad para respirar",
+      "Confusión o ver cosas que no existen, sobre todo en personas mayores o con problemas de los riñones",
+      "Latidos rápidos o irregulares",
+      "Piel u ojos amarillos"
+    ],
+    "avoid": [
+      "Es alérgico a la famotidina o a otro bloqueador H2.",
+      "Avise a su médico si tiene una enfermedad de los riñones.",
+      "Avise primero a su médico si tiene dificultad para tragar, vomita sangre, tiene heces negras o está perdiendo peso sin proponérselo."
+    ],
+    "bf": "Pasan pequeñas cantidades a la leche materna, menos que con medicamentos parecidos. Normalmente se considera aceptable, pero consulte a su médico.",
+    "ix": [
+      "Algunos antimicóticos (itraconazol, ketoconazol, posaconazol): la famotidina reduce la cantidad que se absorbe.",
+      "Atazanavir (medicamento para el VIH): se reduce su efecto; su médico le indicará el horario."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es lo mismo que el omeprazol?",
+        "a": "No. Ambos reducen el ácido, pero de maneras distintas. El omeprazol suele ser más potente; la famotidina actúa más rápido."
+      }
+    ]
+  },
+  "antacid": {
+    "name": "Antiácido (Hidróxido de aluminio + Hidróxido de magnesio)",
+    "what": "Un medicamento que neutraliza el ácido del estómago (antiácido). Alivia rápido el ardor de estómago, la acidez y la indigestión.",
+    "take": [
+      "Tómelo entre las comidas y al acostarse, o cuando empiecen los síntomas.",
+      "Agite bien el líquido antes de usarlo; mastique bien las tabletas antes de tragarlas.",
+      "Deje al menos 2 horas entre este antiácido y otros medicamentos.",
+      "Actúa en minutos, pero el efecto es corto."
+    ],
+    "se": [
+      "Diarrea (por el magnesio)",
+      "Estreñimiento (por el aluminio)"
+    ],
+    "serious": [
+      "Vómito con sangre o heces negras como alquitrán",
+      "Dolor de estómago intenso que no se va",
+      "Alergia: hinchazón de la cara, los labios o la lengua, o dificultad para respirar"
+    ],
+    "avoid": [
+      "Avise primero a su médico si tiene una enfermedad de los riñones; el magnesio y el aluminio pueden acumularse.",
+      "Avise a su médico si tiene el fosfato bajo en la sangre.",
+      "Consulte a un médico si lo necesita durante más de 2 semanas, o si tiene dificultad para tragar o pierde peso."
+    ],
+    "bf": "Se absorbe muy poco en el cuerpo, por lo que se considera seguro durante la lactancia.",
+    "ix": [
+      "Algunos antibióticos (ciprofloxacino, levofloxacino, doxiciclina): el antiácido bloquea su absorción; sepárelos bien.",
+      "Hierro y levotiroxina: se reduce la absorción; sepárelos al menos 2 horas (4 horas en el caso de la levotiroxina).",
+      "Algunos medicamentos para el VIH (dolutegravir y similares): se reduce la absorción; pregunte por el horario."
+    ],
+    "missed": "Lo toma solo cuando lo necesita, así que no hay dosis olvidada.",
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Puedo tomarlo con omeprazol?",
+        "a": "Sí. Un antiácido puede dar un alivio rápido mientras el omeprazol hace efecto. Deje 2 horas entre el antiácido y otros medicamentos."
+      },
+      {
+        "q": "¿Puedo tomarlo con el estómago vacío?",
+        "a": "Sí. A menudo se toma entre comidas, cuando el ácido está alto y no hay comida que lo amortigüe."
+      }
+    ]
+  },
+  "domperidone": {
+    "name": "Domperidona",
+    "what": "Un medicamento para las náuseas y los vómitos (antiemético). También ayuda a que el estómago se vacíe más rápido.",
+    "take": [
+      "Tómelo antes de las comidas, unos 15 a 30 minutos antes de comer.",
+      "Trague la tableta con agua.",
+      "Úselo durante el menor tiempo posible; avise a su médico si después de una semana todavía lo necesita."
+    ],
+    "se": [
+      "Boca seca",
+      "Menos frecuente: dolor de cabeza, somnolencia o diarrea",
+      "Menos frecuente: dolor en los pechos o salida de leche de los pechos"
+    ],
+    "serious": [
+      "Latidos rápidos o irregulares, desmayo o convulsiones",
+      "Alergia: hinchazón de la cara, los labios o la lengua, o dificultad para respirar",
+      "Movimientos anormales de la cara, los ojos o el cuello"
+    ],
+    "avoid": [
+      "Tiene un problema del ritmo del corazón, insuficiencia cardíaca o una enfermedad del corazón.",
+      "Tiene una enfermedad moderada o grave del hígado.",
+      "Tiene un tumor que produce prolactina (prolactinoma).",
+      "Tiene una hemorragia, una obstrucción o un desgarro en el estómago o el intestino.",
+      "Avise a su médico si tiene el potasio o el magnesio bajos."
+    ],
+    "bf": "Pasan pequeñas cantidades a la leche materna, y no se puede descartar un riesgo para el corazón del bebé. Úselo solo si su médico lo indica.",
+    "ix": [
+      "Ketoconazol, itraconazol, claritromicina, eritromicina y algunos medicamentos para el VIH: suben los niveles de domperidona y el riesgo para el ritmo del corazón; no los tome juntos.",
+      "Otros medicamentos que afectan el ritmo del corazón (prolongación del QT), como amiodarona, citalopram o escitalopram: no los tome juntos.",
+      "Algunos medicamentos para los cólicos intestinales (antimuscarínicos, como el butilbromuro de hioscina): pueden reducir el efecto de la domperidona en el estómago; consulte a su médico si le recetan ambos."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es un medicamento para los gases o la acidez?",
+        "a": "No. Trata las náuseas y los vómitos. Para la acidez, un médico puede recetar un medicamento que reduce el ácido, como el omeprazol."
+      },
+      {
+        "q": "¿Puedo tomarlo con omeprazol?",
+        "a": "Sí, a menudo se recetan juntos. No se conoce ninguna interacción dañina entre ellos."
+      }
+    ]
+  },
+  "ondansetron": {
+    "name": "Ondansetrón",
+    "what": "Un medicamento que previene y trata las náuseas y los vómitos (antiemético). Se usa a menudo con la quimioterapia, después de una operación o para vómitos intensos.",
+    "take": [
+      "Puede tomarlo con o sin comida.",
+      "Trague la tableta con agua. La tableta bucodispersable se coloca sobre la lengua y se disuelve; no necesita agua."
+    ],
+    "se": [
+      "Dolor de cabeza",
+      "Estreñimiento",
+      "Sensación de calor o enrojecimiento de la piel",
+      "Cansancio"
+    ],
+    "serious": [
+      "Latidos rápidos o irregulares, dolor de pecho o desmayo",
+      "Alergia: hinchazón de la cara, los labios o la lengua, o dificultad para respirar",
+      "Agitación, fiebre, sudoración, temblores o sacudidas musculares, sobre todo con antidepresivos (síndrome serotoninérgico)"
+    ],
+    "avoid": [
+      "Toma apomorfina (un medicamento para el párkinson).",
+      "Tiene un problema del ritmo del corazón o antecedentes familiares de él.",
+      "Avise a su médico si tiene una enfermedad del hígado, el potasio o el magnesio bajos, o una obstrucción del intestino."
+    ],
+    "bf": "No se sabe cuánto pasa a la leche materna. Consulte a su médico antes de usarlo durante la lactancia.",
+    "ix": [
+      "Apomorfina: presión arterial muy baja y desmayo; no los tome nunca juntos.",
+      "Antidepresivos como sertralina, escitalopram o fluoxetina: riesgo de síndrome serotoninérgico; vigile las señales indicadas arriba.",
+      "Otros medicamentos que afectan el ritmo del corazón (prolongación del QT): el riesgo se suma; avise a su médico.",
+      "Tramadol: el ondansetrón puede hacer que el analgésico actúe peor."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Puedo tomarlo para el mareo por movimiento (al viajar)?",
+        "a": "No es la opción habitual para el mareo por movimiento. Pida a un farmacéutico o a un médico un medicamento más adecuado."
+      }
+    ]
+  },
+  "metoclopramide": {
+    "name": "Metoclopramida",
+    "what": "Un medicamento para las náuseas y los vómitos (antiemético). También ayuda a que el estómago se vacíe más rápido.",
+    "take": [
+      "Trague la tableta con agua, con o sin comida.",
+      "Deje al menos 6 horas entre una dosis y otra, aunque vomite una dosis.",
+      "Úselo solo unos pocos días; no es para uso prolongado.",
+      "Puede darle sueño; no conduzca si le pasa."
+    ],
+    "se": [
+      "Somnolencia o cansancio",
+      "Diarrea",
+      "Inquietud",
+      "Ánimo bajo",
+      "Presión arterial baja, sensación de mareo"
+    ],
+    "serious": [
+      "Movimientos que no puede controlar: torsión del cuello, ojos que se van hacia arriba, espasmo de la mandíbula o de la lengua",
+      "Fiebre alta con músculos rígidos, sudoración y confusión",
+      "Latidos rápidos o irregulares, o desmayo",
+      "Alergia: hinchazón de la cara, los labios o la lengua, o dificultad para respirar"
+    ],
+    "avoid": [
+      "Tiene epilepsia (convulsiones) o enfermedad de Parkinson.",
+      "Tiene una hemorragia, una obstrucción o un desgarro en el estómago o el intestino.",
+      "Ha tenido alguna vez movimientos anormales (discinesia tardía) por un medicamento.",
+      "Tiene un tumor de las glándulas suprarrenales (feocromocitoma)."
+    ],
+    "bf": "Pasa a la leche materna y puede afectar al bebé. Consulte a su médico antes de usarlo durante la lactancia.",
+    "ix": [
+      "Levodopa y otros medicamentos para el párkinson: se contrarrestan entre sí; no los tome juntos.",
+      "Antipsicóticos (como la olanzapina): mayor riesgo de movimientos anormales.",
+      "Alcohol, pastillas para dormir y otros medicamentos sedantes: más somnolencia.",
+      "Antidepresivos como sertralina o fluoxetina: riesgo de síndrome serotoninérgico (agitación, fiebre, temblores)."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Por qué solo unos pocos días?",
+        "a": "Un uso más largo aumenta el riesgo de movimientos anormales que pueden no desaparecer. Consulte a su médico si los vómitos continúan."
+      }
+    ]
+  },
+  "loperamide": {
+    "name": "Loperamida",
+    "what": "Un medicamento que enlentece el intestino para aliviar la diarrea de corta duración (antidiarreico). No cura la causa.",
+    "take": [
+      "Tome una dosis después de cada deposición suelta, no a horas fijas.",
+      "Trague la cápsula o la tableta con agua.",
+      "Beba abundante líquido, de preferencia suero oral (ORS), para reponer el agua y las sales que pierde.",
+      "Deje de tomarlo cuando las heces vuelvan a ser normales, o si se estriñe."
+    ],
+    "se": [
+      "Estreñimiento",
+      "Dolor de cabeza",
+      "Gases e hinchazón",
+      "Náuseas",
+      "Mareo"
+    ],
+    "serious": [
+      "Barriga hinchada, dura y dolorosa, o ausencia total de deposiciones",
+      "Desmayo o latidos rápidos o irregulares",
+      "Alergia: hinchazón de la cara, los labios o la lengua, o dificultad para respirar",
+      "Diarrea que no ha mejorado después de 48 horas"
+    ],
+    "avoid": [
+      "Tiene diarrea durante o después de un tratamiento con antibióticos; consulte a un médico.",
+      "Tiene un brote de colitis ulcerosa.",
+      "Está estreñido, con hinchazón, o tiene una obstrucción del intestino.",
+      "Avise a su médico si tiene una enfermedad del hígado."
+    ],
+    "bf": "Pasa muy poco a la leche materna. El uso de corta duración suele considerarse aceptable, pero consulte a su médico.",
+    "ix": [
+      "Algunos antimicóticos (itraconazol, ketoconazol), algunos medicamentos para el VIH (ritonavir) y gemfibrozilo: suben los niveles de loperamida; no supere nunca la dosis indicada."
+    ],
+    "missed": "Lo toma solo después de una deposición suelta, así que no hay dosis olvidada.",
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Mata los gérmenes?",
+        "a": "No. No es un antibiótico. Enlentece el intestino. El suero oral (ORS) es más importante para prevenir la deshidratación."
+      },
+      {
+        "q": "¿Puedo tomarlo con suero oral (ORS)?",
+        "a": "Sí. Siga bebiendo suero oral después de cada deposición suelta mientras lo toma."
+      }
+    ]
+  },
+  "ors": {
+    "name": "Sales de rehidratación oral (ORS)",
+    "what": "Una mezcla de sales y glucosa que se disuelve en agua limpia. Repone el agua y las sales que se pierden con la diarrea o los vómitos y previene la deshidratación.",
+    "take": [
+      "Mezcle un sobre exactamente con la cantidad de agua limpia que indica el envase. No añada azúcar, sal ni jugo.",
+      "Use agua potable; el agua hervida debe enfriarse primero.",
+      "Beba a sorbos lentos. Si vomita, espere 10 minutos y siga bebiendo más despacio.",
+      "Siga comiendo con normalidad, y siga dando el pecho a los bebés."
+    ],
+    "se": [
+      "Vómitos, si se bebe demasiado rápido",
+      "Párpados hinchados, si se toma demasiado; en ese caso haga una pausa y beba agua sola"
+    ],
+    "serious": [
+      "Vomita tanto que no retiene ningún líquido",
+      "Somnolencia inusual, debilidad o desmayo",
+      "No orina durante muchas horas a pesar de beber suero oral"
+    ],
+    "avoid": [
+      "Avise primero a su médico si tiene una enfermedad de los riñones o insuficiencia cardíaca, o si le han indicado limitar los líquidos.",
+      "No lo use en una persona que no pueda tragar o esté inconsciente; busque ayuda médica."
+    ],
+    "bf": "Es seguro durante la lactancia. Siga dando el pecho y beba usted suficiente líquido.",
+    "ix": [],
+    "missed": "No hay un horario fijo. Bébalo después de cada deposición suelta y cada vez que tenga sed.",
+    "store": "Guarde los sobres sin abrir secos, por debajo de 30 °C y protegidos de la luz del sol. Una vez preparado, manténgalo tapado y úselo dentro del tiempo que indica el envase (normalmente 12 a 24 horas); después tire lo que sobre.",
+    "faq": [
+      {
+        "q": "¿Puedo beberlo como tónico cuando me siento débil o con calor?",
+        "a": "Es para el líquido que se pierde con la diarrea o los vómitos. No es un tónico. Si está sano, basta con agua sola y comida."
+      },
+      {
+        "q": "¿Puedo hacerlo más fuerte usando menos agua?",
+        "a": "No. Una mezcla incorrecta puede ser dañina. Use siempre exactamente la cantidad de agua que indica el envase."
+      }
+    ]
+  },
+  "metronidazole": {
+    "name": "Metronidazol",
+    "what": "Un antibiótico que mata ciertas bacterias y parásitos. Trata la disentería amebiana, la giardiasis, algunas infecciones del intestino, de los dientes y de la pelvis, y la vaginosis bacteriana.",
+    "take": [
+      "Tómelo con la comida o justo después para reducir el malestar de estómago.",
+      "Trague la tableta entera con un vaso lleno de agua; no la mastique (tiene sabor amargo).",
+      "No beba alcohol mientras lo toma ni durante las 48 horas siguientes.",
+      "Complete todo el tratamiento, aunque se sienta mejor."
+    ],
+    "se": [
+      "Náuseas, pérdida del apetito",
+      "Sabor amargo o metálico",
+      "Malestar de estómago o diarrea",
+      "Dolor de cabeza",
+      "Orina oscura o marrón rojiza (inofensivo)"
+    ],
+    "serious": [
+      "Entumecimiento, hormigueo o dolor en las manos o los pies",
+      "Convulsiones, confusión, marcha inestable o dificultad para hablar",
+      "Diarrea acuosa intensa o con sangre",
+      "Piel u ojos amarillos",
+      "Una erupción intensa con ampollas o descamación, o hinchazón de la cara, los labios o la lengua"
+    ],
+    "avoid": [
+      "Es alérgico al metronidazol o al tinidazol.",
+      "Ha tomado disulfiram (un medicamento contra el alcoholismo) en las últimas 2 semanas.",
+      "Tiene síndrome de Cockayne (riesgo de daño grave al hígado).",
+      "Avise a su médico si tiene una enfermedad del hígado, epilepsia, o un trastorno de los nervios o de la sangre."
+    ],
+    "bf": "Pasa a la leche materna y puede darle un sabor amargo. Consulte a su médico; después de una sola dosis alta, a menudo se suspende la lactancia durante 12 a 24 horas.",
+    "ix": [
+      "Alcohol: náuseas intensas, enrojecimiento y latidos rápidos; evítelo durante el tratamiento y 48 horas después.",
+      "Warfarina: mayor riesgo de hemorragia; su médico controlará su INR.",
+      "Litio: el nivel de litio puede subir; su médico puede controlarlo.",
+      "Disulfiram: confusión y alteración mental; no los tome juntos."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Debo tomarlo en cada episodio de diarrea?",
+        "a": "No. La mayoría de las diarreas no necesitan antibiótico. El tratamiento principal es el suero oral (ORS). Tome metronidazol solo si un médico encuentra una causa que este medicamento trate."
+      },
+      {
+        "q": "¿Por qué mi orina es oscura?",
+        "a": "El metronidazol puede volver la orina oscura o marrón rojiza. Es inofensivo y desaparece al terminar el tratamiento."
+      }
+    ]
+  },
+  "lactulose": {
+    "name": "Lactulosa",
+    "what": "Un laxante líquido que atrae agua al intestino y ablanda las heces. Se usa para el estreñimiento.",
+    "take": [
+      "Puede tomarlo con o sin comida, a la misma hora cada día.",
+      "Puede mezclarlo con agua o jugo si no le gusta el sabor.",
+      "Beba abundante líquido durante el día.",
+      "Normalmente tarda 2 a 3 días en hacer efecto."
+    ],
+    "se": [
+      "Gases e hinchazón",
+      "Cólicos de estómago",
+      "Diarrea, si la dosis es demasiado alta",
+      "Náuseas"
+    ],
+    "serious": [
+      "Diarrea intensa con mareo o debilidad",
+      "Dolor de barriga intenso, o no puede expulsar heces ni gases",
+      "Alergia: hinchazón de la cara, los labios o la lengua, o dificultad para respirar"
+    ],
+    "avoid": [
+      "Tiene galactosemia (un trastorno hereditario raro del azúcar).",
+      "Tiene una obstrucción o un desgarro del intestino.",
+      "Avise a su médico si tiene intolerancia a la lactosa o diabetes; contiene pequeñas cantidades de azúcares."
+    ],
+    "bf": "Se absorbe muy poco en el cuerpo, por lo que se considera seguro durante la lactancia.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Puede tomarlo una persona con diabetes?",
+        "a": "Normalmente sí, en las dosis que se usan para el estreñimiento. Contiene un poco de azúcar, así que avise a su médico de que tiene diabetes."
+      },
+      {
+        "q": "¿Puedo tomarlo durante mucho tiempo?",
+        "a": "Consulte a un médico si el estreñimiento dura más de un par de semanas. Su médico buscará la causa."
+      }
+    ]
+  },
+  "hyoscine-butylbromide": {
+    "name": "Butilbromuro de hioscina",
+    "what": "Un medicamento que relaja los músculos del intestino y de la vejiga (antiespasmódico). Alivia los cólicos de estómago, los retortijones y el dolor por espasmos en el síndrome del intestino irritable (SII/IBS).",
+    "take": [
+      "Puede tomarlo con o sin comida.",
+      "Trague la tableta entera con agua.",
+      "Puede tomarse cuando empiezan los cólicos, o con regularidad si su médico lo indica."
+    ],
+    "se": [
+      "Boca seca",
+      "Estreñimiento",
+      "Latidos rápidos",
+      "Visión borrosa"
+    ],
+    "serious": [
+      "Alergia: hinchazón de la cara, los labios o la lengua, o dificultad para respirar",
+      "Un ojo rojo y doloroso con visión borrosa o con halos alrededor de las luces",
+      "No puede orinar nada",
+      "Dolor de barriga que empeora, o que viene con fiebre, vómitos o sangre en las heces"
+    ],
+    "avoid": [
+      "Tiene miastenia gravis (una enfermedad de debilidad muscular).",
+      "Tiene una obstrucción del intestino o el intestino muy dilatado (megacolon).",
+      "Avise primero a su médico si tiene latidos rápidos (taquicardia) o un problema del corazón."
+    ],
+    "bf": "Pasa muy poco a la sangre desde las tabletas, por lo que se espera que llegue poco a la leche. Los datos son limitados, así que consulte a su médico.",
+    "ix": [
+      "Otros medicamentos con efectos parecidos (amitriptilina, clorfenamina, algunos antipsicóticos): más boca seca, estreñimiento y problemas para orinar.",
+      "Domperidona y metoclopramida: ellas y la hioscina pueden debilitar el efecto de la otra sobre el intestino; consulte a su médico si le recetan ambas."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es un analgésico?",
+        "a": "No exactamente. Relaja el músculo del intestino para aliviar el dolor de los cólicos. Se puede tomar con paracetamol."
+      },
+      {
+        "q": "¿Es una pastilla para el mareo al viajar o para dormir?",
+        "a": "No. Un medicamento relacionado (bromhidrato de hioscina) se usa para el mareo al viajar. Este actúa sobre el intestino y rara vez causa sueño."
+      }
+    ]
+  }
+}

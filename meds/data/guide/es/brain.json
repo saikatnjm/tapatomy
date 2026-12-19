@@ -1,0 +1,647 @@
+{
+  "amitriptyline": {
+    "name": "Amitriptilina",
+    "what": "Un antidepresivo más antiguo (tricíclico). En dosis bajas se usa sobre todo para el dolor de los nervios y para prevenir la migraña; las dosis más altas tratan la depresión.",
+    "take": [
+      "Tómela una vez al día por la noche o al acostarse, porque da sueño.",
+      "Puede tomarla con o sin comida. Tráguela con agua.",
+      "Para el dolor de los nervios o la migraña puede tardar unas semanas en ayudar. Para la depresión puede tardar más.",
+      "No la deje de golpe. Hable con su médico antes de suspenderla."
+    ],
+    "se": [
+      "Sueño o cansancio, a veces a la mañana siguiente",
+      "Boca seca",
+      "Estreñimiento",
+      "Mareo, sobre todo al ponerse de pie",
+      "Dolor de cabeza",
+      "Aumento de peso"
+    ],
+    "serious": [
+      "Latidos rápidos, fuertes o irregulares, o desmayo",
+      "Dolor en los ojos o visión borrosa repentina",
+      "No puede orinar nada",
+      "Pensamientos de hacerse daño: pida ayuda de inmediato",
+      "Alguien ha tomado demasiadas tabletas: vaya de inmediato al hospital, aunque parezca estar bien"
+    ],
+    "avoid": [
+      "Ha tenido un infarto reciente, o tiene un problema del ritmo del corazón (bloqueo cardíaco)",
+      "Ha tomado un antidepresivo IMAO en las últimas 2 semanas",
+      "Tiene trastorno bipolar (episodios de manía)",
+      "Tiene epilepsia, diabetes o la tiroides hiperactiva: avise antes a su médico"
+    ],
+    "bf": "Solo pasan pequeñas cantidades a la leche materna, y normalmente se puede usar durante la lactancia si su médico está de acuerdo. Vigile si el bebé tiene un sueño inusual.",
+    "ix": [
+      "Antidepresivos IMAO: peligroso juntos; no los combine",
+      "Tramadol: mayor riesgo de convulsiones y de síndrome serotoninérgico (fiebre, temblores, agitación)",
+      "Fluoxetina y algunos otros antidepresivos: suben el nivel de amitriptilina; puede ser necesario cambiar la dosis",
+      "Alcohol, pastillas para dormir y otros medicamentos que dan sueño: mucha más somnolencia"
+    ],
+    "missed": "Si olvida la dosis de la noche, no la tome a la mañana siguiente. Sáltela y tome la siguiente dosis a la hora habitual. No tome nunca dos dosis a la vez.",
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es una pastilla para dormir?",
+        "a": "No. Es un antidepresivo que también da sueño. Tómela solo por el motivo por el que su médico se la recetó."
+      },
+      {
+        "q": "Mi médico me la recetó para el dolor. ¿Significa que tengo depresión?",
+        "a": "No. En dosis bajas calma las señales de dolor de los nervios y ayuda a prevenir la migraña. Es un uso frecuente y distinto."
+      }
+    ]
+  },
+  "sertraline": {
+    "name": "Sertralina",
+    "what": "Un antidepresivo (ISRS/SSRI). Trata la depresión, la ansiedad, el trastorno de pánico y el trastorno obsesivo-compulsivo (TOC).",
+    "take": [
+      "Tómela una vez al día a la misma hora, por la mañana o por la noche.",
+      "Puede tomarla con o sin comida.",
+      "Tarda unas semanas en hacer efecto. Siga tomándola aunque al principio no note cambios.",
+      "No la deje de golpe. Su médico bajará la dosis poco a poco cuando llegue el momento de suspenderla."
+    ],
+    "se": [
+      "Náuseas o diarrea",
+      "Dolor de cabeza",
+      "Dificultad para dormir, o sueño",
+      "Mareo",
+      "Sudoración",
+      "Menos interés en el sexo o retraso del orgasmo"
+    ],
+    "serious": [
+      "Pensamientos de hacerse daño o de quitarse la vida: pida ayuda de inmediato, avise a una persona cercana y acuda a un médico o al hospital",
+      "Fiebre alta, temblores o sacudidas, latidos rápidos y confusión (síndrome serotoninérgico)",
+      "Heces negras, vómito con sangre, o hemorragias o moretones inusuales",
+      "Confusión, debilidad intensa o convulsiones, sobre todo en personas mayores (sodio bajo)",
+      "Hinchazón de la cara, los labios o la lengua, o dificultad para respirar (alergia)"
+    ],
+    "avoid": [
+      "Ha tomado un antidepresivo IMAO en las últimas 2 semanas",
+      "Tiene epilepsia",
+      "Tiene trastorno bipolar (episodios de manía)",
+      "Tiene un problema de sangrado o glaucoma: avise antes a su médico"
+    ],
+    "bf": "Solo pasan cantidades muy pequeñas a la leche materna. Es uno de los antidepresivos que los médicos suelen preferir durante la lactancia; consulte a su médico.",
+    "ix": [
+      "Antidepresivos IMAO: peligroso juntos; no los combine",
+      "Tramadol, triptanes y otros antidepresivos: riesgo de síndrome serotoninérgico (fiebre, temblores, agitación)",
+      "Aspirina, analgésicos AINE, warfarina o clopidogrel: mayor riesgo de hemorragia",
+      "Alcohol: es mejor evitarlo; puede empeorar el ánimo bajo y la somnolencia"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Crea adicción, como una pastilla para dormir?",
+        "a": "No, no crea hábito. Pero dejarlo de golpe puede causar mareo, irritabilidad o sensación de descargas eléctricas, así que déjelo solo con su médico."
+      },
+      {
+        "q": "¿Cuánto tiempo tendré que tomarla?",
+        "a": "Normalmente durante al menos 6 meses después de sentirse mejor, para evitar que la enfermedad vuelva. Su médico lo decidirá con usted."
+      }
+    ]
+  },
+  "escitalopram": {
+    "name": "Escitalopram",
+    "what": "Un antidepresivo (ISRS/SSRI). Trata la depresión, la ansiedad y el trastorno de pánico.",
+    "take": [
+      "Tómelo una vez al día a la misma hora, por la mañana o por la noche.",
+      "Puede tomarlo con o sin comida. Tráguelo con agua.",
+      "Tarda unas semanas en hacer efecto. Siga tomándolo aunque al principio no note cambios.",
+      "No lo deje de golpe. Su médico bajará la dosis poco a poco cuando llegue el momento de suspenderlo."
+    ],
+    "se": [
+      "Náuseas",
+      "Dolor de cabeza",
+      "Dificultad para dormir, o sueño",
+      "Sudoración",
+      "Sensación de inquietud o ansiedad al principio",
+      "Menos interés en el sexo o retraso del orgasmo"
+    ],
+    "serious": [
+      "Pensamientos de hacerse daño o de quitarse la vida: pida ayuda de inmediato, avise a una persona cercana y acuda a un médico o al hospital",
+      "Desmayo, o latidos rápidos o irregulares",
+      "Fiebre alta, temblores o sacudidas, latidos rápidos y confusión (síndrome serotoninérgico)",
+      "Heces negras, vómito con sangre, o hemorragias o moretones inusuales",
+      "Hinchazón de la cara, los labios o la lengua, o dificultad para respirar (alergia)"
+    ],
+    "avoid": [
+      "Ha tomado un antidepresivo IMAO en las últimas 2 semanas",
+      "Nació con, o le han dicho que tiene, un ritmo del corazón con QT largo",
+      "Tiene epilepsia o trastorno bipolar (episodios de manía)",
+      "Tiene un problema de sangrado o glaucoma: avise antes a su médico"
+    ],
+    "bf": "Pasan pequeñas cantidades a la leche materna. A menudo se considera aceptable, pero consulte a su médico y vigile si el bebé tiene sueño o come mal.",
+    "ix": [
+      "Antidepresivos IMAO: peligroso juntos; no los combine",
+      "Otros medicamentos que afectan el ritmo del corazón (prolongación del QT), como algunos antibióticos y antipsicóticos: avise a su médico",
+      "Tramadol, triptanes y otros antidepresivos: riesgo de síndrome serotoninérgico (fiebre, temblores, agitación)",
+      "Aspirina, analgésicos AINE, warfarina o clopidogrel: mayor riesgo de hemorragia"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Crea adicción, como una pastilla para dormir?",
+        "a": "No, no crea hábito. Pero dejarlo de golpe puede causar mareo, irritabilidad o sensación de descargas eléctricas, así que déjelo solo con su médico."
+      },
+      {
+        "q": "¿Puedo tomarlo con paracetamol?",
+        "a": "Sí, el paracetamol se puede tomar con este medicamento. Consulte antes de tomar con regularidad analgésicos AINE como el ibuprofeno."
+      }
+    ]
+  },
+  "fluoxetine": {
+    "name": "Fluoxetina",
+    "what": "Un antidepresivo (ISRS/SSRI). Trata la depresión, el trastorno obsesivo-compulsivo (TOC) y la bulimia.",
+    "take": [
+      "Tómela una vez al día, normalmente por la mañana, porque puede alterar el sueño.",
+      "Puede tomarla con o sin comida. Trague la cápsula entera con agua.",
+      "Tarda unas semanas en hacer efecto. Siga tomándola aunque al principio no note cambios.",
+      "No la deje por su cuenta. Hable con su médico antes de suspenderla."
+    ],
+    "se": [
+      "Náuseas o diarrea",
+      "Dolor de cabeza",
+      "Dificultad para dormir",
+      "Cansancio, inquietud o ansiedad",
+      "Menos apetito",
+      "Menos interés en el sexo o retraso del orgasmo"
+    ],
+    "serious": [
+      "Pensamientos de hacerse daño o de quitarse la vida: pida ayuda de inmediato, avise a una persona cercana y acuda a un médico o al hospital",
+      "Fiebre alta, temblores o sacudidas, latidos rápidos y confusión (síndrome serotoninérgico)",
+      "Heces negras, vómito con sangre, o hemorragias o moretones inusuales",
+      "Una erupción con fiebre o con las articulaciones hinchadas, o hinchazón de la cara y los labios (alergia)",
+      "Convulsiones (ataques epilépticos)"
+    ],
+    "avoid": [
+      "Ha tomado un antidepresivo IMAO en las últimas 2 semanas",
+      "Tiene epilepsia",
+      "Tiene trastorno bipolar (episodios de manía)",
+      "Tiene diabetes, un problema del ritmo del corazón o un problema de sangrado: avise antes a su médico"
+    ],
+    "bf": "Pasa a la leche materna más que algunos otros antidepresivos, por lo que los médicos a menudo prefieren otro durante la lactancia. Consulte a su médico y no la deje por su cuenta.",
+    "ix": [
+      "Antidepresivos IMAO: peligroso juntos; después de dejar la fluoxetina, espere al menos 5 semanas antes de empezar uno",
+      "Tramadol, triptanes y otros antidepresivos: riesgo de síndrome serotoninérgico (fiebre, temblores, agitación)",
+      "Aspirina, analgésicos AINE, warfarina o clopidogrel: mayor riesgo de hemorragia",
+      "Tamoxifeno: la fluoxetina puede hacer que actúe peor",
+      "Muchos otros medicamentos: permanece en el cuerpo durante semanas, así que avise a todos sus médicos de que la toma"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Crea adicción, como una pastilla para dormir?",
+        "a": "No, no crea hábito. Sale del cuerpo lentamente, pero aun así debe dejarla solo con el consejo de su médico."
+      },
+      {
+        "q": "¿Puedo tomarla con paracetamol?",
+        "a": "Sí, el paracetamol se puede tomar con este medicamento. Consulte antes de tomar con regularidad analgésicos AINE como el ibuprofeno."
+      }
+    ]
+  },
+  "clonazepam": {
+    "name": "Clonazepam",
+    "what": "Un medicamento calmante (benzodiazepina). Trata el trastorno de pánico y algunos tipos de epilepsia.",
+    "take": [
+      "Tómelo exactamente como se lo recetaron; no tome de más.",
+      "Puede tomarlo con o sin comida.",
+      "Para el pánico normalmente está pensado solo para un tiempo corto.",
+      "No lo deje de golpe, porque puede causar síndrome de abstinencia o convulsiones. Su médico bajará la dosis poco a poco."
+    ],
+    "se": [
+      "Sueño y cansancio",
+      "Mareo",
+      "Sensación de inestabilidad o torpeza",
+      "Mala memoria o concentración",
+      "Ánimo bajo"
+    ],
+    "serious": [
+      "Respiración muy lenta o superficial, o es muy difícil despertarlo: pida ayuda de urgencia",
+      "Agitación, agresividad, confusión o comportamiento extraño",
+      "Pensamientos de hacerse daño: pida ayuda de inmediato",
+      "Hinchazón de la cara, los labios o la lengua, o dificultad para respirar (alergia)"
+    ],
+    "avoid": [
+      "Tiene problemas graves para respirar o apnea del sueño (pausas de la respiración durante el sueño)",
+      "Tiene miastenia gravis (debilidad muscular grave)",
+      "Ha tenido alguna vez dependencia del alcohol o de las drogas",
+      "Tiene depresión: avise antes a su médico",
+      "Es una persona mayor: las caídas son más probables"
+    ],
+    "bf": "Pasa a la leche materna y puede dar sueño al bebé o hacer que coma mal. Normalmente se evita si es posible; consulte a su médico y no lo deje de golpe por su cuenta.",
+    "ix": [
+      "Analgésicos opioides como el tramadol o la codeína: la respiración puede hacerse peligrosamente lenta",
+      "Alcohol, pastillas para dormir, antihistamínicos que dan sueño, gabapentina o pregabalina: mucha más somnolencia y respiración lenta",
+      "Carbamazepina y algunos otros anticonvulsivos: pueden cambiar el nivel de clonazepam"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es una pastilla para dormir?",
+        "a": "Pertenece a la misma familia que muchas pastillas para dormir y da sueño. No está pensado para uso prolongado solo para dormir."
+      },
+      {
+        "q": "¿Puedo volverme dependiente?",
+        "a": "Sí, con el uso regular durante más de unas pocas semanas. Tómelo solo como se lo recetaron y déjelo poco a poco con su médico."
+      }
+    ]
+  },
+  "diazepam": {
+    "name": "Diazepam",
+    "what": "Un medicamento calmante (benzodiazepina). Se usa durante un tiempo corto para la ansiedad intensa y para relajar los espasmos musculares.",
+    "take": [
+      "Tómelo exactamente como se lo recetaron, normalmente solo durante un tiempo corto.",
+      "Puede tomarlo con o sin comida. Tráguelo con agua.",
+      "Después de un uso regular, no lo deje de golpe. Su médico bajará la dosis poco a poco."
+    ],
+    "se": [
+      "Sueño y cansancio",
+      "Sensación de inestabilidad o torpeza",
+      "Debilidad muscular",
+      "Mala memoria o confusión, sobre todo en personas mayores",
+      "Mareo"
+    ],
+    "serious": [
+      "Respiración muy lenta o superficial, o es muy difícil despertarlo: pida ayuda de urgencia",
+      "Agitación, agresividad, confusión o comportamiento extraño",
+      "Pensamientos de hacerse daño: pida ayuda de inmediato",
+      "Hinchazón de la cara, los labios o la lengua, o dificultad para respirar (alergia)"
+    ],
+    "avoid": [
+      "Tiene problemas graves para respirar o apnea del sueño (pausas de la respiración durante el sueño)",
+      "Tiene miastenia gravis (debilidad muscular grave)",
+      "Ha tenido alguna vez dependencia del alcohol o de las drogas",
+      "Tiene depresión: avise antes a su médico",
+      "Es una persona mayor: las caídas son más probables"
+    ],
+    "bf": "Pasa a la leche materna y puede acumularse en el bebé, causando sueño y dificultad para comer. Normalmente se evita; consulte a su médico.",
+    "ix": [
+      "Analgésicos opioides como el tramadol o la codeína: la respiración puede hacerse peligrosamente lenta",
+      "Alcohol, pastillas para dormir, antihistamínicos que dan sueño, gabapentina o pregabalina: mucha más somnolencia y respiración lenta"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es una pastilla para dormir?",
+        "a": "Da sueño y es de la misma familia que muchas pastillas para dormir. No está pensado para uso prolongado solo para dormir."
+      },
+      {
+        "q": "¿Puedo volverme dependiente?",
+        "a": "Sí, incluso después de unas pocas semanas de uso regular. Tómelo solo como se lo recetaron y déjelo poco a poco con su médico."
+      }
+    ]
+  },
+  "olanzapine": {
+    "name": "Olanzapina",
+    "what": "Un medicamento antipsicótico. Trata la esquizofrenia y el trastorno bipolar, y ayuda a mantener la mente estable.",
+    "take": [
+      "Tómela una vez al día a la misma hora; muchas personas la toman por la noche porque da sueño.",
+      "Puede tomarla con o sin comida. La tableta bucodispersable se coloca sobre la lengua para que se disuelva.",
+      "Su médico controlará de vez en cuando su peso, su azúcar en la sangre y su colesterol.",
+      "No la deje por su cuenta, aunque se sienta bien. Hable antes con su médico."
+    ],
+    "se": [
+      "Sueño",
+      "Más apetito y aumento de peso",
+      "Mareo al ponerse de pie",
+      "Boca seca",
+      "Estreñimiento",
+      "Tobillos hinchados"
+    ],
+    "serious": [
+      "Fiebre alta, músculos rígidos, sudoración y confusión (síndrome neuroléptico maligno): pida ayuda de urgencia",
+      "Sacudidas o movimientos de la cara, la lengua o el cuerpo que no puede controlar",
+      "Mucha sed y orinar mucho (azúcar alto en la sangre)",
+      "Una pierna dolorosa e hinchada, dolor de pecho o falta de aire repentina (coágulo de sangre)",
+      "Convulsiones (ataques epilépticos) o desmayo"
+    ],
+    "avoid": [
+      "Tiene glaucoma de ángulo estrecho",
+      "Tiene diabetes, una enfermedad del corazón o un ictus anterior: avise antes a su médico",
+      "Tiene epilepsia, enfermedad de Parkinson o la próstata agrandada: avise antes a su médico"
+    ],
+    "bf": "Pasan pequeñas cantidades a la leche materna. Consulte a su médico; si se usa, vigile si el bebé tiene sueño o come mal.",
+    "ix": [
+      "Alcohol y otros medicamentos que dan sueño: mucha más somnolencia y mareo",
+      "Carbamazepina: baja el nivel de olanzapina; puede ser necesario cambiar la dosis",
+      "Tabaco: baja el nivel de olanzapina; avise a su médico si empieza o deja de fumar",
+      "Medicamentos para el párkinson (levodopa): cada uno puede debilitar al otro"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es una pastilla para dormir?",
+        "a": "No. Trata enfermedades como la esquizofrenia y el trastorno bipolar. El sueño es un efecto secundario."
+      },
+      {
+        "q": "¿Cuánto tiempo tendré que tomarla?",
+        "a": "A menudo durante mucho tiempo, para evitar que los síntomas vuelvan. Su médico lo decidirá con usted."
+      }
+    ]
+  },
+  "gabapentin": {
+    "name": "Gabapentina",
+    "what": "Un medicamento para el dolor de los nervios y la epilepsia (gabapentinoide). Calma las señales excesivas de los nervios.",
+    "take": [
+      "Puede tomarla con o sin comida. Tráguela con agua.",
+      "La dosis se sube poco a poco a lo largo de varios días. Reparta las dosis a lo largo del día.",
+      "Si toma un antiácido, tome la gabapentina al menos 2 horas después.",
+      "No la deje de golpe. Su médico bajará la dosis poco a poco."
+    ],
+    "se": [
+      "Sueño y cansancio",
+      "Mareo",
+      "Sensación de inestabilidad",
+      "Manos, pies o tobillos hinchados",
+      "Aumento de peso",
+      "Visión borrosa"
+    ],
+    "serious": [
+      "Respiración muy lenta o superficial, o es muy difícil despertarlo: pida ayuda de urgencia",
+      "Pensamientos de hacerse daño: pida ayuda de inmediato",
+      "Una erupción con fiebre y ganglios inflamados, o hinchazón de la cara y los labios (alergia)"
+    ],
+    "avoid": [
+      "Ha tenido alguna vez dependencia del alcohol o de las drogas",
+      "Tiene una enfermedad del pulmón o problemas para respirar: avise antes a su médico",
+      "Es una persona mayor: el mareo y las caídas son más probables"
+    ],
+    "bf": "Pasa a la leche materna. Consulte a su médico; si se usa, vigile si el bebé tiene sueño o come mal.",
+    "ix": [
+      "Analgésicos opioides como el tramadol o la morfina: la respiración puede hacerse peligrosamente lenta",
+      "Alcohol, pastillas para dormir y otros medicamentos que dan sueño: mucha más somnolencia",
+      "Antiácidos: se absorbe menos gabapentina; tome la gabapentina al menos 2 horas después del antiácido"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Sirve para dolores comunes como el dolor de cabeza?",
+        "a": "No. Es para el dolor de los nervios, como el dolor con ardor, punzante o con hormigueo. No ayuda en los dolores comunes."
+      },
+      {
+        "q": "¿Es una pastilla para dormir?",
+        "a": "No, aunque puede dar sueño. Trata el dolor de los nervios y las convulsiones."
+      }
+    ]
+  },
+  "pregabalin": {
+    "name": "Pregabalina",
+    "what": "Un medicamento para el dolor de los nervios, la ansiedad y la epilepsia (gabapentinoide). Calma las señales excesivas de los nervios.",
+    "take": [
+      "Puede tomarla con o sin comida. Tráguela con agua.",
+      "La dosis se sube poco a poco. Tómela a las mismas horas cada día.",
+      "No la deje de golpe. Su médico bajará la dosis poco a poco a lo largo de al menos una semana."
+    ],
+    "se": [
+      "Sueño y mareo",
+      "Visión borrosa",
+      "Más apetito y aumento de peso",
+      "Boca seca o estreñimiento",
+      "Manos, pies o tobillos hinchados",
+      "Mal equilibrio o poca concentración"
+    ],
+    "serious": [
+      "Respiración muy lenta o superficial, o es muy difícil despertarlo: pida ayuda de urgencia",
+      "Hinchazón de la cara, los labios o la lengua, o dificultad para respirar (alergia)",
+      "Pensamientos de hacerse daño: pida ayuda de inmediato",
+      "Ampollas o descamación de la piel"
+    ],
+    "avoid": [
+      "Ha tenido alguna vez dependencia del alcohol o de las drogas",
+      "Tiene insuficiencia cardíaca: avise antes a su médico",
+      "Tiene una enfermedad del pulmón o problemas para respirar: avise antes a su médico",
+      "Es una persona mayor: el mareo y las caídas son más probables"
+    ],
+    "bf": "Pasa a la leche materna y normalmente no se recomienda durante la lactancia. Consulte a su médico.",
+    "ix": [
+      "Analgésicos opioides como el tramadol o la morfina: la respiración puede hacerse peligrosamente lenta",
+      "Alcohol, pastillas para dormir y otros medicamentos que dan sueño: mucha más somnolencia"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es una pastilla para dormir?",
+        "a": "No, aunque a menudo da sueño. Trata el dolor de los nervios, la ansiedad y las convulsiones."
+      },
+      {
+        "q": "¿Puede crear hábito?",
+        "a": "Sí, algunas personas hacen un uso indebido. Tome solo la cantidad recetada y nunca la comparta."
+      }
+    ]
+  },
+  "flunarizine": {
+    "name": "Flunarizina",
+    "what": "Un bloqueador de los canales de calcio que actúa en el cerebro. Ayuda a prevenir los ataques de migraña y trata algunos tipos de vértigo (mareo con sensación de giro).",
+    "take": [
+      "Tómela una vez al día por la noche, porque da sueño.",
+      "En la migraña previene los ataques; no detiene un ataque que ya ha empezado.",
+      "Normalmente su médico la revisará después de unos 2 meses."
+    ],
+    "se": [
+      "Sueño y cansancio",
+      "Más apetito y aumento de peso",
+      "Molestias de estómago o náuseas",
+      "Ánimo bajo"
+    ],
+    "serious": [
+      "Temblores, rigidez o movimientos lentos (como en el párkinson)",
+      "Movimientos de la cara, la boca o el cuerpo que no puede controlar",
+      "Ánimo muy bajo o pensamientos de hacerse daño: pida ayuda de inmediato"
+    ],
+    "avoid": [
+      "Tiene o ha tenido alguna vez depresión",
+      "Tiene enfermedad de Parkinson u otro trastorno del movimiento",
+      "Es una persona mayor: los efectos secundarios sobre el movimiento son más probables"
+    ],
+    "bf": "No se recomienda durante la lactancia. Consulte a su médico.",
+    "ix": [
+      "Alcohol, pastillas para dormir y otros medicamentos que dan sueño: mucha más somnolencia"
+    ],
+    "missed": "Si olvida la dosis de la noche, no la tome a la mañana siguiente. Sáltela y tome la siguiente dosis a la hora habitual. No tome nunca dos dosis a la vez.",
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Puedo tomarla durante un ataque de migraña?",
+        "a": "No. Se toma todos los días para que los ataques sean menos frecuentes. Para un ataque, use el analgésico que le indicó su médico."
+      }
+    ]
+  },
+  "betahistine": {
+    "name": "Betahistina",
+    "what": "Un medicamento contra el vértigo. Trata la enfermedad de Ménière: mareo con sensación de giro, zumbido en los oídos y pérdida de audición.",
+    "take": [
+      "Tómela con la comida o después de comer; esto reduce el malestar de estómago.",
+      "Reparta las dosis a lo largo del día.",
+      "Puede tardar algunas semanas en notarse todo el beneficio."
+    ],
+    "se": [
+      "Náuseas",
+      "Indigestión o molestias de estómago",
+      "Dolor de cabeza"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, una erupción extendida o dificultad para respirar (alergia)"
+    ],
+    "avoid": [
+      "Tiene feocromocitoma (un tumor poco frecuente de las glándulas suprarrenales)",
+      "Ha tenido una úlcera de estómago o tiene asma: avise antes a su médico"
+    ],
+    "bf": "No se sabe si pasa a la leche materna. Consulte a su médico.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es una pastilla para dormir?",
+        "a": "No. Normalmente no da sueño."
+      },
+      {
+        "q": "¿Sirve para cualquier tipo de mareo?",
+        "a": "Es sobre todo para la enfermedad de Ménière. Otros mareos tienen otras causas, así que pida a su médico que lo revise."
+      }
+    ]
+  },
+  "valproate": {
+    "name": "Valproato sódico",
+    "what": "Un medicamento anticonvulsivo (antiepiléptico). Trata la epilepsia y también el trastorno bipolar.",
+    "take": [
+      "Tómelo con la comida o después de comer.",
+      "Trague las tabletas recubiertas o de liberación prolongada enteras; no las triture ni las mastique.",
+      "Necesitará análisis de sangre, sobre todo en los primeros meses.",
+      "No lo deje de golpe, porque pueden volver las convulsiones. Hable antes con su médico."
+    ],
+    "se": [
+      "Náuseas o dolor de estómago",
+      "Diarrea",
+      "Temblor de las manos",
+      "Aumento de peso",
+      "Pelo más fino o caída del pelo",
+      "Sueño"
+    ],
+    "serious": [
+      "Piel u ojos amarillos, vómitos repetidos, o hinchazón de las piernas o de la barriga (problema del hígado)",
+      "Dolor de estómago intenso que se extiende a la espalda (pancreatitis)",
+      "Moretones o hemorragias inusuales",
+      "Confusión, somnolencia inusual, o convulsiones que empeoran",
+      "Pensamientos de hacerse daño: pida ayuda de inmediato"
+    ],
+    "avoid": [
+      "Tiene una enfermedad del hígado, o un familiar cercano tuvo problemas graves del hígado",
+      "Tiene porfiria o un trastorno mitocondrial (enfermedades hereditarias poco frecuentes)",
+      "Tiene un trastorno del ciclo de la urea (una enfermedad hereditaria poco frecuente)",
+      "Tiene lupus o un problema de sangrado: avise antes a su médico"
+    ],
+    "bf": "Solo pasan pequeñas cantidades a la leche materna, y normalmente se puede dar el pecho. Consulte a su médico y vigile si el bebé tiene la piel amarilla o moretones inusuales. La advertencia sobre el embarazo sigue vigente: use un método anticonceptivo fiable.",
+    "ix": [
+      "Meropenem y antibióticos parecidos (carbapenémicos): el nivel de valproato baja mucho y pueden volver las convulsiones",
+      "Lamotrigina: el valproato sube su nivel; hay que ajustar las dosis (riesgo de erupción grave)",
+      "Aspirina en dosis de analgésico: puede subir el nivel de valproato; consulte antes a su médico",
+      "Carbamazepina y otros anticonvulsivos: los niveles cambian; el médico ajustará las dosis"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Necesitaré análisis de sangre?",
+        "a": "Sí. Su médico controlará su hígado y su recuento de sangre, sobre todo durante los primeros 6 meses."
+      },
+      {
+        "q": "¿Puedo tomarlo con paracetamol?",
+        "a": "Sí, el paracetamol se puede tomar con este medicamento. No use aspirina como analgésico sin consultar a su médico. Si su médico le recetó aspirina, siga tomándola."
+      }
+    ]
+  },
+  "carbamazepine": {
+    "name": "Carbamazepina",
+    "what": "Un medicamento anticonvulsivo (antiepiléptico). Trata la epilepsia, la neuralgia del trigémino (dolor agudo en la cara) y el trastorno bipolar.",
+    "take": [
+      "Puede tomarla con o sin comida. No triture ni mastique las tabletas de liberación prolongada.",
+      "La dosis se sube poco a poco para reducir los efectos secundarios.",
+      "Evite el pomelo y su jugo; suben el nivel del medicamento.",
+      "No la deje de golpe, porque pueden volver las convulsiones. Hable antes con su médico."
+    ],
+    "se": [
+      "Mareo y sensación de inestabilidad",
+      "Sueño",
+      "Náuseas o vómitos",
+      "Visión doble o borrosa",
+      "Boca seca",
+      "Erupción con picazón"
+    ],
+    "serious": [
+      "Una erupción con ampollas, descamación de la piel, o llagas en la boca o los ojos: deje el medicamento y pida ayuda de inmediato",
+      "Fiebre, dolor de garganta, llagas en la boca o moretones fáciles (problema de la sangre)",
+      "Piel u ojos amarillos (problema del hígado)",
+      "Confusión, dolor de cabeza o más convulsiones (sodio bajo)",
+      "Pensamientos de hacerse daño: pida ayuda de inmediato"
+    ],
+    "avoid": [
+      "Tiene un problema de la conducción del corazón (bloqueo cardíaco)",
+      "Ha tenido problemas graves de la médula ósea o de la sangre",
+      "Tiene porfiria (una enfermedad hereditaria poco frecuente)",
+      "Ha tomado un antidepresivo IMAO en las últimas 2 semanas"
+    ],
+    "bf": "Pasan pequeñas cantidades a la leche materna, y normalmente se considera aceptable. Consulte a su médico y vigile si el bebé tiene sueño, come mal o tiene la piel amarilla.",
+    "ix": [
+      "Píldoras anticonceptivas e implantes (y píldoras de emergencia): pueden no funcionar; pregunte a su médico por un método más fiable",
+      "Warfarina: actúa peor; hacen falta más análisis de sangre",
+      "Claritromicina y eritromicina: suben el nivel de carbamazepina (mareo, visión doble)",
+      "Otros anticonvulsivos, algunos antidepresivos y medicamentos para el VIH: los niveles cambian; avise a su médico de todo lo que toma"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Por qué a veces se hace antes una prueba genética?",
+        "a": "Algunas personas de origen asiático tienen un gen (HLA-B*1502) que aumenta el riesgo de una reacción grave de la piel. La prueba lo comprueba."
+      },
+      {
+        "q": "¿Es un analgésico?",
+        "a": "No uno común. Alivia el dolor de los nervios de la neuralgia del trigémino, pero no ayuda con el dolor de cabeza ni con los dolores del cuerpo."
+      }
+    ]
+  },
+  "levetiracetam": {
+    "name": "Levetiracetam",
+    "what": "Un medicamento anticonvulsivo (antiepiléptico). Trata varios tipos de epilepsia.",
+    "take": [
+      "Tómelo dos veces al día, con unas 12 horas de diferencia.",
+      "Puede tomarlo con o sin comida. Tráguelo con agua.",
+      "No lo deje de golpe, porque pueden volver las convulsiones. Hable antes con su médico."
+    ],
+    "se": [
+      "Sueño y cansancio",
+      "Dolor de cabeza",
+      "Mareo",
+      "Irritabilidad, ánimo bajo o ansiedad",
+      "Menos apetito",
+      "Síntomas de resfriado (nariz que moquea, dolor de garganta)"
+    ],
+    "serious": [
+      "Pensamientos de hacerse daño: pida ayuda de inmediato",
+      "Agresividad, agitación, o ver u oír cosas que no existen",
+      "Una erupción extendida, ampollas o descamación de la piel",
+      "Convulsiones más frecuentes o más intensas"
+    ],
+    "avoid": [
+      "Ha tenido depresión, otros problemas de salud mental o pensamientos de suicidio: avise antes a su médico",
+      "Es alérgico al levetiracetam"
+    ],
+    "bf": "Pasa a la leche materna, pero a menudo se considera aceptable. Consulte a su médico y vigile si el bebé tiene sueño o come mal.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Interactúa con muchos medicamentos?",
+        "a": "Tiene pocas interacciones importantes en comparación con otros anticonvulsivos. Aun así, avise a su médico de todo lo que toma."
+      }
+    ]
+  }
+}

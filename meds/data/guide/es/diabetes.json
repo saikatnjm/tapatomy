@@ -1,0 +1,416 @@
+{
+  "metformin": {
+    "name": "Metformina",
+    "what": "Un medicamento para la diabetes (biguanida) que baja el azúcar en la sangre en la diabetes tipo 2. Ayuda al cuerpo a usar mejor su propia insulina y hace que el hígado libere menos azúcar.",
+    "take": [
+      "Tómela con una comida o justo después, para reducir el malestar de estómago.",
+      "Trague las tabletas de liberación prolongada enteras; no las triture ni las mastique.",
+      "Siga tomándola aunque se sienta bien; la diabetes a menudo no da síntomas.",
+      "Hable con su médico antes de dejarla."
+    ],
+    "se": [
+      "Náuseas o vómitos",
+      "Diarrea",
+      "Dolor de estómago",
+      "Pérdida del apetito",
+      "Sabor metálico en la boca"
+    ],
+    "serious": [
+      "Señales de acumulación de ácido en la sangre (acidosis láctica): vómitos intensos, dolor de estómago, calambres musculares, respiración rápida o profunda, sensación de mucha debilidad, frío o somnolencia",
+      "Alergia: hinchazón de la cara, los labios o la lengua, o dificultad para respirar"
+    ],
+    "avoid": [
+      "Enfermedad grave de los riñones, o una prueba de los riñones que va empeorando",
+      "Enfermedad del hígado o consumo excesivo de alcohol",
+      "Una infección grave, deshidratación intensa, shock o un infarto muy reciente",
+      "Cetoacidosis diabética (azúcar muy alto con cetonas)",
+      "Avise a su médico antes de cualquier escáner o radiografía con contraste inyectado en una vena"
+    ],
+    "bf": "Solo pasan pequeñas cantidades a la leche materna, y en general se considera aceptable durante la lactancia. Avise a su médico de que está dando el pecho.",
+    "ix": [
+      "Alcohol: aumenta el riesgo de acidosis láctica, sobre todo si bebe mucho o de golpe; evite beber en exceso.",
+      "Contraste de rayos X inyectado en una vena (contraste yodado): la metformina suele suspenderse antes y durante un corto tiempo después; siga las indicaciones de su médico."
+    ],
+    "missed": "Sáltese la dosis olvidada y tome la siguiente a la hora habitual con su comida. No tome nunca dos dosis a la vez.",
+    "store": null,
+    "faq": [
+      {
+        "q": "¿La metformina daña los riñones?",
+        "a": "No, no daña los riñones sanos. Los riñones la eliminan del cuerpo, por eso su médico controla los análisis de sangre de los riñones y puede bajar la dosis o suspenderla si se debilitan."
+      },
+      {
+        "q": "¿Puedo ayunar en Ramadán mientras la tomo?",
+        "a": "Muchas personas pueden. Por sí sola rara vez causa azúcar bajo. Hable con su médico antes de ayunar; el horario a menudo se pasa al iftar y al sehri. Interrumpa el ayuno si siente temblores, sudor o confusión."
+      }
+    ]
+  },
+  "gliclazide": {
+    "name": "Gliclazida",
+    "what": "Un medicamento para la diabetes (sulfonilurea) que baja el azúcar en la sangre en la diabetes tipo 2. Hace que el páncreas libere más insulina.",
+    "take": [
+      "Tómela con el desayuno, o con las comidas si la toma dos veces al día.",
+      "Coma siempre después de tomarla; saltarse la comida puede hacer que el azúcar baje demasiado.",
+      "Trague las tabletas de liberación modificada enteras; no las triture ni las mastique.",
+      "Lleve consigo azúcar, glucosa o caramelos por si le baja el azúcar."
+    ],
+    "se": [
+      "Azúcar bajo en la sangre (hipoglucemia): sudoración, temblores, hambre, latidos rápidos, mareo, confusión",
+      "Dolor de estómago o indigestión",
+      "Náuseas",
+      "Diarrea o estreñimiento"
+    ],
+    "serious": [
+      "Azúcar bajo que no mejora después de tomar azúcar, o somnolencia, convulsiones o desmayo: pida ayuda de urgencia",
+      "Piel u ojos amarillos, u orina oscura",
+      "Erupción intensa en la piel, ampollas o descamación de la piel",
+      "Alergia: hinchazón de la cara, los labios o la lengua, o dificultad para respirar"
+    ],
+    "avoid": [
+      "Diabetes tipo 1 o cetoacidosis diabética",
+      "Enfermedad grave de los riñones o del hígado",
+      "Alergia a las sulfonilureas o a los medicamentos con sulfamida (sulfa)",
+      "Deficiencia de G6PD (puede destruir glóbulos rojos)",
+      "Avise a su médico si es una persona mayor, si come de forma irregular o si bebe alcohol"
+    ],
+    "bf": "No se recomienda durante la lactancia, porque puede bajar el azúcar en la sangre del bebé. Consulte a su médico sobre otro medicamento.",
+    "ix": [
+      "Miconazol (tabletas antimicóticas o gel bucal): puede causar azúcar muy bajo; no los tome juntos.",
+      "Fluconazol: puede subir los niveles de gliclazida y causar azúcar bajo; su médico puede controlar su azúcar con más frecuencia.",
+      "Alcohol: aumenta el riesgo de azúcar bajo y puede ocultar sus señales.",
+      "Betabloqueantes (como el propranolol): pueden ocultar las señales de aviso del azúcar bajo."
+    ],
+    "missed": "Sáltese la dosis olvidada y tome la siguiente a la hora habitual con su comida. No tome nunca dos dosis a la vez, porque el azúcar puede bajar demasiado.",
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Qué debo hacer si me baja el azúcar?",
+        "a": "Tome azúcar de acción rápida de inmediato: 3 a 4 cucharaditas de azúcar en agua, o un vaso de jugo de frutas. Vuelva a medirse el azúcar después de 15 minutos; si sigue baja, tome azúcar otra vez. Cuando se sienta mejor, coma pan, galletas o su siguiente comida. El azúcar bajo causado por este medicamento puede volver en pocas horas, así que siga controlándose y avise a su médico. Si la persona está somnolienta o no puede tragar, no le dé nada por la boca y pida ayuda de urgencia."
+      },
+      {
+        "q": "¿Puedo ayunar en Ramadán mientras la tomo?",
+        "a": "Hable con su médico antes de ayunar. Este medicamento puede causar azúcar bajo durante el ayuno, por lo que a menudo hay que cambiar la dosis o el horario. Interrumpa el ayuno de inmediato si siente temblores, sudor o confusión."
+      }
+    ]
+  },
+  "glimepiride": {
+    "name": "Glimepirida",
+    "what": "Un medicamento para la diabetes (sulfonilurea) que baja el azúcar en la sangre en la diabetes tipo 2. Hace que el páncreas libere más insulina.",
+    "take": [
+      "Tómela una vez al día con el desayuno o con la primera comida principal.",
+      "Tráguela con agua; no se salte la comida después de tomarla.",
+      "Lleve consigo azúcar, glucosa o caramelos por si le baja el azúcar.",
+      "Hable con su médico antes de dejarla."
+    ],
+    "se": [
+      "Azúcar bajo en la sangre (hipoglucemia): sudoración, temblores, hambre, latidos rápidos, mareo, confusión",
+      "Náuseas, dolor de estómago o sensación de estómago lleno",
+      "Diarrea",
+      "Visión borrosa durante poco tiempo al empezar, mientras cambian los niveles de azúcar"
+    ],
+    "serious": [
+      "Azúcar bajo que no mejora después de tomar azúcar, o somnolencia, convulsiones o desmayo: pida ayuda de urgencia",
+      "Piel u ojos amarillos, u orina oscura",
+      "Moretones o hemorragias inusuales",
+      "Alergia: erupción con hinchazón de la cara, los labios o la lengua, o dificultad para respirar"
+    ],
+    "avoid": [
+      "Diabetes tipo 1 o cetoacidosis diabética",
+      "Enfermedad grave de los riñones o del hígado",
+      "Alergia a las sulfonilureas o a los medicamentos con sulfamida (sulfa)",
+      "Deficiencia de G6PD (puede destruir glóbulos rojos)",
+      "Avise a su médico si es una persona mayor, si come de forma irregular o si bebe alcohol"
+    ],
+    "bf": "No se recomienda durante la lactancia: puede pasar a la leche y bajar el azúcar en la sangre del bebé. Consulte a su médico sobre otro medicamento.",
+    "ix": [
+      "Miconazol (tabletas antimicóticas o gel bucal): puede subir los niveles de glimepirida y causar azúcar bajo; avise a su médico o farmacéutico antes de usarlo.",
+      "Fluconazol: puede subir los niveles de glimepirida y causar azúcar bajo.",
+      "Alcohol: aumenta el riesgo de azúcar bajo y puede ocultar sus señales.",
+      "Betabloqueantes (como el propranolol): pueden ocultar las señales de aviso del azúcar bajo."
+    ],
+    "missed": "Sáltese la dosis olvidada y tome la siguiente a la hora habitual con su comida. No tome nunca dos dosis a la vez, porque el azúcar puede bajar demasiado.",
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Qué debo hacer si me baja el azúcar?",
+        "a": "Tome azúcar de acción rápida de inmediato: 3 a 4 cucharaditas de azúcar en agua, o un vaso de jugo de frutas. Vuelva a medirse el azúcar después de 15 minutos; si sigue baja, tome azúcar otra vez. Cuando se sienta mejor, coma pan, galletas o su siguiente comida. El azúcar bajo causado por este medicamento puede volver en pocas horas, así que siga controlándose y avise a su médico. Si la persona está somnolienta o no puede tragar, no le dé nada por la boca y pida ayuda de urgencia."
+      },
+      {
+        "q": "¿Puedo ayunar en Ramadán mientras la tomo?",
+        "a": "Hable con su médico antes de ayunar. Este medicamento puede causar azúcar bajo durante el ayuno, por lo que a menudo hay que cambiar la dosis o el horario. Interrumpa el ayuno de inmediato si siente temblores, sudor o confusión."
+      }
+    ]
+  },
+  "sitagliptin": {
+    "name": "Sitagliptina",
+    "what": "Un medicamento para la diabetes (inhibidor de la DPP-4, una «gliptina») que baja el azúcar en la sangre en la diabetes tipo 2. Ayuda al cuerpo a liberar insulina después de las comidas.",
+    "take": [
+      "Tómela una vez al día, con o sin comida.",
+      "Tómela a la misma hora cada día.",
+      "A menudo se toma junto con metformina.",
+      "Hable con su médico antes de dejarla."
+    ],
+    "se": [
+      "Dolor de cabeza",
+      "Nariz tapada o que moquea y dolor de garganta",
+      "Azúcar bajo cuando se toma con una sulfonilurea (como la gliclazida) o con insulina"
+    ],
+    "serious": [
+      "Dolor de estómago intenso que no se va, puede extenderse a la espalda, con o sin vómitos (posible pancreatitis)",
+      "Alergia: hinchazón de la cara, los labios o la lengua, erupción o dificultad para respirar",
+      "Ampollas o descamación de la piel"
+    ],
+    "avoid": [
+      "Diabetes tipo 1 o cetoacidosis diabética",
+      "Inflamación del páncreas (pancreatitis) en el pasado",
+      "Avise a su médico si tiene una enfermedad de los riñones; puede ser necesario cambiar la dosis",
+      "Avise a su médico si tiene cálculos en la vesícula o si bebe mucho alcohol"
+    ],
+    "bf": "No hay información sobre su uso durante la lactancia, por lo que normalmente no se recomienda. Consulte a su médico.",
+    "ix": [
+      "Sulfonilureas (como la gliclazida o la glimepirida) o insulina: más riesgo de azúcar bajo; el médico puede bajar su dosis."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Causa azúcar bajo?",
+        "a": "Sola o con metformina, el azúcar bajo es poco frecuente. El riesgo aumenta cuando se toma con gliclazida, glimepirida o insulina."
+      },
+      {
+        "q": "¿Puedo ayunar en Ramadán mientras la tomo?",
+        "a": "Tiene un riesgo bajo de causar azúcar bajo, por lo que muchas personas pueden ayunar. Aun así, hable con su médico antes de ayunar, sobre todo si toma otros medicamentos para la diabetes. Interrumpa el ayuno si siente temblores, sudor o confusión."
+      }
+    ]
+  },
+  "vildagliptin": {
+    "name": "Vildagliptina",
+    "what": "Un medicamento para la diabetes (inhibidor de la DPP-4, una «gliptina») que baja el azúcar en la sangre en la diabetes tipo 2. Ayuda al cuerpo a liberar insulina después de las comidas.",
+    "take": [
+      "Tómela por la mañana y por la noche, con o sin comida.",
+      "A menudo se toma junto con metformina.",
+      "Su médico controlará los análisis de sangre del hígado, sobre todo durante el primer año.",
+      "Hable con su médico antes de dejarla."
+    ],
+    "se": [
+      "Mareo",
+      "Dolor de cabeza",
+      "Temblores",
+      "Náuseas",
+      "Azúcar bajo cuando se toma con una sulfonilurea (como la gliclazida) o con insulina"
+    ],
+    "serious": [
+      "Piel u ojos amarillos, orina oscura, o náuseas con cansancio inusual (posible problema del hígado)",
+      "Dolor de estómago intenso que no se va, puede extenderse a la espalda (posible pancreatitis)",
+      "Alergia: hinchazón de la cara, los labios o la lengua, o dificultad para respirar",
+      "Ampollas o descamación de la piel"
+    ],
+    "avoid": [
+      "Enfermedad del hígado, o pruebas del hígado elevadas en el pasado",
+      "Diabetes tipo 1 o cetoacidosis diabética",
+      "Inflamación del páncreas (pancreatitis) en el pasado",
+      "Insuficiencia cardíaca grave"
+    ],
+    "bf": "No se sabe si pasa a la leche materna, por lo que no se recomienda durante la lactancia. Consulte a su médico.",
+    "ix": [
+      "Sulfonilureas (como la gliclazida o la glimepirida) o insulina: más riesgo de azúcar bajo; el médico puede bajar su dosis.",
+      "Inhibidores de la ECA (como el ramipril): en raras ocasiones puede ser un poco más probable la hinchazón de la cara o de los labios (angioedema); pida ayuda médica si ocurre."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Causa azúcar bajo?",
+        "a": "Sola o con metformina, el azúcar bajo es poco frecuente. El riesgo aumenta cuando se toma con gliclazida, glimepirida o insulina."
+      },
+      {
+        "q": "¿Puedo ayunar en Ramadán mientras la tomo?",
+        "a": "Tiene un riesgo bajo de causar azúcar bajo, por lo que muchas personas pueden ayunar. Hable con su médico antes de ayunar; las dosis suelen tomarse en el iftar y en el sehri. Interrumpa el ayuno si siente temblores, sudor o confusión."
+      }
+    ]
+  },
+  "linagliptin": {
+    "name": "Linagliptina",
+    "what": "Un medicamento para la diabetes (inhibidor de la DPP-4, una «gliptina») que baja el azúcar en la sangre en la diabetes tipo 2. Ayuda al cuerpo a liberar insulina después de las comidas.",
+    "take": [
+      "Tómela una vez al día, con o sin comida.",
+      "Tómela a la misma hora cada día.",
+      "A menudo se toma junto con metformina.",
+      "Hable con su médico antes de dejarla."
+    ],
+    "se": [
+      "Azúcar bajo cuando se toma con una sulfonilurea (como la gliclazida) o con insulina",
+      "Nariz tapada o que moquea y dolor de garganta",
+      "Tos"
+    ],
+    "serious": [
+      "Dolor de estómago intenso que no se va, puede extenderse a la espalda (posible pancreatitis)",
+      "Alergia: hinchazón de la cara, los labios o la lengua, o dificultad para respirar",
+      "Ampollas o descamación de la piel"
+    ],
+    "avoid": [
+      "Diabetes tipo 1 o cetoacidosis diabética",
+      "Inflamación del páncreas (pancreatitis) en el pasado",
+      "Avise a su médico si tiene cálculos en la vesícula o si bebe mucho alcohol"
+    ],
+    "bf": "No se sabe si es segura para un bebé que toma el pecho, por lo que normalmente no se recomienda. Consulte a su médico.",
+    "ix": [
+      "Sulfonilureas (como la gliclazida o la glimepirida) o insulina: más riesgo de azúcar bajo; el médico puede bajar su dosis.",
+      "Rifampicina (medicamento para la tuberculosis): puede hacer que la linagliptina actúe peor."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Puedo tomarla si tengo una enfermedad de los riñones?",
+        "a": "Sí, normalmente. A diferencia de la mayoría de las gliptinas, su dosis no necesita cambiar si los riñones están débiles. Su médico igualmente controlará sus análisis de los riñones."
+      },
+      {
+        "q": "¿Puedo ayunar en Ramadán mientras la tomo?",
+        "a": "Tiene un riesgo bajo de causar azúcar bajo, por lo que muchas personas pueden ayunar. Aun así, hable con su médico antes de ayunar, sobre todo si toma otros medicamentos para la diabetes. Interrumpa el ayuno si siente temblores, sudor o confusión."
+      }
+    ]
+  },
+  "empagliflozin": {
+    "name": "Empagliflozina",
+    "what": "Un medicamento para la diabetes tipo 2 (inhibidor de la SGLT2, una «gliflozina») que elimina el exceso de azúcar por la orina. También se usa para la insuficiencia cardíaca y la enfermedad crónica de los riñones, incluso sin diabetes.",
+    "take": [
+      "Tómela una vez al día, normalmente por la mañana, con o sin comida.",
+      "Beba suficiente agua a lo largo del día, sobre todo si hace calor.",
+      "Lave y seque la zona genital todos los días para ayudar a prevenir infecciones.",
+      "Hable con su médico antes de dejarla."
+    ],
+    "se": [
+      "Orinar más de lo habitual y sentir sed",
+      "Candidiasis (infección por hongos) de los genitales: picazón, molestia o flujo",
+      "Infección de orina: ardor o dolor al orinar",
+      "Picazón",
+      "Azúcar bajo cuando se toma con una sulfonilurea (como la gliclazida) o con insulina"
+    ],
+    "serious": [
+      "Señales de cetoacidosis, aunque su azúcar no esté muy alto: náuseas o vómitos, dolor de estómago, mucha sed, respiración rápida y profunda, confusión, somnolencia inusual, aliento con olor dulce",
+      "Dolor, enrojecimiento o hinchazón de los genitales o de la zona que hay detrás, con fiebre (una infección rara y grave)",
+      "Fiebre con dolor de espalda o de costado y dolor al orinar (infección de los riñones)",
+      "Mareo o desmayo por deshidratación",
+      "Alergia: hinchazón de la cara, los labios o la lengua, o dificultad para respirar"
+    ],
+    "avoid": [
+      "Diabetes tipo 1",
+      "Cetoacidosis diabética en el pasado",
+      "Avise a su médico si tiene infecciones de orina o genitales con frecuencia",
+      "Avise a su médico si es una persona mayor, tiene la presión baja o bebe mucho alcohol",
+      "Avise a su médico si sigue una dieta muy baja en carbohidratos"
+    ],
+    "bf": "No se sabe si pasa a la leche materna, por lo que no se recomienda durante la lactancia. Consulte a su médico.",
+    "ix": [
+      "Diuréticos (como la furosemida): más riesgo de deshidratación y de presión baja.",
+      "Sulfonilureas (como la gliclazida) o insulina: más riesgo de azúcar bajo; el médico puede bajar su dosis."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Por qué mi análisis de orina muestra azúcar?",
+        "a": "Es lo esperado. El medicamento actúa eliminando azúcar por la orina. Las pruebas de azúcar en la orina no sirven para controlar su diabetes; use análisis de sangre."
+      },
+      {
+        "q": "¿Puedo ayunar en Ramadán mientras la tomo?",
+        "a": "Hable con su médico antes de ayunar. Ayunar con este medicamento puede causar deshidratación, así que beba mucha agua entre el iftar y el sehri. Interrumpa el ayuno si se siente mareado, con mucha sed, con temblores o mal."
+      }
+    ]
+  },
+  "dapagliflozin": {
+    "name": "Dapagliflozina",
+    "what": "Un medicamento para la diabetes tipo 2 (inhibidor de la SGLT2, una «gliflozina») que elimina el exceso de azúcar por la orina. También se usa para la insuficiencia cardíaca y la enfermedad crónica de los riñones, incluso sin diabetes.",
+    "take": [
+      "Tómela una vez al día a la misma hora, con o sin comida.",
+      "Trague la tableta entera con agua.",
+      "Beba suficiente agua a lo largo del día, sobre todo si hace calor.",
+      "Lave y seque la zona genital todos los días para ayudar a prevenir infecciones."
+    ],
+    "se": [
+      "Orinar más de lo habitual",
+      "Candidiasis (infección por hongos) de los genitales: picazón, molestia o flujo",
+      "Infección de orina: ardor o dolor al orinar",
+      "Dolor de espalda",
+      "Mareo",
+      "Azúcar bajo cuando se toma con una sulfonilurea (como la gliclazida) o con insulina"
+    ],
+    "serious": [
+      "Señales de cetoacidosis, aunque su azúcar no esté muy alto: náuseas o vómitos, dolor de estómago, mucha sed, respiración rápida y profunda, confusión, somnolencia inusual, aliento con olor dulce",
+      "Dolor, enrojecimiento o hinchazón de los genitales o de la zona que hay detrás, con fiebre (una infección rara y grave)",
+      "Fiebre con dolor de espalda o de costado y dolor al orinar (infección de los riñones)",
+      "Mareo o desmayo por deshidratación",
+      "Alergia: hinchazón de la cara, los labios o la lengua, o dificultad para respirar"
+    ],
+    "avoid": [
+      "Diabetes tipo 1",
+      "Cetoacidosis diabética en el pasado",
+      "Avise a su médico si tiene infecciones de orina o genitales con frecuencia",
+      "Avise a su médico si es una persona mayor, tiene la presión baja o bebe mucho alcohol",
+      "Avise a su médico si sigue una dieta muy baja en carbohidratos"
+    ],
+    "bf": "No se sabe si pasa a la leche materna, por lo que no se recomienda durante la lactancia. Consulte a su médico.",
+    "ix": [
+      "Diuréticos (como la furosemida): más riesgo de deshidratación y de presión baja.",
+      "Sulfonilureas (como la gliclazida) o insulina: más riesgo de azúcar bajo; el médico puede bajar su dosis."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Por qué mi análisis de orina muestra azúcar?",
+        "a": "Es lo esperado. El medicamento actúa eliminando azúcar por la orina. Las pruebas de azúcar en la orina no sirven para controlar su diabetes; use análisis de sangre."
+      },
+      {
+        "q": "¿Puedo ayunar en Ramadán mientras la tomo?",
+        "a": "Hable con su médico antes de ayunar. Ayunar con este medicamento puede causar deshidratación, así que beba mucha agua entre el iftar y el sehri. Interrumpa el ayuno si se siente mareado, con mucha sed, con temblores o mal."
+      }
+    ]
+  },
+  "levothyroxine": {
+    "name": "Levotiroxina",
+    "what": "Una tableta de hormona tiroidea. Reemplaza la hormona que su cuerpo no produce en cantidad suficiente cuando la tiroides está poco activa (hipotiroidismo).",
+    "take": [
+      "Tómela una vez al día con el estómago vacío, con un vaso de agua, antes del desayuno.",
+      "Tómela a la misma hora todos los días.",
+      "Tarda unas semanas en notarse la mejoría; los análisis de sangre periódicos controlan la dosis.",
+      "Normalmente se necesita de por vida; hable con su médico antes de dejarla."
+    ],
+    "se": [
+      "Pocos efectos secundarios cuando la dosis es correcta",
+      "Señales de que la dosis puede ser demasiado alta: latidos rápidos o fuertes, temblores, sudoración, sensación de calor",
+      "Diarrea, pérdida de peso o dificultad para dormir (la dosis puede ser demasiado alta)",
+      "Dolor de cabeza o sensación de inquietud",
+      "Señales de que la dosis puede ser demasiado baja: cansancio, sensación de frío, estreñimiento, aumento de peso"
+    ],
+    "serious": [
+      "Dolor de pecho (angina)",
+      "Latidos muy rápidos o irregulares",
+      "Alergia: hinchazón de la cara, los labios o la lengua, erupción o dificultad para respirar"
+    ],
+    "avoid": [
+      "Tiroides hiperactiva (hipertiroidismo) sin tratar",
+      "Glándulas suprarrenales débiles (insuficiencia suprarrenal) sin tratar",
+      "Un infarto reciente o inflamación del corazón",
+      "Avise a su médico si tiene una enfermedad del corazón, la presión alta o diabetes"
+    ],
+    "bf": "Es segura durante la lactancia. Reemplaza una hormona que el cuerpo produce normalmente; siga tomándola.",
+    "ix": [
+      "Warfarina: su efecto anticoagulante puede aumentar; puede necesitar más análisis de sangre del INR.",
+      "Medicamentos para la diabetes: el azúcar en la sangre puede cambiar cuando se empieza o se cambia la levotiroxina; controle su azúcar.",
+      "Carbamazepina (medicamento para la epilepsia): puede hacer que la levotiroxina actúe peor; puede ser necesario subir la dosis."
+    ],
+    "missed": null,
+    "store": "Por debajo de 25 °C, en su envase original, protegida de la luz y de la humedad, fuera del alcance de los niños; no la use después de la fecha de caducidad.",
+    "faq": [
+      {
+        "q": "¿Puedo tomarla con té o café?",
+        "a": "No. Tómela solo con agua. Espere de 30 a 60 minutos antes del té, el café, la leche o el desayuno, porque reducen la cantidad que se absorbe."
+      },
+      {
+        "q": "¿La necesitaré de por vida?",
+        "a": "Normalmente sí, si su tiroides está poco activa. La dosis puede cambiar con el tiempo, así que siga haciéndose los análisis de sangre de la tiroides (TSH)."
+      }
+    ]
+  }
+}

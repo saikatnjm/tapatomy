@@ -1,0 +1,966 @@
+{
+  "amoxicillin": {
+    "name": "Amoxicillin",
+    "what": "A penicillin antibiotic. It treats bacterial infections of the chest, throat, ear, urine and teeth.",
+    "take": [
+      "Take it with or without food.",
+      "Spread the doses evenly through the day.",
+      "Finish the whole course, even if you feel better. Use it only on a prescription; never share leftovers."
+    ],
+    "se": [
+      "Diarrhoea",
+      "Feeling sick (nausea)",
+      "Itchy skin rash"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergic reaction)",
+      "Severe watery or bloody diarrhoea with stomach cramps, even weeks after the course",
+      "A widespread rash with blisters, peeling skin or sores in the mouth or eyes"
+    ],
+    "avoid": [
+      "You have ever had a reaction to a cephalosporin antibiotic: tell your doctor first",
+      "You have glandular fever (infectious mononucleosis): a rash is likely; tell your doctor first",
+      "You have kidney problems: tell your doctor first"
+    ],
+    "bf": "Small amounts pass into breast milk. It is generally thought safe. Watch the baby for diarrhoea, thrush or a rash.",
+    "ix": [
+      "Methotrexate: its level can rise and cause harm; tell your doctor",
+      "Warfarin: its effect can change; you may need extra blood (INR) checks"
+    ],
+    "missed": null,
+    "store": "Tablets and capsules: below 30 °C, dry, away from sunlight, out of reach of children. Mixed syrup: follow the label on where to keep it and when to throw it away.",
+    "faq": [
+      {
+        "q": "Why not buy antibiotics without a prescription?",
+        "a": "Antibiotics taken when they are not needed, or not as prescribed, help germs become resistant (antibiotic resistance). Resistant infections are a growing problem in Bangladesh, as in the rest of the world. The medicine may then fail when you really need it."
+      },
+      {
+        "q": "Will it cure a cold or viral fever?",
+        "a": "No. Colds, flu and most fevers are caused by viruses. Antibiotics do not work on viruses."
+      }
+    ],
+    "rel": [
+      "co-amoxiclav",
+      "cephradine",
+      "azithromycin",
+      "flucloxacillin"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc",
+      "lactmed"
+    ]
+  },
+  "co-amoxiclav": {
+    "name": "Amoxicillin + Clavulanic Acid",
+    "what": "Amoxicillin plus clavulanic acid, which stops some germs from breaking amoxicillin down. It treats chest, sinus, ear, urine, skin and tooth infections.",
+    "take": [
+      "Take it at the start of a meal. This eases stomach upset.",
+      "Swallow the tablet with water.",
+      "Finish the whole course, even if you feel better. Use it only on a prescription; never share leftovers."
+    ],
+    "se": [
+      "Diarrhoea",
+      "Feeling sick (nausea) or vomiting",
+      "Thrush in the mouth or vagina",
+      "Itchy skin rash"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergic reaction)",
+      "Yellow skin or eyes, dark urine or pale stools (liver problem), even weeks after the course",
+      "Severe watery or bloody diarrhoea with stomach cramps, even weeks after the course",
+      "A widespread rash with blisters, peeling skin or sores in the mouth or eyes"
+    ],
+    "avoid": [
+      "You ever had yellow skin (jaundice) or liver problems with this medicine or amoxicillin: do not take it",
+      "You have ever had a reaction to a cephalosporin antibiotic: tell your doctor first",
+      "You have glandular fever (infectious mononucleosis): tell your doctor first",
+      "You have kidney or liver disease: tell your doctor first"
+    ],
+    "bf": "Small amounts pass into breast milk. It is generally thought safe. Watch the baby for diarrhoea, thrush or a rash.",
+    "ix": [
+      "Methotrexate: its level can rise and cause harm; tell your doctor",
+      "Warfarin: its effect can change; you may need extra blood (INR) checks"
+    ],
+    "missed": null,
+    "store": "Tablets: below 30 °C, dry, in the original pack (moisture spoils them), out of reach of children. Mixed syrup: keep in the fridge and throw away after 7 days.",
+    "faq": [
+      {
+        "q": "Why not buy antibiotics without a prescription?",
+        "a": "Antibiotics taken when they are not needed, or not as prescribed, help germs become resistant (antibiotic resistance). Resistant infections are a growing problem in Bangladesh, as in the rest of the world. The medicine may then fail when you really need it."
+      },
+      {
+        "q": "Is it the same as amoxicillin?",
+        "a": "It contains amoxicillin plus clavulanic acid. This works against more germs, but it causes diarrhoea more often."
+      }
+    ],
+    "rel": [
+      "amoxicillin",
+      "cefuroxime",
+      "cefixime",
+      "azithromycin"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc",
+      "lactmed"
+    ]
+  },
+  "flucloxacillin": {
+    "name": "Flucloxacillin",
+    "what": "A penicillin antibiotic. It treats skin and soft tissue infections, such as boils, cellulitis and infected wounds.",
+    "take": [
+      "Take it on an empty stomach: at least 30 to 60 minutes before food, or 2 hours after.",
+      "Swallow it with a full glass of water.",
+      "Finish the whole course, even if you feel better. Use it only on a prescription; never share leftovers."
+    ],
+    "se": [
+      "Diarrhoea",
+      "Feeling sick (nausea)",
+      "Indigestion",
+      "Itchy skin rash"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergic reaction)",
+      "Yellow skin or eyes, dark urine or pale stools (liver problem). This can start up to 2 months after the course.",
+      "Severe watery or bloody diarrhoea with stomach cramps, even weeks after the course",
+      "A widespread rash with blisters, peeling skin or sores in the mouth or eyes"
+    ],
+    "avoid": [
+      "You ever had yellow skin (jaundice) or liver problems with flucloxacillin: do not take it",
+      "You have liver disease: tell your doctor first",
+      "You are over 50 or need a long course: the liver risk is higher; tell your doctor",
+      "You have kidney problems: tell your doctor first"
+    ],
+    "bf": "Small amounts pass into breast milk. It is generally thought safe. Watch the baby for diarrhoea, thrush or a rash.",
+    "ix": [
+      "Paracetamol taken regularly: rarely, acid can build up in the blood (high anion gap metabolic acidosis). The risk is mainly with severe kidney disease, severe infection (sepsis) or poor nutrition, and with full paracetamol doses for many days; tell your doctor",
+      "Methotrexate: its level can rise and cause harm; tell your doctor"
+    ],
+    "missed": null,
+    "store": "Tablets and capsules: below 30 °C, dry, away from sunlight, out of reach of children. Mixed syrup: follow the label on where to keep it and when to throw it away.",
+    "faq": [
+      {
+        "q": "Why not buy antibiotics without a prescription?",
+        "a": "Antibiotics taken when they are not needed, or not as prescribed, help germs become resistant (antibiotic resistance). Resistant infections are a growing problem in Bangladesh, as in the rest of the world. The medicine may then fail when you really need it."
+      }
+    ],
+    "rel": [
+      "amoxicillin",
+      "co-amoxiclav",
+      "cephradine"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc",
+      "lactmed"
+    ]
+  },
+  "cephradine": {
+    "name": "Cephradine",
+    "what": "A cephalosporin antibiotic. It treats chest, urine and skin infections.",
+    "take": [
+      "Take it with or without food.",
+      "Spread the doses evenly through the day.",
+      "Finish the whole course, even if you feel better. Use it only on a prescription; never share leftovers."
+    ],
+    "se": [
+      "Feeling sick (nausea)",
+      "Diarrhoea",
+      "Stomach upset",
+      "Skin rash",
+      "Thrush in the mouth or vagina"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergic reaction)",
+      "Severe watery or bloody diarrhoea with stomach cramps, even weeks after the course",
+      "A widespread rash with blisters, peeling skin or sores in the mouth or eyes"
+    ],
+    "avoid": [
+      "You are allergic to any cephalosporin antibiotic: do not take it",
+      "You have kidney problems: tell your doctor first",
+      "You have had bowel inflammation (colitis): tell your doctor first"
+    ],
+    "bf": "Small amounts pass into breast milk. Cephalosporins are generally thought safe. Watch the baby for diarrhoea or thrush, and ask your doctor.",
+    "ix": [],
+    "missed": null,
+    "store": "Tablets and capsules: below 30 °C, dry, away from sunlight, out of reach of children. Mixed syrup: follow the label on where to keep it and when to throw it away.",
+    "faq": [
+      {
+        "q": "Why not buy antibiotics without a prescription?",
+        "a": "Antibiotics taken when they are not needed, or not as prescribed, help germs become resistant (antibiotic resistance). Resistant infections are a growing problem in Bangladesh, as in the rest of the world. The medicine may then fail when you really need it."
+      }
+    ],
+    "rel": [
+      "cefuroxime",
+      "cefixime",
+      "amoxicillin",
+      "flucloxacillin"
+    ],
+    "src": [
+      "smpc",
+      "fda",
+      "lactmed"
+    ]
+  },
+  "cefuroxime": {
+    "name": "Cefuroxime",
+    "what": "A cephalosporin antibiotic. It treats chest, sinus, ear, urine and skin infections.",
+    "take": [
+      "Take it with food; food helps the body absorb it.",
+      "Swallow the tablet whole. Crushed tablets taste very bitter.",
+      "Finish the whole course, even if you feel better. Use it only on a prescription; never share leftovers."
+    ],
+    "se": [
+      "Diarrhoea",
+      "Feeling sick (nausea)",
+      "Headache",
+      "Dizziness",
+      "Thrush in the mouth or vagina"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergic reaction)",
+      "Severe watery or bloody diarrhoea with stomach cramps, even weeks after the course",
+      "A widespread rash with blisters, peeling skin or sores in the mouth or eyes"
+    ],
+    "avoid": [
+      "You are allergic to any cephalosporin antibiotic: do not take it",
+      "You have kidney problems: tell your doctor first",
+      "You have had bowel inflammation (colitis): tell your doctor first"
+    ],
+    "bf": "Small amounts pass into breast milk. It is generally thought safe. Watch the baby for diarrhoea or thrush.",
+    "ix": [],
+    "missed": null,
+    "store": "Tablets and capsules: below 30 °C, dry, away from sunlight, out of reach of children. Mixed syrup: follow the label on where to keep it and when to throw it away.",
+    "faq": [
+      {
+        "q": "Why not buy antibiotics without a prescription?",
+        "a": "Antibiotics taken when they are not needed, or not as prescribed, help germs become resistant (antibiotic resistance). Resistant infections are a growing problem in Bangladesh, as in the rest of the world. The medicine may then fail when you really need it."
+      }
+    ],
+    "rel": [
+      "cefixime",
+      "co-amoxiclav",
+      "cephradine",
+      "amoxicillin"
+    ],
+    "src": [
+      "bnf",
+      "smpc",
+      "lactmed"
+    ]
+  },
+  "cefixime": {
+    "name": "Cefixime",
+    "what": "A cephalosporin antibiotic. It treats urine infections, typhoid fever and some chest infections.",
+    "take": [
+      "Take it with or without food.",
+      "Take it at the same time(s) each day.",
+      "Finish the whole course, even if you feel better. Use it only on a prescription; never share leftovers."
+    ],
+    "se": [
+      "Diarrhoea or loose stools",
+      "Stomach pain",
+      "Feeling sick (nausea)",
+      "Indigestion or wind"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergic reaction)",
+      "Severe watery or bloody diarrhoea with stomach cramps, even weeks after the course",
+      "A widespread rash with blisters, peeling skin or sores in the mouth or eyes"
+    ],
+    "avoid": [
+      "You are allergic to any cephalosporin antibiotic: do not take it",
+      "You have kidney problems: tell your doctor first",
+      "You have had bowel inflammation (colitis): tell your doctor first"
+    ],
+    "bf": "There is little information on cefixime in breast milk. Cephalosporins are generally thought acceptable while breastfeeding. Ask your doctor, and watch the baby for diarrhoea or thrush.",
+    "ix": [
+      "Warfarin: its effect can change; you may need extra blood (INR) checks"
+    ],
+    "missed": null,
+    "store": "Tablets and capsules: below 30 °C, dry, away from sunlight, out of reach of children. Mixed syrup: follow the label on where to keep it and when to throw it away.",
+    "faq": [
+      {
+        "q": "Why not buy antibiotics without a prescription?",
+        "a": "Antibiotics taken when they are not needed, or not as prescribed, help germs become resistant (antibiotic resistance). Resistant infections are a growing problem in Bangladesh, as in the rest of the world. The medicine may then fail when you really need it."
+      },
+      {
+        "q": "Is it used for typhoid?",
+        "a": "Yes, doctors often use it for typhoid. Take the full course. Typhoid can come back if you stop early."
+      }
+    ],
+    "rel": [
+      "cefuroxime",
+      "azithromycin",
+      "ciprofloxacin",
+      "co-amoxiclav"
+    ],
+    "src": [
+      "fda",
+      "who",
+      "dghs",
+      "lactmed"
+    ]
+  },
+  "azithromycin": {
+    "name": "Azithromycin",
+    "what": "A macrolide antibiotic. It treats chest, airway and throat infections.",
+    "take": [
+      "Tablets can be taken with or without food. Capsules: 1 hour before or 2 hours after food.",
+      "Take it at the same time each day.",
+      "Keep antacids 2 hours apart from it.",
+      "It keeps working after the last dose, but take every dose prescribed. Use it only on a prescription."
+    ],
+    "se": [
+      "Diarrhoea",
+      "Feeling sick (nausea) or vomiting",
+      "Stomach pain",
+      "Headache"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergic reaction)",
+      "A fast or irregular heartbeat, or fainting",
+      "Severe watery or bloody diarrhoea with stomach cramps, even weeks after the course",
+      "Yellow skin or eyes, dark urine or pale stools (liver problem)",
+      "A widespread rash with blisters, peeling skin or sores in the mouth or eyes"
+    ],
+    "avoid": [
+      "You are allergic to azithromycin, erythromycin or another macrolide: do not take it",
+      "You have low potassium or magnesium in the blood: tell your doctor first",
+      "You have myasthenia gravis (muscle weakness disease): it can get worse; tell your doctor"
+    ],
+    "bf": "Small amounts pass into breast milk, and it is often used. Watch the baby for diarrhoea or vomiting, and tell your doctor.",
+    "ix": [
+      "Other medicines that affect heart rhythm (some antipsychotics, heart rhythm medicines, other antibiotics): higher risk of an irregular heartbeat",
+      "Digoxin: its level can rise; tell your doctor",
+      "Warfarin: its effect can change; you may need extra blood (INR) checks"
+    ],
+    "missed": null,
+    "store": "Tablets and capsules: below 30 °C, dry, away from sunlight, out of reach of children. Mixed syrup: follow the label on where to keep it and when to throw it away.",
+    "faq": [
+      {
+        "q": "Why not buy antibiotics without a prescription?",
+        "a": "Antibiotics taken when they are not needed, or not as prescribed, help germs become resistant (antibiotic resistance). Resistant infections are a growing problem in Bangladesh, as in the rest of the world. The medicine may then fail when you really need it."
+      },
+      {
+        "q": "Why is the course only a few days?",
+        "a": "Azithromycin stays in the body for a long time. It keeps working for some days after the last tablet."
+      }
+    ],
+    "rel": [
+      "clarithromycin",
+      "amoxicillin",
+      "doxycycline",
+      "cefixime"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc",
+      "lactmed"
+    ]
+  },
+  "clarithromycin": {
+    "name": "Clarithromycin",
+    "what": "A macrolide antibiotic. It treats chest and skin infections, and H. pylori stomach infection along with other medicines.",
+    "take": [
+      "Take it with or without food.",
+      "Take the doses about 12 hours apart.",
+      "Swallow slow-release tablets whole, with food.",
+      "Finish the whole course, even if you feel better. Use it only on a prescription; never share leftovers."
+    ],
+    "se": [
+      "Changed or bitter taste",
+      "Feeling sick (nausea)",
+      "Diarrhoea",
+      "Stomach pain or indigestion",
+      "Headache",
+      "Trouble sleeping"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergic reaction)",
+      "A fast or irregular heartbeat, or fainting",
+      "Severe watery or bloody diarrhoea with stomach cramps, even weeks after the course",
+      "Yellow skin or eyes, dark urine or pale stools (liver problem)",
+      "A widespread rash with blisters, peeling skin or sores in the mouth or eyes"
+    ],
+    "avoid": [
+      "You are allergic to clarithromycin, erythromycin or another macrolide: do not take it",
+      "You have low potassium or magnesium in the blood: do not take it until your doctor has treated this",
+      "You have both severe liver and kidney disease: do not take it",
+      "You have myasthenia gravis (muscle weakness disease): tell your doctor first"
+    ],
+    "bf": "Small amounts pass into breast milk. It is sometimes used, but ask your doctor first. Watch the baby for diarrhoea.",
+    "ix": [
+      "Simvastatin or lovastatin: do not take together (muscle damage); atorvastatin may need to be paused or lowered",
+      "Colchicine: do not take together; its level can rise to a dangerous amount",
+      "Domperidone: do not take together. Other medicines that affect heart rhythm (some antipsychotics, heart rhythm medicines, other antibiotics): higher risk of an irregular heartbeat",
+      "Warfarin: higher risk of bleeding; you may need extra INR checks"
+    ],
+    "missed": null,
+    "store": "Tablets and capsules: below 30 °C, dry, away from sunlight, out of reach of children. Mixed syrup: follow the label on where to keep it and when to throw it away.",
+    "faq": [
+      {
+        "q": "Why not buy antibiotics without a prescription?",
+        "a": "Antibiotics taken when they are not needed, or not as prescribed, help germs become resistant (antibiotic resistance). Resistant infections are a growing problem in Bangladesh, as in the rest of the world. The medicine may then fail when you really need it."
+      },
+      {
+        "q": "Is it used for H. pylori?",
+        "a": "Yes. It is used together with another antibiotic and a stomach acid medicine (such as omeprazole)."
+      }
+    ],
+    "rel": [
+      "azithromycin",
+      "amoxicillin",
+      "omeprazole"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc",
+      "lactmed"
+    ]
+  },
+  "ciprofloxacin": {
+    "name": "Ciprofloxacin",
+    "what": "A fluoroquinolone antibiotic. It treats urine infections, some severe bacterial gut infections and some chest infections.",
+    "take": [
+      "Take it with or without food, but not with milk or yogurt alone.",
+      "Take it at least 2 hours before, or 4 hours after, antacids, iron, calcium or zinc.",
+      "Drink plenty of water.",
+      "Finish the whole course, even if you feel better. Use it only on a prescription; never share leftovers."
+    ],
+    "se": [
+      "Feeling sick (nausea)",
+      "Diarrhoea",
+      "Headache",
+      "Dizziness",
+      "Trouble sleeping"
+    ],
+    "serious": [
+      "Pain, swelling or sudden snapping in a tendon, often the heel",
+      "Numbness, tingling, burning pain or weakness in the hands or feet",
+      "Sudden severe pain in the chest, back or belly",
+      "Confusion, strong mood changes or thoughts of self-harm",
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergic reaction)"
+    ],
+    "avoid": [
+      "You ever had tendon problems with a quinolone antibiotic: do not take it",
+      "You have epilepsy or have had fits: tell your doctor first",
+      "You have myasthenia gravis (muscle weakness disease): tell your doctor first",
+      "You have an enlarged main artery (aortic aneurysm): tell your doctor first",
+      "You are over 60 or take steroid medicines: the tendon risk is higher"
+    ],
+    "bf": "Small amounts pass into breast milk. Some guides advise avoiding it. Ask your doctor; another antibiotic may be chosen.",
+    "ix": [
+      "Tizanidine: do not take together (very low blood pressure, drowsiness)",
+      "Theophylline: its level can rise and cause fits; tell your doctor",
+      "Steroids such as prednisolone: higher risk of tendon damage",
+      "Warfarin: its effect can change; you may need extra blood (INR) checks",
+      "Other medicines that affect heart rhythm (some antipsychotics, heart rhythm medicines, other antibiotics): higher risk of an irregular heartbeat"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Why not buy antibiotics without a prescription?",
+        "a": "Antibiotics taken when they are not needed, or not as prescribed, help germs become resistant (antibiotic resistance). Resistant infections are a growing problem in Bangladesh, as in the rest of the world. The medicine may then fail when you really need it."
+      },
+      {
+        "q": "Should I take it for every loose motion?",
+        "a": "No. Most diarrhoea gets better with ORS and fluids. Ciprofloxacin is only for some severe bacterial gut infections, when a doctor decides."
+      }
+    ],
+    "rel": [
+      "levofloxacin",
+      "nitrofurantoin",
+      "cefixime",
+      "azithromycin"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc",
+      "lactmed"
+    ]
+  },
+  "levofloxacin": {
+    "name": "Levofloxacin",
+    "what": "A fluoroquinolone antibiotic. It treats chest infections, pneumonia, sinusitis and urine infections.",
+    "take": [
+      "Take it with or without food, at the same time each day.",
+      "Leave at least 2 hours between it and antacids, iron, calcium or zinc.",
+      "Swallow the tablet with a glass of water.",
+      "Finish the whole course, even if you feel better. Use it only on a prescription; never share leftovers."
+    ],
+    "se": [
+      "Feeling sick (nausea)",
+      "Diarrhoea",
+      "Headache",
+      "Dizziness",
+      "Trouble sleeping"
+    ],
+    "serious": [
+      "Pain, swelling or sudden snapping in a tendon, often the heel",
+      "Numbness, tingling, burning pain or weakness in the hands or feet",
+      "Sudden severe pain in the chest, back or belly",
+      "Confusion, strong mood changes or thoughts of self-harm",
+      "A fast or irregular heartbeat, or fainting"
+    ],
+    "avoid": [
+      "You have epilepsy: do not take it",
+      "You ever had tendon problems with a quinolone antibiotic: do not take it",
+      "You have myasthenia gravis (muscle weakness disease): tell your doctor first",
+      "You have an enlarged main artery (aortic aneurysm): tell your doctor first",
+      "You are over 60 or take steroid medicines: the tendon risk is higher"
+    ],
+    "bf": "The product information says not to use it while breastfeeding. Ask your doctor; another antibiotic may be chosen.",
+    "ix": [
+      "Steroids such as prednisolone: higher risk of tendon damage",
+      "Painkillers like ibuprofen (NSAIDs) or theophylline: higher risk of fits",
+      "Warfarin: its effect can change; you may need extra blood (INR) checks",
+      "Other medicines that affect heart rhythm (some antipsychotics, heart rhythm medicines, other antibiotics): higher risk of an irregular heartbeat"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Why not buy antibiotics without a prescription?",
+        "a": "Antibiotics taken when they are not needed, or not as prescribed, help germs become resistant (antibiotic resistance). Resistant infections are a growing problem in Bangladesh, as in the rest of the world. The medicine may then fail when you really need it."
+      },
+      {
+        "q": "Do I still need to finish it if I feel better?",
+        "a": "Yes. Finish the course your doctor gave, unless you get a serious side effect. Then stop and see a doctor at once."
+      }
+    ],
+    "rel": [
+      "ciprofloxacin",
+      "azithromycin",
+      "co-amoxiclav",
+      "cefuroxime"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc"
+    ]
+  },
+  "doxycycline": {
+    "name": "Doxycycline",
+    "what": "A tetracycline antibiotic. It treats chest and airway infections.",
+    "take": [
+      "Take it with food if it upsets your stomach.",
+      "Do not take it just before lying down or going to bed.",
+      "Swallow the capsule or tablet whole.",
+      "Finish the whole course, even if you feel better. Use it only on a prescription; never share leftovers."
+    ],
+    "se": [
+      "Feeling sick (nausea) or vomiting",
+      "Headache",
+      "Stomach upset or diarrhoea",
+      "Skin that burns more easily in the sun"
+    ],
+    "serious": [
+      "Pain or trouble swallowing, or pain behind the breastbone (food pipe ulcer)",
+      "Severe headache with blurred or double vision (raised pressure in the head)",
+      "Severe watery or bloody diarrhoea with stomach cramps, even weeks after the course",
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergic reaction)",
+      "Yellow skin or eyes, dark urine or pale stools (liver problem)"
+    ],
+    "avoid": [
+      "You are allergic to any tetracycline antibiotic: do not take it",
+      "You have lupus (SLE) or myasthenia gravis: tell your doctor first",
+      "You take acne tablets like isotretinoin: tell your doctor first"
+    ],
+    "bf": "It passes into breast milk. A short course may be acceptable if your doctor decides it is needed. Long or repeated courses are avoided, as they might affect the baby's teeth and bones. Ask your doctor first.",
+    "ix": [
+      "Isotretinoin or similar acne tablets (retinoids): raised pressure in the head; avoid together",
+      "Warfarin: its effect can change; you may need extra blood (INR) checks",
+      "Carbamazepine or phenytoin: can make doxycycline work less well"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Why not buy antibiotics without a prescription?",
+        "a": "Antibiotics taken when they are not needed, or not as prescribed, help germs become resistant (antibiotic resistance). Resistant infections are a growing problem in Bangladesh, as in the rest of the world. The medicine may then fail when you really need it."
+      }
+    ],
+    "rel": [
+      "azithromycin",
+      "clarithromycin",
+      "amoxicillin"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc",
+      "lactmed"
+    ]
+  },
+  "nitrofurantoin": {
+    "name": "Nitrofurantoin",
+    "what": "An antibacterial medicine for bladder and urine infections. It works only in the urine.",
+    "take": [
+      "Take it with food or milk; this eases nausea.",
+      "Swallow the capsule or tablet whole.",
+      "Finish the whole course, even if you feel better. Use it only on a prescription; never share leftovers."
+    ],
+    "se": [
+      "Feeling sick (nausea)",
+      "Loss of appetite",
+      "Headache",
+      "Diarrhoea",
+      "Dizziness or drowsiness",
+      "Dark yellow or brown urine (harmless)"
+    ],
+    "serious": [
+      "Breathlessness, cough, chest pain or fever (lung reaction)",
+      "Numbness, tingling or weakness in the hands or feet",
+      "Yellow skin or eyes, dark urine or pale stools (liver problem)",
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergic reaction)",
+      "Severe watery or bloody diarrhoea with stomach cramps, even weeks after the course"
+    ],
+    "avoid": [
+      "You have fever with back or side pain (kidney infection): it does not treat this; see a doctor",
+      "You have porphyria: do not take it",
+      "You have lung disease, diabetes or nerve damage: tell your doctor first"
+    ],
+    "bf": "Small amounts pass into breast milk. It is usually fine, but not if the baby is under 1 month, premature, ill, or has G6PD deficiency. Ask your doctor.",
+    "ix": [
+      "Antacids with magnesium: can reduce how well it works; keep them apart"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Why not buy antibiotics without a prescription?",
+        "a": "Antibiotics taken when they are not needed, or not as prescribed, help germs become resistant (antibiotic resistance). Resistant infections are a growing problem in Bangladesh, as in the rest of the world. The medicine may then fail when you really need it."
+      },
+      {
+        "q": "Why has my urine turned dark?",
+        "a": "Nitrofurantoin can make urine dark yellow or brown. This is harmless and goes away after the course."
+      }
+    ],
+    "rel": [
+      "co-trimoxazole",
+      "ciprofloxacin",
+      "cefixime"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc",
+      "lactmed"
+    ]
+  },
+  "co-trimoxazole": {
+    "name": "Sulfamethoxazole + Trimethoprim (Co-trimoxazole)",
+    "what": "An antibiotic that combines two medicines. It treats urine infections.",
+    "take": [
+      "Take it with food and a full glass of water.",
+      "Drink plenty of fluids during the course.",
+      "Spread the doses evenly through the day.",
+      "Finish the whole course, even if you feel better. Use it only on a prescription; never share leftovers."
+    ],
+    "se": [
+      "Feeling sick (nausea) or vomiting",
+      "Diarrhoea",
+      "Loss of appetite",
+      "Mild skin rash",
+      "Thrush in the mouth or vagina"
+    ],
+    "serious": [
+      "Blistering or peeling skin, or sores in the mouth, eyes or genitals",
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergic reaction)",
+      "Muscle weakness or a very slow or irregular heartbeat (high potassium)",
+      "Yellow skin or eyes, dark urine or pale stools (liver problem)",
+      "Severe watery or bloody diarrhoea with stomach cramps, even weeks after the course"
+    ],
+    "avoid": [
+      "You have G6PD deficiency: tell your doctor first",
+      "You have anaemia or low folate: tell your doctor first",
+      "You have porphyria: do not take it",
+      "You are elderly: side effects are more likely; your doctor may check your blood"
+    ],
+    "bf": "Usually fine for a healthy, full-term baby. Avoid if the baby is newborn, premature, jaundiced or has G6PD deficiency. Ask your doctor.",
+    "ix": [
+      "Methotrexate: can seriously lower blood counts; do not take together unless your doctor agrees",
+      "Warfarin: higher risk of bleeding; you may need extra INR checks",
+      "Spironolactone, ramipril, losartan and similar: potassium can rise too high",
+      "Gliclazide or glimepiride: blood sugar can drop too low"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Why not buy antibiotics without a prescription?",
+        "a": "Antibiotics taken when they are not needed, or not as prescribed, help germs become resistant (antibiotic resistance). Resistant infections are a growing problem in Bangladesh, as in the rest of the world. The medicine may then fail when you really need it."
+      },
+      {
+        "q": "Do I need to finish the course?",
+        "a": "Yes, finish it, even if you feel better. Stop only if you get a rash or another serious reaction, and see a doctor."
+      }
+    ],
+    "rel": [
+      "nitrofurantoin",
+      "ciprofloxacin",
+      "amoxicillin"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc",
+      "lactmed"
+    ]
+  },
+  "fluconazole": {
+    "name": "Fluconazole",
+    "what": "An antifungal medicine. It treats vaginal thrush and other fungal infections.",
+    "take": [
+      "Take it with or without food.",
+      "Swallow the capsule whole with water.",
+      "Thrush usually gets better within 7 days. See a doctor if it does not."
+    ],
+    "se": [
+      "Headache",
+      "Stomach pain",
+      "Diarrhoea",
+      "Feeling sick (nausea)",
+      "Skin rash"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergic reaction)",
+      "A widespread rash with blisters, peeling skin or sores in the mouth or eyes",
+      "Yellow skin or eyes, dark urine or pale stools (liver problem)",
+      "A fast or irregular heartbeat, or fainting"
+    ],
+    "avoid": [
+      "You are allergic to fluconazole or other azole antifungals: do not take it",
+      "Your thrush keeps coming back (more than twice in 6 months): see a doctor",
+      "You have liver or kidney disease: tell your doctor first"
+    ],
+    "bf": "It passes into breast milk, but it is generally thought acceptable, including a single dose. Ask your doctor about longer courses.",
+    "ix": [
+      "Warfarin: higher risk of bleeding; you may need extra INR checks",
+      "Simvastatin or atorvastatin: higher risk of muscle damage",
+      "Gliclazide or glimepiride: blood sugar can drop too low",
+      "Other medicines that affect heart rhythm (some antipsychotics, heart rhythm medicines, other antibiotics): higher risk of an irregular heartbeat"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it an antibiotic?",
+        "a": "No. It works against fungi (yeast), not bacteria. Antibiotics can actually trigger thrush."
+      }
+    ],
+    "rel": [
+      "metronidazole",
+      "amoxicillin"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc",
+      "lactmed"
+    ]
+  },
+  "albendazole": {
+    "name": "Albendazole",
+    "what": "A worm medicine. It treats worms in the gut, such as roundworm, hookworm and threadworm.",
+    "take": [
+      "You can chew it or swallow it whole.",
+      "For gut worms, take it with or without food.",
+      "Wash hands after the toilet and before eating. Keep nails short."
+    ],
+    "se": [
+      "Stomach pain",
+      "Feeling sick (nausea)",
+      "Diarrhoea",
+      "Headache",
+      "Dizziness"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergic reaction)",
+      "Fever, sore throat or unusual bruising during a long course (blood problem)",
+      "Yellow skin or eyes, dark urine or pale stools (liver problem)"
+    ],
+    "avoid": [
+      "You are allergic to albendazole or mebendazole: do not take it",
+      "You are or could be pregnant: tell your doctor before taking it",
+      "You have liver disease: tell your doctor first"
+    ],
+    "bf": "Very little passes into breast milk. WHO considers a single dose acceptable while breastfeeding. Ask your doctor for longer courses.",
+    "ix": [],
+    "missed": "It is usually a single dose. If you forgot it, take it when you remember. Never take two doses at once.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Should the whole family take it?",
+        "a": "Worms spread easily at home. Doctors often treat everyone in the house together. Ask your doctor."
+      }
+    ],
+    "rel": [
+      "mebendazole",
+      "ivermectin"
+    ],
+    "src": [
+      "who",
+      "fda",
+      "smpc",
+      "lactmed"
+    ]
+  },
+  "mebendazole": {
+    "name": "Mebendazole",
+    "what": "A worm medicine. It treats worms in the gut, such as threadworm, roundworm and hookworm.",
+    "take": [
+      "You can chew it or swallow it whole, with or without food.",
+      "For threadworms, a second dose 2 weeks later is often advised.",
+      "Wash hands after the toilet and before eating. Keep nails short."
+    ],
+    "se": [
+      "Stomach pain",
+      "Diarrhoea",
+      "Wind (gas)",
+      "Feeling sick (nausea)"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergic reaction)",
+      "A widespread rash with blisters, peeling skin or sores in the mouth or eyes"
+    ],
+    "avoid": [
+      "You are allergic to mebendazole or albendazole: do not take it",
+      "The child is under 2 years: only on a doctor's advice"
+    ],
+    "bf": "Very little is absorbed into the body, so very little reaches breast milk. It is generally thought acceptable; ask your doctor.",
+    "ix": [
+      "Metronidazole: avoid taking together (rare severe skin reaction)"
+    ],
+    "missed": "If you take a 3-day course and miss a dose, take it when you remember, then carry on. A single dose can be taken when you remember. Never take two doses at once.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Should the whole family take it?",
+        "a": "Threadworms spread easily at home. Usually everyone in the house is treated at the same time. Ask your doctor."
+      }
+    ],
+    "rel": [
+      "albendazole",
+      "ivermectin"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc",
+      "who"
+    ]
+  },
+  "ivermectin": {
+    "name": "Ivermectin",
+    "what": "A medicine for parasites. It treats Strongyloides worm infection and scabies when creams have not worked.",
+    "take": [
+      "Take it with water on an empty stomach.",
+      "For scabies, wash clothes, towels and bedding in hot water.",
+      "People living with you may need treatment at the same time.",
+      "Itching from scabies can last 2–4 weeks after treatment."
+    ],
+    "se": [
+      "Dizziness",
+      "Feeling sick (nausea)",
+      "Diarrhoea",
+      "Tiredness",
+      "Itching for a short time"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergic reaction)",
+      "Confusion, severe sleepiness or trouble walking",
+      "A widespread rash with blisters, peeling skin or sores in the mouth or eyes"
+    ],
+    "avoid": [
+      "You have lived in Central or West Africa (Loa loa worm risk): tell your doctor first",
+      "The child weighs under 15 kg: not normally used",
+      "You have liver disease or a weak immune system: tell your doctor first"
+    ],
+    "bf": "Small amounts pass into breast milk. A single dose is often thought acceptable, but ask your doctor first.",
+    "ix": [
+      "Warfarin: the blood-thinning effect (INR) has rarely gone up; you may need an extra INR check"
+    ],
+    "missed": "It is usually a single dose. If you forgot it, take it when you remember, on an empty stomach. Ask your doctor when to take any repeat dose.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Does it treat COVID-19?",
+        "a": "No. Large, good-quality trials found no real benefit in COVID-19. WHO advises against using it for COVID-19 outside research studies."
+      }
+    ],
+    "rel": [
+      "albendazole",
+      "mebendazole"
+    ],
+    "src": [
+      "fda",
+      "smpc",
+      "who",
+      "bnf"
+    ]
+  },
+  "aciclovir": {
+    "name": "Aciclovir",
+    "what": "An antiviral medicine. It treats cold sores, genital herpes and shingles.",
+    "take": [
+      "Start it as soon as the sores or shingles rash begin.",
+      "Take it with or without food.",
+      "Spread the doses evenly through the waking day.",
+      "Finish the course your doctor gave."
+    ],
+    "se": [
+      "Headache",
+      "Dizziness",
+      "Feeling sick (nausea), vomiting or diarrhoea",
+      "Stomach pain",
+      "Itchy rash",
+      "Skin sensitive to sunlight"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, wheezing or trouble breathing (allergic reaction)",
+      "Passing very little urine, or pain in the side (kidney problem)",
+      "Confusion, seeing things, shaking or fits"
+    ],
+    "avoid": [
+      "You are allergic to aciclovir or valaciclovir: do not take it",
+      "You are older or not drinking enough: kidney side effects are more likely",
+      "You have a weak immune system: tell your doctor first"
+    ],
+    "bf": "It passes into breast milk, but it is generally thought safe for breastfed babies.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Is it an antibiotic?",
+        "a": "No. It is an antiviral. It works against herpes viruses, not bacteria."
+      },
+      {
+        "q": "Will it cure herpes for good?",
+        "a": "No. It shortens an outbreak and eases it. The virus stays in the body and can return."
+      }
+    ],
+    "rel": [
+      "paracetamol",
+      "gabapentin",
+      "pregabalin"
+    ],
+    "src": [
+      "bnf",
+      "nhs",
+      "smpc",
+      "lactmed"
+    ]
+  }
+}

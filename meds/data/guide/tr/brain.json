@@ -1,0 +1,647 @@
+{
+  "amitriptyline": {
+    "name": "Amitriptilin",
+    "what": "Eski bir antidepresan (trisiklik). Düşük dozlarda çoğunlukla sinir ağrısı için ve migreni önlemek için kullanılır; daha yüksek dozlar depresyonu tedavi eder.",
+    "take": [
+      "Sizi uykulu yaptığı için günde bir kez akşam veya yatmadan önce alın.",
+      "Yemekle birlikte veya yemeksiz alabilirsiniz. Su ile yutun.",
+      "Sinir ağrısında veya migrende yardımcı olması birkaç hafta sürebilir. Depresyonda daha uzun sürebilir.",
+      "Birden bırakmayın. Bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Uyku hali veya yorgunluk, bazen ertesi sabah",
+      "Ağız kuruluğu",
+      "Kabızlık",
+      "Baş dönmesi, özellikle ayağa kalkarken",
+      "Baş ağrısı",
+      "Kilo alma"
+    ],
+    "serious": [
+      "Hızlı, güçlü veya düzensiz kalp atışı ya da bayılma",
+      "Göz ağrısı veya ani bulanık görme",
+      "Hiç idrar yapamama",
+      "Kendinize zarar verme düşünceleri: hemen yardım alın",
+      "Biri çok fazla tablet aldı: iyi görünse bile hemen hastaneye gidin"
+    ],
+    "avoid": [
+      "Yakın zamanda kalp krizi geçirdiniz veya kalp ritmi sorununuz var (kalp bloğu)",
+      "Son 2 hafta içinde MAO inhibitörü bir antidepresan kullandınız",
+      "Bipolar bozukluğunuz var (mani atakları)",
+      "Epilepsiniz, diyabetiniz veya aşırı çalışan bir tiroidiniz var: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne yalnızca az miktarda geçer ve doktorunuz uygun görürse genellikle emzirirken kullanılabilir. Bebeği alışılmadık uyku hali açısından izleyin.",
+    "ix": [
+      "MAO inhibitörü antidepresanlar: birlikte kullanmak tehlikelidir; birleştirmeyin",
+      "Tramadol: nöbet ve serotonin sendromu (ateş, titreme, huzursuzluk) riski artar",
+      "Fluoksetin ve bazı diğer antidepresanlar: amitriptilin düzeyini yükseltir; dozun değiştirilmesi gerekebilir",
+      "Alkol, uyku ilaçları ve uyku yapan diğer ilaçlar: uyku hali çok daha fazla artar"
+    ],
+    "missed": "Yatmadan önceki dozu unutursanız ertesi sabah almayın. Atlayın ve bir sonraki dozu her zamanki saatte alın. Asla iki dozu bir arada almayın.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Uyku ilacı mıdır?",
+        "a": "Hayır. Uyku hali de yapan bir antidepresandır. Yalnızca doktorunuzun reçete ettiği amaç için alın."
+      },
+      {
+        "q": "Doktorum ağrı için verdi. Bu depresyonum olduğu anlamına mı gelir?",
+        "a": "Hayır. Düşük dozlarda sinir ağrısı sinyallerini yatıştırır ve migreni önlemeye yardımcı olur. Bu yaygın ve ayrı bir kullanımdır."
+      }
+    ]
+  },
+  "sertraline": {
+    "name": "Sertralin",
+    "what": "Bir antidepresan (SSRI). Depresyonu, anksiyeteyi, panik bozukluğu ve obsesif kompulsif bozukluğu (OKB) tedavi eder.",
+    "take": [
+      "Günde bir kez, sabah veya akşam, aynı saatte alın.",
+      "Yemekle birlikte veya yemeksiz alabilirsiniz.",
+      "Etki etmesi birkaç hafta sürer. Başlangıçta bir değişiklik hissetmeseniz bile almaya devam edin.",
+      "Birden bırakmayın. Bırakma zamanı geldiğinde doktorunuz dozu yavaş yavaş düşürecektir."
+    ],
+    "se": [
+      "Bulantı veya ishal",
+      "Baş ağrısı",
+      "Uyku sorunu veya uyku hali",
+      "Baş dönmesi",
+      "Terleme",
+      "Cinsel istekte azalma veya orgazmın gecikmesi"
+    ],
+    "serious": [
+      "Kendinize zarar verme veya kendinizi öldürme düşünceleri: hemen yardım alın, yakın birine söyleyin ve bir doktora ya da hastaneye gidin",
+      "Yüksek ateş, titreme veya sarsılma, hızlı kalp atışı ve zihin karışıklığı (serotonin sendromu)",
+      "Siyah dışkı, kanlı kusma veya alışılmadık kanama ya da morarma",
+      "Zihin karışıklığı, şiddetli halsizlik veya nöbet, özellikle yaşlılarda (düşük sodyum)",
+      "Yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı (alerji)"
+    ],
+    "avoid": [
+      "Son 2 hafta içinde MAO inhibitörü bir antidepresan kullandınız",
+      "Epilepsiniz var",
+      "Bipolar bozukluğunuz var (mani atakları)",
+      "Kanama probleminiz veya glokomunuz var: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne yalnızca çok az miktarda geçer. Doktorların emzirirken sıklıkla tercih ettiği antidepresanlardan biridir; doktorunuza sorun.",
+    "ix": [
+      "MAO inhibitörü antidepresanlar: birlikte kullanmak tehlikelidir; birleştirmeyin",
+      "Tramadol, triptanlar ve diğer antidepresanlar: serotonin sendromu riski (ateş, titreme, huzursuzluk)",
+      "Aspirin, NSAİİ ağrı kesiciler, varfarin veya klopidogrel: kanama riski artar",
+      "Alkol: en iyisi kaçınmaktır; keyifsizliği ve uyku halini kötüleştirebilir"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Uyku ilacı gibi bağımlılık yapar mı?",
+        "a": "Hayır, alışkanlık yapmaz. Ancak birden bırakmak baş dönmesine, sinirliliğe veya elektrik çarpması hissine yol açabilir, bu yüzden yalnızca doktorunuzla bırakın."
+      },
+      {
+        "q": "Ne kadar süre almam gerekir?",
+        "a": "Genellikle kendinizi iyi hissettikten sonra en az 6 ay, hastalığın geri dönmesini önlemek için. Doktorunuz sizinle birlikte karar verecektir."
+      }
+    ]
+  },
+  "escitalopram": {
+    "name": "Essitalopram",
+    "what": "Bir antidepresan (SSRI). Depresyonu, anksiyeteyi ve panik bozukluğu tedavi eder.",
+    "take": [
+      "Günde bir kez, sabah veya akşam, aynı saatte alın.",
+      "Yemekle birlikte veya yemeksiz alabilirsiniz. Su ile yutun.",
+      "Etki etmesi birkaç hafta sürer. Başlangıçta bir değişiklik hissetmeseniz bile almaya devam edin.",
+      "Birden bırakmayın. Bırakma zamanı geldiğinde doktorunuz dozu yavaş yavaş düşürecektir."
+    ],
+    "se": [
+      "Bulantı",
+      "Baş ağrısı",
+      "Uyku sorunu veya uyku hali",
+      "Terleme",
+      "Başlangıçta huzursuz veya endişeli hissetme",
+      "Cinsel istekte azalma veya orgazmın gecikmesi"
+    ],
+    "serious": [
+      "Kendinize zarar verme veya kendinizi öldürme düşünceleri: hemen yardım alın, yakın birine söyleyin ve bir doktora ya da hastaneye gidin",
+      "Bayılma veya hızlı ya da düzensiz kalp atışı",
+      "Yüksek ateş, titreme veya sarsılma, hızlı kalp atışı ve zihin karışıklığı (serotonin sendromu)",
+      "Siyah dışkı, kanlı kusma veya alışılmadık kanama ya da morarma",
+      "Yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı (alerji)"
+    ],
+    "avoid": [
+      "Son 2 hafta içinde MAO inhibitörü bir antidepresan kullandınız",
+      "Doğuştan uzun QT kalp ritmine sahipsiniz veya size bu söylendi",
+      "Epilepsiniz veya bipolar bozukluğunuz var (mani atakları)",
+      "Kanama probleminiz veya glokomunuz var: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne az miktarda geçer. Çoğu zaman kabul edilebilir sayılır, ancak doktorunuza sorun ve bebeği uyku hali veya zayıf beslenme açısından izleyin.",
+    "ix": [
+      "MAO inhibitörü antidepresanlar: birlikte kullanmak tehlikelidir; birleştirmeyin",
+      "Kalp ritmini etkileyen diğer ilaçlar (QT uzaması), örneğin bazı antibiyotikler ve antipsikotikler: doktorunuza söyleyin",
+      "Tramadol, triptanlar ve diğer antidepresanlar: serotonin sendromu riski (ateş, titreme, huzursuzluk)",
+      "Aspirin, NSAİİ ağrı kesiciler, varfarin veya klopidogrel: kanama riski artar"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Uyku ilacı gibi bağımlılık yapar mı?",
+        "a": "Hayır, alışkanlık yapmaz. Ancak birden bırakmak baş dönmesine, sinirliliğe veya elektrik çarpması hissine yol açabilir, bu yüzden yalnızca doktorunuzla bırakın."
+      },
+      {
+        "q": "Parasetamolle birlikte alabilir miyim?",
+        "a": "Evet, parasetamol bununla sorun olmaz. İbuprofen gibi NSAİİ ağrı kesicileri düzenli almadan önce sorun."
+      }
+    ]
+  },
+  "fluoxetine": {
+    "name": "Fluoksetin",
+    "what": "Bir antidepresan (SSRI). Depresyonu, obsesif kompulsif bozukluğu (OKB) ve bulimiyi tedavi eder.",
+    "take": [
+      "Uykuyu bozabileceği için günde bir kez, genellikle sabah alın.",
+      "Yemekle birlikte veya yemeksiz alabilirsiniz. Kapsülü su ile bütün olarak yutun.",
+      "Etki etmesi birkaç hafta sürer. Başlangıçta bir değişiklik hissetmeseniz bile almaya devam edin.",
+      "Kendi kendinize bırakmayın. Bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Bulantı veya ishal",
+      "Baş ağrısı",
+      "Uyku sorunu",
+      "Yorgun, huzursuz veya endişeli hissetme",
+      "İştahta azalma",
+      "Cinsel istekte azalma veya orgazmın gecikmesi"
+    ],
+    "serious": [
+      "Kendinize zarar verme veya kendinizi öldürme düşünceleri: hemen yardım alın, yakın birine söyleyin ve bir doktora ya da hastaneye gidin",
+      "Yüksek ateş, titreme veya sarsılma, hızlı kalp atışı ve zihin karışıklığı (serotonin sendromu)",
+      "Siyah dışkı, kanlı kusma veya alışılmadık kanama ya da morarma",
+      "Ateşle birlikte döküntü veya şişmiş eklemler ya da yüzde ve dudaklarda şişlik (alerji)",
+      "Nöbet (havale)"
+    ],
+    "avoid": [
+      "Son 2 hafta içinde MAO inhibitörü bir antidepresan kullandınız",
+      "Epilepsiniz var",
+      "Bipolar bozukluğunuz var (mani atakları)",
+      "Diyabetiniz, kalp ritmi sorununuz veya kanama probleminiz var: önce doktorunuza söyleyin"
+    ],
+    "bf": "Bazı diğer antidepresanlardan daha fazla anne sütüne geçer, bu yüzden doktorlar emzirirken çoğu zaman farklı birini tercih eder. Doktorunuza sorun ve kendi kendinize bırakmayın.",
+    "ix": [
+      "MAO inhibitörü antidepresanlar: birlikte kullanmak tehlikelidir; fluoksetini bıraktıktan sonra birine başlamadan önce en az 5 hafta bekleyin",
+      "Tramadol, triptanlar ve diğer antidepresanlar: serotonin sendromu riski (ateş, titreme, huzursuzluk)",
+      "Aspirin, NSAİİ ağrı kesiciler, varfarin veya klopidogrel: kanama riski artar",
+      "Tamoksifen: fluoksetin daha az etki etmesine yol açabilir",
+      "Diğer birçok ilaç: haftalarca vücutta kalır, bu yüzden bunu kullandığınızı her doktora söyleyin"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Uyku ilacı gibi bağımlılık yapar mı?",
+        "a": "Hayır, alışkanlık yapmaz. Vücuttan yavaş atılır, ancak yine de yalnızca doktorunuzun önerisiyle bırakın."
+      },
+      {
+        "q": "Parasetamolle birlikte alabilir miyim?",
+        "a": "Evet, parasetamol bununla sorun olmaz. İbuprofen gibi NSAİİ ağrı kesicileri düzenli almadan önce sorun."
+      }
+    ]
+  },
+  "clonazepam": {
+    "name": "Klonazepam",
+    "what": "Sakinleştirici bir ilaç (benzodiazepin). Panik bozukluğu ve bazı epilepsi türlerini tedavi eder.",
+    "take": [
+      "Tam olarak reçete edildiği gibi alın; fazladan almayın.",
+      "Yemekle birlikte veya yemeksiz alabilirsiniz.",
+      "Panik için genellikle yalnızca kısa süre kullanılması amaçlanır.",
+      "Birden bırakmayın, çünkü yoksunluk belirtilerine veya nöbetlere yol açabilir. Doktorunuz dozu yavaş yavaş düşürecektir."
+    ],
+    "se": [
+      "Uyku hali ve yorgunluk",
+      "Baş dönmesi",
+      "Dengesiz veya sakar hissetme",
+      "Zayıf hafıza veya dikkat",
+      "Keyifsizlik"
+    ],
+    "serious": [
+      "Çok yavaş veya sığ solunum ya da uyandırılmasının çok zor olması: acil yardım alın",
+      "Huzursuzluk, saldırganlık, zihin karışıklığı veya garip davranışlar",
+      "Kendinize zarar verme düşünceleri: hemen yardım alın",
+      "Yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı (alerji)"
+    ],
+    "avoid": [
+      "Ciddi solunum sorunlarınız veya uyku apneniz var (uykuda nefesin durması)",
+      "Miyasteni gravisiniz var (ağır kas güçsüzlüğü)",
+      "Daha önce alkol veya uyuşturucu bağımlılığı yaşadınız",
+      "Depresyonunuz var: önce doktorunuza söyleyin",
+      "Yaşlısınız: düşme olasılığı daha yüksektir"
+    ],
+    "bf": "Anne sütüne geçer ve bebeği uykulu yapabilir veya beslenmesini bozabilir. Mümkünse genellikle kaçınılır; doktorunuza sorun ve kendi kendinize birden bırakmayın.",
+    "ix": [
+      "Tramadol veya kodein gibi opioid ağrı kesiciler: solunum tehlikeli biçimde yavaşlayabilir",
+      "Alkol, uyku ilaçları, uyku yapan antihistaminikler, gabapentin veya pregabalin: uyku hali ve yavaş solunum çok daha fazla artar",
+      "Karbamazepin ve diğer bazı nöbet önleyici ilaçlar: klonazepam düzeyini değiştirebilir"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Uyku ilacı mıdır?",
+        "a": "Birçok uyku ilacıyla aynı ailedendir ve uyku hali yapar. Yalnızca uyumak için uzun süreli kullanım amaçlanmamıştır."
+      },
+      {
+        "q": "Bağımlı olabilir miyim?",
+        "a": "Evet, birkaç haftadan uzun düzenli kullanımda. Yalnızca reçete edildiği gibi alın ve doktorunuzla yavaş yavaş bırakın."
+      }
+    ]
+  },
+  "diazepam": {
+    "name": "Diazepam",
+    "what": "Sakinleştirici bir ilaç (benzodiazepin). Şiddetli anksiyete için kısa süreli ve kas spazmlarını gevşetmek için kullanılır.",
+    "take": [
+      "Tam olarak reçete edildiği gibi, genellikle yalnızca kısa süre alın.",
+      "Yemekle birlikte veya yemeksiz alabilirsiniz. Su ile yutun.",
+      "Düzenli kullanımdan sonra birden bırakmayın. Doktorunuz dozu yavaş yavaş düşürecektir."
+    ],
+    "se": [
+      "Uyku hali ve yorgunluk",
+      "Dengesiz veya sakar hissetme",
+      "Kas güçsüzlüğü",
+      "Zayıf hafıza veya zihin karışıklığı, özellikle yaşlılarda",
+      "Baş dönmesi"
+    ],
+    "serious": [
+      "Çok yavaş veya sığ solunum ya da uyandırılmasının çok zor olması: acil yardım alın",
+      "Huzursuzluk, saldırganlık, zihin karışıklığı veya garip davranışlar",
+      "Kendinize zarar verme düşünceleri: hemen yardım alın",
+      "Yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı (alerji)"
+    ],
+    "avoid": [
+      "Ciddi solunum sorunlarınız veya uyku apneniz var (uykuda nefesin durması)",
+      "Miyasteni gravisiniz var (ağır kas güçsüzlüğü)",
+      "Daha önce alkol veya uyuşturucu bağımlılığı yaşadınız",
+      "Depresyonunuz var: önce doktorunuza söyleyin",
+      "Yaşlısınız: düşme olasılığı daha yüksektir"
+    ],
+    "bf": "Anne sütüne geçer ve bebekte birikerek uyku haline ve zayıf beslenmeye yol açabilir. Genellikle kaçınılır; doktorunuza sorun.",
+    "ix": [
+      "Tramadol veya kodein gibi opioid ağrı kesiciler: solunum tehlikeli biçimde yavaşlayabilir",
+      "Alkol, uyku ilaçları, uyku yapan antihistaminikler, gabapentin veya pregabalin: uyku hali ve yavaş solunum çok daha fazla artar"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Uyku ilacı mıdır?",
+        "a": "Uyku hali yapar ve birçok uyku ilacıyla aynı ailedendir. Yalnızca uyumak için uzun süreli kullanım amaçlanmamıştır."
+      },
+      {
+        "q": "Bağımlı olabilir miyim?",
+        "a": "Evet, birkaç haftalık düzenli kullanımdan sonra bile. Yalnızca reçete edildiği gibi alın ve doktorunuzla yavaş yavaş bırakın."
+      }
+    ]
+  },
+  "olanzapine": {
+    "name": "Olanzapin",
+    "what": "Bir antipsikotik ilaç. Şizofreni ve bipolar bozukluğu tedavi eder ve zihnin dengede kalmasına yardımcı olur.",
+    "take": [
+      "Günde bir kez aynı saatte alın; uyku hali yaptığı için birçok kişi akşam alır.",
+      "Yemekle birlikte veya yemeksiz alabilirsiniz. Ağızda eriyen tablet dilin üzerine konarak eritilir.",
+      "Doktorunuz zaman zaman kilonuzu, kan şekerinizi ve kolesterolünüzü kontrol edecektir.",
+      "Kendinizi iyi hissetseniz bile kendi kendinize bırakmayın. Önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Uyku hali",
+      "İştah artışı ve kilo alma",
+      "Ayağa kalkarken baş dönmesi",
+      "Ağız kuruluğu",
+      "Kabızlık",
+      "Ayak bileklerinde şişlik"
+    ],
+    "serious": [
+      "Yüksek ateş, sert kaslar, terleme ve zihin karışıklığı (nöroleptik malign sendrom): acil yardım alın",
+      "Yüzde, dilde veya vücutta kontrol edemediğiniz seğirme veya hareketler",
+      "Aşırı susuzluk ve çok idrar yapma (yüksek kan şekeri)",
+      "Ağrılı, şiş bacak, göğüs ağrısı veya ani nefes darlığı (kan pıhtısı)",
+      "Nöbet (havale) veya bayılma"
+    ],
+    "avoid": [
+      "Dar açılı glokomunuz var",
+      "Diyabetiniz, kalp hastalığınız var veya geçmişte inme geçirdiniz: önce doktorunuza söyleyin",
+      "Epilepsiniz, Parkinson hastalığınız veya büyümüş prostatınız var: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne az miktarda geçer. Doktorunuza sorun; kullanılırsa bebeği uyku hali veya zayıf beslenme açısından izleyin.",
+    "ix": [
+      "Alkol ve uyku yapan diğer ilaçlar: uyku hali ve baş dönmesi çok daha fazla artar",
+      "Karbamazepin: olanzapin düzeyini düşürür; dozun değiştirilmesi gerekebilir",
+      "Sigara: olanzapin düzeyini düşürür; sigaraya başlarsanız veya bırakırsanız doktorunuza söyleyin",
+      "Parkinson ilaçları (levodopa): her biri diğerini zayıflatabilir"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Uyku ilacı mıdır?",
+        "a": "Hayır. Şizofreni ve bipolar bozukluk gibi hastalıkları tedavi eder. Uyku hali bir yan etkidir."
+      },
+      {
+        "q": "Ne kadar süre almam gerekir?",
+        "a": "Çoğu zaman belirtilerin geri dönmesini önlemek için uzun süre. Doktorunuz sizinle birlikte karar verecektir."
+      }
+    ]
+  },
+  "gabapentin": {
+    "name": "Gabapentin",
+    "what": "Sinir ağrısı ve epilepsi için bir ilaç (gabapentinoid). Aşırı çalışan sinir sinyallerini yatıştırır.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alabilirsiniz. Su ile yutun.",
+      "Doz günler içinde yavaş yavaş artırılır. Dozları gün içine yayın.",
+      "Antasit kullanıyorsanız gabapentini ondan en az 2 saat sonra alın.",
+      "Birden bırakmayın. Doktorunuz dozu yavaş yavaş düşürecektir."
+    ],
+    "se": [
+      "Uyku hali ve yorgunluk",
+      "Baş dönmesi",
+      "Dengesiz hissetme",
+      "Ellerde, ayaklarda veya ayak bileklerinde şişlik",
+      "Kilo alma",
+      "Bulanık görme"
+    ],
+    "serious": [
+      "Çok yavaş veya sığ solunum ya da uyandırılmasının çok zor olması: acil yardım alın",
+      "Kendinize zarar verme düşünceleri: hemen yardım alın",
+      "Ateş ve şiş bezlerle birlikte döküntü ya da yüzde ve dudaklarda şişlik (alerji)"
+    ],
+    "avoid": [
+      "Daha önce alkol veya uyuşturucu bağımlılığı yaşadınız",
+      "Akciğer hastalığınız veya solunum sorunlarınız var: önce doktorunuza söyleyin",
+      "Yaşlısınız: baş dönmesi ve düşme olasılığı daha yüksektir"
+    ],
+    "bf": "Anne sütüne geçer. Doktorunuza sorun; kullanılırsa bebeği uyku hali veya zayıf beslenme açısından izleyin.",
+    "ix": [
+      "Tramadol veya morfin gibi opioid ağrı kesiciler: solunum tehlikeli biçimde yavaşlayabilir",
+      "Alkol, uyku ilaçları ve uyku yapan diğer ilaçlar: uyku hali çok daha fazla artar",
+      "Antasitler: daha az gabapentin emilir; gabapentini antasitten en az 2 saat sonra alın"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Baş ağrısı gibi sıradan ağrılarda işe yarar mı?",
+        "a": "Hayır. Yanıcı, şimşek gibi veya karıncalanma tarzı ağrılar gibi sinir ağrısı içindir. Sıradan ağrılara iyi gelmez."
+      },
+      {
+        "q": "Uyku ilacı mıdır?",
+        "a": "Hayır, ancak sizi uykulu yapabilir. Sinir ağrısını ve nöbetleri tedavi eder."
+      }
+    ]
+  },
+  "pregabalin": {
+    "name": "Pregabalin",
+    "what": "Sinir ağrısı, anksiyete ve epilepsi için bir ilaç (gabapentinoid). Aşırı çalışan sinir sinyallerini yatıştırır.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alabilirsiniz. Su ile yutun.",
+      "Doz yavaş yavaş artırılır. Her gün aynı saatlerde alın.",
+      "Birden bırakmayın. Doktorunuz dozu en az bir hafta boyunca yavaş yavaş düşürecektir."
+    ],
+    "se": [
+      "Uyku hali ve baş dönmesi",
+      "Bulanık görme",
+      "İştah artışı ve kilo alma",
+      "Ağız kuruluğu veya kabızlık",
+      "Ellerde, ayaklarda veya ayak bileklerinde şişlik",
+      "Zayıf denge veya dikkat"
+    ],
+    "serious": [
+      "Çok yavaş veya sığ solunum ya da uyandırılmasının çok zor olması: acil yardım alın",
+      "Yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı (alerji)",
+      "Kendinize zarar verme düşünceleri: hemen yardım alın",
+      "Kabarcıklı veya soyulan deri"
+    ],
+    "avoid": [
+      "Daha önce alkol veya uyuşturucu bağımlılığı yaşadınız",
+      "Kalp yetmezliğiniz var: önce doktorunuza söyleyin",
+      "Akciğer hastalığınız veya solunum sorunlarınız var: önce doktorunuza söyleyin",
+      "Yaşlısınız: baş dönmesi ve düşme olasılığı daha yüksektir"
+    ],
+    "bf": "Anne sütüne geçer ve emzirirken genellikle önerilmez. Doktorunuza sorun.",
+    "ix": [
+      "Tramadol veya morfin gibi opioid ağrı kesiciler: solunum tehlikeli biçimde yavaşlayabilir",
+      "Alkol, uyku ilaçları ve uyku yapan diğer ilaçlar: uyku hali çok daha fazla artar"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Uyku ilacı mıdır?",
+        "a": "Hayır, ancak çoğu zaman insanları uykulu yapar. Sinir ağrısını, anksiyeteyi ve nöbetleri tedavi eder."
+      },
+      {
+        "q": "Alışkanlık yapabilir mi?",
+        "a": "Evet, bazı kişiler kötüye kullanır. Yalnızca reçete edilen miktarı alın ve asla paylaşmayın."
+      }
+    ]
+  },
+  "flunarizine": {
+    "name": "Flunarizin",
+    "what": "Beyne etki eden bir kalsiyum kanal blokeri. Migren ataklarının önlenmesine yardımcı olur ve bazı vertigo (dönme tarzı baş dönmesi) türlerini tedavi eder.",
+    "take": [
+      "Uyku hali yaptığı için günde bir kez geceleri alın.",
+      "Migrende atakları önler; başlamış bir atağı durdurmaz.",
+      "Doktorunuz genellikle yaklaşık 2 ay sonra gözden geçirecektir."
+    ],
+    "se": [
+      "Uyku hali ve yorgunluk",
+      "İştah artışı ve kilo alma",
+      "Mide rahatsızlığı veya bulantı",
+      "Keyifsizlik"
+    ],
+    "serious": [
+      "Titreme, sertlik veya yavaş hareketler (Parkinson'a benzer)",
+      "Yüzde, ağızda veya vücutta kontrol edemediğiniz hareketler",
+      "Çok düşük ruh hali veya kendinize zarar verme düşünceleri: hemen yardım alın"
+    ],
+    "avoid": [
+      "Depresyonunuz var veya geçmişte oldu",
+      "Parkinson hastalığınız veya başka bir hareket bozukluğunuz var",
+      "Yaşlısınız: hareketle ilgili yan etkiler daha olasıdır"
+    ],
+    "bf": "Emzirirken önerilmez. Doktorunuza sorun.",
+    "ix": [
+      "Alkol, uyku ilaçları ve uyku yapan diğer ilaçlar: uyku hali çok daha fazla artar"
+    ],
+    "missed": "Gece dozunu unutursanız ertesi sabah almayın. Atlayın ve bir sonraki dozu her zamanki saatte alın. Asla iki dozu bir arada almayın.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Migren atağı sırasında alabilir miyim?",
+        "a": "Hayır. Atakları seyrekleştirmek için her gün alınır. Atak için doktorunuzun önerdiği ağrı ilacını kullanın."
+      }
+    ]
+  },
+  "betahistine": {
+    "name": "Betahistin",
+    "what": "Vertigo karşıtı bir ilaç. Ménière hastalığını tedavi eder: dönme tarzı baş dönmesi, kulak çınlaması ve işitme kaybı.",
+    "take": [
+      "Mide bozukluğunu azaltmak için yemekle birlikte veya yemekten sonra alın.",
+      "Dozları gün içine yayın.",
+      "Tam yararı görmek birkaç hafta sürebilir."
+    ],
+    "se": [
+      "Bulantı",
+      "Hazımsızlık veya mide rahatsızlığı",
+      "Baş ağrısı"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik, yaygın döküntü veya nefes darlığı (alerji)"
+    ],
+    "avoid": [
+      "Feokromositomanız var (böbrek üstü bezinin nadir bir tümörü)",
+      "Mide ülseri geçirdiniz veya astımınız var: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne geçip geçmediği bilinmiyor. Doktorunuza sorun.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Uyku ilacı mıdır?",
+        "a": "Hayır. Genellikle sizi uykulu yapmaz."
+      },
+      {
+        "q": "Her tür baş dönmesinde işe yarar mı?",
+        "a": "Esas olarak Ménière hastalığı içindir. Diğer baş dönmelerinin başka nedenleri vardır, bu yüzden doktorunuzdan kontrol etmesini isteyin."
+      }
+    ]
+  },
+  "valproate": {
+    "name": "Sodyum Valproat",
+    "what": "Bir nöbet önleyici ilaç (antiepileptik). Epilepsiyi ve ayrıca bipolar bozukluğu tedavi eder.",
+    "take": [
+      "Yemekle birlikte veya yemekten sonra alın.",
+      "Kaplamalı veya yavaş salınımlı tabletleri bütün olarak yutun; ezmeyin veya çiğnemeyin.",
+      "Özellikle ilk aylarda kan testleri gerekecektir.",
+      "Birden bırakmayın, çünkü nöbetler geri gelebilir. Önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Bulantı veya karın ağrısı",
+      "İshal",
+      "Ellerde titreme (tremor)",
+      "Kilo alma",
+      "Saçlarda incelme veya dökülme",
+      "Uyku hali"
+    ],
+    "serious": [
+      "Ciltte veya gözlerde sarılık, tekrarlayan kusma ya da bacaklarda veya karında şişlik (karaciğer sorunu)",
+      "Sırta yayılan şiddetli karın ağrısı (pankreatit)",
+      "Alışılmadık morarma veya kanama",
+      "Zihin karışıklığı, alışılmadık uyku hali veya kötüleşen nöbetler",
+      "Kendinize zarar verme düşünceleri: hemen yardım alın"
+    ],
+    "avoid": [
+      "Karaciğer hastalığınız var ya da yakın bir aile üyenizde ciddi karaciğer sorunları oldu",
+      "Porfiriniz veya bir mitokondriyal bozukluğunuz var (nadir kalıtsal hastalıklar)",
+      "Üre döngüsü bozukluğunuz var (nadir bir kalıtsal hastalık)",
+      "Lupusunuz veya kanama probleminiz var: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne yalnızca az miktarda geçer ve emzirmek genellikle mümkündür. Doktorunuza sorun ve bebeği ciltte sarılık veya alışılmadık morarma açısından izleyin. Gebelik uyarısı yine geçerlidir: güvenilir bir doğum kontrol yöntemi kullanın.",
+    "ix": [
+      "Meropenem ve benzeri antibiyotikler (karbapenemler): valproat düzeyi keskin biçimde düşer ve nöbetler geri dönebilir",
+      "Lamotrijin: valproat düzeyini yükseltir; dozların ayarlanması gerekir (ciddi döküntü riski)",
+      "Ağrı kesici dozlarında aspirin: valproat düzeyini yükseltebilir; önce doktorunuza sorun",
+      "Karbamazepin ve diğer nöbet önleyici ilaçlar: düzeyler değişir; doktor dozları ayarlayacaktır"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Kan testleri gerekecek mi?",
+        "a": "Evet. Doktorunuz, çoğunlukla ilk 6 ayda, karaciğerinizi ve kan sayımınızı kontrol edecektir."
+      },
+      {
+        "q": "Parasetamolle birlikte alabilir miyim?",
+        "a": "Evet, parasetamol bununla sorun olmaz. Doktorunuza sormadan ağrı kesici olarak aspirin kullanmayın. Doktorunuz aspirin reçete ettiyse almaya devam edin."
+      }
+    ]
+  },
+  "carbamazepine": {
+    "name": "Karbamazepin",
+    "what": "Bir nöbet önleyici ilaç (antiepileptik). Epilepsiyi, trigeminal nevraljiyi (yüzde keskin ağrı) ve bipolar bozukluğu tedavi eder.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alabilirsiniz. Yavaş salınımlı tabletleri ezmeyin veya çiğnemeyin.",
+      "Yan etkileri azaltmak için doz yavaş yavaş artırılır.",
+      "Greyfurttan ve greyfurt suyundan kaçının; düzeyi yükseltirler.",
+      "Birden bırakmayın, çünkü nöbetler geri gelebilir. Önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Baş dönmesi ve dengesiz hissetme",
+      "Uyku hali",
+      "Bulantı veya kusma",
+      "Çift veya bulanık görme",
+      "Ağız kuruluğu",
+      "Kaşıntılı döküntü"
+    ],
+    "serious": [
+      "Kabarcıklı döküntü, soyulan deri veya ağızda ya da gözlerde yaralar: ilacı bırakın ve hemen yardım alın",
+      "Ateş, boğaz ağrısı, ağız yaraları veya kolay morarma (kan sorunu)",
+      "Ciltte veya gözlerde sarılık (karaciğer sorunu)",
+      "Zihin karışıklığı, baş ağrısı veya daha fazla nöbet (düşük sodyum)",
+      "Kendinize zarar verme düşünceleri: hemen yardım alın"
+    ],
+    "avoid": [
+      "Kalp ileti sorununuz var (kalp bloğu)",
+      "Kemik iliği veya ciddi kan sorunları yaşadınız",
+      "Porfiriniz var (nadir bir kalıtsal hastalık)",
+      "Son 2 hafta içinde MAO inhibitörü bir antidepresan kullandınız"
+    ],
+    "bf": "Anne sütüne az miktarda geçer ve genellikle kabul edilebilir sayılır. Doktorunuza sorun ve bebeği uyku hali, zayıf beslenme veya ciltte sarılık açısından izleyin.",
+    "ix": [
+      "Doğum kontrol hapları ve implantlar (ve acil haplar): etki etmeyebilir; daha güvenilir bir yöntemi doktorunuza sorun",
+      "Varfarin: daha az etki eder; daha fazla kan testi gerekir",
+      "Klaritromisin ve eritromisin: karbamazepin düzeyini yükseltir (baş dönmesi, çift görme)",
+      "Diğer nöbet önleyici ilaçlar, bazı antidepresanlar ve HIV ilaçları: düzeyler değişir; kullandığınız her şeyi doktorunuza söyleyin"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Neden önce bir gen testi yapılabilir?",
+        "a": "Asya kökenli bazı kişiler, ciddi bir deri reaksiyonu riskini artıran bir gen (HLA-B*1502) taşır. Test bunu kontrol eder."
+      },
+      {
+        "q": "Ağrı kesici midir?",
+        "a": "Sıradan bir ağrı kesici değildir. Trigeminal nevraljinin sinir ağrısını hafifletir, ancak baş ağrısına veya vücut ağrılarına iyi gelmez."
+      }
+    ]
+  },
+  "levetiracetam": {
+    "name": "Levetirasetam",
+    "what": "Bir nöbet önleyici ilaç (antiepileptik). Çeşitli epilepsi türlerini tedavi eder.",
+    "take": [
+      "Günde iki kez, yaklaşık 12 saat arayla alın.",
+      "Yemekle birlikte veya yemeksiz alabilirsiniz. Su ile yutun.",
+      "Birden bırakmayın, çünkü nöbetler geri gelebilir. Önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Uyku hali ve yorgunluk",
+      "Baş ağrısı",
+      "Baş dönmesi",
+      "Sinirli, keyifsiz veya endişeli hissetme",
+      "İştahta azalma",
+      "Soğuk algınlığı benzeri belirtiler (burun akıntısı, boğaz ağrısı)"
+    ],
+    "serious": [
+      "Kendinize zarar verme düşünceleri: hemen yardım alın",
+      "Saldırganlık, huzursuzluk veya olmayan şeyleri görme ya da duyma",
+      "Yaygın döküntü, kabarcıklar veya soyulan deri",
+      "Nöbetlerin sıklaşması veya şiddetlenmesi"
+    ],
+    "avoid": [
+      "Depresyon, başka ruh sağlığı sorunları veya intihar düşünceleri yaşadınız: önce doktorunuza söyleyin",
+      "Levetirasetama alerjiniz var"
+    ],
+    "bf": "Anne sütüne geçer, ancak çoğu zaman kabul edilebilir sayılır. Doktorunuza sorun ve bebeği uyku hali veya zayıf beslenme açısından izleyin.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Birçok ilaçla etkileşir mi?",
+        "a": "Diğer nöbet önleyici ilaçlara göre önemli etkileşimleri azdır. Yine de kullandığınız her şeyi doktorunuza söyleyin."
+      }
+    ]
+  }
+}

@@ -1,0 +1,750 @@
+{
+  "amlodipine": {
+    "name": "Amlodipin",
+    "what": "Kan damarlarını gevşeten ve genişleten bir kalsiyum kanal blokeri. Yüksek tansiyonu tedavi eder ve anjinayı (kalpten kaynaklanan göğüs ağrısı) önler.",
+    "take": [
+      "Günde bir kez, her gün yaklaşık aynı saatte alın.",
+      "Yemekle birlikte veya yemeksiz alabilirsiniz.",
+      "Tansiyonu yavaş düşürür; tam etkisi birkaç hafta sürebilir.",
+      "Kendinizi iyi hissetseniz bile almaya devam edin; bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Baş ağrısı",
+      "Ayak bileklerinde veya ayaklarda şişlik",
+      "Sıcak basması veya yüzde kızarma (flushing)",
+      "Baş dönmesi veya yorgunluk",
+      "Kalp atışını hissetme (çarpıntı)",
+      "Karın ağrısı veya bulantı"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı (alerji)",
+      "Yeni başlayan, kötüleşen veya olağandan uzun süren göğüs ağrısı",
+      "Bayılma veya çok düşük tansiyon",
+      "Ciltte veya gözlerde sarılık (karaciğer sorunu)"
+    ],
+    "avoid": [
+      "Çok düşük tansiyon veya şok",
+      "Ana kalp kapakçığının daralması (ağır aort darlığı)",
+      "İstirahatte gelen veya hızla kötüleşen göğüs ağrısı (kararsız anjina)",
+      "Yakın zamanda geçirilmiş kalp krizinden sonra kalp yetmezliği: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne az miktarda geçer ve bebeklerde sorun bildirilmemiştir. Doktorunuza sorun; emzirirken bazen kullanılır.",
+    "ix": [
+      "Simvastatin: simvastatin dozu düşük tutulmalıdır (kas hasarı riski artar).",
+      "Klaritromisin ve bazı antifungaller (itrakonazol, ketokonazol): amlodipin düzeylerini yükseltebilir ve tansiyonu çok fazla düşürebilir."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Sabah mı akşam mı almalıyım?",
+        "a": "İkisi de olur. Bir saat seçin ve her gün ona uyun."
+      },
+      {
+        "q": "Losartan veya diğer tansiyon ilaçlarıyla birlikte alabilir miyim?",
+        "a": "Evet, doktorlar çoğu zaman diğer tansiyon ilaçlarıyla birleştirir. Yalnızca doktorunuzun reçete ettiği kombinasyonu alın."
+      }
+    ]
+  },
+  "losartan": {
+    "name": "Losartan",
+    "what": "Kan damarlarını gevşeten bir anjiyotensin reseptör blokeri (ARB). Yüksek tansiyonu ve kalp yetmezliğini tedavi eder, diyabette böbrekleri korur.",
+    "take": [
+      "Günde bir kez, her gün aynı saatte, yemekle birlikte veya yemeksiz alın.",
+      "İlk dozlar baş dönmesine yol açabilir; yavaşça ayağa kalkın.",
+      "Tansiyon 3 ila 6 haftada düşer; almaya devam edin.",
+      "Doktorunuz kan testleriyle böbreklerinizi ve potasyumunuzu kontrol edebilir."
+    ],
+    "se": [
+      "Baş dönmesi, özellikle ayağa kalkarken",
+      "Yorgunluk veya halsizlik",
+      "Kanda yüksek potasyum (kan testlerinde saptanır)",
+      "Düşük tansiyon, bayılacakmış hissi"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda, dilde veya boğazda şişlik ya da nefes darlığı",
+      "Bayılma",
+      "Çok düzensiz veya yavaş kalp atışı ya da kas güçsüzlüğü (olası yüksek potasyum)",
+      "Olağandan çok daha az idrar yapma"
+    ],
+    "avoid": [
+      "Gebelik veya gebelik planı: hemen doktorunuza söyleyin",
+      "Diyabetiniz veya böbrek hastalığınız var ve aynı zamanda aliskiren kullanıyorsunuz",
+      "Her iki böbreğe giden atardamarların daralması (renal arter stenozu)",
+      "Kusma, ishal veya aşırı terleme: doktorunuza sorun, çünkü ilacı kısa süre ara vermeniz gerekebilir"
+    ],
+    "bf": "Anne sütüne geçip geçmediği bilinmiyor. Genellikle önerilmez; doktorunuz, özellikle yenidoğan veya erken doğmuş bebeklerde, başka bir ilaç seçebilir.",
+    "ix": [
+      "Potasyum takviyeleri, tuz ikameleri, spironolakton: potasyum çok yükselebilir (hiperkalemi).",
+      "NSAİİ ağrı kesiciler (ibuprofen, diklofenak, naproksen): tansiyon etkisi zayıflar ve böbrek hasarı riski vardır.",
+      "Lityum: lityum düzeyleri toksik düzeye yükselebilir.",
+      "ADE inhibitörleri (ramipril) veya aliskiren ile birlikte: genellikle kaçınılır, böbrek sorunları ve yüksek potasyum riski artar."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Kuru öksürüğe yol açar mı?",
+        "a": "Öksürük, ramipril gibi ADE inhibitörlerine göre çok daha seyrektir. Doktorlar çoğu zaman bu nedenle buna geçer."
+      }
+    ]
+  },
+  "telmisartan": {
+    "name": "Telmisartan",
+    "what": "Kan damarlarını gevşeten bir anjiyotensin reseptör blokeri (ARB). Yüksek tansiyonu tedavi eder ve yüksek riskli kişilerde kalp krizi ve inme riskini azaltır.",
+    "take": [
+      "Günde bir kez, her gün aynı saatte, yemekle birlikte veya yemeksiz alın.",
+      "Tableti su ile yutun.",
+      "Tansiyon üzerindeki tam etkisi genellikle 4 ila 8 hafta sürer.",
+      "Baş dönmesi hissederseniz, özellikle ilk haftalarda, yavaşça ayağa kalkın."
+    ],
+    "se": [
+      "Baş dönmesi",
+      "Sırt ağrısı veya kas krampları",
+      "Karın ağrısı, hazımsızlık veya ishal",
+      "Düşük tansiyon, bayılacakmış hissi",
+      "Kanda yüksek potasyum (kan testlerinde saptanır)"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda, dilde veya boğazda şişlik ya da nefes darlığı",
+      "Bayılma",
+      "Çok düzensiz kalp atışı veya kas güçsüzlüğü (olası yüksek potasyum)",
+      "Ciltte veya gözlerde sarılık"
+    ],
+    "avoid": [
+      "Gebelik veya gebelik planı: hemen doktorunuza söyleyin",
+      "Safra akışının tıkanması (biliyer obstrüksiyon)",
+      "Diyabetiniz veya böbrek hastalığınız var ve aynı zamanda aliskiren kullanıyorsunuz",
+      "Böbreklere giden atardamarların daralması (renal arter stenozu): önce doktorunuza söyleyin"
+    ],
+    "bf": "Emzirirken kullanımına dair bilgi yoktur, bu yüzden önerilmez. Doktorunuz başka bir ilaç seçebilir.",
+    "ix": [
+      "Potasyum takviyeleri, tuz ikameleri, spironolakton: potasyum çok yükselebilir (hiperkalemi).",
+      "NSAİİ ağrı kesiciler (ibuprofen, diklofenak): etkisi zayıflar ve böbrek hasarı riski vardır.",
+      "Lityum: lityum düzeyleri toksik düzeye yükselebilir.",
+      "Digoksin: digoksin düzeyleri yükselebilir; doktorunuz kontrol edebilir."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Losartanla aynı mı?",
+        "a": "Aynı gruba (ARB) aittir ve aynı şekilde çalışır. Vücutta daha uzun süre kalır. Doktorunuza sormadan birini diğeriyle değiştirmeyin."
+      }
+    ]
+  },
+  "olmesartan": {
+    "name": "Olmesartan",
+    "what": "Kan damarlarını gevşeten bir anjiyotensin reseptör blokeri (ARB). Yüksek tansiyonu tedavi etmek için kullanılır.",
+    "take": [
+      "Günde bir kez, her gün aynı saatte, yemekle birlikte veya yemeksiz alın.",
+      "Tableti su ile yutun.",
+      "Tansiyon yaklaşık 2 ila 8 haftada düşer; almaya devam edin.",
+      "Baş dönmesi hissederseniz yavaşça ayağa kalkın."
+    ],
+    "se": [
+      "Baş dönmesi",
+      "Baş ağrısı",
+      "Yorgunluk",
+      "Karın ağrısı, hazımsızlık, ishal veya bulantı",
+      "Sırt ağrısı",
+      "Bacaklarda veya ayak bileklerinde şişlik"
+    ],
+    "serious": [
+      "Kilo kaybıyla birlikte şiddetli, uzun süren ishal (olmesartana bağlı nadir bir bağırsak reaksiyonu)",
+      "Yüzde, dudaklarda, dilde veya boğazda şişlik ya da nefes darlığı",
+      "Bayılma",
+      "Çok düzensiz kalp atışı veya kas güçsüzlüğü (olası yüksek potasyum)"
+    ],
+    "avoid": [
+      "Gebelik veya gebelik planı: hemen doktorunuza söyleyin",
+      "Safra akışının tıkanması (biliyer obstrüksiyon)",
+      "Diyabetiniz veya böbrek hastalığınız var ve aynı zamanda aliskiren kullanıyorsunuz",
+      "Kusma, ishal veya susuzluk: önce doktorunuza sorun"
+    ],
+    "bf": "Anne sütüne geçip geçmediği bilinmiyor. Emzirirken önerilmez; başka bir ilaç için doktorunuza sorun.",
+    "ix": [
+      "Potasyum takviyeleri, tuz ikameleri, spironolakton: potasyum çok yükselebilir (hiperkalemi).",
+      "NSAİİ ağrı kesiciler (ibuprofen, diklofenak): etkisi zayıflar ve böbrek hasarı riski vardır.",
+      "Lityum: lityum düzeyleri toksik düzeye yükselebilir."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": []
+  },
+  "ramipril": {
+    "name": "Ramipril",
+    "what": "Kan damarlarını gevşeten bir ADE inhibitörü. Yüksek tansiyonu ve kalp yetmezliğini tedavi eder, kalp krizi ve inmeyi önlemeye yardımcı olur.",
+    "take": [
+      "Günde bir kez, her gün aynı saatte, yemekle birlikte veya yemeksiz alın.",
+      "İlk doz baş dönmesine yol açabilir; doktorunuz yatmadan önce almanızı önerebilir.",
+      "Kapsülleri veya tabletleri su ile bütün olarak yutun.",
+      "Doktorunuz kan testleriyle böbreklerinizi ve potasyumunuzu kontrol edecektir."
+    ],
+    "se": [
+      "Kuru, gıdıklayıcı öksürük",
+      "Baş dönmesi veya sersemlik",
+      "Baş ağrısı",
+      "Yorgunluk",
+      "Mide bozukluğu veya ishal",
+      "Döküntü"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda, dilde veya boğazda şişlik ya da nefes darlığı (aylar sonra bile olabilir)",
+      "Ciltte veya gözlerde sarılık",
+      "Geçmeyen ateş, boğaz ağrısı veya ağız yaraları (düşük akyuvar)",
+      "Sırta yayılan şiddetli karın ağrısı (pankreatit)",
+      "Olağandan çok daha az idrar yapma"
+    ],
+    "avoid": [
+      "Herhangi bir nedenle geçmişte yüzde, dudaklarda veya boğazda şişlik (anjiyoödem)",
+      "Sakubitril ile valsartan kullanımı: aralarında 36 saat olmalıdır",
+      "Her iki böbreğe giden atardamarların daralması (renal arter stenozu)",
+      "Diyabetiniz veya böbrek hastalığınız var ve aynı zamanda aliskiren kullanıyorsunuz",
+      "Kusma, ishal veya susuzluk: önce doktorunuza sorun"
+    ],
+    "bf": "Ramiprilin emzirmedeki kullanımına dair bilgi yoktur. Doktorlar genellikle enalapril gibi daha çok verisi olan bir ADE inhibitörünü tercih eder; doktorunuza sorun.",
+    "ix": [
+      "Sakubitril ile valsartan: asla birlikte almayın (ciddi şişlik, anjiyoödem riski yüksektir).",
+      "Potasyum takviyeleri, tuz ikameleri, spironolakton: potasyum çok yükselebilir (hiperkalemi).",
+      "NSAİİ ağrı kesiciler (ibuprofen, diklofenak): etkisi zayıflar ve böbrek hasarı riski vardır.",
+      "Lityum: lityum düzeyleri toksik düzeye yükselebilir.",
+      "ARB'ler (losartan, telmisartan) ile birlikte: genellikle kaçınılır, böbrek sorunları riski artar."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Öksürük, öksürük şurubuyla geçer mi?",
+        "a": "Genellikle geçmez. Öksürük sizi rahatsız ediyorsa doktorunuza söyleyin; sizi losartan gibi bir ARB'ye geçirebilir."
+      }
+    ]
+  },
+  "bisoprolol": {
+    "name": "Bisoprolol",
+    "what": "Kalbi yavaşlatan ve iş yükünü azaltan bir beta bloker. Yüksek tansiyonu, anjinayı, kalp yetmezliğini ve hızlı düzensiz kalp atışını (atriyal fibrilasyon) tedavi eder.",
+    "take": [
+      "Günde bir kez, genellikle sabah, yemekle birlikte veya yemeksiz alın.",
+      "Tableti su ile yutun; çiğnemeyin.",
+      "Kalp yetmezliğinde doz yavaş yavaş artırılır; başlangıçta daha çok yorgun hissedebilirsiniz.",
+      "Birden bırakmayın; bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Yorgunluk veya baş dönmesi",
+      "Baş ağrısı",
+      "Soğuk eller veya ayaklar",
+      "Bulantı, ishal veya kabızlık",
+      "Yavaş nabız"
+    ],
+    "serious": [
+      "Hırıltılı solunum veya nefes darlığı",
+      "Bayılma veya bayılacakmış hissiyle birlikte çok yavaş nabız",
+      "Hızlı kilo alma, bacaklarda daha fazla şişlik veya daha fazla nefes darlığı (kalp yetmezliğinin kötüleşmesi)",
+      "Yüzde, dudaklarda veya boğazda şişlik ya da nefes darlığı (alerji)"
+    ],
+    "avoid": [
+      "Çok yavaş nabız veya belirli kalp ritmi blokları (kalp bloğu, hasta sinüs sendromu)",
+      "Birden kötüleşen kalp yetmezliği",
+      "Çok düşük tansiyon veya bacaklarda ağır dolaşım sorunları",
+      "Diyabet veya sedef hastalığı: önce doktorunuza söyleyin"
+    ],
+    "bf": "Bisoprololün anne sütündeki durumuna dair bilgi azdır. Doktorunuza sorun; başka bir beta bloker tercih edilebilir.",
+    "ix": [
+      "Verapamil veya diltiazem: nabız tehlikeli biçimde yavaşlayabilir (kalp bloğu).",
+      "Amiodaron, digoksin ve diğer kalp ritmi ilaçları: nabız ek olarak yavaşlar.",
+      "İnsülin ve diyabet tabletleri: düşük şeker belirtileri (titreme, hızlı kalp atışı) gizlenebilir."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Doz neden yavaş yavaş düşürülmeli?",
+        "a": "Birden bırakmak göğüs ağrısını, kalp ritmini veya tansiyonu kötüleştirebilir. Gerekirse doktorunuz 1 ila 2 hafta içinde azaltacaktır."
+      }
+    ]
+  },
+  "atenolol": {
+    "name": "Atenolol",
+    "what": "Kalbi yavaşlatan ve iş yükünü azaltan bir beta bloker. Yüksek tansiyonu, anjinayı ve hızlı düzensiz kalp atışını (atriyal fibrilasyon) tedavi eder.",
+    "take": [
+      "Her gün aynı saatte, yemekle birlikte veya yemeksiz alın.",
+      "Tableti bir bardak suyla yutun.",
+      "Birden bırakmayın; bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Yorgunluk",
+      "Soğuk eller veya ayaklar",
+      "Yavaş nabız",
+      "Mide bozukluğu, bulantı veya ishal",
+      "Baş dönmesi"
+    ],
+    "serious": [
+      "Hırıltılı solunum veya nefes darlığı",
+      "Bayılma veya bayılacakmış hissiyle birlikte çok yavaş nabız",
+      "Bacaklarda şişlik veya daha fazla nefes darlığı (kalp yetmezliğinin kötüleşmesi)",
+      "Yüzde, dudaklarda veya boğazda şişlik ya da nefes darlığı (alerji)"
+    ],
+    "avoid": [
+      "Çok yavaş nabız veya belirli kalp ritmi blokları (kalp bloğu, hasta sinüs sendromu)",
+      "Kontrol altında olmayan kalp yetmezliği",
+      "Çok düşük tansiyon veya bacaklarda ağır dolaşım sorunları",
+      "Diyabet veya böbrek hastalığı: önce doktorunuza söyleyin"
+    ],
+    "bf": "Atenolol, bazı diğer beta blokerlerden daha fazla anne sütüne geçer ve bebeklerde yavaş kalp atışı görülmüştür. Doktorlar çoğu zaman başka birini seçer; doktorunuza sorun.",
+    "ix": [
+      "Verapamil veya diltiazem: nabız tehlikeli biçimde yavaşlayabilir (kalp bloğu).",
+      "Amiodaron, digoksin ve diğer kalp ritmi ilaçları: nabız ek olarak yavaşlar.",
+      "İnsülin ve diyabet tabletleri: düşük şeker belirtileri gizlenebilir."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": []
+  },
+  "metoprolol": {
+    "name": "Metoprolol",
+    "what": "Kalbi yavaşlatan ve iş yükünü azaltan bir beta bloker. Yüksek tansiyonu, anjinayı, hızlı düzensiz kalp atışını ve kalp yetmezliğini tedavi eder.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alabilirsiniz, ancak her gün aynı şekilde alın.",
+      "Uzun etkili (değiştirilmiş salınımlı) tabletler: bütün olarak yutun; ezmeyin veya çiğnemeyin.",
+      "Birden bırakmayın; bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Yorgunluk",
+      "Baş dönmesi veya baş ağrısı",
+      "Soğuk eller veya ayaklar",
+      "Yavaş nabız",
+      "Karın ağrısı, bulantı, ishal veya kabızlık",
+      "Eforla nefes darlığı"
+    ],
+    "serious": [
+      "Hırıltılı solunum veya nefes darlığı",
+      "Bayılma veya bayılacakmış hissiyle birlikte çok yavaş nabız",
+      "Hızlı kilo alma, bacaklarda şişlik veya daha fazla nefes darlığı (kalp yetmezliğinin kötüleşmesi)",
+      "Yüzde, dudaklarda veya boğazda şişlik ya da nefes darlığı (alerji)"
+    ],
+    "avoid": [
+      "Çok yavaş nabız veya belirli kalp ritmi blokları (kalp bloğu, hasta sinüs sendromu)",
+      "Kontrol altında olmayan kalp yetmezliği",
+      "Çok düşük tansiyon veya bacaklarda ağır dolaşım sorunları",
+      "Diyabet: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne yalnızca az miktarda geçer ve genellikle kabul edilebilir sayılır. Doktorunuza sorun ve bebeği alışılmadık uyku hali veya zayıf beslenme açısından izleyin.",
+    "ix": [
+      "Verapamil veya diltiazem: nabız tehlikeli biçimde yavaşlayabilir (kalp bloğu).",
+      "Amiodaron, digoksin ve diğer kalp ritmi ilaçları: nabız ek olarak yavaşlar.",
+      "Fluoksetin ve bazı diğer antidepresanlar: metoprolol düzeylerini yükseltebilir ve nabzı yavaşlatabilir.",
+      "İnsülin ve diyabet tabletleri: düşük şeker belirtileri gizlenebilir."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": []
+  },
+  "propranolol": {
+    "name": "Propranolol",
+    "what": "Kalbi yavaşlatan bir beta bloker. Yüksek tansiyonu tedavi eder; ayrıca migreni önlemek, kaygıya bağlı titremeyi ve çarpıntıyı yatıştırmak ve tremoru azaltmak için de kullanılır.",
+    "take": [
+      "Her gün aynı saatlerde, yemekle birlikte veya yemeksiz alın.",
+      "Uzun etkili kapsüller: bütün olarak yutun; ezmeyin veya çiğnemeyin.",
+      "Migreni önlemek için etki etmesi birkaç hafta sürebilir.",
+      "Her gün alıyorsanız birden bırakmayın; bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Yorgunluk",
+      "Soğuk eller veya ayaklar",
+      "Uyku sorunu veya kabus",
+      "Bulantı, ishal veya karın ağrısı",
+      "Yavaş nabız",
+      "Baş dönmesi"
+    ],
+    "serious": [
+      "Hırıltılı solunum veya nefes darlığı",
+      "Bayılma veya bayılacakmış hissiyle birlikte çok yavaş nabız",
+      "Bacaklarda şişlik veya daha fazla nefes darlığı (kalp yetmezliği)",
+      "Olmayan şeyleri görme veya duyma (halüsinasyon)",
+      "Yüzde, dudaklarda veya boğazda şişlik ya da nefes darlığı (alerji)"
+    ],
+    "avoid": [
+      "Astım veya geçmişte hırıltılı solunum: genellikle kullanılmaz",
+      "Çok yavaş nabız veya belirli kalp ritmi blokları (kalp bloğu)",
+      "Kontrol altında olmayan kalp yetmezliği veya çok düşük tansiyon",
+      "Diyabet, özellikle sık düşük şeker yaşıyorsanız: önce doktorunuza söyleyin",
+      "Keyifsizlik veya kendine zarar verme düşünceleri: doktorunuza söyleyin (doz aşımı tehlikelidir)"
+    ],
+    "bf": "Anne sütüne yalnızca az miktarda geçer ve genellikle kabul edilebilir sayılır. Doktorunuza sorun ve bebeği alışılmadık uyku hali veya zayıf beslenme açısından izleyin.",
+    "ix": [
+      "Verapamil veya diltiazem: nabız tehlikeli biçimde yavaşlayabilir (kalp bloğu).",
+      "İnsülin ve diyabet tabletleri: düşük şeker belirtileri gizlenebilir.",
+      "Rizatriptan (migren ilacı): düzeyler yükselir; daha düşük bir rizatriptan dozu gerekir.",
+      "Amiodaron ve diğer kalp ritmi ilaçları: nabız ek olarak yavaşlar."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Uyku ilacı veya kaygı için sakinleştirici midir?",
+        "a": "Hayır. Titreme ve çarpıntı gibi kaygının bedensel belirtilerini hafifletir. Alışkanlık yapmaz."
+      },
+      {
+        "q": "Migren için flunarizinle birlikte alabilir miyim?",
+        "a": "Doktorlar bazen ikisini birlikte kullanır. Yalnızca doktorunuz ikisini de reçete ederse kullanın."
+      }
+    ]
+  },
+  "carvedilol": {
+    "name": "Karvedilol",
+    "what": "Aynı zamanda kan damarlarını genişleten bir beta bloker. Esas olarak kalp yetmezliğinde, ayrıca yüksek tansiyonda kullanılır.",
+    "take": [
+      "Yemekle birlikte alın; bu, baş dönmesi olasılığını azaltır.",
+      "Doz haftalar içinde yavaş yavaş artırılır; başlangıçta daha çok yorgun hissedebilirsiniz.",
+      "Kalp yetmezliğiniz varsa düzenli olarak tartılın; ani kilo alımını bildirin.",
+      "Birden bırakmayın; bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Özellikle ayağa kalkarken baş dönmesi",
+      "Yorgunluk veya halsizlik",
+      "Baş ağrısı",
+      "Yavaş nabız",
+      "Bulantı, ishal veya karın ağrısı",
+      "Bacaklarda şişlik veya sıvıdan kaynaklanan kilo alımı"
+    ],
+    "serious": [
+      "Bayılma",
+      "Hırıltılı solunum veya nefes darlığı",
+      "Hızlı kilo alma, daha fazla şişlik veya daha fazla nefes darlığı (kalp yetmezliğinin kötüleşmesi)",
+      "Kabarcıklı veya soyulan şiddetli deri döküntüsü",
+      "Yüzde, dudaklarda veya boğazda şişlik ya da nefes darlığı (alerji)"
+    ],
+    "avoid": [
+      "Çok yavaş nabız veya belirli kalp ritmi blokları (kalp bloğu, hasta sinüs sendromu)",
+      "Birden kötüleşen ve hastane bakımı gerektiren kalp yetmezliği",
+      "Çok düşük tansiyon",
+      "Karaciğer hastalığı (genellikle kullanılmaz)",
+      "Diyabet veya sedef hastalığı: önce doktorunuza söyleyin"
+    ],
+    "bf": "Karvedilolün anne sütündeki durumuna dair iyi bilgi yoktur, bu yüzden genellikle önerilmez. Doktorunuza sorun.",
+    "ix": [
+      "Verapamil veya diltiazem: nabız tehlikeli biçimde yavaşlayabilir (kalp bloğu).",
+      "Digoksin: digoksin düzeyleri yükselir ve nabız daha fazla yavaşlayabilir.",
+      "İnsülin ve diyabet tabletleri: düşük şeker belirtileri gizlenebilir.",
+      "Siklosporin: düzeyler yükselir; kan düzeylerinin kontrol edilmesi gerekir."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": []
+  },
+  "hydrochlorothiazide": {
+    "name": "Hidroklorotiyazid",
+    "what": "Böbreklerin fazla tuzu ve suyu atmasına yardımcı olan bir idrar söktürücü tablet (tiyazid diüretik). Yüksek tansiyonu ve sıvıya bağlı şişliği tedavi eder.",
+    "take": [
+      "Geceleri idrar için kalkmamak adına sabah alın.",
+      "Yemekle birlikte veya yemeksiz alabilirsiniz.",
+      "Normal şekilde su için; doktorunuz söylemedikçe suyu kısıtlamayın.",
+      "Doktorunuz kan testleriyle tuz düzeylerinizi, şekerinizi ve ürik asidinizi kontrol edebilir."
+    ],
+    "se": [
+      "Daha sık idrar yapma",
+      "Ayağa kalkarken baş dönmesi",
+      "Kas krampları veya halsizlik (düşük potasyum)",
+      "Kan şekerinde veya ürik asitte yükselme",
+      "Bulantı veya mide bozukluğu"
+    ],
+    "serious": [
+      "Ani göz ağrısı veya bulanık görme (bir tür glokom): saatler içinde yardım alın",
+      "Zihin karışıklığı, şiddetli halsizlik veya şiddetli kas krampları (çok düşük tuz düzeyleri)",
+      "Ani şiddetli nefes darlığı",
+      "Yüzde, dudaklarda veya boğazda şişlik ya da şiddetli döküntü (alerji)"
+    ],
+    "avoid": [
+      "Hiç idrar yapamama (anüri)",
+      "Sülfa (sülfonamid) ilaçlarına alerji",
+      "Tedavi edilmeyen düşük potasyum veya sodyum ya da yüksek kalsiyum",
+      "Addison hastalığı, gut veya diyabet: önce doktorunuza söyleyin"
+    ],
+    "bf": "Düşük dozlar emzirirken genellikle kabul edilebilir sayılır. Yüksek dozlar süt miktarını azaltabilir; doktorunuza sorun.",
+    "ix": [
+      "Lityum: lityum düzeyleri toksik düzeye yükselebilir.",
+      "Digoksin: düşük potasyum kalp ritmi sorunlarını daha olası kılar.",
+      "NSAİİ ağrı kesiciler (ibuprofen, diklofenak): etkisi zayıflar ve böbrek hasarı riski vardır."
+    ],
+    "missed": "Aklınıza geldiği anda alın; ancak öğleden sonra geç saatler veya akşam olmuşsa almayın. Geceleri kalkmamak için atlayın ve bir sonraki dozu her zamanki saatte alın. Asla iki dozu bir arada almayın.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Gün boyu idrar yaptırır mı?",
+        "a": "Çoğunlukla dozdan sonraki ilk birkaç saatte. Sabah almak yardımcı olur."
+      }
+    ]
+  },
+  "furosemide": {
+    "name": "Furosemid",
+    "what": "Böbreklerin fazla sıvıyı atmasını sağlayan güçlü bir idrar söktürücü tablet (loop diüretik). Sıvıya bağlı şişliği (ödem) ve kalp yetmezliğindeki sıvı birikmesini tedavi eder.",
+    "take": [
+      "Sabah alın; yaklaşık bir saat içinde etki etmeye başlar ve yaklaşık 6 saat sürer.",
+      "İkinci bir doz alıyorsanız, geceleri kalkmamak için öğleden sonra erken saatte alın.",
+      "Yemekle birlikte veya yemeksiz alabilirsiniz.",
+      "Doktorunuz isterse düzenli olarak tartılın; ani kilo alımını veya kaybını bildirin."
+    ],
+    "se": [
+      "Çok idrar yapma",
+      "Baş dönmesi veya sersemlik, özellikle ayağa kalkarken",
+      "Susuzluk veya ağız kuruluğu",
+      "Kas krampları (düşük potasyum veya sodyum)",
+      "Baş ağrısı"
+    ],
+    "serious": [
+      "Kulak çınlaması veya işitme kaybı",
+      "Çok kuru ağız, çok az idrar, zihin karışıklığı veya bayılma (ağır sıvı kaybı)",
+      "Kabarcıklı veya soyulan şiddetli deri döküntüsü",
+      "Sırta yayılan şiddetli karın ağrısı (pankreatit)"
+    ],
+    "avoid": [
+      "Hiç idrar yapamama (anüri)",
+      "Ağır sıvı kaybı veya çok düşük sodyum ya da potasyum",
+      "Zihin karışıklığıyla birlikte ağır karaciğer hastalığı (hepatik ensefalopati)",
+      "Büyük prostata bağlı idrar yapma güçlüğü, gut veya diyabet: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne az miktarda geçer. Süt miktarını azaltabilir; doktorunuza sorun.",
+    "ix": [
+      "Lityum: lityum düzeyleri toksik düzeye yükselebilir.",
+      "Gentamisin ve benzeri enjekte edilen antibiyotikler: kulak ve böbrek hasarı riski artar.",
+      "Digoksin: düşük potasyum kalp ritmi sorunlarını daha olası kılar.",
+      "NSAİİ ağrı kesiciler (ibuprofen, diklofenak): etkisi zayıflar ve böbrek hasarı riski vardır."
+    ],
+    "missed": "Hâlâ sabah veya öğleden sonra erken saatlerse aklınıza geldiği anda alın. Daha geçse, geceleri kalkmamak için atlayın ve bir sonraki dozu her zamanki saatte alın. Asla iki dozu bir arada almayın.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Kilo vermek için kullanabilir miyim?",
+        "a": "Hayır. Yalnızca suyu atar, yağı değil. Gereksiz kullanılırsa tehlikeli susuzluğa ve tuz sorunlarına yol açabilir."
+      }
+    ]
+  },
+  "spironolactone": {
+    "name": "Spironolakton",
+    "what": "Vücutta potasyumu tutan bir idrar söktürücü tablet (potasyum tutucu diüretik). Kalp yetmezliğini, sıvıya bağlı şişliği ve karaciğer hastalığına bağlı karındaki sıvıyı tedavi eder.",
+    "take": [
+      "Günde bir kez, her gün aynı saatte, yemekle birlikte alın.",
+      "Doktorunuz onaylamadıkça tuz ikamesi veya potasyum takviyesi kullanmayın.",
+      "Doktorunuz, özellikle başlangıçta, kan testleriyle potasyumunuzu ve böbreklerinizi kontrol edecektir."
+    ],
+    "se": [
+      "Memelerde şişlik veya hassasiyet (erkeklerde ve kadınlarda)",
+      "Bulantı veya mide bozukluğu",
+      "Baş dönmesi",
+      "Yorgunluk veya bacak krampları",
+      "Adet düzeninde değişiklikler",
+      "Kanda yüksek potasyum (kan testlerinde saptanır)"
+    ],
+    "serious": [
+      "Çok düzensiz veya yavaş kalp atışı, kas güçsüzlüğü veya karıncalanma (olası yüksek potasyum)",
+      "Zihin karışıklığı veya alışılmadık uyku hali, özellikle karaciğer hastalığında",
+      "Olağandan çok daha az idrar yapma",
+      "Kabarcıklı veya soyulan şiddetli deri döküntüsü"
+    ],
+    "avoid": [
+      "Kanda yüksek potasyum",
+      "Addison hastalığı",
+      "Hiç idrar yapamama (anüri) veya ağır böbrek sorunları",
+      "Eplerenon kullanımı"
+    ],
+    "bf": "Süte yalnızca bir yıkım ürününün az miktarı geçer ve genellikle kabul edilebilir sayılır. Doktorunuza sorun.",
+    "ix": [
+      "ADE inhibitörleri (ramipril) veya ARB'ler (losartan): potasyum çok yükselebilir; çoğu zaman birlikte kullanılır, ancak kan testleri gerekir.",
+      "Potasyum takviyeleri ve tuz ikameleri: tehlikeli düzeyde yüksek potasyum.",
+      "Ko-trimoksazol (trimetoprim): potasyum çok yükselebilir.",
+      "NSAİİ ağrı kesiciler (ibuprofen, diklofenak): yüksek potasyum ve böbrek hasarı riski."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Memelerim neden ağrıyor veya şişiyor?",
+        "a": "Bu, spironolaktonun bilinen bir etkisidir. Doktorunuza söyleyin; doz düşürülürse veya ilaç değiştirilirse genellikle geçer. Kendi başınıza bırakmayın."
+      }
+    ]
+  },
+  "atorvastatin": {
+    "name": "Atorvastatin",
+    "what": "Kolesterolü düşüren bir statin. Kalp krizi ve inmeyi önlemeye yardımcı olur.",
+    "take": [
+      "Günde bir kez, günün herhangi bir saatinde, ancak her gün aynı saatte alın.",
+      "Yemekle birlikte veya yemeksiz alabilirsiniz.",
+      "Sağlıklı beslenmeye ve hareketli kalmaya devam edin; ilaç bununla birlikte çalışır.",
+      "Genellikle uzun süre kullanılır; bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Baş ağrısı",
+      "Kas veya eklem ağrıları",
+      "Bulantı, hazımsızlık, gaz, kabızlık veya ishal",
+      "Boğaz ağrısı veya burun tıkanıklığı",
+      "Kan şekerinde hafif yükselme"
+    ],
+    "serious": [
+      "Açıklanamayan kas ağrısı, hassasiyeti veya güçsüzlüğü, özellikle ateş veya koyu renkli idrarla birlikte",
+      "Ciltte veya gözlerde sarılık (karaciğer sorunu)",
+      "Sırta yayılan şiddetli karın ağrısı (pankreatit)",
+      "Yüzde, dudaklarda veya boğazda şişlik ya da nefes darlığı (alerji)"
+    ],
+    "avoid": [
+      "Aktif karaciğer hastalığı",
+      "Emzirme: önce doktorunuza söyleyin",
+      "Çok alkol alma: doktorunuza söyleyin",
+      "Az çalışan tiroid veya geçmişte bir statine bağlı kas sorunları: önce doktorunuza söyleyin"
+    ],
+    "bf": "Emzirirken önerilmez. Emziriyorsanız veya emzirmeyi planlıyorsanız doktorunuza söyleyin; genellikle emzirmeyi bırakana kadar ilaca ara verilir.",
+    "ix": [
+      "Fusidik asit (tablet veya enjeksiyon): birlikte alınmamalıdır; statine ara verilir (ciddi kas hasarı riski).",
+      "Klaritromisin ve bazı antifungaller (itrakonazol): atorvastatin düzeylerini yükseltir; statine ara verilebilir.",
+      "Siklosporin, gemfibrozil ve bazı HIV veya hepatit C ilaçları: kas hasarı riski artar."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Geceleri mi almalıyım?",
+        "a": "Atorvastatin günün her saatinde aynı şekilde çalışır. Hatırlayacağınız bir saat seçin."
+      },
+      {
+        "q": "Kolesterolüm normale dönünce bırakabilir miyim?",
+        "a": "Genellikle hayır; bıraktıktan sonra kolesterol yeniden yükselir. Bırakmadan önce doktorunuzla konuşun."
+      }
+    ]
+  },
+  "rosuvastatin": {
+    "name": "Rosuvastatin",
+    "what": "Kolesterolü düşüren bir statin. Kalp krizi ve inmeyi önlemeye yardımcı olur.",
+    "take": [
+      "Günde bir kez, günün herhangi bir saatinde, ancak her gün aynı saatte alın.",
+      "Yemekle birlikte veya yemeksiz alabilirsiniz.",
+      "Antasit kullanıyorsanız, rosuvastatinden en az 2 saat sonra alın.",
+      "Genellikle uzun süre kullanılır; bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Baş ağrısı",
+      "Kas ağrıları",
+      "Karın ağrısı, bulantı veya kabızlık",
+      "Baş dönmesi",
+      "Halsizlik",
+      "Kan şekerinde hafif yükselme"
+    ],
+    "serious": [
+      "Açıklanamayan kas ağrısı, hassasiyeti veya güçsüzlüğü, özellikle ateş veya koyu renkli idrarla birlikte",
+      "Ciltte veya gözlerde sarılık (karaciğer sorunu)",
+      "Yüzde, dudaklarda veya boğazda şişlik ya da nefes darlığı (alerji)"
+    ],
+    "avoid": [
+      "Aktif karaciğer hastalığı",
+      "Emzirme: önce doktorunuza söyleyin",
+      "Siklosporin kullanımı",
+      "Az çalışan tiroid, çok alkol alma veya geçmişte bir statine bağlı kas sorunları: önce doktorunuza söyleyin"
+    ],
+    "bf": "Emzirirken önerilmez. Emziriyorsanız veya emzirmeyi planlıyorsanız doktorunuza söyleyin; genellikle emzirmeyi bırakana kadar ilaca ara verilir.",
+    "ix": [
+      "Siklosporin: birlikte alınmamalıdır (düzeyler çok yükselir, kas hasarı).",
+      "Gemfibrozil ve diğer fibratlar: kas hasarı riski artar.",
+      "Fusidik asit (tablet veya enjeksiyon): statine ara verilir (ciddi kas hasarı riski).",
+      "Varfarin: INR yükselebilir; rosuvastatine başlandığında veya doz değiştiğinde kliniğiniz INR'yi kontrol etmelidir."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Atorvastatinden daha güçlü mü?",
+        "a": "Daha az miktarda rosuvastatin, daha çok miktarda atorvastatin kadar kolesterolü düşürür. Doktorunuz sizin için doğru olanı seçer."
+      }
+    ]
+  },
+  "clopidogrel": {
+    "name": "Klopidogrel",
+    "what": "Trombositlerin birbirine yapışıp pıhtı oluşturmasını engelleyen bir antiagregan ilaç. Kalp krizi ve inmeyi önlemeye yardımcı olur ve kalp stentinin tıkanmasını engeller.",
+    "take": [
+      "Günde bir kez, her gün aynı saatte, yemekle birlikte veya yemeksiz alın.",
+      "Stent takıldıktan sonra erken bırakmak stenti tıkayabilir ve kalp krizine yol açabilir.",
+      "Ameliyat veya diş çekimi için bile olsa, bırakmadan önce kalp doktorunuzla konuşun."
+    ],
+    "se": [
+      "Kolay morarma",
+      "Burun kanaması",
+      "Kesiklerin daha uzun süre kanaması",
+      "Karın ağrısı, hazımsızlık veya ishal"
+    ],
+    "serious": [
+      "Siyah, katran gibi dışkı veya kanlı kusma (mide kanaması)",
+      "İdrarda kan veya durmayan kanama",
+      "Ani şiddetli baş ağrısı, vücudun bir yanında güçsüzlük veya konuşma güçlüğü",
+      "Ateş, yorgunluk veya zihin karışıklığıyla birlikte ciltte mor lekeler (nadir bir kan hastalığı)",
+      "Yüzde, dudaklarda veya boğazda şişlik ya da nefes darlığı (alerji)"
+    ],
+    "avoid": [
+      "Kanayan mide ülseri veya beyinde kanama gibi aktif kanama",
+      "Geçmişte mide ülseri veya kanama sorunu: önce doktorunuza söyleyin",
+      "Planlanan herhangi bir ameliyat veya diş tedavisi: doktora veya diş hekimine bu ilacı kullandığınızı söyleyin"
+    ],
+    "bf": "Anne sütüne geçip geçmediği bilinmiyor. Emzirirken genellikle önerilmez; doktorunuza sorun.",
+    "ix": [
+      "Varfarin veya diğer kan sulandırıcılar: kanama riski çok daha yüksektir.",
+      "NSAİİ ağrı kesiciler (ibuprofen, diklofenak): mide kanaması riski artar.",
+      "SSRI antidepresanlar (sertralin, fluoksetin, essitalopram): kanama riski artar."
+    ],
+    "missed": "12 saat içinde hatırlarsanız şimdi alın. 12 saatten fazla geçtiyse atlayın ve bir sonraki dozu her zamanki saatte alın. Asla iki dozu bir arada almayın.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Aspirinle birlikte alabilir miyim?",
+        "a": "Kalp krizi veya stentten sonra doktorlar çoğu zaman bir süre ikisini birlikte reçete eder. Yalnızca doktorunuz söylerse ikisini birlikte alın."
+      },
+      {
+        "q": "Bununla birlikte hangi ağrı kesici daha güvenli?",
+        "a": "Parasetamol genellikle daha güvenli seçimdir. Doktorunuz onaylamadıkça ibuprofen ve benzeri ağrı kesicilerden kaçının."
+      }
+    ]
+  },
+  "warfarin": {
+    "name": "Varfarin",
+    "what": "Kanın pıhtılaşmasını yavaşlatan bir kan sulandırıcı (antikoagülan). Atriyal fibrilasyonda ve mekanik kalp kapakçığı olanlarda da dahil olmak üzere kan pıhtılarını önler ve tedavi eder.",
+    "take": [
+      "Günde bir kez aynı saatte, genellikle akşam alın.",
+      "Doz çoğu zaman INR sonucunuza göre değişir; her tabletin üzerinde yazan dozu kontrol edin.",
+      "Varfarin kullandığınızı belirten bir kart veya not taşıyın.",
+      "Herhangi bir ilaca, bitkisel ürünler dahil, başlamadan veya bırakmadan önce kliniğe haber verin."
+    ],
+    "se": [
+      "Kolay morarma",
+      "Diş fırçalarken diş eti kanaması",
+      "Burun kanaması",
+      "Daha fazla veya daha uzun süren adet kanaması"
+    ],
+    "serious": [
+      "Siyah veya katran gibi dışkı, kırmızı veya koyu kahverengi idrar ya da kanlı kusma veya öksürük",
+      "10 dakika bastırdıktan sonra bile durmayan kanama",
+      "Şiddetli baş ağrısı, düşme veya kafa travması",
+      "Açıklanamayan büyük morluklar",
+      "Ciltte veya ayak parmaklarında ağrılı mor ya da koyu lekeler"
+    ],
+    "avoid": [
+      "Aktif kanama veya kanayan mide ülseri",
+      "Kontrol altında olmayan çok yüksek tansiyon",
+      "Yakın zamanda geçirilmiş inme veya ameliyat: önce doktorunuza söyleyin",
+      "Planlanan ameliyat veya diş çekimi: klinik dozunuzu önceden planlamalıdır"
+    ],
+    "bf": "Varfarin, bebeğe zarar verecek miktarlarda anne sütüne geçmez. Emzirirken kullanılabilir.",
+    "ix": [
+      "Antibiyotikler ve antifungaller (metronidazol, ko-trimoksazol, siprofloksasin, klaritromisin, flukonazol): INR'yi yükseltebilir ve kanamaya yol açabilir; INR kontrolü yaptırın.",
+      "Karbamazepin ve rifampisin: INR'yi düşürebilir ve pıhtı riskini artırabilir.",
+      "Amiodaron: INR'yi yükseltir; varfarin dozunun genellikle düşürülmesi gerekir.",
+      "Klopidogrel ve diğer antiagreganlar: kanama riski çok daha yüksektir."
+    ],
+    "missed": "Unutursanız, aynı gün aklınıza geldiği anda alın. Ertesi gün hatırlarsanız, unutulan dozu atlayın. Asla çift doz almayın. Not alın ve bir sonraki INR testinizde kliniğe söyleyin.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Ağrı için parasetamol alabilir miyim?",
+        "a": "Evet, parasetamol olağan seçimdir. Birkaç gün düzenli alıyorsanız kliniğinize söyleyin, çünkü INR yükselebilir."
+      },
+      {
+        "q": "Yeşil yapraklı sebzeleri (şak) yiyebilir miyim?",
+        "a": "Evet. INR'niz sabit kalsın diye miktarı her hafta yaklaşık aynı tutun."
+      }
+    ]
+  }
+}

@@ -12,6 +12,8 @@ import { fileURLToPath } from "node:url";
 import { UI, CREDITS, LANGS } from "./src/strings.js";
 import * as TERMS from "./src/terms.js";
 import { DRUGS } from "./data/drugs.mjs";
+import { buildGuide } from "./guide.mjs";
+import { guideUrl } from "./src/guide-strings.js";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const NM = path.join(ROOT, "..", "node_modules");
@@ -26,6 +28,7 @@ await esbuild.build({
   outfile: path.join(OUT, "meds.js"), legalComments: "eof", logLevel: "warning",
 });
 fs.copyFileSync(path.join(ROOT, "src/meds.css"), path.join(OUT, "meds.css"));
+fs.copyFileSync(path.join(ROOT, "src/guide.css"), path.join(OUT, "guide.css"));
 
 // ---------- data
 fs.writeFileSync(path.join(OUT, "data", "drugs.json"), JSON.stringify(DRUGS));
@@ -96,7 +99,8 @@ ${UI.title.bn ? `<p lang="bn">${esc(UI.title.bn)}। ${esc(UI.lead.bn)}</p>` : "
 <h2>${esc(UI.howTitle.en)}</h2>
 <ol>${UI.how.map((s) => `<li>${esc(s.en)}</li>`).join("")}</ol>
 <h2>${esc(UI.listTitle.en)}</h2>
-<ul class="static-list">${list.map((d) => `<li><a href="/meds/#${d.id}">${esc(d.n)}</a>: ${esc(en("CLASS", d.c))}. ${esc(d.u.map((u) => en("USE", u)).join("; "))}.</li>`).join("")}</ul>
+<ul class="static-list">${list.map((d) => `<li><a href="${guideUrl("en", d.id)}">${esc(d.n)}</a> (<a href="${guideUrl("bn", d.id)}" lang="bn">বাংলা</a>): ${esc(en("CLASS", d.c))}. ${esc(d.u.map((u) => en("USE", u)).join("; "))}.</li>`).join("")}</ul>
+<p><a href="/meds/guide/" lang="bn">ওষুধ গাইড (বাংলা)</a> · <a href="/meds/en/guide/">Medicine guide A–Z</a></p>
 <p>${esc(UI.sourcesText.en.replace("{n}", DRUGS.length))}</p>
 <noscript><p>Turn on JavaScript to use the scanner. The list above works without it.</p></noscript>
 </main>
@@ -104,10 +108,11 @@ ${UI.title.bn ? `<p lang="bn">${esc(UI.title.bn)}। ${esc(UI.lead.bn)}</p>` : "
 </html>
 `;
 fs.writeFileSync(path.join(OUT, "index.html"), html);
-fs.writeFileSync(path.join(OUT, "urls.txt"), "/meds/\n");
+const guide = buildGuide({ root: ROOT, out: OUT, drugs: DRUGS });
+fs.writeFileSync(path.join(OUT, "urls.txt"), ["/meds/", ...guide.urls].join("\n") + "\n");
 fs.writeFileSync(path.join(OUT, "credits.json"), JSON.stringify(CREDITS.map((c) => ({ repo: c.repo, feature: "meds", url: "/meds/", what: c.what }))));
 const kb = (f) => (fs.statSync(path.join(OUT, f)).size / 1024).toFixed(1);
-console.log(`meds: scanner → ${path.relative(process.cwd(), OUT)} (meds.js ${kb("meds.js")} KB, drugs.json ${kb("data/drugs.json")} KB, ${DRUGS.length} medicines)`);
+console.log(`meds: scanner → ${path.relative(process.cwd(), OUT)} (meds.js ${kb("meds.js")} KB, drugs.json ${kb("data/drugs.json")} KB, ${DRUGS.length} medicines); guide: ${guide.urls.length} pages for ${guide.ids.length} medicines`);
 
 if (process.argv.includes("--serve")) {
   const FIX = path.join(ROOT, "test", "fixtures");

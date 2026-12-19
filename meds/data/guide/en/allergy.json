@@ -1,0 +1,472 @@
+{
+  "cetirizine": {
+    "name": "Cetirizine",
+    "what": "An antihistamine that causes little drowsiness. It eases sneezing, runny or itchy nose, itchy watery eyes and itchy skin rashes (hives).",
+    "take": [
+      "Take it with or without food.",
+      "Swallow the tablet with a glass of water.",
+      "If it makes you sleepy, take it in the evening.",
+      "It usually starts to work within an hour."
+    ],
+    "se": [
+      "Sleepiness or tiredness",
+      "Headache",
+      "Dry mouth",
+      "Dizziness",
+      "Feeling sick (nausea)"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, or trouble breathing (allergic reaction)",
+      "Cannot pass urine",
+      "Fits (seizures)"
+    ],
+    "avoid": [
+      "You are allergic to cetirizine, levocetirizine or hydroxyzine",
+      "You have serious kidney disease: tell your doctor first",
+      "You have epilepsy or have had fits: tell your doctor first",
+      "You have trouble passing urine (for example an enlarged prostate): tell your doctor first"
+    ],
+    "bf": "Small amounts pass into breast milk. Occasional use is usually thought acceptable, but ask your doctor first, especially for daily use, and watch the baby for sleepiness.",
+    "ix": [
+      "Alcohol, sleeping pills or other medicines that make you drowsy: drowsiness can get worse"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Is it a sleeping pill?", "a": "No. It is an allergy medicine. A few people feel sleepy on it, but it is not meant for sleep." },
+      { "q": "Can I take it with paracetamol?", "a": "Yes. There is no known problem taking them together, for example for a cold." }
+    ],
+    "rel": ["levocetirizine", "fexofenadine", "loratadine", "chlorphenamine"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  },
+  "levocetirizine": {
+    "name": "Levocetirizine",
+    "what": "An antihistamine that causes little drowsiness. It eases sneezing, runny or itchy nose, itchy eyes and itchy skin rashes (hives).",
+    "take": [
+      "Take it with or without food.",
+      "Swallow the tablet whole with a glass of water.",
+      "If it makes you sleepy, take it in the evening."
+    ],
+    "se": [
+      "Sleepiness or tiredness",
+      "Headache",
+      "Dry mouth"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, or trouble breathing (allergic reaction)",
+      "Cannot pass urine",
+      "Fits (seizures)"
+    ],
+    "avoid": [
+      "You are allergic to levocetirizine, cetirizine or hydroxyzine",
+      "You have very serious kidney failure: it must not be used",
+      "You have epilepsy or have had fits: tell your doctor first",
+      "You have trouble passing urine (for example an enlarged prostate): tell your doctor first"
+    ],
+    "bf": "It is likely to pass into breast milk, as cetirizine does. Ask your doctor first, and watch the baby for sleepiness.",
+    "ix": [
+      "Alcohol, sleeping pills or other medicines that make you drowsy: drowsiness can get worse"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Is it different from cetirizine?", "a": "It is the active half of cetirizine, so it works the same way at a smaller dose. Do not take both together." },
+      { "q": "Is it a sleeping pill?", "a": "No. It is an allergy medicine. Some people feel sleepy on it, but it is not meant for sleep." }
+    ],
+    "rel": ["cetirizine", "fexofenadine", "desloratadine"],
+    "src": ["bnf", "smpc", "lactmed"]
+  },
+  "fexofenadine": {
+    "name": "Fexofenadine",
+    "what": "An antihistamine that rarely causes drowsiness. It eases hay fever symptoms (sneezing, runny nose, itchy eyes) and itchy skin rashes (hives).",
+    "take": [
+      "Take it with a glass of water, before a meal.",
+      "Swallow the tablet whole.",
+      "Do not take it with fruit juice such as orange, apple or grapefruit juice."
+    ],
+    "se": [
+      "Headache",
+      "Drowsiness",
+      "Dizziness",
+      "Feeling sick (nausea)"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, or trouble breathing (allergic reaction)",
+      "Chest tightness, fast or uneven heartbeat"
+    ],
+    "avoid": [
+      "You are allergic to fexofenadine or terfenadine",
+      "You have heart disease or an uneven heartbeat: tell your doctor first"
+    ],
+    "bf": "Only small amounts pass into breast milk and it is not expected to harm the baby. Still, ask your doctor first.",
+    "ix": [
+      "Indigestion remedies (antacids) with aluminium or magnesium: they lower absorption; take them at least 2 hours apart"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Will it make me sleepy?", "a": "Usually not. It is one of the least drowsy allergy medicines." },
+      { "q": "Can I take it with tea or milk?", "a": "Water is best. Avoid fruit juice, as it stops the medicine being absorbed well." }
+    ],
+    "rel": ["cetirizine", "loratadine", "desloratadine"],
+    "src": ["bnf", "smpc", "nhs", "lactmed"]
+  },
+  "loratadine": {
+    "name": "Loratadine",
+    "what": "An antihistamine that rarely causes drowsiness. It eases sneezing, runny or itchy nose, itchy eyes and itchy skin rashes (hives).",
+    "take": [
+      "Take it with or without food.",
+      "Swallow the tablet with a glass of water.",
+      "Take it at about the same time each day."
+    ],
+    "se": [
+      "Headache",
+      "Tiredness or sleepiness",
+      "Dry mouth"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, or trouble breathing (allergic reaction)",
+      "Fast or pounding heartbeat",
+      "Fits (seizures)"
+    ],
+    "avoid": [
+      "You are allergic to loratadine or desloratadine",
+      "You have serious liver disease: tell your doctor first",
+      "You are due an allergy skin test: stop it at least 2 days before, as your doctor advises"
+    ],
+    "bf": "Only small amounts pass into breast milk. It is one of the preferred antihistamines when breastfeeding, but ask your doctor first.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Will it make me sleepy?", "a": "Usually not. Only a few people feel drowsy on it." },
+      { "q": "Can I take it with paracetamol?", "a": "Yes. There is no known problem taking them together." }
+    ],
+    "rel": ["desloratadine", "cetirizine", "fexofenadine"],
+    "src": ["bnf", "nhs", "smpc", "fda", "lactmed"]
+  },
+  "desloratadine": {
+    "name": "Desloratadine",
+    "what": "An antihistamine that rarely causes drowsiness. It eases sneezing, runny or itchy nose, itchy eyes and itchy skin rashes (hives).",
+    "take": [
+      "Take it with or without food.",
+      "Swallow the tablet whole with a glass of water.",
+      "Take it at about the same time each day."
+    ],
+    "se": [
+      "Headache",
+      "Tiredness",
+      "Dry mouth"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, or trouble breathing (allergic reaction)",
+      "Fast or pounding heartbeat",
+      "Fits (seizures)"
+    ],
+    "avoid": [
+      "You are allergic to desloratadine or loratadine",
+      "You have epilepsy or have had fits: tell your doctor first",
+      "You have serious kidney disease: tell your doctor first"
+    ],
+    "bf": "It passes into breast milk. Ask your doctor before using it while breastfeeding.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Is it the same as loratadine?", "a": "Your body turns loratadine into desloratadine, so they work the same way. Do not take both together." }
+    ],
+    "rel": ["loratadine", "levocetirizine", "fexofenadine"],
+    "src": ["smpc", "bnf"]
+  },
+  "chlorphenamine": {
+    "name": "Chlorphenamine",
+    "what": "An older antihistamine that makes you sleepy. It eases sneezing, runny nose, itchy eyes, itchy skin rashes (hives) and itching from insect bites.",
+    "take": [
+      "Take it with or without food.",
+      "Swallow the tablet with a glass of water.",
+      "It usually starts to work within 30 to 60 minutes."
+    ],
+    "se": [
+      "Drowsiness and poor concentration",
+      "Dry mouth",
+      "Dizziness or headache",
+      "Blurred vision",
+      "Feeling sick or an upset stomach"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, or trouble breathing (allergic reaction)",
+      "Cannot pass urine",
+      "Confusion or seeing things, especially in older people",
+      "A fast or uneven heartbeat"
+    ],
+    "avoid": [
+      "You have taken an MAOI antidepressant in the last 14 days: do not take it",
+      "You have glaucoma (raised eye pressure): tell your doctor first",
+      "You have trouble passing urine or an enlarged prostate: tell your doctor first",
+      "You have epilepsy: tell your doctor first",
+      "You are elderly: it is more likely to cause confusion and falls"
+    ],
+    "bf": "It may make the baby sleepy and may reduce milk supply. A non-drowsy antihistamine is usually better; ask your doctor first.",
+    "ix": [
+      "Sleeping pills, strong painkillers (opioids), anxiety medicines or alcohol: much more drowsiness",
+      "MAOI antidepressants: do not take together",
+      "Phenytoin (an epilepsy medicine): its level in the blood can rise; tell your doctor before taking both"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Is it a sleeping pill?", "a": "No. It is an allergy medicine that causes sleepiness as a side effect. Do not use it to help you sleep without asking your doctor." },
+      { "q": "Can I take it with cetirizine?", "a": "Not without a doctor's advice. Taking two antihistamines together adds side effects." }
+    ],
+    "rel": ["cetirizine", "loratadine", "fexofenadine"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  },
+  "ketotifen": {
+    "name": "Ketotifen",
+    "what": "An antihistamine that also calms the cells that release allergy chemicals. It is used to prevent allergy symptoms and asthma attacks over time.",
+    "take": [
+      "Take it with food, at the same times each day, even when you feel well.",
+      "It can take several weeks to show its full effect.",
+      "Do not stop your other asthma medicines, especially steroids, unless your doctor says so.",
+      "Do not stop it suddenly: talk to your doctor before stopping."
+    ],
+    "se": [
+      "Drowsiness, mostly in the first days",
+      "Restlessness, irritability or trouble sleeping, especially in children",
+      "Dry mouth",
+      "Dizziness",
+      "More appetite and weight gain"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, or trouble breathing (allergic reaction)",
+      "Fits (seizures)",
+      "Unusual bruising or bleeding",
+      "Yellow eyes or skin (jaundice)"
+    ],
+    "avoid": [
+      "You have epilepsy or have had fits: tell your doctor first",
+      "You take tablets for diabetes: tell your doctor first",
+      "You expect it to stop an asthma attack: it cannot; use your reliever inhaler"
+    ],
+    "bf": "It may pass into breast milk, and the maker advises against breastfeeding while taking it. Ask your doctor.",
+    "ix": [
+      "Diabetes tablets: rarely, the platelet count can fall (thrombocytopenia); your doctor may avoid this mix or check your blood",
+      "Alcohol, sleeping pills or other medicines that make you drowsy: more drowsiness"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Does it work at once?", "a": "No. It is a preventer, so it builds up slowly over weeks. Keep taking it as your doctor says." },
+      { "q": "Why do I feel more hungry?", "a": "Increased appetite is a known effect of this medicine. Tell your doctor if weight gain worries you." }
+    ],
+    "rel": ["montelukast", "cetirizine", "salbutamol"],
+    "src": ["smpc", "bnf"]
+  },
+  "montelukast": {
+    "name": "Montelukast",
+    "what": "A preventer tablet for asthma. It blocks chemicals (leukotrienes) that narrow the airways and also eases hay fever symptoms.",
+    "take": [
+      "Take it with or without food.",
+      "Take it every day, even when you have no symptoms.",
+      "Keep using your other asthma inhalers as your doctor told you.",
+      "Always carry your reliever inhaler for sudden attacks."
+    ],
+    "se": [
+      "Headache",
+      "Stomach ache, diarrhoea or feeling sick",
+      "Cold-like symptoms (upper airway infection)",
+      "Fever",
+      "Skin rash"
+    ],
+    "serious": [
+      "Agitation, sleepwalking, depression or thoughts of harming yourself",
+      "Pins and needles or numbness in arms and legs with flu-like illness and worse breathing",
+      "Swelling of the face, lips or tongue, or trouble breathing (allergic reaction)",
+      "Yellow eyes or skin (liver problem)"
+    ],
+    "avoid": [
+      "You have ever had depression or other mental health problems: tell your doctor first",
+      "Your asthma gets worse with aspirin or painkillers like ibuprofen: keep avoiding them",
+      "You have phenylketonuria: chewable tablets contain aspartame"
+    ],
+    "bf": "Only small amounts are likely to pass into breast milk. Ask your doctor before using it.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Is it a steroid?", "a": "No. It is a different kind of asthma preventer. It does not replace a steroid inhaler unless your doctor says so." },
+      { "q": "Can I stop my inhaler now?", "a": "Do not stop any asthma medicine on your own. Talk to your doctor first." }
+    ],
+    "rel": ["ketotifen", "salbutamol", "levocetirizine"],
+    "src": ["bnf", "nhs", "smpc", "fda", "lactmed"]
+  },
+  "salbutamol": {
+    "name": "Salbutamol",
+    "what": "A reliever that opens the airways quickly. It eases wheezing and breathlessness in asthma and COPD.",
+    "take": [
+      "Inhaler: shake it, breathe out, then press once as you breathe in slowly and deeply. Hold your breath for about 10 seconds.",
+      "A spacer helps more medicine reach the lungs.",
+      "The inhaler starts working within a few minutes.",
+      "Tablets can be taken with or without food."
+    ],
+    "se": [
+      "Shaking hands (tremor)",
+      "Headache",
+      "Fast heartbeat or palpitations",
+      "Muscle cramps",
+      "Feeling nervous or restless"
+    ],
+    "serious": [
+      "Wheezing gets worse straight after using the inhaler",
+      "Chest pain or an uneven heartbeat",
+      "Muscle weakness or cramps after many doses (low potassium)",
+      "Swelling of the face, lips or tongue (allergic reaction)"
+    ],
+    "avoid": [
+      "You have heart disease or an uneven heartbeat: tell your doctor first",
+      "You have an overactive thyroid: tell your doctor first",
+      "You have diabetes: tell your doctor, as high doses can raise blood sugar",
+      "You have low potassium: tell your doctor first"
+    ],
+    "bf": "The inhaler is generally considered safe while breastfeeding, as very little reaches the milk. Ask your doctor about tablets.",
+    "ix": [
+      "Beta blockers such as propranolol: can block salbutamol and worsen asthma; people with asthma should usually not take them",
+      "Steroids, water tablets (diuretics) or theophylline: with high doses, potassium can fall too low"
+    ],
+    "missed": "The inhaler is used only when needed, so there is no missed dose. If you take tablets at set times, take a missed dose when you remember, unless the next one is nearly due. Never take two doses at once.",
+    "store": "Below 30 °C, away from sunlight and heat, out of reach of children. Do not puncture or burn the inhaler, even when empty. Do not freeze it. Do not use after the expiry date.",
+    "faq": [
+      { "q": "Is the inhaler habit-forming?", "a": "No. You do not get addicted to it. But needing it often means your asthma needs better control." },
+      { "q": "Inhaler or tablet: which is better?", "a": "The inhaler works faster and causes fewer side effects. Tablets are used less often." }
+    ],
+    "rel": ["montelukast", "prednisolone", "ketotifen"],
+    "src": ["bnf", "nhs", "smpc", "fda", "lactmed"]
+  },
+  "ambroxol": {
+    "name": "Ambroxol",
+    "what": "A mucus thinner. It makes thick phlegm looser so it is easier to cough up.",
+    "take": [
+      "Swallow tablets with a glass of water.",
+      "Drink plenty of water during the day; it helps thin the mucus.",
+      "See a doctor if the cough lasts more than 2 weeks."
+    ],
+    "se": [
+      "Feeling sick (nausea)",
+      "Change in taste",
+      "Numb mouth or throat",
+      "Upset stomach or diarrhoea",
+      "Dry mouth"
+    ],
+    "serious": [
+      "Swelling of the face, lips or tongue, or trouble breathing (allergic reaction)",
+      "Fever with peeling skin or sores in the mouth, eyes or genitals"
+    ],
+    "avoid": [
+      "You are allergic to ambroxol or bromhexine",
+      "You cough up blood, or have chest pain or high fever: see a doctor",
+      "You have kidney or liver disease: tell your doctor first"
+    ],
+    "bf": "It passes into breast milk, and the maker does not recommend it while breastfeeding. Ask your doctor.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Is it an antibiotic?", "a": "No. It only loosens mucus. It does not kill germs." },
+      { "q": "Can I take it with paracetamol?", "a": "Yes. There is no known problem taking them together." }
+    ],
+    "rel": ["salbutamol", "montelukast"],
+    "src": ["smpc"]
+  },
+  "prednisolone": {
+    "name": "Prednisolone",
+    "what": "A steroid tablet that calms swelling and an overactive immune system. It is used for asthma attacks, severe allergy and many inflammatory illnesses.",
+    "take": [
+      "Take it once a day in the morning, with or after breakfast.",
+      "Swallow the tablet with a glass of water.",
+      "Do not stop it suddenly: talk to your doctor before stopping.",
+      "If you take it for a long time, carry a steroid card or note."
+    ],
+    "se": [
+      "Indigestion or heartburn",
+      "More appetite and weight gain",
+      "Trouble sleeping",
+      "Mood changes or restlessness",
+      "Higher blood sugar"
+    ],
+    "serious": [
+      "Black stools or vomiting blood (stomach bleeding)",
+      "Fever, chills or other signs of infection",
+      "Severe mood change, confusion or thoughts of harming yourself",
+      "Blurred vision or eye pain",
+      "Severe stomach pain"
+    ],
+    "avoid": [
+      "You have a serious infection that is not treated: tell your doctor first",
+      "You are due a live vaccine: tell your doctor first",
+      "You have diabetes, high blood pressure, a stomach ulcer or past TB: tell your doctor",
+      "You have glaucoma, weak bones (osteoporosis) or past mental illness: tell your doctor"
+    ],
+    "bf": "Small amounts pass into breast milk. Usual doses are generally thought safe while breastfeeding, but ask your doctor, especially at high doses.",
+    "ix": [
+      "Painkillers like ibuprofen, diclofenac or aspirin: higher risk of stomach ulcer and bleeding",
+      "Diabetes medicines: blood sugar may rise; check sugar more often",
+      "Warfarin: its effect can change; INR needs checking",
+      "Live vaccines: avoid while on high doses",
+      "Rifampicin, carbamazepine or phenytoin: steroid effect can be weaker"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Why take it in the morning?", "a": "The body makes its own steroid in the morning. A morning dose matches this and disturbs sleep less." },
+      { "q": "Is it a painkiller?", "a": "No. It reduces swelling and allergy, which may ease pain, but it is not a painkiller." }
+    ],
+    "rel": ["dexamethasone", "salbutamol", "montelukast"],
+    "src": ["bnf", "nhs", "smpc", "lactmed"]
+  },
+  "dexamethasone": {
+    "name": "Dexamethasone",
+    "what": "A strong, long-acting steroid. It calms swelling and the immune system in severe allergy and many inflammatory illnesses.",
+    "take": [
+      "Take it in the morning, with or after food.",
+      "Swallow the tablet with a glass of water.",
+      "Do not stop it suddenly: talk to your doctor before stopping.",
+      "If you take it for a long time, carry a steroid card or note."
+    ],
+    "se": [
+      "Indigestion or heartburn",
+      "More appetite and weight gain",
+      "Trouble sleeping",
+      "Mood changes or restlessness",
+      "Higher blood sugar"
+    ],
+    "serious": [
+      "Black stools or vomiting blood (stomach bleeding)",
+      "Fever, chills or other signs of infection",
+      "Severe mood change, confusion or thoughts of harming yourself",
+      "Blurred vision or eye pain",
+      "Swelling of the legs or sudden weight gain"
+    ],
+    "avoid": [
+      "You have a serious infection that is not treated: tell your doctor first",
+      "You are due a live vaccine: tell your doctor first",
+      "You have diabetes, high blood pressure, a stomach ulcer or past TB: tell your doctor",
+      "You have glaucoma, weak bones (osteoporosis) or past mental illness: tell your doctor"
+    ],
+    "bf": "There is little information on dexamethasone in breast milk. Ask your doctor before using it while breastfeeding.",
+    "ix": [
+      "Painkillers like ibuprofen, diclofenac or aspirin: higher risk of stomach ulcer and bleeding",
+      "Diabetes medicines: blood sugar may rise; check sugar more often",
+      "Warfarin: its effect can change; INR needs checking",
+      "Live vaccines: avoid while on high doses",
+      "Rifampicin, carbamazepine or phenytoin: steroid effect can be much weaker"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Can it be taken to gain weight or for body aches?", "a": "No. Using it this way is dangerous. It can cause diabetes, high blood pressure, weak bones and infections." },
+      { "q": "Is it stronger than prednisolone?", "a": "Yes. Milligram for milligram it is several times stronger, and it lasts longer. Take only as your doctor prescribes." }
+    ],
+    "rel": ["prednisolone", "chlorphenamine"],
+    "src": ["bnf", "nhs", "smpc"]
+  }
+}

@@ -1,0 +1,767 @@
+{
+  "amoxicillin": {
+    "name": "Amoxicilina",
+    "what": "Un antibiótico de la familia de la penicilina. Trata infecciones bacterianas del pecho, la garganta, el oído, la orina y los dientes.",
+    "take": [
+      "Tómela con o sin comida.",
+      "Reparta las dosis de manera uniforme a lo largo del día.",
+      "Complete todo el tratamiento, aunque se sienta mejor. Úselo solo con receta médica; nunca comparta lo que sobre."
+    ],
+    "se": [
+      "Diarrea",
+      "Náuseas",
+      "Erupción en la piel con picazón"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (reacción alérgica)",
+      "Diarrea acuosa intensa o con sangre, con cólicos de estómago, incluso semanas después del tratamiento",
+      "Una erupción extendida con ampollas, descamación de la piel o llagas en la boca o los ojos"
+    ],
+    "avoid": [
+      "Ha tenido alguna vez una reacción a un antibiótico cefalosporínico: avise antes a su médico",
+      "Tiene mononucleosis infecciosa (fiebre glandular): es probable que aparezca una erupción; avise antes a su médico",
+      "Tiene problemas de los riñones: avise antes a su médico"
+    ],
+    "bf": "Pasan pequeñas cantidades a la leche materna. En general se considera seguro. Vigile si el bebé tiene diarrea, candidiasis (hongos) o una erupción.",
+    "ix": [
+      "Metotrexato: su nivel puede subir y causar daño; avise a su médico",
+      "Warfarina: su efecto puede cambiar; puede necesitar controles de sangre (INR) adicionales"
+    ],
+    "missed": null,
+    "store": "Tabletas y cápsulas: por debajo de 30 °C, en un lugar seco, protegidas de la luz del sol y fuera del alcance de los niños. Jarabe preparado: siga la etiqueta sobre dónde guardarlo y cuándo desecharlo.",
+    "faq": [
+      {
+        "q": "¿Por qué no comprar antibióticos sin receta?",
+        "a": "Los antibióticos que se toman sin necesidad, o de forma distinta a la recetada, ayudan a que los gérmenes se vuelvan resistentes (resistencia a los antibióticos). Las infecciones resistentes son un problema creciente en Bangladés, como en el resto del mundo. Entonces el medicamento puede fallar justo cuando de verdad lo necesita."
+      },
+      {
+        "q": "¿Cura un resfriado o una fiebre causada por virus?",
+        "a": "No. Los resfriados, la gripe y la mayoría de las fiebres los causan virus. Los antibióticos no actúan contra los virus."
+      }
+    ]
+  },
+  "co-amoxiclav": {
+    "name": "Amoxicilina + Ácido clavulánico",
+    "what": "Amoxicilina más ácido clavulánico, que evita que algunos gérmenes destruyan la amoxicilina. Trata infecciones del pecho, de los senos paranasales, del oído, de la orina, de la piel y de los dientes.",
+    "take": [
+      "Tómela al empezar una comida. Así se alivia el malestar de estómago.",
+      "Trague la tableta con agua.",
+      "Complete todo el tratamiento, aunque se sienta mejor. Úselo solo con receta médica; nunca comparta lo que sobre."
+    ],
+    "se": [
+      "Diarrea",
+      "Náuseas o vómitos",
+      "Candidiasis (hongos) en la boca o en la vagina",
+      "Erupción en la piel con picazón"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (reacción alérgica)",
+      "Piel u ojos amarillos, orina oscura o heces pálidas (problema del hígado), incluso semanas después del tratamiento",
+      "Diarrea acuosa intensa o con sangre, con cólicos de estómago, incluso semanas después del tratamiento",
+      "Una erupción extendida con ampollas, descamación de la piel o llagas en la boca o los ojos"
+    ],
+    "avoid": [
+      "Ha tenido alguna vez la piel amarilla (ictericia) o problemas del hígado con este medicamento o con la amoxicilina: no lo tome",
+      "Ha tenido alguna vez una reacción a un antibiótico cefalosporínico: avise antes a su médico",
+      "Tiene mononucleosis infecciosa (fiebre glandular): avise antes a su médico",
+      "Tiene una enfermedad de los riñones o del hígado: avise antes a su médico"
+    ],
+    "bf": "Pasan pequeñas cantidades a la leche materna. En general se considera seguro. Vigile si el bebé tiene diarrea, candidiasis (hongos) o una erupción.",
+    "ix": [
+      "Metotrexato: su nivel puede subir y causar daño; avise a su médico",
+      "Warfarina: su efecto puede cambiar; puede necesitar controles de sangre (INR) adicionales"
+    ],
+    "missed": null,
+    "store": "Tabletas: por debajo de 30 °C, en un lugar seco, en su envase original (la humedad las estropea), fuera del alcance de los niños. Jarabe preparado: guárdelo en el refrigerador y deséchelo después de 7 días.",
+    "faq": [
+      {
+        "q": "¿Por qué no comprar antibióticos sin receta?",
+        "a": "Los antibióticos que se toman sin necesidad, o de forma distinta a la recetada, ayudan a que los gérmenes se vuelvan resistentes (resistencia a los antibióticos). Las infecciones resistentes son un problema creciente en Bangladés, como en el resto del mundo. Entonces el medicamento puede fallar justo cuando de verdad lo necesita."
+      },
+      {
+        "q": "¿Es lo mismo que la amoxicilina?",
+        "a": "Contiene amoxicilina más ácido clavulánico. Esto actúa contra más gérmenes, pero causa diarrea con más frecuencia."
+      }
+    ]
+  },
+  "flucloxacillin": {
+    "name": "Flucloxacilina",
+    "what": "Un antibiótico de la familia de la penicilina. Trata infecciones de la piel y de los tejidos blandos, como forúnculos, celulitis y heridas infectadas.",
+    "take": [
+      "Tómela con el estómago vacío: al menos 30 a 60 minutos antes de comer, o 2 horas después.",
+      "Tráguela con un vaso lleno de agua.",
+      "Complete todo el tratamiento, aunque se sienta mejor. Úselo solo con receta médica; nunca comparta lo que sobre."
+    ],
+    "se": [
+      "Diarrea",
+      "Náuseas",
+      "Indigestión",
+      "Erupción en la piel con picazón"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (reacción alérgica)",
+      "Piel u ojos amarillos, orina oscura o heces pálidas (problema del hígado). Puede empezar hasta 2 meses después del tratamiento.",
+      "Diarrea acuosa intensa o con sangre, con cólicos de estómago, incluso semanas después del tratamiento",
+      "Una erupción extendida con ampollas, descamación de la piel o llagas en la boca o los ojos"
+    ],
+    "avoid": [
+      "Ha tenido alguna vez la piel amarilla (ictericia) o problemas del hígado con la flucloxacilina: no la tome",
+      "Tiene una enfermedad del hígado: avise antes a su médico",
+      "Tiene más de 50 años o necesita un tratamiento largo: el riesgo para el hígado es mayor; avise a su médico",
+      "Tiene problemas de los riñones: avise antes a su médico"
+    ],
+    "bf": "Pasan pequeñas cantidades a la leche materna. En general se considera seguro. Vigile si el bebé tiene diarrea, candidiasis (hongos) o una erupción.",
+    "ix": [
+      "Paracetamol tomado con regularidad: en raras ocasiones puede acumularse ácido en la sangre (acidosis metabólica con anión gap elevado). El riesgo se da sobre todo con enfermedad grave de los riñones, infección grave (sepsis) o mala nutrición, y con dosis completas de paracetamol durante muchos días; avise a su médico",
+      "Metotrexato: su nivel puede subir y causar daño; avise a su médico"
+    ],
+    "missed": null,
+    "store": "Tabletas y cápsulas: por debajo de 30 °C, en un lugar seco, protegidas de la luz del sol y fuera del alcance de los niños. Jarabe preparado: siga la etiqueta sobre dónde guardarlo y cuándo desecharlo.",
+    "faq": [
+      {
+        "q": "¿Por qué no comprar antibióticos sin receta?",
+        "a": "Los antibióticos que se toman sin necesidad, o de forma distinta a la recetada, ayudan a que los gérmenes se vuelvan resistentes (resistencia a los antibióticos). Las infecciones resistentes son un problema creciente en Bangladés, como en el resto del mundo. Entonces el medicamento puede fallar justo cuando de verdad lo necesita."
+      }
+    ]
+  },
+  "cephradine": {
+    "name": "Cefradina",
+    "what": "Un antibiótico cefalosporínico. Trata infecciones del pecho, de la orina y de la piel.",
+    "take": [
+      "Tómela con o sin comida.",
+      "Reparta las dosis de manera uniforme a lo largo del día.",
+      "Complete todo el tratamiento, aunque se sienta mejor. Úselo solo con receta médica; nunca comparta lo que sobre."
+    ],
+    "se": [
+      "Náuseas",
+      "Diarrea",
+      "Malestar de estómago",
+      "Erupción en la piel",
+      "Candidiasis (hongos) en la boca o en la vagina"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (reacción alérgica)",
+      "Diarrea acuosa intensa o con sangre, con cólicos de estómago, incluso semanas después del tratamiento",
+      "Una erupción extendida con ampollas, descamación de la piel o llagas en la boca o los ojos"
+    ],
+    "avoid": [
+      "Es alérgico a cualquier antibiótico cefalosporínico: no lo tome",
+      "Tiene problemas de los riñones: avise antes a su médico",
+      "Ha tenido inflamación del intestino (colitis): avise antes a su médico"
+    ],
+    "bf": "Pasan pequeñas cantidades a la leche materna. En general se considera que las cefalosporinas son seguras. Vigile si el bebé tiene diarrea o candidiasis (hongos), y consulte a su médico.",
+    "ix": [],
+    "missed": null,
+    "store": "Tabletas y cápsulas: por debajo de 30 °C, en un lugar seco, protegidas de la luz del sol y fuera del alcance de los niños. Jarabe preparado: siga la etiqueta sobre dónde guardarlo y cuándo desecharlo.",
+    "faq": [
+      {
+        "q": "¿Por qué no comprar antibióticos sin receta?",
+        "a": "Los antibióticos que se toman sin necesidad, o de forma distinta a la recetada, ayudan a que los gérmenes se vuelvan resistentes (resistencia a los antibióticos). Las infecciones resistentes son un problema creciente en Bangladés, como en el resto del mundo. Entonces el medicamento puede fallar justo cuando de verdad lo necesita."
+      }
+    ]
+  },
+  "cefuroxime": {
+    "name": "Cefuroxima",
+    "what": "Un antibiótico cefalosporínico. Trata infecciones del pecho, de los senos paranasales, del oído, de la orina y de la piel.",
+    "take": [
+      "Tómela con comida; la comida ayuda al cuerpo a absorberla.",
+      "Trague la tableta entera. Las tabletas trituradas tienen un sabor muy amargo.",
+      "Complete todo el tratamiento, aunque se sienta mejor. Úselo solo con receta médica; nunca comparta lo que sobre."
+    ],
+    "se": [
+      "Diarrea",
+      "Náuseas",
+      "Dolor de cabeza",
+      "Mareo",
+      "Candidiasis (hongos) en la boca o en la vagina"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (reacción alérgica)",
+      "Diarrea acuosa intensa o con sangre, con cólicos de estómago, incluso semanas después del tratamiento",
+      "Una erupción extendida con ampollas, descamación de la piel o llagas en la boca o los ojos"
+    ],
+    "avoid": [
+      "Es alérgico a cualquier antibiótico cefalosporínico: no lo tome",
+      "Tiene problemas de los riñones: avise antes a su médico",
+      "Ha tenido inflamación del intestino (colitis): avise antes a su médico"
+    ],
+    "bf": "Pasan pequeñas cantidades a la leche materna. En general se considera seguro. Vigile si el bebé tiene diarrea o candidiasis (hongos).",
+    "ix": [],
+    "missed": null,
+    "store": "Tabletas y cápsulas: por debajo de 30 °C, en un lugar seco, protegidas de la luz del sol y fuera del alcance de los niños. Jarabe preparado: siga la etiqueta sobre dónde guardarlo y cuándo desecharlo.",
+    "faq": [
+      {
+        "q": "¿Por qué no comprar antibióticos sin receta?",
+        "a": "Los antibióticos que se toman sin necesidad, o de forma distinta a la recetada, ayudan a que los gérmenes se vuelvan resistentes (resistencia a los antibióticos). Las infecciones resistentes son un problema creciente en Bangladés, como en el resto del mundo. Entonces el medicamento puede fallar justo cuando de verdad lo necesita."
+      }
+    ]
+  },
+  "cefixime": {
+    "name": "Cefixima",
+    "what": "Un antibiótico cefalosporínico. Trata infecciones de la orina, la fiebre tifoidea y algunas infecciones del pecho.",
+    "take": [
+      "Tómela con o sin comida.",
+      "Tómela a la misma hora u horas cada día.",
+      "Complete todo el tratamiento, aunque se sienta mejor. Úselo solo con receta médica; nunca comparta lo que sobre."
+    ],
+    "se": [
+      "Diarrea o heces blandas",
+      "Dolor de estómago",
+      "Náuseas",
+      "Indigestión o gases"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (reacción alérgica)",
+      "Diarrea acuosa intensa o con sangre, con cólicos de estómago, incluso semanas después del tratamiento",
+      "Una erupción extendida con ampollas, descamación de la piel o llagas en la boca o los ojos"
+    ],
+    "avoid": [
+      "Es alérgico a cualquier antibiótico cefalosporínico: no lo tome",
+      "Tiene problemas de los riñones: avise antes a su médico",
+      "Ha tenido inflamación del intestino (colitis): avise antes a su médico"
+    ],
+    "bf": "Hay poca información sobre la cefixima en la leche materna. En general se considera que las cefalosporinas son aceptables durante la lactancia. Consulte a su médico y vigile si el bebé tiene diarrea o candidiasis (hongos).",
+    "ix": [
+      "Warfarina: su efecto puede cambiar; puede necesitar controles de sangre (INR) adicionales"
+    ],
+    "missed": null,
+    "store": "Tabletas y cápsulas: por debajo de 30 °C, en un lugar seco, protegidas de la luz del sol y fuera del alcance de los niños. Jarabe preparado: siga la etiqueta sobre dónde guardarlo y cuándo desecharlo.",
+    "faq": [
+      {
+        "q": "¿Por qué no comprar antibióticos sin receta?",
+        "a": "Los antibióticos que se toman sin necesidad, o de forma distinta a la recetada, ayudan a que los gérmenes se vuelvan resistentes (resistencia a los antibióticos). Las infecciones resistentes son un problema creciente en Bangladés, como en el resto del mundo. Entonces el medicamento puede fallar justo cuando de verdad lo necesita."
+      },
+      {
+        "q": "¿Se usa para la fiebre tifoidea?",
+        "a": "Sí, los médicos a menudo la usan para la fiebre tifoidea. Tome el tratamiento completo. La fiebre tifoidea puede volver si lo deja antes de tiempo."
+      }
+    ]
+  },
+  "azithromycin": {
+    "name": "Azitromicina",
+    "what": "Un antibiótico macrólido. Trata infecciones del pecho, de las vías respiratorias y de la garganta.",
+    "take": [
+      "Las tabletas se pueden tomar con o sin comida. Las cápsulas: 1 hora antes o 2 horas después de comer.",
+      "Tómela a la misma hora cada día.",
+      "Deje 2 horas de separación entre los antiácidos y este medicamento.",
+      "Sigue actuando después de la última dosis, pero tome todas las dosis recetadas. Úsela solo con receta médica."
+    ],
+    "se": [
+      "Diarrea",
+      "Náuseas o vómitos",
+      "Dolor de estómago",
+      "Dolor de cabeza"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (reacción alérgica)",
+      "Latidos rápidos o irregulares, o desmayo",
+      "Diarrea acuosa intensa o con sangre, con cólicos de estómago, incluso semanas después del tratamiento",
+      "Piel u ojos amarillos, orina oscura o heces pálidas (problema del hígado)",
+      "Una erupción extendida con ampollas, descamación de la piel o llagas en la boca o los ojos"
+    ],
+    "avoid": [
+      "Es alérgico a la azitromicina, a la eritromicina o a otro macrólido: no la tome",
+      "Tiene el potasio o el magnesio bajos en la sangre: avise antes a su médico",
+      "Tiene miastenia gravis (enfermedad de debilidad muscular): puede empeorar; avise a su médico"
+    ],
+    "bf": "Pasan pequeñas cantidades a la leche materna, y se usa con frecuencia. Vigile si el bebé tiene diarrea o vómitos, y avise a su médico.",
+    "ix": [
+      "Otros medicamentos que afectan el ritmo del corazón (algunos antipsicóticos, medicamentos para el ritmo del corazón, otros antibióticos): mayor riesgo de latidos irregulares",
+      "Digoxina: su nivel puede subir; avise a su médico",
+      "Warfarina: su efecto puede cambiar; puede necesitar controles de sangre (INR) adicionales"
+    ],
+    "missed": null,
+    "store": "Tabletas y cápsulas: por debajo de 30 °C, en un lugar seco, protegidas de la luz del sol y fuera del alcance de los niños. Jarabe preparado: siga la etiqueta sobre dónde guardarlo y cuándo desecharlo.",
+    "faq": [
+      {
+        "q": "¿Por qué no comprar antibióticos sin receta?",
+        "a": "Los antibióticos que se toman sin necesidad, o de forma distinta a la recetada, ayudan a que los gérmenes se vuelvan resistentes (resistencia a los antibióticos). Las infecciones resistentes son un problema creciente en Bangladés, como en el resto del mundo. Entonces el medicamento puede fallar justo cuando de verdad lo necesita."
+      },
+      {
+        "q": "¿Por qué el tratamiento dura solo unos días?",
+        "a": "La azitromicina permanece mucho tiempo en el cuerpo. Sigue actuando durante algunos días después de la última tableta."
+      }
+    ]
+  },
+  "clarithromycin": {
+    "name": "Claritromicina",
+    "what": "Un antibiótico macrólido. Trata infecciones del pecho y de la piel, y la infección del estómago por H. pylori junto con otros medicamentos.",
+    "take": [
+      "Tómela con o sin comida.",
+      "Separe las dosis unas 12 horas.",
+      "Trague las tabletas de liberación prolongada enteras, con comida.",
+      "Complete todo el tratamiento, aunque se sienta mejor. Úselo solo con receta médica; nunca comparta lo que sobre."
+    ],
+    "se": [
+      "Sabor alterado o amargo",
+      "Náuseas",
+      "Diarrea",
+      "Dolor de estómago o indigestión",
+      "Dolor de cabeza",
+      "Dificultad para dormir"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (reacción alérgica)",
+      "Latidos rápidos o irregulares, o desmayo",
+      "Diarrea acuosa intensa o con sangre, con cólicos de estómago, incluso semanas después del tratamiento",
+      "Piel u ojos amarillos, orina oscura o heces pálidas (problema del hígado)",
+      "Una erupción extendida con ampollas, descamación de la piel o llagas en la boca o los ojos"
+    ],
+    "avoid": [
+      "Es alérgico a la claritromicina, a la eritromicina o a otro macrólido: no la tome",
+      "Tiene el potasio o el magnesio bajos en la sangre: no la tome hasta que su médico lo haya tratado",
+      "Tiene a la vez una enfermedad grave del hígado y de los riñones: no la tome",
+      "Tiene miastenia gravis (enfermedad de debilidad muscular): avise antes a su médico"
+    ],
+    "bf": "Pasan pequeñas cantidades a la leche materna. A veces se usa, pero consulte antes a su médico. Vigile si el bebé tiene diarrea.",
+    "ix": [
+      "Simvastatina o lovastatina: no las tome juntas (daño muscular); puede ser necesario suspender o bajar la atorvastatina",
+      "Colchicina: no las tome juntas; su nivel puede subir hasta una cantidad peligrosa",
+      "Domperidona: no las tome juntas. Otros medicamentos que afectan el ritmo del corazón (algunos antipsicóticos, medicamentos para el ritmo del corazón, otros antibióticos): mayor riesgo de latidos irregulares",
+      "Warfarina: mayor riesgo de hemorragia; puede necesitar controles adicionales del INR"
+    ],
+    "missed": null,
+    "store": "Tabletas y cápsulas: por debajo de 30 °C, en un lugar seco, protegidas de la luz del sol y fuera del alcance de los niños. Jarabe preparado: siga la etiqueta sobre dónde guardarlo y cuándo desecharlo.",
+    "faq": [
+      {
+        "q": "¿Por qué no comprar antibióticos sin receta?",
+        "a": "Los antibióticos que se toman sin necesidad, o de forma distinta a la recetada, ayudan a que los gérmenes se vuelvan resistentes (resistencia a los antibióticos). Las infecciones resistentes son un problema creciente en Bangladés, como en el resto del mundo. Entonces el medicamento puede fallar justo cuando de verdad lo necesita."
+      },
+      {
+        "q": "¿Se usa para H. pylori?",
+        "a": "Sí. Se usa junto con otro antibiótico y un medicamento que reduce el ácido del estómago (como el omeprazol)."
+      }
+    ]
+  },
+  "ciprofloxacin": {
+    "name": "Ciprofloxacino",
+    "what": "Un antibiótico fluoroquinolona. Trata infecciones de la orina, algunas infecciones bacterianas graves del intestino y algunas infecciones del pecho.",
+    "take": [
+      "Tómelo con o sin comida, pero no solo con leche o yogur.",
+      "Tómelo al menos 2 horas antes, o 4 horas después, de antiácidos, hierro, calcio o zinc.",
+      "Beba abundante agua.",
+      "Complete todo el tratamiento, aunque se sienta mejor. Úselo solo con receta médica; nunca comparta lo que sobre."
+    ],
+    "se": [
+      "Náuseas",
+      "Diarrea",
+      "Dolor de cabeza",
+      "Mareo",
+      "Dificultad para dormir"
+    ],
+    "serious": [
+      "Dolor, hinchazón o chasquido repentino en un tendón, a menudo el talón",
+      "Entumecimiento, hormigueo, dolor con ardor o debilidad en las manos o los pies",
+      "Dolor intenso y repentino en el pecho, la espalda o la barriga",
+      "Confusión, cambios de ánimo intensos o pensamientos de hacerse daño",
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (reacción alérgica)"
+    ],
+    "avoid": [
+      "Ha tenido alguna vez problemas de los tendones con un antibiótico quinolónico: no lo tome",
+      "Tiene epilepsia o ha tenido convulsiones: avise antes a su médico",
+      "Tiene miastenia gravis (enfermedad de debilidad muscular): avise antes a su médico",
+      "Tiene la arteria principal agrandada (aneurisma de la aorta): avise antes a su médico",
+      "Tiene más de 60 años o toma corticoides: el riesgo para los tendones es mayor"
+    ],
+    "bf": "Pasan pequeñas cantidades a la leche materna. Algunas guías aconsejan evitarlo. Consulte a su médico; puede elegirse otro antibiótico.",
+    "ix": [
+      "Tizanidina: no las tome juntas (presión arterial muy baja, somnolencia)",
+      "Teofilina: su nivel puede subir y causar convulsiones; avise a su médico",
+      "Corticoides como la prednisolona: mayor riesgo de daño a los tendones",
+      "Warfarina: su efecto puede cambiar; puede necesitar controles de sangre (INR) adicionales",
+      "Otros medicamentos que afectan el ritmo del corazón (algunos antipsicóticos, medicamentos para el ritmo del corazón, otros antibióticos): mayor riesgo de latidos irregulares"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Por qué no comprar antibióticos sin receta?",
+        "a": "Los antibióticos que se toman sin necesidad, o de forma distinta a la recetada, ayudan a que los gérmenes se vuelvan resistentes (resistencia a los antibióticos). Las infecciones resistentes son un problema creciente en Bangladés, como en el resto del mundo. Entonces el medicamento puede fallar justo cuando de verdad lo necesita."
+      },
+      {
+        "q": "¿Debo tomarlo en cada episodio de diarrea?",
+        "a": "No. La mayoría de las diarreas mejoran con suero oral (ORS) y líquidos. El ciprofloxacino es solo para algunas infecciones bacterianas graves del intestino, cuando un médico lo decide."
+      }
+    ]
+  },
+  "levofloxacin": {
+    "name": "Levofloxacino",
+    "what": "Un antibiótico fluoroquinolona. Trata infecciones del pecho, neumonía, sinusitis e infecciones de la orina.",
+    "take": [
+      "Tómelo con o sin comida, a la misma hora cada día.",
+      "Deje al menos 2 horas entre este medicamento y los antiácidos, el hierro, el calcio o el zinc.",
+      "Trague la tableta con un vaso de agua.",
+      "Complete todo el tratamiento, aunque se sienta mejor. Úselo solo con receta médica; nunca comparta lo que sobre."
+    ],
+    "se": [
+      "Náuseas",
+      "Diarrea",
+      "Dolor de cabeza",
+      "Mareo",
+      "Dificultad para dormir"
+    ],
+    "serious": [
+      "Dolor, hinchazón o chasquido repentino en un tendón, a menudo el talón",
+      "Entumecimiento, hormigueo, dolor con ardor o debilidad en las manos o los pies",
+      "Dolor intenso y repentino en el pecho, la espalda o la barriga",
+      "Confusión, cambios de ánimo intensos o pensamientos de hacerse daño",
+      "Latidos rápidos o irregulares, o desmayo"
+    ],
+    "avoid": [
+      "Tiene epilepsia: no lo tome",
+      "Ha tenido alguna vez problemas de los tendones con un antibiótico quinolónico: no lo tome",
+      "Tiene miastenia gravis (enfermedad de debilidad muscular): avise antes a su médico",
+      "Tiene la arteria principal agrandada (aneurisma de la aorta): avise antes a su médico",
+      "Tiene más de 60 años o toma corticoides: el riesgo para los tendones es mayor"
+    ],
+    "bf": "La información del producto indica que no se use durante la lactancia. Consulte a su médico; puede elegirse otro antibiótico.",
+    "ix": [
+      "Corticoides como la prednisolona: mayor riesgo de daño a los tendones",
+      "Analgésicos como el ibuprofeno (AINE) o teofilina: mayor riesgo de convulsiones",
+      "Warfarina: su efecto puede cambiar; puede necesitar controles de sangre (INR) adicionales",
+      "Otros medicamentos que afectan el ritmo del corazón (algunos antipsicóticos, medicamentos para el ritmo del corazón, otros antibióticos): mayor riesgo de latidos irregulares"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Por qué no comprar antibióticos sin receta?",
+        "a": "Los antibióticos que se toman sin necesidad, o de forma distinta a la recetada, ayudan a que los gérmenes se vuelvan resistentes (resistencia a los antibióticos). Las infecciones resistentes son un problema creciente en Bangladés, como en el resto del mundo. Entonces el medicamento puede fallar justo cuando de verdad lo necesita."
+      },
+      {
+        "q": "¿Tengo que terminarlo aunque me sienta mejor?",
+        "a": "Sí. Termine el tratamiento que le dio su médico, salvo que tenga un efecto secundario grave. En ese caso, déjelo y consulte a un médico de inmediato."
+      }
+    ]
+  },
+  "doxycycline": {
+    "name": "Doxiciclina",
+    "what": "Un antibiótico tetraciclina. Trata infecciones del pecho y de las vías respiratorias.",
+    "take": [
+      "Tómela con comida si le molesta el estómago.",
+      "No la tome justo antes de acostarse ni de irse a la cama.",
+      "Trague la cápsula o la tableta entera.",
+      "Complete todo el tratamiento, aunque se sienta mejor. Úselo solo con receta médica; nunca comparta lo que sobre."
+    ],
+    "se": [
+      "Náuseas o vómitos",
+      "Dolor de cabeza",
+      "Malestar de estómago o diarrea",
+      "Piel que se quema con más facilidad al sol"
+    ],
+    "serious": [
+      "Dolor o dificultad para tragar, o dolor detrás del esternón (úlcera del esófago, el tubo por el que pasa la comida)",
+      "Dolor de cabeza intenso con visión borrosa o doble (presión alta dentro de la cabeza)",
+      "Diarrea acuosa intensa o con sangre, con cólicos de estómago, incluso semanas después del tratamiento",
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (reacción alérgica)",
+      "Piel u ojos amarillos, orina oscura o heces pálidas (problema del hígado)"
+    ],
+    "avoid": [
+      "Es alérgico a cualquier antibiótico tetraciclina: no la tome",
+      "Tiene lupus (LES) o miastenia gravis: avise antes a su médico",
+      "Toma tabletas para el acné como la isotretinoína: avise antes a su médico"
+    ],
+    "bf": "Pasa a la leche materna. Un tratamiento corto puede ser aceptable si su médico decide que hace falta. Se evitan los tratamientos largos o repetidos, porque podrían afectar los dientes y los huesos del bebé. Consulte antes a su médico.",
+    "ix": [
+      "Isotretinoína o tabletas parecidas para el acné (retinoides): presión alta dentro de la cabeza; evite tomarlas juntas",
+      "Warfarina: su efecto puede cambiar; puede necesitar controles de sangre (INR) adicionales",
+      "Carbamazepina o fenitoína: pueden hacer que la doxiciclina actúe peor"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Por qué no comprar antibióticos sin receta?",
+        "a": "Los antibióticos que se toman sin necesidad, o de forma distinta a la recetada, ayudan a que los gérmenes se vuelvan resistentes (resistencia a los antibióticos). Las infecciones resistentes son un problema creciente en Bangladés, como en el resto del mundo. Entonces el medicamento puede fallar justo cuando de verdad lo necesita."
+      }
+    ]
+  },
+  "nitrofurantoin": {
+    "name": "Nitrofurantoína",
+    "what": "Un medicamento antibacteriano para las infecciones de la vejiga y de la orina. Actúa solo en la orina.",
+    "take": [
+      "Tómela con comida o con leche; esto alivia las náuseas.",
+      "Trague la cápsula o la tableta entera.",
+      "Complete todo el tratamiento, aunque se sienta mejor. Úselo solo con receta médica; nunca comparta lo que sobre."
+    ],
+    "se": [
+      "Náuseas",
+      "Pérdida del apetito",
+      "Dolor de cabeza",
+      "Diarrea",
+      "Mareo o somnolencia",
+      "Orina amarillo oscuro o marrón (inofensivo)"
+    ],
+    "serious": [
+      "Falta de aire, tos, dolor de pecho o fiebre (reacción del pulmón)",
+      "Entumecimiento, hormigueo o debilidad en las manos o los pies",
+      "Piel u ojos amarillos, orina oscura o heces pálidas (problema del hígado)",
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (reacción alérgica)",
+      "Diarrea acuosa intensa o con sangre, con cólicos de estómago, incluso semanas después del tratamiento"
+    ],
+    "avoid": [
+      "Tiene fiebre con dolor de espalda o de costado (infección de los riñones): no la trata; consulte a un médico",
+      "Tiene porfiria: no la tome",
+      "Tiene una enfermedad del pulmón, diabetes o daño en los nervios: avise antes a su médico"
+    ],
+    "bf": "Pasan pequeñas cantidades a la leche materna. Normalmente no hay problema, salvo que el bebé tenga menos de 1 mes, sea prematuro, esté enfermo o tenga deficiencia de G6PD. Consulte a su médico.",
+    "ix": [
+      "Antiácidos con magnesio: pueden reducir su eficacia; sepárelos"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Por qué no comprar antibióticos sin receta?",
+        "a": "Los antibióticos que se toman sin necesidad, o de forma distinta a la recetada, ayudan a que los gérmenes se vuelvan resistentes (resistencia a los antibióticos). Las infecciones resistentes son un problema creciente en Bangladés, como en el resto del mundo. Entonces el medicamento puede fallar justo cuando de verdad lo necesita."
+      },
+      {
+        "q": "¿Por qué mi orina se ha vuelto oscura?",
+        "a": "La nitrofurantoína puede volver la orina amarillo oscuro o marrón. Es inofensivo y desaparece al terminar el tratamiento."
+      }
+    ]
+  },
+  "co-trimoxazole": {
+    "name": "Sulfametoxazol + Trimetoprima (Cotrimoxazol)",
+    "what": "Un antibiótico que combina dos medicamentos. Trata infecciones de la orina.",
+    "take": [
+      "Tómelo con comida y un vaso lleno de agua.",
+      "Beba abundante líquido durante el tratamiento.",
+      "Reparta las dosis de manera uniforme a lo largo del día.",
+      "Complete todo el tratamiento, aunque se sienta mejor. Úselo solo con receta médica; nunca comparta lo que sobre."
+    ],
+    "se": [
+      "Náuseas o vómitos",
+      "Diarrea",
+      "Pérdida del apetito",
+      "Erupción leve en la piel",
+      "Candidiasis (hongos) en la boca o en la vagina"
+    ],
+    "serious": [
+      "Ampollas o descamación de la piel, o llagas en la boca, los ojos o los genitales",
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (reacción alérgica)",
+      "Debilidad muscular o latidos muy lentos o irregulares (potasio alto)",
+      "Piel u ojos amarillos, orina oscura o heces pálidas (problema del hígado)",
+      "Diarrea acuosa intensa o con sangre, con cólicos de estómago, incluso semanas después del tratamiento"
+    ],
+    "avoid": [
+      "Tiene deficiencia de G6PD: avise antes a su médico",
+      "Tiene anemia o folato bajo: avise antes a su médico",
+      "Tiene porfiria: no lo tome",
+      "Es una persona mayor: los efectos secundarios son más probables; su médico puede controlar su sangre"
+    ],
+    "bf": "Normalmente no hay problema si el bebé está sano y nació a término. Evítelo si el bebé es recién nacido, prematuro, tiene ictericia o tiene deficiencia de G6PD. Consulte a su médico.",
+    "ix": [
+      "Metotrexato: puede bajar gravemente los recuentos de la sangre; no los tome juntos salvo que su médico lo apruebe",
+      "Warfarina: mayor riesgo de hemorragia; puede necesitar controles adicionales del INR",
+      "Espironolactona, ramipril, losartán y similares: el potasio puede subir demasiado",
+      "Gliclazida o glimepirida: el azúcar en la sangre puede bajar demasiado"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Por qué no comprar antibióticos sin receta?",
+        "a": "Los antibióticos que se toman sin necesidad, o de forma distinta a la recetada, ayudan a que los gérmenes se vuelvan resistentes (resistencia a los antibióticos). Las infecciones resistentes son un problema creciente en Bangladés, como en el resto del mundo. Entonces el medicamento puede fallar justo cuando de verdad lo necesita."
+      },
+      {
+        "q": "¿Tengo que terminar el tratamiento?",
+        "a": "Sí, termínelo, aunque se sienta mejor. Déjelo solo si le sale una erupción u otra reacción grave, y consulte a un médico."
+      }
+    ]
+  },
+  "fluconazole": {
+    "name": "Fluconazol",
+    "what": "Un medicamento antimicótico. Trata la candidiasis vaginal (hongos) y otras infecciones por hongos.",
+    "take": [
+      "Tómelo con o sin comida.",
+      "Trague la cápsula entera con agua.",
+      "La candidiasis suele mejorar en 7 días. Consulte a un médico si no mejora."
+    ],
+    "se": [
+      "Dolor de cabeza",
+      "Dolor de estómago",
+      "Diarrea",
+      "Náuseas",
+      "Erupción en la piel"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (reacción alérgica)",
+      "Una erupción extendida con ampollas, descamación de la piel o llagas en la boca o los ojos",
+      "Piel u ojos amarillos, orina oscura o heces pálidas (problema del hígado)",
+      "Latidos rápidos o irregulares, o desmayo"
+    ],
+    "avoid": [
+      "Es alérgico al fluconazol o a otros antimicóticos azólicos: no lo tome",
+      "La candidiasis le vuelve una y otra vez (más de dos veces en 6 meses): consulte a un médico",
+      "Tiene una enfermedad del hígado o de los riñones: avise antes a su médico"
+    ],
+    "bf": "Pasa a la leche materna, pero en general se considera aceptable, incluida una dosis única. Consulte a su médico sobre los tratamientos más largos.",
+    "ix": [
+      "Warfarina: mayor riesgo de hemorragia; puede necesitar controles adicionales del INR",
+      "Simvastatina o atorvastatina: mayor riesgo de daño muscular",
+      "Gliclazida o glimepirida: el azúcar en la sangre puede bajar demasiado",
+      "Otros medicamentos que afectan el ritmo del corazón (algunos antipsicóticos, medicamentos para el ritmo del corazón, otros antibióticos): mayor riesgo de latidos irregulares"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es un antibiótico?",
+        "a": "No. Actúa contra los hongos (levaduras), no contra las bacterias. De hecho, los antibióticos pueden provocar candidiasis."
+      }
+    ]
+  },
+  "albendazole": {
+    "name": "Albendazol",
+    "what": "Un medicamento contra las lombrices (antihelmíntico). Trata las lombrices del intestino, como la lombriz redonda, el anquilostoma y el oxiuro.",
+    "take": [
+      "Puede masticarlo o tragarlo entero.",
+      "Para las lombrices del intestino, tómelo con o sin comida.",
+      "Lávese las manos después de ir al baño y antes de comer. Mantenga las uñas cortas."
+    ],
+    "se": [
+      "Dolor de estómago",
+      "Náuseas",
+      "Diarrea",
+      "Dolor de cabeza",
+      "Mareo"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (reacción alérgica)",
+      "Fiebre, dolor de garganta o moretones inusuales durante un tratamiento largo (problema de la sangre)",
+      "Piel u ojos amarillos, orina oscura o heces pálidas (problema del hígado)"
+    ],
+    "avoid": [
+      "Es alérgico al albendazol o al mebendazol: no lo tome",
+      "Está embarazada o podría estarlo: avise a su médico antes de tomarlo",
+      "Tiene una enfermedad del hígado: avise antes a su médico"
+    ],
+    "bf": "Pasa muy poco a la leche materna. La OMS considera aceptable una dosis única durante la lactancia. Consulte a su médico sobre los tratamientos más largos.",
+    "ix": [],
+    "missed": "Normalmente es una dosis única. Si la olvidó, tómela cuando se acuerde. No tome nunca dos dosis a la vez.",
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Debe tomarlo toda la familia?",
+        "a": "Las lombrices se contagian con facilidad en casa. A menudo los médicos tratan a todos los de la casa a la vez. Consulte a su médico."
+      }
+    ]
+  },
+  "mebendazole": {
+    "name": "Mebendazol",
+    "what": "Un medicamento contra las lombrices (antihelmíntico). Trata las lombrices del intestino, como el oxiuro, la lombriz redonda y el anquilostoma.",
+    "take": [
+      "Puede masticarlo o tragarlo entero, con o sin comida.",
+      "Para los oxiuros, a menudo se aconseja una segunda dosis 2 semanas después.",
+      "Lávese las manos después de ir al baño y antes de comer. Mantenga las uñas cortas."
+    ],
+    "se": [
+      "Dolor de estómago",
+      "Diarrea",
+      "Gases",
+      "Náuseas"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (reacción alérgica)",
+      "Una erupción extendida con ampollas, descamación de la piel o llagas en la boca o los ojos"
+    ],
+    "avoid": [
+      "Es alérgico al mebendazol o al albendazol: no lo tome",
+      "El niño tiene menos de 2 años: solo por indicación de un médico"
+    ],
+    "bf": "Se absorbe muy poco en el cuerpo, por lo que llega muy poco a la leche materna. En general se considera aceptable; consulte a su médico.",
+    "ix": [
+      "Metronidazol: evite tomarlos juntos (reacción grave de la piel, poco frecuente)"
+    ],
+    "missed": "Si toma un tratamiento de 3 días y olvida una dosis, tómela cuando se acuerde y luego continúe. Una dosis única se puede tomar cuando se acuerde. No tome nunca dos dosis a la vez.",
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Debe tomarlo toda la familia?",
+        "a": "Los oxiuros se contagian con facilidad en casa. Normalmente se trata a todos los de la casa a la vez. Consulte a su médico."
+      }
+    ]
+  },
+  "ivermectin": {
+    "name": "Ivermectina",
+    "what": "Un medicamento para los parásitos. Trata la infección por la lombriz Strongyloides y la sarna cuando las cremas no han funcionado.",
+    "take": [
+      "Tómela con agua y con el estómago vacío.",
+      "Para la sarna, lave la ropa, las toallas y la ropa de cama con agua caliente.",
+      "Las personas que viven con usted pueden necesitar tratamiento al mismo tiempo.",
+      "La picazón de la sarna puede durar de 2 a 4 semanas después del tratamiento."
+    ],
+    "se": [
+      "Mareo",
+      "Náuseas",
+      "Diarrea",
+      "Cansancio",
+      "Picazón durante poco tiempo"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (reacción alérgica)",
+      "Confusión, somnolencia intensa o dificultad para caminar",
+      "Una erupción extendida con ampollas, descamación de la piel o llagas en la boca o los ojos"
+    ],
+    "avoid": [
+      "Ha vivido en África Central u Occidental (riesgo de la lombriz Loa loa): avise antes a su médico",
+      "El niño pesa menos de 15 kg: normalmente no se usa",
+      "Tiene una enfermedad del hígado o defensas bajas: avise antes a su médico"
+    ],
+    "bf": "Pasan pequeñas cantidades a la leche materna. A menudo se considera aceptable una dosis única, pero consulte antes a su médico.",
+    "ix": [
+      "Warfarina: en raras ocasiones ha subido el efecto anticoagulante (INR); puede necesitar un control adicional del INR"
+    ],
+    "missed": "Normalmente es una dosis única. Si la olvidó, tómela cuando se acuerde, con el estómago vacío. Pregunte a su médico cuándo tomar cualquier dosis de repetición.",
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Trata la COVID-19?",
+        "a": "No. Ensayos grandes y de buena calidad no encontraron un beneficio real en la COVID-19. La OMS aconseja no usarla para la COVID-19 fuera de estudios de investigación."
+      }
+    ]
+  },
+  "aciclovir": {
+    "name": "Aciclovir",
+    "what": "Un medicamento antiviral. Trata el herpes labial, el herpes genital y el herpes zóster.",
+    "take": [
+      "Empiécelo en cuanto aparezcan las llagas o la erupción del herpes zóster.",
+      "Tómelo con o sin comida.",
+      "Reparta las dosis de manera uniforme a lo largo del día mientras está despierto.",
+      "Termine el tratamiento que le dio su médico."
+    ],
+    "se": [
+      "Dolor de cabeza",
+      "Mareo",
+      "Náuseas, vómitos o diarrea",
+      "Dolor de estómago",
+      "Erupción con picazón",
+      "Piel sensible a la luz del sol"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, silbidos al respirar o dificultad para respirar (reacción alérgica)",
+      "Orina muy poco, o dolor en el costado (problema de los riñones)",
+      "Confusión, ver cosas que no existen, temblores o convulsiones"
+    ],
+    "avoid": [
+      "Es alérgico al aciclovir o al valaciclovir: no lo tome",
+      "Es una persona mayor o no bebe lo suficiente: los efectos secundarios en los riñones son más probables",
+      "Tiene las defensas bajas: avise antes a su médico"
+    ],
+    "bf": "Pasa a la leche materna, pero en general se considera seguro para los bebés que toman el pecho.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es un antibiótico?",
+        "a": "No. Es un antiviral. Actúa contra los virus del herpes, no contra las bacterias."
+      },
+      {
+        "q": "¿Cura el herpes para siempre?",
+        "a": "No. Acorta un brote y lo alivia. El virus permanece en el cuerpo y puede volver."
+      }
+    ]
+  }
+}

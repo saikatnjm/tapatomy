@@ -113,3 +113,5 @@ h2 { font-size: 1.1rem; margin: 22px 0 10px; }
 .list summary { cursor: pointer; font-weight: 600; }
 .names { line-height: 1.9; }
 .static-list li { margin: 4px 0; }
+.guide-link { margin: 12px 0 0; }
+.guide-all { margin: 10px 0 0; font-weight: 600; }

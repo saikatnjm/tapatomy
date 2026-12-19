@@ -1,0 +1,275 @@
+{
+  "zinc": {
+    "name": "Sulfate de zinc",
+    "what": "Un complément minéral. Il traite la carence en zinc, et on le donne aux enfants qui ont de la diarrhée avec la SRO.",
+    "take": [
+      "Prenez-le après un repas pour éviter les maux d'estomac.",
+      "Si le comprimé est dispersible, dissolvez-le d'abord dans un peu d'eau propre.",
+      "Espacez-le de quelques heures du fer, du calcium et de certains antibiotiques.",
+      "Pour un enfant qui a de la diarrhée, donnez-le avec la SRO, pas à la place de la SRO. Demandez la dose de l'enfant à un médecin, à un agent de santé ou à un pharmacien."
+    ],
+    "se": [
+      "Nausées ou vomissements",
+      "Mal au ventre ou mauvaise digestion (dyspepsie)",
+      "Selles molles",
+      "Mal de tête"
+    ],
+    "serious": [
+      "Signes d'une allergie grave : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer.",
+      "Un enfant qui a de la diarrhée et qui ne peut pas boire, qui est très somnolent, qui a du sang dans les selles ou dont l'état s'aggrave : consultez un médecin tout de suite."
+    ],
+    "avoid": [
+      "Prévenez votre médecin si vous avez une maladie des reins.",
+      "Ne prenez pas de fortes doses pendant des mois sans avis : cela peut diminuer le cuivre dans le corps."
+    ],
+    "bf": "Le zinc fait naturellement partie du lait maternel. Demandez conseil à votre médecin avant de prendre des doses de traitement pendant l'allaitement.",
+    "ix": [
+      "Antibiotiques de la famille des tétracyclines ou des quinolones (par exemple doxycycline, ciprofloxacine) : le zinc les empêche de bien agir. Espacez-les de quelques heures ; demandez l'intervalle à votre pharmacien.",
+      "Comprimés de fer ou de calcium : ils diminuent l'absorption du zinc. Prenez-les à un autre moment de la journée."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Pourquoi donne-t-on du zinc avec la SRO contre la diarrhée chez les enfants ?",
+        "a": "Le zinc rend la diarrhée plus courte et plus légère. Il diminue aussi le risque de diarrhée dans les 2 à 3 mois suivants. La SRO remplace l'eau perdue ; le zinc ne le fait pas."
+      },
+      {
+        "q": "Le zinc est-il un antibiotique ?",
+        "a": "Non. C'est un minéral. Il ne tue pas les microbes."
+      }
+    ]
+  },
+  "levonorgestrel": {
+    "name": "Lévonorgestrel (pilule d'urgence)",
+    "what": "Une pilule contraceptive d'urgence. Elle aide à prévenir une grossesse après un rapport sexuel non protégé, ou quand un préservatif se déchire ou que des pilules ont été oubliées.",
+    "take": [
+      "Prenez-la le plus tôt possible. Plus vous la prenez tôt, mieux elle agit.",
+      "Elle doit être prise dans les 72 heures suivant le rapport sexuel non protégé.",
+      "Avalez-la avec de l'eau, pendant ou en dehors des repas. Elle peut être prise n'importe quel jour de votre cycle.",
+      "Utilisez des préservatifs jusqu'à vos prochaines règles. Vos prochaines règles peuvent arriver un peu en avance ou en retard."
+    ],
+    "se": [
+      "Nausées",
+      "Douleur au bas du ventre",
+      "Mal de tête, fatigue ou vertiges",
+      "Seins sensibles",
+      "Petits saignements ou modification de vos prochaines règles"
+    ],
+    "serious": [
+      "Douleur intense au bas du ventre, surtout si vos règles sont en retard (grossesse en dehors de l'utérus possible, grossesse extra-utérine).",
+      "Signes d'une allergie grave : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer."
+    ],
+    "avoid": [
+      "Vous êtes déjà enceinte : elle ne fonctionnera pas.",
+      "Prévenez le pharmacien si vous avez une maladie grave du foie.",
+      "Prévenez le pharmacien si vous avez une maladie de l'intestin qui empêche l'absorption des médicaments (par exemple une maladie de Crohn grave).",
+      "Prévenez le pharmacien si vous avez eu une grossesse extra-utérine ou une infection des trompes.",
+      "Si vous pesez plus de 70 kg ou avez un IMC supérieur à 26, elle peut agir moins bien. Demandez à un pharmacien ou à un médecin : une double dose ou un stérilet au cuivre (DIU) peut être nécessaire."
+    ],
+    "bf": "Elle peut être utilisée pendant l'allaitement. Une petite quantité passe dans le lait. La notice suggère d'allaiter juste avant de la prendre, puis d'attendre 8 heures ; demandez à votre pharmacien.",
+    "ix": [
+      "Rifampicine, carbamazépine, phénytoïne, certains médicaments contre le VIH ou millepertuis (maintenant ou au cours des 4 dernières semaines) : la pilule peut ne pas agir. Une double dose ou un stérilet au cuivre (DIU) est nécessaire ; demandez à un pharmacien ou à un médecin."
+    ],
+    "missed": "Vous la prenez une seule fois, il n'y a donc pas de dose oubliée. Si vous vomissez dans les 3 heures qui suivent la prise, vous avez besoin d'une autre dose : demandez tout de suite à un pharmacien ou à un médecin.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Est-ce une pilule abortive ?",
+        "a": "Non. Elle agit surtout en retardant la libération d'un ovule. Elle ne met pas fin à une grossesse déjà commencée."
+      },
+      {
+        "q": "Puis-je l'utiliser comme contraception habituelle ?",
+        "a": "Non. Elle est réservée aux urgences. Elle agit moins bien que les méthodes habituelles. Demandez à un médecin ou à un agent de planification familiale une méthode régulière."
+      }
+    ]
+  },
+  "ethinylestradiol-levonorgestrel": {
+    "name": "Éthinylestradiol + lévonorgestrel (pilule combinée)",
+    "what": "Une pilule contraceptive combinée qui contient deux hormones. Elle prévient la grossesse quand on la prend tous les jours.",
+    "take": [
+      "Prenez une pilule à la même heure chaque jour, dans l'ordre indiqué sur la plaquette.",
+      "Si vous commencez le premier jour de vos règles, vous êtes protégée tout de suite. Si vous commencez un autre jour, utilisez des préservatifs pendant les 7 premiers jours.",
+      "Elle peut être prise pendant ou en dehors des repas.",
+      "Si vous vomissez dans les 3 heures suivant une pilule, prenez une autre pilule active. Une diarrhée très forte pendant plus d'une journée compte comme des pilules oubliées."
+    ],
+    "se": [
+      "Petits saignements ou saignements entre les règles pendant les premiers mois",
+      "Nausées",
+      "Mal de tête",
+      "Seins douloureux ou sensibles",
+      "Changements d'humeur",
+      "Variation du poids"
+    ],
+    "serious": [
+      "Jambe douloureuse et gonflée, douleur dans la poitrine, essoufflement soudain ou crachats de sang (caillot de sang possible).",
+      "Mal de tête soudain et intense, faiblesse d'un côté du corps, ou difficulté à voir ou à parler (accident vasculaire cérébral possible).",
+      "Peau ou yeux jaunes.",
+      "Une première migraine avec des éclairs lumineux ou des lignes en zigzag (aura)."
+    ],
+    "avoid": [
+      "Cancer du sein actuel ou passé.",
+      "Maladie grave du foie ou tumeur du foie.",
+      "Diabète avec atteinte des yeux, des reins ou des nerfs.",
+      "Un bébé né au cours des 6 dernières semaines (demandez une méthode plus sûre), ou une grosse opération ou une longue période sans pouvoir bouger.",
+      "Surpoids important : demandez à votre médecin si cette pilule vous convient."
+    ],
+    "bf": "Déconseillée pendant les 6 premières semaines après l'accouchement si vous allaitez. Elle peut réduire la production de lait. Une méthode à base de progestatif seul est souvent préférable ; demandez conseil à votre médecin.",
+    "ix": [
+      "Rifampicine, carbamazépine, phénytoïne, certains médicaments contre le VIH ou millepertuis : la pilule peut échouer, et cela jusqu'à 4 semaines après leur arrêt. Demandez à votre médecin une autre méthode.",
+      "Lamotrigine (contre l'épilepsie) : la pilule diminue son taux. Votre médecin peut devoir changer la dose."
+    ],
+    "missed": "Lisez la notice de votre plaquette, et demandez à un pharmacien si vous avez un doute. Oublier une pilule de fer ou inactive (sans hormones) n'a pas d'importance, mais commencer en retard les pilules actives de la plaquette suivante compte comme des pilules oubliées. Une pilule active oubliée (ou plaquette commencée avec 1 jour de retard) : prenez-la dès que vous y pensez, même si cela fait 2 pilules en un jour, puis continuez comme d'habitude. Vous restez protégée si vous avez pris correctement les autres pilules. 2 pilules actives oubliées ou plus (ou plaquette commencée avec 2 jours de retard ou plus) : prenez maintenant la dernière pilule oubliée (laissez les précédentes) et continuez comme d'habitude. Utilisez des préservatifs ou évitez les rapports sexuels jusqu'à ce que vous ayez pris 7 pilules actives de suite. Si cela est arrivé pendant la première semaine de la plaquette et que vous avez eu un rapport sexuel pendant la semaine d'arrêt (ou la semaine des pilules de fer ou inactives) ou pendant cette première semaine, vous pouvez avoir besoin d'une contraception d'urgence : demandez à un pharmacien ou à un médecin. Si cela est arrivé pendant la dernière semaine de pilules actives, terminez les pilules actives, puis commencez la plaquette suivante le lendemain, sans arrêt et sans pilules de fer ou inactives.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Les antibiotiques empêchent-ils la pilule d'agir ?",
+        "a": "La plupart des antibiotiques courants non. La rifampicine et la rifabutine, si. Des vomissements ou une diarrhée très forte peuvent aussi l'empêcher d'agir."
+      },
+      {
+        "q": "Aura-t-elle un effet sur mes chances d'avoir un bébé plus tard ?",
+        "a": "Non. Votre fertilité revient peu après l'arrêt de la pilule."
+      }
+    ]
+  },
+  "norethisterone": {
+    "name": "Noréthistérone",
+    "what": "Un médicament hormonal (progestatif). On l'utilise pour retarder les règles et pour traiter les règles abondantes.",
+    "take": [
+      "Avalez-la avec de l'eau, pendant ou en dehors des repas.",
+      "Répartissez les prises de façon régulière dans la journée.",
+      "Pour retarder les règles, commencez avant la date prévue. Vos règles arrivent en général quelques jours après le dernier comprimé.",
+      "Ce n'est pas un contraceptif : utilisez des préservatifs si vous pouvez tomber enceinte."
+    ],
+    "se": [
+      "Petits saignements ou saignements",
+      "Mal de tête",
+      "Nausées",
+      "Seins douloureux",
+      "Ballonnements ou gonflement dû à l'eau"
+    ],
+    "serious": [
+      "Jambe douloureuse et gonflée, douleur dans la poitrine ou essoufflement soudain (caillot de sang possible).",
+      "Mal de tête soudain et intense, première migraine, ou perte soudaine de la vue.",
+      "Peau ou yeux jaunes."
+    ],
+    "avoid": [
+      "Vous êtes enceinte ou vous pourriez l'être.",
+      "Saignement par le vagin qui n'a pas été examiné par un médecin.",
+      "Maladie grave du foie, tumeur du foie, ou peau jaune (jaunisse) ou démangeaisons intenses lors d'une grossesse passée.",
+      "Prévenez votre médecin si vous avez de la migraine, de l'épilepsie, du diabète, ou des problèmes du cœur ou des reins."
+    ],
+    "bf": "De fortes doses peuvent réduire la production de lait. Demandez conseil à votre médecin avant de l'utiliser pendant l'allaitement.",
+    "ix": [
+      "Rifampicine, carbamazépine, phénytoïne ou millepertuis : peuvent diminuer son efficacité. Prévenez votre médecin."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Puis-je l'utiliser pour retarder mes règles pour un mariage, un voyage ou le Hajj ?",
+        "a": "Oui, c'est une utilisation courante. Demandez d'abord l'avis d'un médecin, surtout si vous voulez les retarder longtemps."
+      },
+      {
+        "q": "M'empêche-t-elle de tomber enceinte ?",
+        "a": "Non. Ce n'est pas un contraceptif. Utilisez des préservatifs si vous pouvez tomber enceinte."
+      }
+    ]
+  },
+  "nifedipine": {
+    "name": "Nifédipine",
+    "what": "Un médicament contre la tension artérielle (inhibiteur calcique). La forme à action prolongée traite l'hypertension (tension artérielle élevée) et prévient la douleur d'angine de poitrine.",
+    "take": [
+      "Avalez le comprimé entier avec de l'eau. Ne l'écrasez pas, ne le croquez pas et ne le cassez pas.",
+      "Prenez-le à la même heure chaque jour.",
+      "Évitez le pamplemousse et le jus de pamplemousse.",
+      "Levez-vous lentement si vous avez des vertiges. Parlez-en à votre médecin avant de l'arrêter."
+    ],
+    "se": [
+      "Mal de tête",
+      "Bouffées de chaleur ou sensation de chaleur",
+      "Chevilles gonflées",
+      "Vertiges",
+      "Constipation",
+      "Sensation de faiblesse ou de malaise"
+    ],
+    "serious": [
+      "Douleur dans la poitrine qui commence ou s'aggrave peu après le début du traitement.",
+      "Évanouissement ou tension artérielle très basse.",
+      "Signes d'une allergie grave : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer."
+    ],
+    "avoid": [
+      "Crise cardiaque au cours du dernier mois, ou douleur dans la poitrine qui survient au repos ou qui s'aggrave (angor instable).",
+      "Rétrécissement grave de la valve du cœur (sténose aortique) ou choc.",
+      "Prévenez votre médecin si vous avez une insuffisance cardiaque, une maladie du foie ou une tension artérielle basse.",
+      "Prévenez votre médecin si vous avez eu une obstruction ou un rétrécissement de l'intestin (certains comprimés à action prolongée ne conviennent pas)."
+    ],
+    "bf": "Seule une très petite quantité passe dans le lait maternel, et les médecins l'utilisent souvent pendant l'allaitement. Prévenez votre médecin.",
+    "ix": [
+      "Rifampicine : la nifédipine n'agit plus. Ne doivent pas être prises ensemble.",
+      "Carbamazépine ou phénytoïne : peuvent diminuer son efficacité.",
+      "Clarithromycine, certains antifongiques (par exemple l'itraconazole) ou certains médicaments contre le VIH : peuvent augmenter son taux et faire trop baisser la tension artérielle."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Puis-je croquer une capsule ou la mettre sous ma langue quand ma tension est élevée ?",
+        "a": "Non. Cela peut faire baisser la tension trop vite et provoquer un accident vasculaire cérébral ou une crise cardiaque. Avalez seulement le comprimé à action prolongée comme prescrit. Une tension très élevée nécessite un médecin."
+      },
+      {
+        "q": "J'ai vu une enveloppe de comprimé dans mes selles. Est-ce un problème ?",
+        "a": "Certains comprimés à action prolongée laissent une enveloppe vide. C'est normal ; le médicament a été libéré."
+      }
+    ]
+  },
+  "mirtazapine": {
+    "name": "Mirtazapine",
+    "what": "Un antidépresseur. On l'utilise pour traiter la dépression.",
+    "take": [
+      "Prenez-la au coucher, avec de l'eau, pendant ou en dehors des repas.",
+      "Les comprimés orodispersibles peuvent être posés sur la langue pour fondre.",
+      "Elle met 2 à 4 semaines à agir. Continuez à la prendre.",
+      "N'arrêtez pas brutalement. Parlez-en à votre médecin avant d'arrêter ; la dose est diminuée lentement."
+    ],
+    "se": [
+      "Somnolence",
+      "Faim accrue et prise de poids",
+      "Bouche sèche",
+      "Mal de tête",
+      "Vertiges ou fatigue",
+      "Chevilles gonflées"
+    ],
+    "serious": [
+      "Idées de vous faire du mal ou de mettre fin à vos jours.",
+      "Fièvre, mal de gorge ou ulcères dans la bouche (globules blancs bas possible).",
+      "Forte fièvre, transpiration, tremblements, confusion ou battements du cœur rapides (syndrome sérotoninergique).",
+      "Peau ou yeux jaunes, convulsion, ou éruption cutanée grave avec cloques."
+    ],
+    "avoid": [
+      "Vous avez pris un antidépresseur IMAO au cours des 2 dernières semaines.",
+      "Prévenez votre médecin si vous avez de l'épilepsie, une maladie du foie, des reins ou du cœur, ou une tension artérielle basse.",
+      "Prévenez votre médecin si vous avez du diabète, un glaucome ou des difficultés à uriner.",
+      "Prévenez votre médecin si vous avez déjà eu une manie ou un trouble bipolaire."
+    ],
+    "bf": "Seules de petites quantités passent dans le lait maternel, et elle est parfois utilisée pendant l'allaitement. Demandez conseil à votre médecin, et surveillez chez le bébé une somnolence inhabituelle.",
+    "ix": [
+      "Alcool, somnifères, benzodiazépines (par exemple le clonazépam) ou antidouleurs puissants : somnolence accrue. Évitez l'alcool.",
+      "Tramadol, autres antidépresseurs ou linézolide : risque de syndrome sérotoninergique. Parlez à votre médecin de tous vos médicaments.",
+      "Antidépresseurs IMAO : ne doivent pas être pris ensemble ni à moins de 2 semaines d'intervalle.",
+      "Warfarine : son effet peut augmenter. Votre INR peut devoir être contrôlé."
+    ],
+    "missed": "Si vous oubliez votre dose du coucher, ne la prenez pas et prenez la dose suivante à l'heure habituelle. Ne prenez jamais deux doses à la fois.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Est-ce un somnifère ?",
+        "a": "Non. C'est un antidépresseur. Il donne sommeil à beaucoup de personnes ; on le prend donc au coucher. Ne l'utilisez pas simplement pour dormir, sauf si un médecin le prescrit."
+      },
+      {
+        "q": "Crée-t-elle une dépendance ?",
+        "a": "Elle ne crée pas de dépendance comme les somnifères. Mais un arrêt brutal peut provoquer des vertiges, de l'anxiété ou des nausées ; la dose est donc diminuée lentement."
+      }
+    ]
+  }
+}

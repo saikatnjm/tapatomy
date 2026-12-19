@@ -372,7 +372,7 @@ function versionData() {
 
 function stampServiceWorker(v) {
   // Core = what the first screen needs. Other layers (organs, brain, skin) and definitions are cached when first used.
-  const core = ["/", "/app.js", "/style.css", "/palette.css", "/icon.svg", "/icon-192.png", "/manifest.webmanifest", "/data/body.json", "/data/topics.json", "/calc/", "/calc/calc.js", "/calc/calc.css", "/repos/", "/repos/repos.js", "/repos/repos.css", "/repos/repos.json", "/scan/", "/scan/scan.js", "/scan/scan.css", "/ecg/", "/ecg/ecg.js", "/ecg/photo.js", "/ecg/ecg.css", "/ecg/data/index.json", "/meds/", "/meds/meds.js", "/meds/meds.css", "/meds/data/drugs.json", "/vaccines/", "/vaccines/vaccines.js", "/vaccines/vaccines.css", "/wound/", "/wound/wound.js", "/wound/wound.css", "/labs/", "/labs/labs.js", "/labs/labs.css",
+  const core = ["/", "/app.js", "/style.css", "/palette.css", "/icon.svg", "/icon-192.png", "/manifest.webmanifest", "/data/body.json", "/data/topics.json", "/calc/", "/calc/calc.js", "/calc/calc.css", "/repos/", "/repos/repos.js", "/repos/repos.css", "/repos/repos.json", "/scan/", "/scan/scan.js", "/scan/scan.css", "/ecg/", "/ecg/ecg.js", "/ecg/photo.js", "/ecg/ecg.css", "/ecg/data/index.json", "/meds/", "/meds/meds.js", "/meds/meds.css", "/meds/data/drugs.json", "/meds/guide.css", "/vaccines/", "/vaccines/vaccines.js", "/vaccines/vaccines.css", "/wound/", "/wound/wound.js", "/wound/wound.css", "/labs/", "/labs/labs.js", "/labs/labs.css",
     `/data/mesh-bone.${v}.bin`, `/data/mesh-muscle.${v}.bin`, `/data/mesh-artery.${v}.bin`, `/data/mesh-vein.${v}.bin`, `/data/tube.${v}.bin`];
   // hash every built file: any content change (e.g. a corrected topic page) gives a new version and update prompt
   const h = crypto.createHash("sha256");

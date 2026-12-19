@@ -1,0 +1,362 @@
+{
+  "metformin": {
+    "name": "Metformine",
+    "what": "Un médicament contre le diabète (biguanide) qui fait baisser la glycémie (taux de sucre dans le sang) dans le diabète de type 2. Il aide le corps à mieux utiliser sa propre insuline et fait libérer moins de sucre par le foie.",
+    "take": [
+      "Prenez-le pendant un repas ou juste après, pour limiter les maux d'estomac.",
+      "Avalez les comprimés à libération prolongée entiers ; ne les écrasez pas et ne les croquez pas.",
+      "Continuez à le prendre même quand vous vous sentez bien ; le diabète n'a souvent aucun symptôme.",
+      "Parlez-en à votre médecin avant de l'arrêter."
+    ],
+    "se": [
+      "Nausées ou vomissements",
+      "Diarrhée",
+      "Mal au ventre",
+      "Perte d'appétit",
+      "Goût métallique dans la bouche"
+    ],
+    "serious": [
+      "Signes d'accumulation d'acide dans le sang (acidose lactique) : vomissements importants, douleur au ventre, crampes musculaires, respiration rapide ou profonde, grande faiblesse, sensation de froid ou somnolence",
+      "Allergie : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer"
+    ],
+    "avoid": [
+      "Maladie grave des reins, ou analyses de la fonction rénale qui se dégradent",
+      "Maladie du foie ou consommation importante d'alcool",
+      "Infection grave, déshydratation sévère, choc ou crise cardiaque très récente",
+      "Acidocétose diabétique (sucre très élevé avec présence de cétones)",
+      "Prévenez votre médecin avant tout scanner ou toute radiographie avec un produit injecté dans une veine"
+    ],
+    "bf": "Seules de petites quantités passent dans le lait maternel, et il est en général considéré comme acceptable pendant l'allaitement. Dites à votre médecin que vous allaitez.",
+    "ix": [
+      "Alcool : augmente le risque d'acidose lactique, surtout en cas de consommation importante ou excessive en une seule fois ; évitez de boire trop.",
+      "Produit de contraste radiologique injecté dans une veine (produit de contraste iodé) : la metformine est en général suspendue avant et pendant une courte période après ; suivez les conseils de votre médecin."
+    ],
+    "missed": "Ne prenez pas la dose oubliée et prenez la suivante à l'heure habituelle, pendant votre repas. Ne prenez jamais deux doses à la fois.",
+    "store": null,
+    "faq": [
+      { "q": "La metformine abîme-t-elle les reins ?", "a": "Non, elle n'abîme pas des reins en bonne santé. Les reins l'éliminent du corps ; votre médecin contrôle donc vos analyses de sang des reins, et peut réduire la dose ou l'arrêter si les reins s'affaiblissent." },
+      { "q": "Puis-je jeûner pendant le ramadan en la prenant ?", "a": "Beaucoup de personnes le peuvent. Seule, elle provoque rarement une baisse du sucre. Parlez-en à votre médecin avant de jeûner ; les prises sont souvent déplacées à l'iftar et au sahur. Rompez le jeûne si vous avez des tremblements, des sueurs ou de la confusion." }
+    ]
+  },
+  "gliclazide": {
+    "name": "Gliclazide",
+    "what": "Un médicament contre le diabète (sulfamide hypoglycémiant) qui fait baisser la glycémie (taux de sucre dans le sang) dans le diabète de type 2. Il fait libérer plus d'insuline par le pancréas.",
+    "take": [
+      "Prenez-le au petit-déjeuner, ou pendant les repas si vous le prenez deux fois par jour.",
+      "Mangez toujours un repas après l'avoir pris ; sauter un repas peut faire trop baisser votre sucre.",
+      "Avalez les comprimés à libération modifiée entiers ; ne les écrasez pas et ne les croquez pas.",
+      "Ayez toujours sur vous du sucre, du glucose ou des bonbons au cas où votre sucre baisserait trop."
+    ],
+    "se": [
+      "Baisse du sucre dans le sang (hypoglycémie) : sueurs, tremblements, faim, battements du cœur rapides, vertiges, confusion",
+      "Mal au ventre ou mauvaise digestion (dyspepsie)",
+      "Nausées",
+      "Diarrhée ou constipation"
+    ],
+    "serious": [
+      "Sucre bas qui ne s'améliore pas après avoir pris du sucre, ou somnolence, convulsions ou évanouissement : demandez une aide d'urgence",
+      "Peau ou yeux jaunes, ou urines foncées",
+      "Éruption cutanée grave, cloques ou décollement de la peau",
+      "Allergie : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer"
+    ],
+    "avoid": [
+      "Diabète de type 1 ou acidocétose diabétique",
+      "Maladie grave des reins ou du foie",
+      "Allergie aux sulfamides hypoglycémiants ou aux médicaments à base de sulfamides (sulfonamides)",
+      "Déficit en G6PD (il peut détruire les globules rouges)",
+      "Prévenez votre médecin si vous êtes une personne âgée, si vous mangez de façon irrégulière ou si vous buvez de l'alcool"
+    ],
+    "bf": "Déconseillé pendant l'allaitement, car il peut faire baisser la glycémie du bébé. Demandez à votre médecin un autre médicament.",
+    "ix": [
+      "Miconazole (comprimés ou gel buccal antifongique) : peut provoquer une forte baisse du sucre ; ne les prenez pas ensemble.",
+      "Fluconazole : peut augmenter le taux de gliclazide et provoquer une baisse du sucre ; votre médecin peut contrôler votre glycémie plus souvent.",
+      "Alcool : augmente le risque de baisse du sucre et peut en masquer les signes.",
+      "Bêtabloquants (comme le propranolol) : peuvent masquer les signes d'alerte d'une baisse du sucre."
+    ],
+    "missed": "Ne prenez pas la dose oubliée et prenez la suivante à l'heure habituelle, pendant votre repas. Ne prenez jamais deux doses à la fois, car votre sucre pourrait trop baisser.",
+    "store": null,
+    "faq": [
+      { "q": "Que faire si mon sucre baisse trop ?", "a": "Prenez tout de suite du sucre à action rapide : 3 à 4 cuillères à café de sucre dans de l'eau, ou un verre de jus de fruit. Contrôlez de nouveau votre glycémie au bout de 15 minutes ; si elle est encore basse, reprenez du sucre. Quand vous allez mieux, mangez du pain, des biscuits ou votre repas suivant. Une baisse du sucre due à ce médicament peut revenir en quelques heures ; continuez donc à vous contrôler et prévenez votre médecin. Si la personne est somnolente ou ne peut pas avaler, ne donnez rien par la bouche et demandez une aide d'urgence." },
+      { "q": "Puis-je jeûner pendant le ramadan en le prenant ?", "a": "Parlez-en à votre médecin avant de jeûner. Ce médicament peut provoquer une baisse du sucre pendant le jeûne ; la dose ou l'horaire doivent donc souvent être changés. Rompez le jeûne tout de suite si vous avez des tremblements, des sueurs ou de la confusion." }
+    ]
+  },
+  "glimepiride": {
+    "name": "Glimépiride",
+    "what": "Un médicament contre le diabète (sulfamide hypoglycémiant) qui fait baisser la glycémie (taux de sucre dans le sang) dans le diabète de type 2. Il fait libérer plus d'insuline par le pancréas.",
+    "take": [
+      "Prenez-le une fois par jour au petit-déjeuner ou au premier repas principal.",
+      "Avalez-le avec de l'eau ; ne sautez pas le repas après l'avoir pris.",
+      "Ayez toujours sur vous du sucre, du glucose ou des bonbons au cas où votre sucre baisserait trop.",
+      "Parlez-en à votre médecin avant de l'arrêter."
+    ],
+    "se": [
+      "Baisse du sucre dans le sang (hypoglycémie) : sueurs, tremblements, faim, battements du cœur rapides, vertiges, confusion",
+      "Nausées, mal au ventre ou sensation de ventre plein",
+      "Diarrhée",
+      "Vision floue de courte durée au début, car la glycémie change"
+    ],
+    "serious": [
+      "Sucre bas qui ne s'améliore pas après avoir pris du sucre, ou somnolence, convulsions ou évanouissement : demandez une aide d'urgence",
+      "Peau ou yeux jaunes, ou urines foncées",
+      "Bleus ou saignements inhabituels",
+      "Allergie : éruption cutanée avec gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer"
+    ],
+    "avoid": [
+      "Diabète de type 1 ou acidocétose diabétique",
+      "Maladie grave des reins ou du foie",
+      "Allergie aux sulfamides hypoglycémiants ou aux médicaments à base de sulfamides (sulfonamides)",
+      "Déficit en G6PD (il peut détruire les globules rouges)",
+      "Prévenez votre médecin si vous êtes une personne âgée, si vous mangez de façon irrégulière ou si vous buvez de l'alcool"
+    ],
+    "bf": "Déconseillé pendant l'allaitement : il peut passer dans le lait et faire baisser la glycémie du bébé. Demandez à votre médecin un autre médicament.",
+    "ix": [
+      "Miconazole (comprimés ou gel buccal antifongique) : peut augmenter le taux de glimépiride et provoquer une baisse du sucre ; prévenez votre médecin ou votre pharmacien avant de l'utiliser.",
+      "Fluconazole : peut augmenter le taux de glimépiride et provoquer une baisse du sucre.",
+      "Alcool : augmente le risque de baisse du sucre et peut en masquer les signes.",
+      "Bêtabloquants (comme le propranolol) : peuvent masquer les signes d'alerte d'une baisse du sucre."
+    ],
+    "missed": "Ne prenez pas la dose oubliée et prenez la suivante à l'heure habituelle, pendant votre repas. Ne prenez jamais deux doses à la fois, car votre sucre pourrait trop baisser.",
+    "store": null,
+    "faq": [
+      { "q": "Que faire si mon sucre baisse trop ?", "a": "Prenez tout de suite du sucre à action rapide : 3 à 4 cuillères à café de sucre dans de l'eau, ou un verre de jus de fruit. Contrôlez de nouveau votre glycémie au bout de 15 minutes ; si elle est encore basse, reprenez du sucre. Quand vous allez mieux, mangez du pain, des biscuits ou votre repas suivant. Une baisse du sucre due à ce médicament peut revenir en quelques heures ; continuez donc à vous contrôler et prévenez votre médecin. Si la personne est somnolente ou ne peut pas avaler, ne donnez rien par la bouche et demandez une aide d'urgence." },
+      { "q": "Puis-je jeûner pendant le ramadan en le prenant ?", "a": "Parlez-en à votre médecin avant de jeûner. Ce médicament peut provoquer une baisse du sucre pendant le jeûne ; la dose ou l'horaire doivent donc souvent être changés. Rompez le jeûne tout de suite si vous avez des tremblements, des sueurs ou de la confusion." }
+    ]
+  },
+  "sitagliptin": {
+    "name": "Sitagliptine",
+    "what": "Un médicament contre le diabète (inhibiteur de la DPP-4, une « gliptine ») qui fait baisser la glycémie (taux de sucre dans le sang) dans le diabète de type 2. Il aide le corps à libérer de l'insuline après les repas.",
+    "take": [
+      "Prenez-le une fois par jour, pendant ou en dehors des repas.",
+      "Prenez-le à la même heure chaque jour.",
+      "On le prend souvent avec de la metformine.",
+      "Parlez-en à votre médecin avant de l'arrêter."
+    ],
+    "se": [
+      "Mal de tête",
+      "Nez bouché ou qui coule et mal de gorge",
+      "Baisse du sucre dans le sang quand il est pris avec un sulfamide hypoglycémiant (comme le gliclazide) ou de l'insuline"
+    ],
+    "serious": [
+      "Douleur intense au ventre qui ne passe pas, pouvant irradier dans le dos, avec ou sans vomissements (pancréatite possible)",
+      "Allergie : gonflement du visage, des lèvres ou de la langue, éruption cutanée ou difficulté à respirer",
+      "Cloques ou décollement de la peau"
+    ],
+    "avoid": [
+      "Diabète de type 1 ou acidocétose diabétique",
+      "Inflammation du pancréas (pancréatite) dans le passé",
+      "Prévenez votre médecin en cas de maladie des reins ; la dose peut devoir être changée",
+      "Prévenez votre médecin si vous avez des calculs dans la vésicule biliaire ou si vous buvez beaucoup d'alcool"
+    ],
+    "bf": "On ne dispose d'aucune information sur son utilisation pendant l'allaitement ; il n'est donc en général pas recommandé. Demandez conseil à votre médecin.",
+    "ix": [
+      "Sulfamides hypoglycémiants (comme le gliclazide ou le glimépiride) ou insuline : risque plus élevé de baisse du sucre ; le médecin peut réduire leur dose."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Provoque-t-il une baisse du sucre ?", "a": "Seul ou avec de la metformine, une baisse du sucre est peu fréquente. Le risque augmente quand il est pris avec du gliclazide, du glimépiride ou de l'insuline." },
+      { "q": "Puis-je jeûner pendant le ramadan en le prenant ?", "a": "Le risque de baisse du sucre est faible ; beaucoup de personnes peuvent donc jeûner. Parlez-en tout de même à votre médecin avant de jeûner, surtout si vous prenez d'autres médicaments contre le diabète. Rompez le jeûne si vous avez des tremblements, des sueurs ou de la confusion." }
+    ]
+  },
+  "vildagliptin": {
+    "name": "Vildagliptine",
+    "what": "Un médicament contre le diabète (inhibiteur de la DPP-4, une « gliptine ») qui fait baisser la glycémie (taux de sucre dans le sang) dans le diabète de type 2. Il aide le corps à libérer de l'insuline après les repas.",
+    "take": [
+      "Prenez-le le matin et le soir, pendant ou en dehors des repas.",
+      "On le prend souvent avec de la metformine.",
+      "Votre médecin contrôlera vos analyses de sang du foie, surtout pendant la première année.",
+      "Parlez-en à votre médecin avant de l'arrêter."
+    ],
+    "se": [
+      "Vertiges",
+      "Mal de tête",
+      "Tremblements",
+      "Nausées",
+      "Baisse du sucre dans le sang quand il est pris avec un sulfamide hypoglycémiant (comme le gliclazide) ou de l'insuline"
+    ],
+    "serious": [
+      "Peau ou yeux jaunes, urines foncées, ou nausées avec une fatigue inhabituelle (problème de foie possible)",
+      "Douleur intense au ventre qui ne passe pas, pouvant irradier dans le dos (pancréatite possible)",
+      "Allergie : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer",
+      "Cloques ou décollement de la peau"
+    ],
+    "avoid": [
+      "Maladie du foie, ou analyses du foie élevées dans le passé",
+      "Diabète de type 1 ou acidocétose diabétique",
+      "Inflammation du pancréas (pancréatite) dans le passé",
+      "Insuffisance cardiaque grave"
+    ],
+    "bf": "On ne sait pas s'il passe dans le lait maternel ; il n'est donc pas recommandé pendant l'allaitement. Demandez conseil à votre médecin.",
+    "ix": [
+      "Sulfamides hypoglycémiants (comme le gliclazide ou le glimépiride) ou insuline : risque plus élevé de baisse du sucre ; le médecin peut réduire leur dose.",
+      "Inhibiteurs de l'enzyme de conversion (IEC, comme le ramipril) : rarement, un gonflement du visage ou des lèvres (angiœdème) peut être un peu plus probable ; demandez une aide médicale si cela arrive."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Provoque-t-il une baisse du sucre ?", "a": "Seul ou avec de la metformine, une baisse du sucre est peu fréquente. Le risque augmente quand il est pris avec du gliclazide, du glimépiride ou de l'insuline." },
+      { "q": "Puis-je jeûner pendant le ramadan en le prenant ?", "a": "Le risque de baisse du sucre est faible ; beaucoup de personnes peuvent donc jeûner. Parlez-en à votre médecin avant de jeûner ; les doses se prennent en général à l'iftar et au sahur. Rompez le jeûne si vous avez des tremblements, des sueurs ou de la confusion." }
+    ]
+  },
+  "linagliptin": {
+    "name": "Linagliptine",
+    "what": "Un médicament contre le diabète (inhibiteur de la DPP-4, une « gliptine ») qui fait baisser la glycémie (taux de sucre dans le sang) dans le diabète de type 2. Il aide le corps à libérer de l'insuline après les repas.",
+    "take": [
+      "Prenez-le une fois par jour, pendant ou en dehors des repas.",
+      "Prenez-le à la même heure chaque jour.",
+      "On le prend souvent avec de la metformine.",
+      "Parlez-en à votre médecin avant de l'arrêter."
+    ],
+    "se": [
+      "Baisse du sucre dans le sang quand il est pris avec un sulfamide hypoglycémiant (comme le gliclazide) ou de l'insuline",
+      "Nez bouché ou qui coule et mal de gorge",
+      "Toux"
+    ],
+    "serious": [
+      "Douleur intense au ventre qui ne passe pas, pouvant irradier dans le dos (pancréatite possible)",
+      "Allergie : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer",
+      "Cloques ou décollement de la peau"
+    ],
+    "avoid": [
+      "Diabète de type 1 ou acidocétose diabétique",
+      "Inflammation du pancréas (pancréatite) dans le passé",
+      "Prévenez votre médecin si vous avez des calculs dans la vésicule biliaire ou si vous buvez beaucoup d'alcool"
+    ],
+    "bf": "On ne sait pas s'il est sans danger pour un bébé allaité ; il n'est donc en général pas recommandé. Demandez conseil à votre médecin.",
+    "ix": [
+      "Sulfamides hypoglycémiants (comme le gliclazide ou le glimépiride) ou insuline : risque plus élevé de baisse du sucre ; le médecin peut réduire leur dose.",
+      "Rifampicine (médicament contre la tuberculose) : peut diminuer l'efficacité de la linagliptine."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Puis-je le prendre si j'ai une maladie des reins ?", "a": "Oui, en général. Contrairement à la plupart des gliptines, sa dose n'a pas besoin d'être changée en cas de reins affaiblis. Votre médecin contrôlera tout de même vos analyses des reins." },
+      { "q": "Puis-je jeûner pendant le ramadan en le prenant ?", "a": "Le risque de baisse du sucre est faible ; beaucoup de personnes peuvent donc jeûner. Parlez-en tout de même à votre médecin avant de jeûner, surtout si vous prenez d'autres médicaments contre le diabète. Rompez le jeûne si vous avez des tremblements, des sueurs ou de la confusion." }
+    ]
+  },
+  "empagliflozin": {
+    "name": "Empagliflozine",
+    "what": "Un médicament contre le diabète de type 2 (inhibiteur du SGLT2, une « gliflozine ») qui élimine le sucre en excès par les urines. On l'utilise aussi pour l'insuffisance cardiaque et la maladie chronique des reins, même sans diabète.",
+    "take": [
+      "Prenez-le une fois par jour, en général le matin, pendant ou en dehors des repas.",
+      "Buvez suffisamment d'eau tout au long de la journée, surtout par temps chaud.",
+      "Lavez et séchez chaque jour la zone génitale pour aider à prévenir les infections.",
+      "Parlez-en à votre médecin avant de l'arrêter."
+    ],
+    "se": [
+      "Urines plus abondantes que d'habitude et sensation de soif",
+      "Mycose (infection à levures) des organes génitaux : démangeaisons, irritation ou pertes",
+      "Infection urinaire : brûlure ou douleur en urinant",
+      "Démangeaisons",
+      "Baisse du sucre dans le sang quand il est pris avec un sulfamide hypoglycémiant (comme le gliclazide) ou de l'insuline"
+    ],
+    "serious": [
+      "Signes d'acidocétose, même si votre sucre n'est pas très élevé : nausées ou vomissements, douleur au ventre, grande soif, respiration rapide et profonde, confusion, somnolence inhabituelle, haleine à l'odeur sucrée",
+      "Douleur, rougeur ou gonflement des organes génitaux ou de la zone située derrière, avec de la fièvre (une infection grave et rare)",
+      "Fièvre avec douleur dans le dos ou sur le côté et douleur en urinant (infection des reins)",
+      "Vertiges ou évanouissement dus à la déshydratation",
+      "Allergie : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer"
+    ],
+    "avoid": [
+      "Diabète de type 1",
+      "Acidocétose diabétique dans le passé",
+      "Prévenez votre médecin si vous avez souvent des infections urinaires ou génitales",
+      "Prévenez votre médecin si vous êtes une personne âgée, si vous avez une tension artérielle basse ou si vous buvez beaucoup d'alcool",
+      "Prévenez votre médecin si vous suivez un régime très pauvre en glucides"
+    ],
+    "bf": "On ne sait pas s'il passe dans le lait maternel ; il n'est donc pas recommandé pendant l'allaitement. Demandez conseil à votre médecin.",
+    "ix": [
+      "Diurétiques (médicaments qui font uriner, comme le furosémide) : risque plus élevé de déshydratation et de tension artérielle basse.",
+      "Sulfamides hypoglycémiants (comme le gliclazide) ou insuline : risque plus élevé de baisse du sucre ; le médecin peut réduire leur dose."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Pourquoi mon analyse d'urine montre-t-elle du sucre ?", "a": "C'est normal. Le médicament agit en éliminant du sucre dans les urines. Les tests de sucre dans les urines ne permettent pas de suivre votre diabète ; utilisez plutôt des analyses de sang." },
+      { "q": "Puis-je jeûner pendant le ramadan en le prenant ?", "a": "Parlez-en à votre médecin avant de jeûner. Jeûner avec ce médicament peut provoquer une déshydratation ; buvez donc beaucoup d'eau entre l'iftar et le sahur. Rompez le jeûne si vous avez des vertiges, très soif, des tremblements ou si vous vous sentez mal." }
+    ]
+  },
+  "dapagliflozin": {
+    "name": "Dapagliflozine",
+    "what": "Un médicament contre le diabète de type 2 (inhibiteur du SGLT2, une « gliflozine ») qui élimine le sucre en excès par les urines. On l'utilise aussi pour l'insuffisance cardiaque et la maladie chronique des reins, même sans diabète.",
+    "take": [
+      "Prenez-le une fois par jour à la même heure, pendant ou en dehors des repas.",
+      "Avalez le comprimé entier avec de l'eau.",
+      "Buvez suffisamment d'eau tout au long de la journée, surtout par temps chaud.",
+      "Lavez et séchez chaque jour la zone génitale pour aider à prévenir les infections."
+    ],
+    "se": [
+      "Urines plus abondantes que d'habitude",
+      "Mycose (infection à levures) des organes génitaux : démangeaisons, irritation ou pertes",
+      "Infection urinaire : brûlure ou douleur en urinant",
+      "Mal de dos",
+      "Vertiges",
+      "Baisse du sucre dans le sang quand il est pris avec un sulfamide hypoglycémiant (comme le gliclazide) ou de l'insuline"
+    ],
+    "serious": [
+      "Signes d'acidocétose, même si votre sucre n'est pas très élevé : nausées ou vomissements, douleur au ventre, grande soif, respiration rapide et profonde, confusion, somnolence inhabituelle, haleine à l'odeur sucrée",
+      "Douleur, rougeur ou gonflement des organes génitaux ou de la zone située derrière, avec de la fièvre (une infection grave et rare)",
+      "Fièvre avec douleur dans le dos ou sur le côté et douleur en urinant (infection des reins)",
+      "Vertiges ou évanouissement dus à la déshydratation",
+      "Allergie : gonflement du visage, des lèvres ou de la langue, ou difficulté à respirer"
+    ],
+    "avoid": [
+      "Diabète de type 1",
+      "Acidocétose diabétique dans le passé",
+      "Prévenez votre médecin si vous avez souvent des infections urinaires ou génitales",
+      "Prévenez votre médecin si vous êtes une personne âgée, si vous avez une tension artérielle basse ou si vous buvez beaucoup d'alcool",
+      "Prévenez votre médecin si vous suivez un régime très pauvre en glucides"
+    ],
+    "bf": "On ne sait pas s'il passe dans le lait maternel ; il n'est donc pas recommandé pendant l'allaitement. Demandez conseil à votre médecin.",
+    "ix": [
+      "Diurétiques (médicaments qui font uriner, comme le furosémide) : risque plus élevé de déshydratation et de tension artérielle basse.",
+      "Sulfamides hypoglycémiants (comme le gliclazide) ou insuline : risque plus élevé de baisse du sucre ; le médecin peut réduire leur dose."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      { "q": "Pourquoi mon analyse d'urine montre-t-elle du sucre ?", "a": "C'est normal. Le médicament agit en éliminant du sucre dans les urines. Les tests de sucre dans les urines ne permettent pas de suivre votre diabète ; utilisez plutôt des analyses de sang." },
+      { "q": "Puis-je jeûner pendant le ramadan en le prenant ?", "a": "Parlez-en à votre médecin avant de jeûner. Jeûner avec ce médicament peut provoquer une déshydratation ; buvez donc beaucoup d'eau entre l'iftar et le sahur. Rompez le jeûne si vous avez des vertiges, très soif, des tremblements ou si vous vous sentez mal." }
+    ]
+  },
+  "levothyroxine": {
+    "name": "Lévothyroxine",
+    "what": "Un comprimé d'hormone thyroïdienne. Il remplace l'hormone que votre corps ne fabrique pas en quantité suffisante quand la thyroïde est paresseuse (hypothyroïdie).",
+    "take": [
+      "Prenez-le une fois par jour à jeun, avec un verre d'eau, avant le petit-déjeuner.",
+      "Prenez-le à la même heure tous les jours.",
+      "Il faut quelques semaines pour se sentir mieux ; des analyses de sang régulières permettent de vérifier la dose.",
+      "On en a en général besoin toute la vie ; parlez-en à votre médecin avant de l'arrêter."
+    ],
+    "se": [
+      "Peu d'effets indésirables quand la dose est la bonne",
+      "Signes d'une dose peut-être trop élevée : battements du cœur rapides ou forts, tremblements, transpiration, sensation de chaleur",
+      "Diarrhée, perte de poids ou difficultés à dormir (la dose est peut-être trop élevée)",
+      "Mal de tête ou agitation",
+      "Signes d'une dose peut-être trop faible : fatigue, sensation de froid, constipation, prise de poids"
+    ],
+    "serious": [
+      "Douleur dans la poitrine (angine de poitrine)",
+      "Battements du cœur très rapides ou irréguliers",
+      "Allergie : gonflement du visage, des lèvres ou de la langue, éruption cutanée ou difficulté à respirer"
+    ],
+    "avoid": [
+      "Thyroïde trop active (hyperthyroïdie) non traitée",
+      "Glande surrénale faible (insuffisance surrénalienne) non traitée",
+      "Crise cardiaque récente ou inflammation du cœur",
+      "Prévenez votre médecin si vous avez une maladie du cœur, de l'hypertension (tension artérielle élevée) ou du diabète"
+    ],
+    "bf": "Sans danger pendant l'allaitement. Il remplace une hormone que le corps fabrique normalement ; continuez à le prendre.",
+    "ix": [
+      "Warfarine : son effet fluidifiant sur le sang peut devenir plus fort ; vous pouvez avoir besoin de plus d'analyses de sang de l'INR.",
+      "Médicaments contre le diabète : la glycémie peut changer quand la lévothyroxine est commencée ou modifiée ; contrôlez votre sucre.",
+      "Carbamazépine (médicament contre l'épilepsie) : peut diminuer l'efficacité de la lévothyroxine ; la dose peut devoir être augmentée."
+    ],
+    "missed": null,
+    "store": "En dessous de 25 °C, dans son emballage d'origine, à l'abri de la lumière et de l'humidité, hors de portée des enfants ; ne l'utilisez pas après la date de péremption.",
+    "faq": [
+      { "q": "Puis-je le prendre avec du thé ou du café ?", "a": "Non. Prenez-le uniquement avec de l'eau simple. Attendez 30 à 60 minutes avant le thé, le café, le lait ou le petit-déjeuner, car ils réduisent la quantité absorbée." },
+      { "q": "En aurai-je besoin toute ma vie ?", "a": "En général oui, si votre thyroïde est paresseuse. La dose peut changer avec le temps ; continuez donc vos analyses de sang de la thyroïde (TSH)." }
+    ]
+  }
+}

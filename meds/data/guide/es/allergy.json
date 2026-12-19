@@ -1,0 +1,517 @@
+{
+  "cetirizine": {
+    "name": "Cetirizina",
+    "what": "Un antihistamínico que da poco sueño. Alivia los estornudos, la nariz que moquea o pica, los ojos que pican y lagrimean, y las erupciones de la piel con picazón (ronchas, urticaria).",
+    "take": [
+      "Tómelo con o sin comida.",
+      "Trague la tableta con un vaso de agua.",
+      "Si le da sueño, tómelo por la noche.",
+      "Suele empezar a hacer efecto en una hora."
+    ],
+    "se": [
+      "Somnolencia o cansancio",
+      "Dolor de cabeza",
+      "Boca seca",
+      "Mareo",
+      "Náuseas"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, o dificultad para respirar (reacción alérgica)",
+      "No puede orinar",
+      "Convulsiones (ataques epilépticos)"
+    ],
+    "avoid": [
+      "Es alérgico a la cetirizina, a la levocetirizina o a la hidroxizina",
+      "Tiene una enfermedad grave de los riñones: avise antes a su médico",
+      "Tiene epilepsia o ha tenido convulsiones: avise antes a su médico",
+      "Tiene dificultad para orinar (por ejemplo, próstata agrandada): avise antes a su médico"
+    ],
+    "bf": "Pasan pequeñas cantidades a la leche materna. El uso ocasional suele considerarse aceptable, pero consulte antes a su médico, sobre todo si lo va a usar todos los días, y vigile si el bebé tiene sueño.",
+    "ix": [
+      "Alcohol, pastillas para dormir u otros medicamentos que dan sueño: la somnolencia puede empeorar"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es una pastilla para dormir?",
+        "a": "No. Es un medicamento para la alergia. A algunas personas les da sueño, pero no sirve para dormir."
+      },
+      {
+        "q": "¿Puedo tomarlo con paracetamol?",
+        "a": "Sí. No se conoce ningún problema al tomarlos juntos, por ejemplo en un resfriado."
+      }
+    ]
+  },
+  "levocetirizine": {
+    "name": "Levocetirizina",
+    "what": "Un antihistamínico que da poco sueño. Alivia los estornudos, la nariz que moquea o pica, los ojos que pican y las erupciones de la piel con picazón (ronchas, urticaria).",
+    "take": [
+      "Tómelo con o sin comida.",
+      "Trague la tableta entera con un vaso de agua.",
+      "Si le da sueño, tómelo por la noche."
+    ],
+    "se": [
+      "Somnolencia o cansancio",
+      "Dolor de cabeza",
+      "Boca seca"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, o dificultad para respirar (reacción alérgica)",
+      "No puede orinar",
+      "Convulsiones (ataques epilépticos)"
+    ],
+    "avoid": [
+      "Es alérgico a la levocetirizina, a la cetirizina o a la hidroxizina",
+      "Tiene insuficiencia renal muy grave: no debe usarse",
+      "Tiene epilepsia o ha tenido convulsiones: avise antes a su médico",
+      "Tiene dificultad para orinar (por ejemplo, próstata agrandada): avise antes a su médico"
+    ],
+    "bf": "Es probable que pase a la leche materna, como la cetirizina. Consulte antes a su médico y vigile si el bebé tiene sueño.",
+    "ix": [
+      "Alcohol, pastillas para dormir u otros medicamentos que dan sueño: la somnolencia puede empeorar"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es diferente de la cetirizina?",
+        "a": "Es la mitad activa de la cetirizina, así que actúa igual con una dosis menor. No tome las dos a la vez."
+      },
+      {
+        "q": "¿Es una pastilla para dormir?",
+        "a": "No. Es un medicamento para la alergia. A algunas personas les da sueño, pero no sirve para dormir."
+      }
+    ]
+  },
+  "fexofenadine": {
+    "name": "Fexofenadina",
+    "what": "Un antihistamínico que rara vez da sueño. Alivia los síntomas de la rinitis alérgica estacional (fiebre del heno): estornudos, nariz que moquea y ojos que pican; también las erupciones de la piel con picazón (ronchas, urticaria).",
+    "take": [
+      "Tómelo con un vaso de agua, antes de una comida.",
+      "Trague la tableta entera.",
+      "No lo tome con jugo de frutas, como jugo de naranja, de manzana o de pomelo."
+    ],
+    "se": [
+      "Dolor de cabeza",
+      "Somnolencia",
+      "Mareo",
+      "Náuseas"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, o dificultad para respirar (reacción alérgica)",
+      "Opresión en el pecho, latidos rápidos o irregulares"
+    ],
+    "avoid": [
+      "Es alérgico a la fexofenadina o a la terfenadina",
+      "Tiene una enfermedad del corazón o latidos irregulares: avise antes a su médico"
+    ],
+    "bf": "Solo pasan pequeñas cantidades a la leche materna y no se espera que dañen al bebé. Aun así, consulte antes a su médico.",
+    "ix": [
+      "Remedios para la indigestión (antiácidos) con aluminio o magnesio: reducen la absorción; tómelos con al menos 2 horas de diferencia"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Me dará sueño?",
+        "a": "Normalmente no. Es uno de los medicamentos para la alergia que menos sueño dan."
+      },
+      {
+        "q": "¿Puedo tomarlo con té o leche?",
+        "a": "Lo mejor es el agua. Evite el jugo de frutas, porque impide que el medicamento se absorba bien."
+      }
+    ]
+  },
+  "loratadine": {
+    "name": "Loratadina",
+    "what": "Un antihistamínico que rara vez da sueño. Alivia los estornudos, la nariz que moquea o pica, los ojos que pican y las erupciones de la piel con picazón (ronchas, urticaria).",
+    "take": [
+      "Tómelo con o sin comida.",
+      "Trague la tableta con un vaso de agua.",
+      "Tómelo más o menos a la misma hora cada día."
+    ],
+    "se": [
+      "Dolor de cabeza",
+      "Cansancio o somnolencia",
+      "Boca seca"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, o dificultad para respirar (reacción alérgica)",
+      "Latidos rápidos o fuertes",
+      "Convulsiones (ataques epilépticos)"
+    ],
+    "avoid": [
+      "Es alérgico a la loratadina o a la desloratadina",
+      "Tiene una enfermedad grave del hígado: avise antes a su médico",
+      "Le van a hacer una prueba de alergia en la piel: déjelo al menos 2 días antes, como le indique su médico"
+    ],
+    "bf": "Solo pasan pequeñas cantidades a la leche materna. Es uno de los antihistamínicos preferidos durante la lactancia, pero consulte antes a su médico.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Me dará sueño?",
+        "a": "Normalmente no. Solo a unas pocas personas les da somnolencia."
+      },
+      {
+        "q": "¿Puedo tomarlo con paracetamol?",
+        "a": "Sí. No se conoce ningún problema al tomarlos juntos."
+      }
+    ]
+  },
+  "desloratadine": {
+    "name": "Desloratadina",
+    "what": "Un antihistamínico que rara vez da sueño. Alivia los estornudos, la nariz que moquea o pica, los ojos que pican y las erupciones de la piel con picazón (ronchas, urticaria).",
+    "take": [
+      "Tómelo con o sin comida.",
+      "Trague la tableta entera con un vaso de agua.",
+      "Tómelo más o menos a la misma hora cada día."
+    ],
+    "se": [
+      "Dolor de cabeza",
+      "Cansancio",
+      "Boca seca"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, o dificultad para respirar (reacción alérgica)",
+      "Latidos rápidos o fuertes",
+      "Convulsiones (ataques epilépticos)"
+    ],
+    "avoid": [
+      "Es alérgico a la desloratadina o a la loratadina",
+      "Tiene epilepsia o ha tenido convulsiones: avise antes a su médico",
+      "Tiene una enfermedad grave de los riñones: avise antes a su médico"
+    ],
+    "bf": "Pasa a la leche materna. Consulte a su médico antes de usarlo durante la lactancia.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es lo mismo que la loratadina?",
+        "a": "Su cuerpo transforma la loratadina en desloratadina, así que actúan de la misma manera. No tome las dos a la vez."
+      }
+    ]
+  },
+  "chlorphenamine": {
+    "name": "Clorfenamina",
+    "what": "Un antihistamínico más antiguo que da sueño. Alivia los estornudos, la nariz que moquea, los ojos que pican, las erupciones de la piel con picazón (ronchas, urticaria) y la picazón de las picaduras de insectos.",
+    "take": [
+      "Tómelo con o sin comida.",
+      "Trague la tableta con un vaso de agua.",
+      "Suele empezar a hacer efecto en 30 a 60 minutos."
+    ],
+    "se": [
+      "Somnolencia y poca concentración",
+      "Boca seca",
+      "Mareo o dolor de cabeza",
+      "Visión borrosa",
+      "Náuseas o malestar de estómago"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, o dificultad para respirar (reacción alérgica)",
+      "No puede orinar",
+      "Confusión o ver cosas que no existen, sobre todo en personas mayores",
+      "Latidos rápidos o irregulares"
+    ],
+    "avoid": [
+      "Ha tomado un antidepresivo IMAO en los últimos 14 días: no lo tome",
+      "Tiene glaucoma (presión alta en el ojo): avise antes a su médico",
+      "Tiene dificultad para orinar o la próstata agrandada: avise antes a su médico",
+      "Tiene epilepsia: avise antes a su médico",
+      "Es una persona mayor: es más probable que cause confusión y caídas"
+    ],
+    "bf": "Puede dar sueño al bebé y reducir la producción de leche. Normalmente es mejor un antihistamínico que no dé sueño; consulte antes a su médico.",
+    "ix": [
+      "Pastillas para dormir, analgésicos potentes (opioides), medicamentos para la ansiedad o alcohol: mucha más somnolencia",
+      "Antidepresivos IMAO: no los tome juntos",
+      "Fenitoína (un medicamento para la epilepsia): su nivel en la sangre puede subir; avise a su médico antes de tomar ambos"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es una pastilla para dormir?",
+        "a": "No. Es un medicamento para la alergia que causa sueño como efecto secundario. No lo use para dormir sin consultar a su médico."
+      },
+      {
+        "q": "¿Puedo tomarlo con cetirizina?",
+        "a": "No sin el consejo de un médico. Tomar dos antihistamínicos juntos suma los efectos secundarios."
+      }
+    ]
+  },
+  "ketotifen": {
+    "name": "Ketotifeno",
+    "what": "Un antihistamínico que además calma las células que liberan las sustancias de la alergia. Se usa para prevenir con el tiempo los síntomas de la alergia y los ataques de asma.",
+    "take": [
+      "Tómelo con comida, a las mismas horas cada día, aunque se sienta bien.",
+      "Puede tardar varias semanas en mostrar todo su efecto.",
+      "No deje sus otros medicamentos para el asma, sobre todo los corticoides, salvo que su médico se lo indique.",
+      "No lo deje de golpe: hable con su médico antes de suspenderlo."
+    ],
+    "se": [
+      "Somnolencia, sobre todo en los primeros días",
+      "Inquietud, irritabilidad o dificultad para dormir, sobre todo en niños",
+      "Boca seca",
+      "Mareo",
+      "Más apetito y aumento de peso"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, o dificultad para respirar (reacción alérgica)",
+      "Convulsiones (ataques epilépticos)",
+      "Moretones o hemorragias inusuales",
+      "Ojos o piel amarillos (ictericia)"
+    ],
+    "avoid": [
+      "Tiene epilepsia o ha tenido convulsiones: avise antes a su médico",
+      "Toma tabletas para la diabetes: avise antes a su médico",
+      "Espera que detenga un ataque de asma: no puede; use su inhalador de alivio rápido"
+    ],
+    "bf": "Puede pasar a la leche materna, y el fabricante no recomienda dar el pecho mientras lo toma. Consulte a su médico.",
+    "ix": [
+      "Tabletas para la diabetes: en raras ocasiones puede bajar el número de plaquetas (trombocitopenia); su médico puede evitar esta combinación o controlar su sangre",
+      "Alcohol, pastillas para dormir u otros medicamentos que dan sueño: más somnolencia"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Actúa de inmediato?",
+        "a": "No. Es un medicamento preventivo, así que hace efecto poco a poco, a lo largo de semanas. Siga tomándolo como indica su médico."
+      },
+      {
+        "q": "¿Por qué tengo más hambre?",
+        "a": "El aumento del apetito es un efecto conocido de este medicamento. Avise a su médico si el aumento de peso le preocupa."
+      }
+    ]
+  },
+  "montelukast": {
+    "name": "Montelukast",
+    "what": "Una tableta preventiva para el asma. Bloquea unas sustancias (leucotrienos) que estrechan las vías respiratorias y también alivia los síntomas de la rinitis alérgica estacional (fiebre del heno).",
+    "take": [
+      "Tómelo con o sin comida.",
+      "Tómelo todos los días, aunque no tenga síntomas.",
+      "Siga usando sus otros inhaladores para el asma como le indicó su médico.",
+      "Lleve siempre su inhalador de alivio rápido para los ataques repentinos."
+    ],
+    "se": [
+      "Dolor de cabeza",
+      "Dolor de estómago, diarrea o náuseas",
+      "Síntomas de resfriado (infección de las vías respiratorias altas)",
+      "Fiebre",
+      "Erupción en la piel"
+    ],
+    "serious": [
+      "Agitación, sonambulismo, depresión o pensamientos de hacerse daño",
+      "Hormigueo o entumecimiento en los brazos y las piernas con un cuadro parecido a la gripe y peor respiración",
+      "Hinchazón de la cara, los labios o la lengua, o dificultad para respirar (reacción alérgica)",
+      "Ojos o piel amarillos (problema del hígado)"
+    ],
+    "avoid": [
+      "Ha tenido alguna vez depresión u otros problemas de salud mental: avise antes a su médico",
+      "Su asma empeora con la aspirina o con analgésicos como el ibuprofeno: siga evitándolos",
+      "Tiene fenilcetonuria: las tabletas masticables contienen aspartamo"
+    ],
+    "bf": "Es probable que solo pasen pequeñas cantidades a la leche materna. Consulte a su médico antes de usarlo.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es un corticoide?",
+        "a": "No. Es otro tipo de medicamento preventivo para el asma. No reemplaza a un inhalador con corticoide, salvo que su médico lo indique."
+      },
+      {
+        "q": "¿Puedo dejar ya mi inhalador?",
+        "a": "No deje ningún medicamento para el asma por su cuenta. Hable antes con su médico."
+      }
+    ]
+  },
+  "salbutamol": {
+    "name": "Salbutamol",
+    "what": "Un medicamento de alivio rápido que abre las vías respiratorias enseguida. Alivia los silbidos al respirar y la falta de aire en el asma y en la EPOC.",
+    "take": [
+      "Inhalador: agítelo, saque el aire, y luego pulse una vez mientras inspira de forma lenta y profunda. Aguante la respiración unos 10 segundos.",
+      "Una cámara espaciadora ayuda a que llegue más medicamento a los pulmones.",
+      "El inhalador empieza a hacer efecto en pocos minutos.",
+      "Las tabletas se pueden tomar con o sin comida."
+    ],
+    "se": [
+      "Temblor en las manos",
+      "Dolor de cabeza",
+      "Latidos rápidos o palpitaciones",
+      "Calambres musculares",
+      "Sensación de nerviosismo o inquietud"
+    ],
+    "serious": [
+      "Los silbidos al respirar empeoran justo después de usar el inhalador",
+      "Dolor de pecho o latidos irregulares",
+      "Debilidad o calambres musculares después de muchas dosis (potasio bajo)",
+      "Hinchazón de la cara, los labios o la lengua (reacción alérgica)"
+    ],
+    "avoid": [
+      "Tiene una enfermedad del corazón o latidos irregulares: avise antes a su médico",
+      "Tiene la tiroides hiperactiva: avise antes a su médico",
+      "Tiene diabetes: avise a su médico, porque las dosis altas pueden subir el azúcar en la sangre",
+      "Tiene el potasio bajo: avise antes a su médico"
+    ],
+    "bf": "En general se considera que el inhalador es seguro durante la lactancia, porque llega muy poco a la leche. Consulte a su médico sobre las tabletas.",
+    "ix": [
+      "Betabloqueantes como el propranolol: pueden bloquear el salbutamol y empeorar el asma; las personas con asma normalmente no deben tomarlos",
+      "Corticoides, diuréticos o teofilina: con dosis altas, el potasio puede bajar demasiado"
+    ],
+    "missed": "El inhalador se usa solo cuando hace falta, así que no hay dosis olvidada. Si toma tabletas a horas fijas, tome la dosis olvidada cuando se acuerde, salvo que ya se acerque la siguiente. No tome nunca dos dosis a la vez.",
+    "store": "Por debajo de 30 °C, protegido de la luz del sol y del calor, fuera del alcance de los niños. No perfore ni queme el inhalador, aunque esté vacío. No lo congele. No lo use después de la fecha de caducidad.",
+    "faq": [
+      {
+        "q": "¿El inhalador crea hábito?",
+        "a": "No. No se vuelve adicto a él. Pero si lo necesita con frecuencia, significa que su asma necesita un mejor control."
+      },
+      {
+        "q": "¿Inhalador o tableta: cuál es mejor?",
+        "a": "El inhalador actúa más rápido y causa menos efectos secundarios. Las tabletas se usan con menos frecuencia."
+      }
+    ]
+  },
+  "ambroxol": {
+    "name": "Ambroxol",
+    "what": "Un mucolítico (fluidificante de la mucosidad). Hace que la flema espesa sea más suelta y más fácil de expulsar con la tos.",
+    "take": [
+      "Trague las tabletas con un vaso de agua.",
+      "Beba abundante agua durante el día; ayuda a que la mucosidad sea más fluida.",
+      "Consulte a un médico si la tos dura más de 2 semanas."
+    ],
+    "se": [
+      "Náuseas",
+      "Cambio en el sabor",
+      "Boca o garganta adormecidas",
+      "Malestar de estómago o diarrea",
+      "Boca seca"
+    ],
+    "serious": [
+      "Hinchazón de la cara, los labios o la lengua, o dificultad para respirar (reacción alérgica)",
+      "Fiebre con descamación de la piel o llagas en la boca, los ojos o los genitales"
+    ],
+    "avoid": [
+      "Es alérgico al ambroxol o a la bromhexina",
+      "Tose sangre, o tiene dolor de pecho o fiebre alta: consulte a un médico",
+      "Tiene una enfermedad de los riñones o del hígado: avise antes a su médico"
+    ],
+    "bf": "Pasa a la leche materna, y el fabricante no lo recomienda durante la lactancia. Consulte a su médico.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Es un antibiótico?",
+        "a": "No. Solo suelta la mucosidad. No mata los gérmenes."
+      },
+      {
+        "q": "¿Puedo tomarlo con paracetamol?",
+        "a": "Sí. No se conoce ningún problema al tomarlos juntos."
+      }
+    ]
+  },
+  "prednisolone": {
+    "name": "Prednisolona",
+    "what": "Una tableta de corticoide que calma la inflamación y un sistema inmunitario demasiado activo. Se usa en los ataques de asma, en la alergia grave y en muchas enfermedades inflamatorias.",
+    "take": [
+      "Tómela una vez al día por la mañana, con el desayuno o después.",
+      "Trague la tableta con un vaso de agua.",
+      "No la deje de golpe: hable con su médico antes de suspenderla.",
+      "Si la toma durante mucho tiempo, lleve consigo una tarjeta o una nota que indique que toma corticoides."
+    ],
+    "se": [
+      "Indigestión o ardor de estómago",
+      "Más apetito y aumento de peso",
+      "Dificultad para dormir",
+      "Cambios de ánimo o inquietud",
+      "Azúcar en la sangre más alto"
+    ],
+    "serious": [
+      "Heces negras o vómito con sangre (hemorragia del estómago)",
+      "Fiebre, escalofríos u otras señales de infección",
+      "Cambio de ánimo intenso, confusión o pensamientos de hacerse daño",
+      "Visión borrosa o dolor en los ojos",
+      "Dolor de estómago intenso"
+    ],
+    "avoid": [
+      "Tiene una infección grave que no está tratada: avise antes a su médico",
+      "Le toca una vacuna viva: avise antes a su médico",
+      "Tiene diabetes, la presión alta, una úlcera de estómago o tuvo tuberculosis (TB): avise a su médico",
+      "Tiene glaucoma, los huesos débiles (osteoporosis) o una enfermedad mental previa: avise a su médico"
+    ],
+    "bf": "Pasan pequeñas cantidades a la leche materna. En general se considera que las dosis habituales son seguras durante la lactancia, pero consulte a su médico, sobre todo si son dosis altas.",
+    "ix": [
+      "Analgésicos como el ibuprofeno, el diclofenaco o la aspirina: mayor riesgo de úlcera y hemorragia del estómago",
+      "Medicamentos para la diabetes: el azúcar en la sangre puede subir; mídala con más frecuencia",
+      "Warfarina: su efecto puede cambiar; hay que controlar el INR",
+      "Vacunas vivas: evítelas mientras toma dosis altas",
+      "Rifampicina, carbamazepina o fenitoína: el efecto del corticoide puede ser menor"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Por qué se toma por la mañana?",
+        "a": "El cuerpo produce su propio corticoide por la mañana. Una dosis matutina coincide con eso y altera menos el sueño."
+      },
+      {
+        "q": "¿Es un analgésico?",
+        "a": "No. Reduce la inflamación y la alergia, lo que puede aliviar el dolor, pero no es un analgésico."
+      }
+    ]
+  },
+  "dexamethasone": {
+    "name": "Dexametasona",
+    "what": "Un corticoide potente y de acción prolongada. Calma la inflamación y el sistema inmunitario en la alergia grave y en muchas enfermedades inflamatorias.",
+    "take": [
+      "Tómela por la mañana, con comida o después de comer.",
+      "Trague la tableta con un vaso de agua.",
+      "No la deje de golpe: hable con su médico antes de suspenderla.",
+      "Si la toma durante mucho tiempo, lleve consigo una tarjeta o una nota que indique que toma corticoides."
+    ],
+    "se": [
+      "Indigestión o ardor de estómago",
+      "Más apetito y aumento de peso",
+      "Dificultad para dormir",
+      "Cambios de ánimo o inquietud",
+      "Azúcar en la sangre más alto"
+    ],
+    "serious": [
+      "Heces negras o vómito con sangre (hemorragia del estómago)",
+      "Fiebre, escalofríos u otras señales de infección",
+      "Cambio de ánimo intenso, confusión o pensamientos de hacerse daño",
+      "Visión borrosa o dolor en los ojos",
+      "Hinchazón de las piernas o aumento de peso repentino"
+    ],
+    "avoid": [
+      "Tiene una infección grave que no está tratada: avise antes a su médico",
+      "Le toca una vacuna viva: avise antes a su médico",
+      "Tiene diabetes, la presión alta, una úlcera de estómago o tuvo tuberculosis (TB): avise a su médico",
+      "Tiene glaucoma, los huesos débiles (osteoporosis) o una enfermedad mental previa: avise a su médico"
+    ],
+    "bf": "Hay poca información sobre la dexametasona en la leche materna. Consulte a su médico antes de usarla durante la lactancia.",
+    "ix": [
+      "Analgésicos como el ibuprofeno, el diclofenaco o la aspirina: mayor riesgo de úlcera y hemorragia del estómago",
+      "Medicamentos para la diabetes: el azúcar en la sangre puede subir; mídala con más frecuencia",
+      "Warfarina: su efecto puede cambiar; hay que controlar el INR",
+      "Vacunas vivas: evítelas mientras toma dosis altas",
+      "Rifampicina, carbamazepina o fenitoína: el efecto del corticoide puede ser mucho menor"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "¿Se puede tomar para engordar o para los dolores del cuerpo?",
+        "a": "No. Usarla así es peligroso. Puede causar diabetes, presión alta, huesos débiles e infecciones."
+      },
+      {
+        "q": "¿Es más fuerte que la prednisolona?",
+        "a": "Sí. Miligramo por miligramo es varias veces más fuerte, y dura más. Tómela solo como la recete su médico."
+      }
+    ]
+  }
+}

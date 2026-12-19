@@ -1,0 +1,767 @@
+{
+  "amoxicillin": {
+    "name": "Amoksisilin",
+    "what": "Bir penisilin antibiyotik. Göğüs, boğaz, kulak, idrar yolu ve diş enfeksiyonlarını tedavi eder.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alın.",
+      "Dozları gün içine eşit olarak yayın.",
+      "Kürü, kendinizi iyi hissetseniz bile tamamen bitirin. Yalnızca reçeteyle kullanın; artan ilacı asla başkasıyla paylaşmayın."
+    ],
+    "se": [
+      "İshal",
+      "Bulantı",
+      "Kaşıntılı deri döküntüsü"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerjik reaksiyon)",
+      "Karın krampları ile birlikte şiddetli sulu veya kanlı ishal, kürden haftalar sonra bile",
+      "Kabarcıklar, soyulan deri veya ağızda ya da gözlerde yaralarla birlikte yaygın döküntü"
+    ],
+    "avoid": [
+      "Daha önce bir sefalosporin antibiyotiğe reaksiyon gösterdiniz: önce doktorunuza söyleyin",
+      "Mononükleozunuz var (bulaşıcı mononükleoz): döküntü olması olasıdır; önce doktorunuza söyleyin",
+      "Böbrek sorununuz var: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne az miktarda geçer. Genellikle güvenli kabul edilir. Bebeği ishal, pamukçuk veya döküntü açısından izleyin.",
+    "ix": [
+      "Metotreksat: düzeyi yükselebilir ve zarar verebilir; doktorunuza söyleyin",
+      "Varfarin: etkisi değişebilir; ek kan (INR) kontrolleri gerekebilir"
+    ],
+    "missed": null,
+    "store": "Tabletler ve kapsüller: 30 °C'nin altında, kuru yerde, güneş ışığından uzakta, çocukların ulaşamayacağı yerde. Hazırlanmış şurup: nerede saklanacağı ve ne zaman atılacağı için etiketteki yönergeyi izleyin.",
+    "faq": [
+      {
+        "q": "Antibiyotikleri neden reçetesiz almamalıyım?",
+        "a": "Gerekmediğinde veya reçete edildiği gibi alınmadığında antibiyotikler mikropların dirençli hâle gelmesine (antibiyotik direnci) yardımcı olur. Dirençli enfeksiyonlar dünyanın geri kalanında olduğu gibi Bangladeş'te de büyüyen bir sorundur. O zaman ilaç, gerçekten ihtiyaç duyduğunuzda işe yaramayabilir."
+      },
+      {
+        "q": "Soğuk algınlığını veya viral ateşi geçirir mi?",
+        "a": "Hayır. Soğuk algınlığı, grip ve çoğu ateş virüslerden kaynaklanır. Antibiyotikler virüslere etki etmez."
+      }
+    ]
+  },
+  "co-amoxiclav": {
+    "name": "Amoksisilin + Klavulanik Asit",
+    "what": "Amoksisilin ile, bazı mikropların amoksisilini parçalamasını engelleyen klavulanik asidin birleşimi. Göğüs, sinüs, kulak, idrar yolu, deri ve diş enfeksiyonlarını tedavi eder.",
+    "take": [
+      "Öğünün başında alın. Bu, mide bozukluğunu hafifletir.",
+      "Tableti su ile yutun.",
+      "Kürü, kendinizi iyi hissetseniz bile tamamen bitirin. Yalnızca reçeteyle kullanın; artan ilacı asla başkasıyla paylaşmayın."
+    ],
+    "se": [
+      "İshal",
+      "Bulantı veya kusma",
+      "Ağızda veya vajinada pamukçuk",
+      "Kaşıntılı deri döküntüsü"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerjik reaksiyon)",
+      "Ciltte veya gözlerde sarılık, koyu renkli idrar veya soluk renkli dışkı (karaciğer sorunu), kürden haftalar sonra bile",
+      "Karın krampları ile birlikte şiddetli sulu veya kanlı ishal, kürden haftalar sonra bile",
+      "Kabarcıklar, soyulan deri veya ağızda ya da gözlerde yaralarla birlikte yaygın döküntü"
+    ],
+    "avoid": [
+      "Bu ilaçla veya amoksisilinle daha önce ciltte sararma (sarılık) ya da karaciğer sorunu yaşadınız: almayın",
+      "Daha önce bir sefalosporin antibiyotiğe reaksiyon gösterdiniz: önce doktorunuza söyleyin",
+      "Mononükleozunuz var (bulaşıcı mononükleoz): önce doktorunuza söyleyin",
+      "Böbrek veya karaciğer hastalığınız var: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne az miktarda geçer. Genellikle güvenli kabul edilir. Bebeği ishal, pamukçuk veya döküntü açısından izleyin.",
+    "ix": [
+      "Metotreksat: düzeyi yükselebilir ve zarar verebilir; doktorunuza söyleyin",
+      "Varfarin: etkisi değişebilir; ek kan (INR) kontrolleri gerekebilir"
+    ],
+    "missed": null,
+    "store": "Tabletler: 30 °C'nin altında, kuru yerde, orijinal ambalajında (nem bozar), çocukların ulaşamayacağı yerde. Hazırlanmış şurup: buzdolabında saklayın ve 7 gün sonra atın.",
+    "faq": [
+      {
+        "q": "Antibiyotikleri neden reçetesiz almamalıyım?",
+        "a": "Gerekmediğinde veya reçete edildiği gibi alınmadığında antibiyotikler mikropların dirençli hâle gelmesine (antibiyotik direnci) yardımcı olur. Dirençli enfeksiyonlar dünyanın geri kalanında olduğu gibi Bangladeş'te de büyüyen bir sorundur. O zaman ilaç, gerçekten ihtiyaç duyduğunuzda işe yaramayabilir."
+      },
+      {
+        "q": "Amoksisilinle aynı mı?",
+        "a": "Amoksisilin ile klavulanik asit içerir. Bu, daha fazla mikroba karşı etki eder, ancak ishale daha sık yol açar."
+      }
+    ]
+  },
+  "flucloxacillin": {
+    "name": "Flukloksasilin",
+    "what": "Bir penisilin antibiyotik. Çıban, selülit ve enfekte yaralar gibi deri ve yumuşak doku enfeksiyonlarını tedavi eder.",
+    "take": [
+      "Aç karnına alın: yemekten en az 30 ila 60 dakika önce veya 2 saat sonra.",
+      "Dolu bir bardak suyla yutun.",
+      "Kürü, kendinizi iyi hissetseniz bile tamamen bitirin. Yalnızca reçeteyle kullanın; artan ilacı asla başkasıyla paylaşmayın."
+    ],
+    "se": [
+      "İshal",
+      "Bulantı",
+      "Hazımsızlık",
+      "Kaşıntılı deri döküntüsü"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerjik reaksiyon)",
+      "Ciltte veya gözlerde sarılık, koyu renkli idrar veya soluk renkli dışkı (karaciğer sorunu). Bu, kürden 2 ay sonrasına kadar başlayabilir.",
+      "Karın krampları ile birlikte şiddetli sulu veya kanlı ishal, kürden haftalar sonra bile",
+      "Kabarcıklar, soyulan deri veya ağızda ya da gözlerde yaralarla birlikte yaygın döküntü"
+    ],
+    "avoid": [
+      "Flukloksasilinle daha önce ciltte sararma (sarılık) ya da karaciğer sorunu yaşadınız: almayın",
+      "Karaciğer hastalığınız var: önce doktorunuza söyleyin",
+      "50 yaşın üzerindesiniz veya uzun bir kür gerekiyor: karaciğer riski daha yüksektir; doktorunuza söyleyin",
+      "Böbrek sorununuz var: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne az miktarda geçer. Genellikle güvenli kabul edilir. Bebeği ishal, pamukçuk veya döküntü açısından izleyin.",
+    "ix": [
+      "Düzenli alınan parasetamol: nadiren kanda asit birikebilir (yüksek anyon açıklı metabolik asidoz). Risk esas olarak ağır böbrek hastalığında, ağır enfeksiyonda (sepsis) veya kötü beslenmede ve günlerce tam parasetamol dozlarıyla vardır; doktorunuza söyleyin",
+      "Metotreksat: düzeyi yükselebilir ve zarar verebilir; doktorunuza söyleyin"
+    ],
+    "missed": null,
+    "store": "Tabletler ve kapsüller: 30 °C'nin altında, kuru yerde, güneş ışığından uzakta, çocukların ulaşamayacağı yerde. Hazırlanmış şurup: nerede saklanacağı ve ne zaman atılacağı için etiketteki yönergeyi izleyin.",
+    "faq": [
+      {
+        "q": "Antibiyotikleri neden reçetesiz almamalıyım?",
+        "a": "Gerekmediğinde veya reçete edildiği gibi alınmadığında antibiyotikler mikropların dirençli hâle gelmesine (antibiyotik direnci) yardımcı olur. Dirençli enfeksiyonlar dünyanın geri kalanında olduğu gibi Bangladeş'te de büyüyen bir sorundur. O zaman ilaç, gerçekten ihtiyaç duyduğunuzda işe yaramayabilir."
+      }
+    ]
+  },
+  "cephradine": {
+    "name": "Sefradin",
+    "what": "Bir sefalosporin antibiyotik. Göğüs, idrar yolu ve deri enfeksiyonlarını tedavi eder.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alın.",
+      "Dozları gün içine eşit olarak yayın.",
+      "Kürü, kendinizi iyi hissetseniz bile tamamen bitirin. Yalnızca reçeteyle kullanın; artan ilacı asla başkasıyla paylaşmayın."
+    ],
+    "se": [
+      "Bulantı",
+      "İshal",
+      "Mide bozukluğu",
+      "Deri döküntüsü",
+      "Ağızda veya vajinada pamukçuk"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerjik reaksiyon)",
+      "Karın krampları ile birlikte şiddetli sulu veya kanlı ishal, kürden haftalar sonra bile",
+      "Kabarcıklar, soyulan deri veya ağızda ya da gözlerde yaralarla birlikte yaygın döküntü"
+    ],
+    "avoid": [
+      "Herhangi bir sefalosporin antibiyotiğe alerjiniz var: almayın",
+      "Böbrek sorununuz var: önce doktorunuza söyleyin",
+      "Bağırsak iltihabı (kolit) geçirdiniz: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne az miktarda geçer. Sefalosporinler genellikle güvenli kabul edilir. Bebeği ishal veya pamukçuk açısından izleyin ve doktorunuza sorun.",
+    "ix": [],
+    "missed": null,
+    "store": "Tabletler ve kapsüller: 30 °C'nin altında, kuru yerde, güneş ışığından uzakta, çocukların ulaşamayacağı yerde. Hazırlanmış şurup: nerede saklanacağı ve ne zaman atılacağı için etiketteki yönergeyi izleyin.",
+    "faq": [
+      {
+        "q": "Antibiyotikleri neden reçetesiz almamalıyım?",
+        "a": "Gerekmediğinde veya reçete edildiği gibi alınmadığında antibiyotikler mikropların dirençli hâle gelmesine (antibiyotik direnci) yardımcı olur. Dirençli enfeksiyonlar dünyanın geri kalanında olduğu gibi Bangladeş'te de büyüyen bir sorundur. O zaman ilaç, gerçekten ihtiyaç duyduğunuzda işe yaramayabilir."
+      }
+    ]
+  },
+  "cefuroxime": {
+    "name": "Sefuroksim",
+    "what": "Bir sefalosporin antibiyotik. Göğüs, sinüs, kulak, idrar yolu ve deri enfeksiyonlarını tedavi eder.",
+    "take": [
+      "Yemekle birlikte alın; yemek vücudun emmesine yardımcı olur.",
+      "Tableti bütün olarak yutun. Ezilmiş tabletler çok acı tadar.",
+      "Kürü, kendinizi iyi hissetseniz bile tamamen bitirin. Yalnızca reçeteyle kullanın; artan ilacı asla başkasıyla paylaşmayın."
+    ],
+    "se": [
+      "İshal",
+      "Bulantı",
+      "Baş ağrısı",
+      "Baş dönmesi",
+      "Ağızda veya vajinada pamukçuk"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerjik reaksiyon)",
+      "Karın krampları ile birlikte şiddetli sulu veya kanlı ishal, kürden haftalar sonra bile",
+      "Kabarcıklar, soyulan deri veya ağızda ya da gözlerde yaralarla birlikte yaygın döküntü"
+    ],
+    "avoid": [
+      "Herhangi bir sefalosporin antibiyotiğe alerjiniz var: almayın",
+      "Böbrek sorununuz var: önce doktorunuza söyleyin",
+      "Bağırsak iltihabı (kolit) geçirdiniz: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne az miktarda geçer. Genellikle güvenli kabul edilir. Bebeği ishal veya pamukçuk açısından izleyin.",
+    "ix": [],
+    "missed": null,
+    "store": "Tabletler ve kapsüller: 30 °C'nin altında, kuru yerde, güneş ışığından uzakta, çocukların ulaşamayacağı yerde. Hazırlanmış şurup: nerede saklanacağı ve ne zaman atılacağı için etiketteki yönergeyi izleyin.",
+    "faq": [
+      {
+        "q": "Antibiyotikleri neden reçetesiz almamalıyım?",
+        "a": "Gerekmediğinde veya reçete edildiği gibi alınmadığında antibiyotikler mikropların dirençli hâle gelmesine (antibiyotik direnci) yardımcı olur. Dirençli enfeksiyonlar dünyanın geri kalanında olduğu gibi Bangladeş'te de büyüyen bir sorundur. O zaman ilaç, gerçekten ihtiyaç duyduğunuzda işe yaramayabilir."
+      }
+    ]
+  },
+  "cefixime": {
+    "name": "Sefiksim",
+    "what": "Bir sefalosporin antibiyotik. İdrar yolu enfeksiyonlarını, tifo ateşini ve bazı göğüs enfeksiyonlarını tedavi eder.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alın.",
+      "Her gün aynı saatte (saatlerde) alın.",
+      "Kürü, kendinizi iyi hissetseniz bile tamamen bitirin. Yalnızca reçeteyle kullanın; artan ilacı asla başkasıyla paylaşmayın."
+    ],
+    "se": [
+      "İshal veya yumuşak dışkı",
+      "Karın ağrısı",
+      "Bulantı",
+      "Hazımsızlık veya gaz"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerjik reaksiyon)",
+      "Karın krampları ile birlikte şiddetli sulu veya kanlı ishal, kürden haftalar sonra bile",
+      "Kabarcıklar, soyulan deri veya ağızda ya da gözlerde yaralarla birlikte yaygın döküntü"
+    ],
+    "avoid": [
+      "Herhangi bir sefalosporin antibiyotiğe alerjiniz var: almayın",
+      "Böbrek sorununuz var: önce doktorunuza söyleyin",
+      "Bağırsak iltihabı (kolit) geçirdiniz: önce doktorunuza söyleyin"
+    ],
+    "bf": "Sefiksimin anne sütündeki durumuna dair bilgi azdır. Sefalosporinler emzirirken genellikle kabul edilebilir sayılır. Doktorunuza sorun ve bebeği ishal veya pamukçuk açısından izleyin.",
+    "ix": [
+      "Varfarin: etkisi değişebilir; ek kan (INR) kontrolleri gerekebilir"
+    ],
+    "missed": null,
+    "store": "Tabletler ve kapsüller: 30 °C'nin altında, kuru yerde, güneş ışığından uzakta, çocukların ulaşamayacağı yerde. Hazırlanmış şurup: nerede saklanacağı ve ne zaman atılacağı için etiketteki yönergeyi izleyin.",
+    "faq": [
+      {
+        "q": "Antibiyotikleri neden reçetesiz almamalıyım?",
+        "a": "Gerekmediğinde veya reçete edildiği gibi alınmadığında antibiyotikler mikropların dirençli hâle gelmesine (antibiyotik direnci) yardımcı olur. Dirençli enfeksiyonlar dünyanın geri kalanında olduğu gibi Bangladeş'te de büyüyen bir sorundur. O zaman ilaç, gerçekten ihtiyaç duyduğunuzda işe yaramayabilir."
+      },
+      {
+        "q": "Tifo için kullanılır mı?",
+        "a": "Evet, doktorlar tifo için sıklıkla kullanır. Kürü tamamlayın. Erken bırakırsanız tifo geri gelebilir."
+      }
+    ]
+  },
+  "azithromycin": {
+    "name": "Azitromisin",
+    "what": "Bir makrolid antibiyotik. Göğüs, solunum yolu ve boğaz enfeksiyonlarını tedavi eder.",
+    "take": [
+      "Tabletler yemekle birlikte veya yemeksiz alınabilir. Kapsüller: yemekten 1 saat önce veya 2 saat sonra.",
+      "Her gün aynı saatte alın.",
+      "Antasitleri bundan 2 saat arayla alın.",
+      "Son dozdan sonra da etki etmeye devam eder, ancak reçete edilen her dozu alın. Yalnızca reçeteyle kullanın."
+    ],
+    "se": [
+      "İshal",
+      "Bulantı veya kusma",
+      "Karın ağrısı",
+      "Baş ağrısı"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerjik reaksiyon)",
+      "Hızlı veya düzensiz kalp atışı ya da bayılma",
+      "Karın krampları ile birlikte şiddetli sulu veya kanlı ishal, kürden haftalar sonra bile",
+      "Ciltte veya gözlerde sarılık, koyu renkli idrar veya soluk renkli dışkı (karaciğer sorunu)",
+      "Kabarcıklar, soyulan deri veya ağızda ya da gözlerde yaralarla birlikte yaygın döküntü"
+    ],
+    "avoid": [
+      "Azitromisine, eritromisine veya başka bir makrolide alerjiniz var: almayın",
+      "Kanda potasyum veya magnezyumunuz düşük: önce doktorunuza söyleyin",
+      "Miyasteni gravisiniz var (kas güçsüzlüğü hastalığı): kötüleşebilir; doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne az miktarda geçer ve sıklıkla kullanılır. Bebeği ishal veya kusma açısından izleyin ve doktorunuza söyleyin.",
+    "ix": [
+      "Kalp ritmini etkileyen diğer ilaçlar (bazı antipsikotikler, kalp ritmi ilaçları, diğer antibiyotikler): düzensiz kalp atışı riski artar",
+      "Digoksin: düzeyi yükselebilir; doktorunuza söyleyin",
+      "Varfarin: etkisi değişebilir; ek kan (INR) kontrolleri gerekebilir"
+    ],
+    "missed": null,
+    "store": "Tabletler ve kapsüller: 30 °C'nin altında, kuru yerde, güneş ışığından uzakta, çocukların ulaşamayacağı yerde. Hazırlanmış şurup: nerede saklanacağı ve ne zaman atılacağı için etiketteki yönergeyi izleyin.",
+    "faq": [
+      {
+        "q": "Antibiyotikleri neden reçetesiz almamalıyım?",
+        "a": "Gerekmediğinde veya reçete edildiği gibi alınmadığında antibiyotikler mikropların dirençli hâle gelmesine (antibiyotik direnci) yardımcı olur. Dirençli enfeksiyonlar dünyanın geri kalanında olduğu gibi Bangladeş'te de büyüyen bir sorundur. O zaman ilaç, gerçekten ihtiyaç duyduğunuzda işe yaramayabilir."
+      },
+      {
+        "q": "Kür neden yalnızca birkaç gün?",
+        "a": "Azitromisin vücutta uzun süre kalır. Son tabletten sonra birkaç gün daha etki etmeye devam eder."
+      }
+    ]
+  },
+  "clarithromycin": {
+    "name": "Klaritromisin",
+    "what": "Bir makrolid antibiyotik. Göğüs ve deri enfeksiyonlarını ve diğer ilaçlarla birlikte H. pylori mide enfeksiyonunu tedavi eder.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alın.",
+      "Dozları yaklaşık 12 saat arayla alın.",
+      "Yavaş salınımlı tabletleri yemekle birlikte, bütün olarak yutun.",
+      "Kürü, kendinizi iyi hissetseniz bile tamamen bitirin. Yalnızca reçeteyle kullanın; artan ilacı asla başkasıyla paylaşmayın."
+    ],
+    "se": [
+      "Tat değişikliği veya acı tat",
+      "Bulantı",
+      "İshal",
+      "Karın ağrısı veya hazımsızlık",
+      "Baş ağrısı",
+      "Uyku sorunu"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerjik reaksiyon)",
+      "Hızlı veya düzensiz kalp atışı ya da bayılma",
+      "Karın krampları ile birlikte şiddetli sulu veya kanlı ishal, kürden haftalar sonra bile",
+      "Ciltte veya gözlerde sarılık, koyu renkli idrar veya soluk renkli dışkı (karaciğer sorunu)",
+      "Kabarcıklar, soyulan deri veya ağızda ya da gözlerde yaralarla birlikte yaygın döküntü"
+    ],
+    "avoid": [
+      "Klaritromisine, eritromisine veya başka bir makrolide alerjiniz var: almayın",
+      "Kanda potasyum veya magnezyumunuz düşük: doktorunuz bunu tedavi edene kadar almayın",
+      "Hem ağır karaciğer hem de böbrek hastalığınız var: almayın",
+      "Miyasteni gravisiniz var (kas güçsüzlüğü hastalığı): önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne az miktarda geçer. Bazen kullanılır, ancak önce doktorunuza sorun. Bebeği ishal açısından izleyin.",
+    "ix": [
+      "Simvastatin veya lovastatin: birlikte almayın (kas hasarı); atorvastatine ara verilmesi veya dozunun düşürülmesi gerekebilir",
+      "Kolşisin: birlikte almayın; düzeyi tehlikeli miktara yükselebilir",
+      "Domperidon: birlikte almayın. Kalp ritmini etkileyen diğer ilaçlar (bazı antipsikotikler, kalp ritmi ilaçları, diğer antibiyotikler): düzensiz kalp atışı riski artar",
+      "Varfarin: kanama riski artar; ek INR kontrolleri gerekebilir"
+    ],
+    "missed": null,
+    "store": "Tabletler ve kapsüller: 30 °C'nin altında, kuru yerde, güneş ışığından uzakta, çocukların ulaşamayacağı yerde. Hazırlanmış şurup: nerede saklanacağı ve ne zaman atılacağı için etiketteki yönergeyi izleyin.",
+    "faq": [
+      {
+        "q": "Antibiyotikleri neden reçetesiz almamalıyım?",
+        "a": "Gerekmediğinde veya reçete edildiği gibi alınmadığında antibiyotikler mikropların dirençli hâle gelmesine (antibiyotik direnci) yardımcı olur. Dirençli enfeksiyonlar dünyanın geri kalanında olduğu gibi Bangladeş'te de büyüyen bir sorundur. O zaman ilaç, gerçekten ihtiyaç duyduğunuzda işe yaramayabilir."
+      },
+      {
+        "q": "H. pylori için kullanılır mı?",
+        "a": "Evet. Başka bir antibiyotik ve bir mide asidi ilacıyla (omeprazol gibi) birlikte kullanılır."
+      }
+    ]
+  },
+  "ciprofloxacin": {
+    "name": "Siprofloksasin",
+    "what": "Bir florokinolon antibiyotik. İdrar yolu enfeksiyonlarını, bazı ağır bakteriyel bağırsak enfeksiyonlarını ve bazı göğüs enfeksiyonlarını tedavi eder.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alın, ancak tek başına süt veya yoğurtla almayın.",
+      "Antasitlerden, demirden, kalsiyumdan veya çinkodan en az 2 saat önce ya da 4 saat sonra alın.",
+      "Bol su için.",
+      "Kürü, kendinizi iyi hissetseniz bile tamamen bitirin. Yalnızca reçeteyle kullanın; artan ilacı asla başkasıyla paylaşmayın."
+    ],
+    "se": [
+      "Bulantı",
+      "İshal",
+      "Baş ağrısı",
+      "Baş dönmesi",
+      "Uyku sorunu"
+    ],
+    "serious": [
+      "Bir tendonda, çoğunlukla topukta ağrı, şişlik veya ani kopma hissi",
+      "Ellerde veya ayaklarda uyuşma, karıncalanma, yanıcı ağrı veya güçsüzlük",
+      "Göğüste, sırtta veya karında ani şiddetli ağrı",
+      "Zihin karışıklığı, belirgin ruh hali değişiklikleri veya kendine zarar verme düşünceleri",
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerjik reaksiyon)"
+    ],
+    "avoid": [
+      "Daha önce bir kinolon antibiyotikle tendon sorunu yaşadınız: almayın",
+      "Epilepsiniz var veya nöbet geçirdiniz: önce doktorunuza söyleyin",
+      "Miyasteni gravisiniz var (kas güçsüzlüğü hastalığı): önce doktorunuza söyleyin",
+      "Ana atardamarınız genişlemiş (aort anevrizması): önce doktorunuza söyleyin",
+      "60 yaşın üzerindesiniz veya steroid ilaçlar kullanıyorsunuz: tendon riski daha yüksektir"
+    ],
+    "bf": "Anne sütüne az miktarda geçer. Bazı kılavuzlar kullanılmamasını önerir. Doktorunuza sorun; başka bir antibiyotik seçilebilir.",
+    "ix": [
+      "Tizanidin: birlikte almayın (çok düşük tansiyon, uyku hali)",
+      "Teofilin: düzeyi yükselebilir ve nöbete yol açabilir; doktorunuza söyleyin",
+      "Prednizolon gibi steroidler: tendon hasarı riski artar",
+      "Varfarin: etkisi değişebilir; ek kan (INR) kontrolleri gerekebilir",
+      "Kalp ritmini etkileyen diğer ilaçlar (bazı antipsikotikler, kalp ritmi ilaçları, diğer antibiyotikler): düzensiz kalp atışı riski artar"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Antibiyotikleri neden reçetesiz almamalıyım?",
+        "a": "Gerekmediğinde veya reçete edildiği gibi alınmadığında antibiyotikler mikropların dirençli hâle gelmesine (antibiyotik direnci) yardımcı olur. Dirençli enfeksiyonlar dünyanın geri kalanında olduğu gibi Bangladeş'te de büyüyen bir sorundur. O zaman ilaç, gerçekten ihtiyaç duyduğunuzda işe yaramayabilir."
+      },
+      {
+        "q": "Her sulu dışkıda almalı mıyım?",
+        "a": "Hayır. Çoğu ishal ORS ve sıvılarla iyileşir. Siprofloksasin yalnızca bazı ağır bakteriyel bağırsak enfeksiyonlarında, doktor karar verirse kullanılır."
+      }
+    ]
+  },
+  "levofloxacin": {
+    "name": "Levofloksasin",
+    "what": "Bir florokinolon antibiyotik. Göğüs enfeksiyonlarını, zatürreyi, sinüziti ve idrar yolu enfeksiyonlarını tedavi eder.",
+    "take": [
+      "Her gün aynı saatte, yemekle birlikte veya yemeksiz alın.",
+      "Antasitlerle, demirle, kalsiyumla veya çinkoyla arasında en az 2 saat bırakın.",
+      "Tableti bir bardak suyla yutun.",
+      "Kürü, kendinizi iyi hissetseniz bile tamamen bitirin. Yalnızca reçeteyle kullanın; artan ilacı asla başkasıyla paylaşmayın."
+    ],
+    "se": [
+      "Bulantı",
+      "İshal",
+      "Baş ağrısı",
+      "Baş dönmesi",
+      "Uyku sorunu"
+    ],
+    "serious": [
+      "Bir tendonda, çoğunlukla topukta ağrı, şişlik veya ani kopma hissi",
+      "Ellerde veya ayaklarda uyuşma, karıncalanma, yanıcı ağrı veya güçsüzlük",
+      "Göğüste, sırtta veya karında ani şiddetli ağrı",
+      "Zihin karışıklığı, belirgin ruh hali değişiklikleri veya kendine zarar verme düşünceleri",
+      "Hızlı veya düzensiz kalp atışı ya da bayılma"
+    ],
+    "avoid": [
+      "Epilepsiniz var: almayın",
+      "Daha önce bir kinolon antibiyotikle tendon sorunu yaşadınız: almayın",
+      "Miyasteni gravisiniz var (kas güçsüzlüğü hastalığı): önce doktorunuza söyleyin",
+      "Ana atardamarınız genişlemiş (aort anevrizması): önce doktorunuza söyleyin",
+      "60 yaşın üzerindesiniz veya steroid ilaçlar kullanıyorsunuz: tendon riski daha yüksektir"
+    ],
+    "bf": "Ürün bilgisi, emzirirken kullanılmamasını söyler. Doktorunuza sorun; başka bir antibiyotik seçilebilir.",
+    "ix": [
+      "Prednizolon gibi steroidler: tendon hasarı riski artar",
+      "İbuprofen gibi ağrı kesiciler (NSAİİ) veya teofilin: nöbet riski artar",
+      "Varfarin: etkisi değişebilir; ek kan (INR) kontrolleri gerekebilir",
+      "Kalp ritmini etkileyen diğer ilaçlar (bazı antipsikotikler, kalp ritmi ilaçları, diğer antibiyotikler): düzensiz kalp atışı riski artar"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Antibiyotikleri neden reçetesiz almamalıyım?",
+        "a": "Gerekmediğinde veya reçete edildiği gibi alınmadığında antibiyotikler mikropların dirençli hâle gelmesine (antibiyotik direnci) yardımcı olur. Dirençli enfeksiyonlar dünyanın geri kalanında olduğu gibi Bangladeş'te de büyüyen bir sorundur. O zaman ilaç, gerçekten ihtiyaç duyduğunuzda işe yaramayabilir."
+      },
+      {
+        "q": "Kendimi iyi hissediyorsam yine de bitirmem gerekir mi?",
+        "a": "Evet. Ciddi bir yan etki yaşamadıkça doktorunuzun verdiği kürü tamamlayın. Yaşarsanız bırakın ve hemen bir doktora gidin."
+      }
+    ]
+  },
+  "doxycycline": {
+    "name": "Doksisiklin",
+    "what": "Bir tetrasiklin antibiyotik. Göğüs ve solunum yolu enfeksiyonlarını tedavi eder.",
+    "take": [
+      "Midenizi rahatsız ediyorsa yemekle birlikte alın.",
+      "Yatmadan veya yatağa girmeden hemen önce almayın.",
+      "Kapsülü veya tableti bütün olarak yutun.",
+      "Kürü, kendinizi iyi hissetseniz bile tamamen bitirin. Yalnızca reçeteyle kullanın; artan ilacı asla başkasıyla paylaşmayın."
+    ],
+    "se": [
+      "Bulantı veya kusma",
+      "Baş ağrısı",
+      "Mide bozukluğu veya ishal",
+      "Güneşte daha kolay yanan deri"
+    ],
+    "serious": [
+      "Ağrı veya yutma güçlüğü ya da göğüs kemiğinin arkasında ağrı (yemek borusu ülseri)",
+      "Bulanık veya çift görmeyle birlikte şiddetli baş ağrısı (baştaki basınç artışı)",
+      "Karın krampları ile birlikte şiddetli sulu veya kanlı ishal, kürden haftalar sonra bile",
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerjik reaksiyon)",
+      "Ciltte veya gözlerde sarılık, koyu renkli idrar veya soluk renkli dışkı (karaciğer sorunu)"
+    ],
+    "avoid": [
+      "Herhangi bir tetrasiklin antibiyotiğe alerjiniz var: almayın",
+      "Lupusunuz (SLE) veya miyasteni gravisiniz var: önce doktorunuza söyleyin",
+      "İzotretinoin gibi akne tabletleri kullanıyorsunuz: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne geçer. Doktorunuz gerekli görürse kısa bir kür kabul edilebilir. Bebeğin dişlerini ve kemiklerini etkileyebileceği için uzun veya tekrarlayan kürlerden kaçınılır. Önce doktorunuza sorun.",
+    "ix": [
+      "İzotretinoin veya benzeri akne tabletleri (retinoidler): baştaki basınç artar; birlikte almaktan kaçının",
+      "Varfarin: etkisi değişebilir; ek kan (INR) kontrolleri gerekebilir",
+      "Karbamazepin veya fenitoin: doksisiklinin daha az etki etmesine yol açabilir"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Antibiyotikleri neden reçetesiz almamalıyım?",
+        "a": "Gerekmediğinde veya reçete edildiği gibi alınmadığında antibiyotikler mikropların dirençli hâle gelmesine (antibiyotik direnci) yardımcı olur. Dirençli enfeksiyonlar dünyanın geri kalanında olduğu gibi Bangladeş'te de büyüyen bir sorundur. O zaman ilaç, gerçekten ihtiyaç duyduğunuzda işe yaramayabilir."
+      }
+    ]
+  },
+  "nitrofurantoin": {
+    "name": "Nitrofurantoin",
+    "what": "Mesane ve idrar yolu enfeksiyonları için bir antibakteriyel ilaç. Yalnızca idrarda etki eder.",
+    "take": [
+      "Bulantıyı hafifletmek için yemekle veya sütle birlikte alın.",
+      "Kapsülü veya tableti bütün olarak yutun.",
+      "Kürü, kendinizi iyi hissetseniz bile tamamen bitirin. Yalnızca reçeteyle kullanın; artan ilacı asla başkasıyla paylaşmayın."
+    ],
+    "se": [
+      "Bulantı",
+      "İştah kaybı",
+      "Baş ağrısı",
+      "İshal",
+      "Baş dönmesi veya uyku hali",
+      "Koyu sarı veya kahverengi idrar (zararsız)"
+    ],
+    "serious": [
+      "Nefes darlığı, öksürük, göğüs ağrısı veya ateş (akciğer reaksiyonu)",
+      "Ellerde veya ayaklarda uyuşma, karıncalanma veya güçsüzlük",
+      "Ciltte veya gözlerde sarılık, koyu renkli idrar veya soluk renkli dışkı (karaciğer sorunu)",
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerjik reaksiyon)",
+      "Karın krampları ile birlikte şiddetli sulu veya kanlı ishal, kürden haftalar sonra bile"
+    ],
+    "avoid": [
+      "Sırt veya yan ağrısıyla birlikte ateşiniz var (böbrek enfeksiyonu): bunu tedavi etmez; doktora gidin",
+      "Porfiriniz var: almayın",
+      "Akciğer hastalığınız, diyabetiniz veya sinir hasarınız var: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne az miktarda geçer. Genellikle sorun olmaz, ancak bebek 1 aydan küçükse, erken doğmuşsa, hastaysa veya G6PD eksikliği varsa olmaz. Doktorunuza sorun.",
+    "ix": [
+      "Magnezyum içeren antasitler: etkisini azaltabilir; aralarında zaman bırakın"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Antibiyotikleri neden reçetesiz almamalıyım?",
+        "a": "Gerekmediğinde veya reçete edildiği gibi alınmadığında antibiyotikler mikropların dirençli hâle gelmesine (antibiyotik direnci) yardımcı olur. Dirençli enfeksiyonlar dünyanın geri kalanında olduğu gibi Bangladeş'te de büyüyen bir sorundur. O zaman ilaç, gerçekten ihtiyaç duyduğunuzda işe yaramayabilir."
+      },
+      {
+        "q": "İdrarım neden koyulaştı?",
+        "a": "Nitrofurantoin idrarı koyu sarı veya kahverengi yapabilir. Bu zararsızdır ve kür bitince geçer."
+      }
+    ]
+  },
+  "co-trimoxazole": {
+    "name": "Sülfametoksazol + Trimetoprim (Ko-trimoksazol)",
+    "what": "İki ilacı birleştiren bir antibiyotik. İdrar yolu enfeksiyonlarını tedavi eder.",
+    "take": [
+      "Yemekle birlikte ve dolu bir bardak suyla alın.",
+      "Kür boyunca bol sıvı için.",
+      "Dozları gün içine eşit olarak yayın.",
+      "Kürü, kendinizi iyi hissetseniz bile tamamen bitirin. Yalnızca reçeteyle kullanın; artan ilacı asla başkasıyla paylaşmayın."
+    ],
+    "se": [
+      "Bulantı veya kusma",
+      "İshal",
+      "İştah kaybı",
+      "Hafif deri döküntüsü",
+      "Ağızda veya vajinada pamukçuk"
+    ],
+    "serious": [
+      "Kabarcıklı veya soyulan deri ya da ağızda, gözlerde veya genital bölgede yaralar",
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerjik reaksiyon)",
+      "Kas güçsüzlüğü veya çok yavaş ya da düzensiz kalp atışı (yüksek potasyum)",
+      "Ciltte veya gözlerde sarılık, koyu renkli idrar veya soluk renkli dışkı (karaciğer sorunu)",
+      "Karın krampları ile birlikte şiddetli sulu veya kanlı ishal, kürden haftalar sonra bile"
+    ],
+    "avoid": [
+      "G6PD eksikliğiniz var: önce doktorunuza söyleyin",
+      "Kansızlığınız (anemi) veya düşük folatınız var: önce doktorunuza söyleyin",
+      "Porfiriniz var: almayın",
+      "Yaşlısınız: yan etkiler daha olasıdır; doktorunuz kanınızı kontrol edebilir"
+    ],
+    "bf": "Sağlıklı, miadında doğmuş bir bebek için genellikle sorun olmaz. Bebek yenidoğansa, erken doğmuşsa, sarılığı varsa veya G6PD eksikliği varsa kaçının. Doktorunuza sorun.",
+    "ix": [
+      "Metotreksat: kan sayımlarını ciddi biçimde düşürebilir; doktorunuz onaylamadıkça birlikte almayın",
+      "Varfarin: kanama riski artar; ek INR kontrolleri gerekebilir",
+      "Spironolakton, ramipril, losartan ve benzerleri: potasyum çok yükselebilir",
+      "Gliklazid veya glimepirid: kan şekeri çok düşebilir"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Antibiyotikleri neden reçetesiz almamalıyım?",
+        "a": "Gerekmediğinde veya reçete edildiği gibi alınmadığında antibiyotikler mikropların dirençli hâle gelmesine (antibiyotik direnci) yardımcı olur. Dirençli enfeksiyonlar dünyanın geri kalanında olduğu gibi Bangladeş'te de büyüyen bir sorundur. O zaman ilaç, gerçekten ihtiyaç duyduğunuzda işe yaramayabilir."
+      },
+      {
+        "q": "Kürü bitirmem gerekir mi?",
+        "a": "Evet, kendinizi iyi hissetseniz bile bitirin. Yalnızca döküntü veya başka bir ciddi reaksiyon yaşarsanız bırakın ve doktora gidin."
+      }
+    ]
+  },
+  "fluconazole": {
+    "name": "Flukonazol",
+    "what": "Bir antifungal ilaç. Vajinal pamukçuğu ve diğer mantar enfeksiyonlarını tedavi eder.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz alın.",
+      "Kapsülü su ile bütün olarak yutun.",
+      "Pamukçuk genellikle 7 gün içinde iyileşir. İyileşmezse doktora gidin."
+    ],
+    "se": [
+      "Baş ağrısı",
+      "Karın ağrısı",
+      "İshal",
+      "Bulantı",
+      "Deri döküntüsü"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerjik reaksiyon)",
+      "Kabarcıklar, soyulan deri veya ağızda ya da gözlerde yaralarla birlikte yaygın döküntü",
+      "Ciltte veya gözlerde sarılık, koyu renkli idrar veya soluk renkli dışkı (karaciğer sorunu)",
+      "Hızlı veya düzensiz kalp atışı ya da bayılma"
+    ],
+    "avoid": [
+      "Flukonazole veya diğer azol antifungallere alerjiniz var: almayın",
+      "Pamukçuğunuz sürekli tekrarlıyor (6 ayda ikiden fazla): doktora gidin",
+      "Karaciğer veya böbrek hastalığınız var: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne geçer, ancak tek doz dahil genellikle kabul edilebilir sayılır. Daha uzun kürler için doktorunuza sorun.",
+    "ix": [
+      "Varfarin: kanama riski artar; ek INR kontrolleri gerekebilir",
+      "Simvastatin veya atorvastatin: kas hasarı riski artar",
+      "Gliklazid veya glimepirid: kan şekeri çok düşebilir",
+      "Kalp ritmini etkileyen diğer ilaçlar (bazı antipsikotikler, kalp ritmi ilaçları, diğer antibiyotikler): düzensiz kalp atışı riski artar"
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Antibiyotik midir?",
+        "a": "Hayır. Bakterilere değil, mantarlara (maya) karşı etki eder. Antibiyotikler aslında pamukçuğu tetikleyebilir."
+      }
+    ]
+  },
+  "albendazole": {
+    "name": "Albendazol",
+    "what": "Bir solucan ilacı. Askarit, kancalı kurt ve kıl kurdu gibi bağırsak solucanlarını tedavi eder.",
+    "take": [
+      "Çiğneyebilir veya bütün olarak yutabilirsiniz.",
+      "Bağırsak solucanları için yemekle birlikte veya yemeksiz alın.",
+      "Tuvaletten sonra ve yemekten önce ellerinizi yıkayın. Tırnaklarınızı kısa tutun."
+    ],
+    "se": [
+      "Karın ağrısı",
+      "Bulantı",
+      "İshal",
+      "Baş ağrısı",
+      "Baş dönmesi"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerjik reaksiyon)",
+      "Uzun bir kür sırasında ateş, boğaz ağrısı veya alışılmadık morarma (kan sorunu)",
+      "Ciltte veya gözlerde sarılık, koyu renkli idrar veya soluk renkli dışkı (karaciğer sorunu)"
+    ],
+    "avoid": [
+      "Albendazole veya mebendazole alerjiniz var: almayın",
+      "Gebesiniz veya gebe olabilirsiniz: almadan önce doktorunuza söyleyin",
+      "Karaciğer hastalığınız var: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne çok az geçer. DSÖ, tek dozu emzirirken kabul edilebilir sayar. Daha uzun kürler için doktorunuza sorun.",
+    "ix": [],
+    "missed": "Genellikle tek dozdur. Unuttuysanız aklınıza geldiğinde alın. Asla iki dozu bir arada almayın.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Tüm aile mi almalı?",
+        "a": "Solucanlar evde kolayca yayılır. Doktorlar çoğu zaman evdeki herkesi birlikte tedavi eder. Doktorunuza sorun."
+      }
+    ]
+  },
+  "mebendazole": {
+    "name": "Mebendazol",
+    "what": "Bir solucan ilacı. Kıl kurdu, askarit ve kancalı kurt gibi bağırsak solucanlarını tedavi eder.",
+    "take": [
+      "Yemekle birlikte veya yemeksiz çiğneyebilir ya da bütün olarak yutabilirsiniz.",
+      "Kıl kurdunda çoğu zaman 2 hafta sonra ikinci bir doz önerilir.",
+      "Tuvaletten sonra ve yemekten önce ellerinizi yıkayın. Tırnaklarınızı kısa tutun."
+    ],
+    "se": [
+      "Karın ağrısı",
+      "İshal",
+      "Gaz",
+      "Bulantı"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerjik reaksiyon)",
+      "Kabarcıklar, soyulan deri veya ağızda ya da gözlerde yaralarla birlikte yaygın döküntü"
+    ],
+    "avoid": [
+      "Mebendazole veya albendazole alerjiniz var: almayın",
+      "Çocuk 2 yaşından küçük: yalnızca doktor önerisiyle"
+    ],
+    "bf": "Vücuda çok az emilir, bu yüzden anne sütüne çok az geçer. Genellikle kabul edilebilir sayılır; doktorunuza sorun.",
+    "ix": [
+      "Metronidazol: birlikte almaktan kaçının (nadir, ciddi deri reaksiyonu)"
+    ],
+    "missed": "3 günlük bir kür alıyorsanız ve bir dozu atlarsanız, aklınıza geldiğinde alın, sonra devam edin. Tek doz, aklınıza geldiğinde alınabilir. Asla iki dozu bir arada almayın.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Tüm aile mi almalı?",
+        "a": "Kıl kurdu evde kolayca yayılır. Genellikle evdeki herkes aynı anda tedavi edilir. Doktorunuza sorun."
+      }
+    ]
+  },
+  "ivermectin": {
+    "name": "İvermektin",
+    "what": "Parazitler için bir ilaç. Strongyloides solucan enfeksiyonunu ve kremler işe yaramadığında uyuzu tedavi eder.",
+    "take": [
+      "Aç karnına su ile alın.",
+      "Uyuz için giysileri, havluları ve yatak takımlarını sıcak suda yıkayın.",
+      "Birlikte yaşadığınız kişilerin aynı anda tedavi edilmesi gerekebilir.",
+      "Uyuzdaki kaşıntı tedaviden sonra 2–4 hafta sürebilir."
+    ],
+    "se": [
+      "Baş dönmesi",
+      "Bulantı",
+      "İshal",
+      "Yorgunluk",
+      "Kısa süreli kaşıntı"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerjik reaksiyon)",
+      "Zihin karışıklığı, şiddetli uyku hali veya yürüme güçlüğü",
+      "Kabarcıklar, soyulan deri veya ağızda ya da gözlerde yaralarla birlikte yaygın döküntü"
+    ],
+    "avoid": [
+      "Orta veya Batı Afrika'da yaşadınız (Loa loa solucanı riski): önce doktorunuza söyleyin",
+      "Çocuk 15 kg'ın altında: normalde kullanılmaz",
+      "Karaciğer hastalığınız var veya bağışıklık sisteminiz zayıf: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne az miktarda geçer. Tek doz çoğu zaman kabul edilebilir sayılır, ancak önce doktorunuza sorun.",
+    "ix": [
+      "Varfarin: kan sulandırıcı etki (INR) nadiren yükselmiştir; ek bir INR kontrolü gerekebilir"
+    ],
+    "missed": "Genellikle tek dozdur. Unuttuysanız aklınıza geldiğinde aç karnına alın. Tekrar dozunun ne zaman alınacağını doktorunuza sorun.",
+    "store": null,
+    "faq": [
+      {
+        "q": "COVID-19'u tedavi eder mi?",
+        "a": "Hayır. Büyük, kaliteli çalışmalar COVID-19'da gerçek bir yarar bulmamıştır. DSÖ, araştırma çalışmaları dışında COVID-19 için kullanılmamasını önerir."
+      }
+    ]
+  },
+  "aciclovir": {
+    "name": "Asiklovir",
+    "what": "Bir antiviral ilaç. Uçuk, genital herpes ve zonayı (zona) tedavi eder.",
+    "take": [
+      "Yaralar veya zona döküntüsü başlar başlamaz almaya başlayın.",
+      "Yemekle birlikte veya yemeksiz alın.",
+      "Dozları uyanık olduğunuz saatlere eşit olarak yayın.",
+      "Doktorunuzun verdiği kürü tamamlayın."
+    ],
+    "se": [
+      "Baş ağrısı",
+      "Baş dönmesi",
+      "Bulantı, kusma veya ishal",
+      "Karın ağrısı",
+      "Kaşıntılı döküntü",
+      "Güneş ışığına duyarlı deri"
+    ],
+    "serious": [
+      "Yüzde, dudaklarda veya dilde şişlik, hırıltılı solunum veya nefes darlığı (alerjik reaksiyon)",
+      "Çok az idrar yapma veya yan ağrısı (böbrek sorunu)",
+      "Zihin karışıklığı, olmayan şeyleri görme, titreme veya nöbet"
+    ],
+    "avoid": [
+      "Asiklovire veya valasiklovire alerjiniz var: almayın",
+      "Yaşlısınız veya yeterince sıvı içmiyorsunuz: böbrek yan etkileri daha olasıdır",
+      "Bağışıklık sisteminiz zayıf: önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne geçer, ancak emzirilen bebekler için genellikle güvenli kabul edilir.",
+    "ix": [],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Antibiyotik midir?",
+        "a": "Hayır. Bir antivirüstür. Bakterilere değil, herpes virüslerine karşı etki eder."
+      },
+      {
+        "q": "Herpesi kalıcı olarak geçirir mi?",
+        "a": "Hayır. Bir atağı kısaltır ve hafifletir. Virüs vücutta kalır ve geri dönebilir."
+      }
+    ]
+  }
+}

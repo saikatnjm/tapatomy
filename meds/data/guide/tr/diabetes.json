@@ -1,0 +1,416 @@
+{
+  "metformin": {
+    "name": "Metformin",
+    "what": "Tip 2 diyabette kan şekerini düşüren bir diyabet ilacı (biguanid). Vücudun kendi insülinini daha iyi kullanmasına yardımcı olur ve karaciğerin daha az şeker salmasını sağlar.",
+    "take": [
+      "Mide bozukluğunu azaltmak için yemekle birlikte veya yemekten hemen sonra alın.",
+      "Yavaş salınımlı (uzatılmış salınımlı) tabletleri bütün olarak yutun; ezmeyin veya çiğnemeyin.",
+      "Kendinizi iyi hissetseniz bile almaya devam edin; diyabetin çoğu zaman belirtisi olmaz.",
+      "Bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Bulantı veya kusma",
+      "İshal",
+      "Karın ağrısı",
+      "İştah kaybı",
+      "Ağızda metalik tat"
+    ],
+    "serious": [
+      "Kanda asit birikmesi (laktik asidoz) belirtileri: şiddetli kusma, karın ağrısı, kas krampları, hızlı veya derin solunum, çok halsiz, üşümüş veya uykulu hissetme",
+      "Alerji: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı"
+    ],
+    "avoid": [
+      "Ağır böbrek hastalığı veya kötüleşen bir böbrek testi",
+      "Karaciğer hastalığı veya çok fazla alkol alma",
+      "Ciddi bir enfeksiyon, ağır sıvı kaybı, şok veya çok yakın zamanda geçirilmiş kalp krizi",
+      "Diyabetik ketoasidoz (ketonlarla birlikte çok yüksek şeker)",
+      "Toplardamara boyalı madde verilen herhangi bir tarama veya röntgenden önce doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne yalnızca az miktarda geçer ve emzirirken genellikle kabul edilebilir sayılır. Doktorunuza emzirdiğinizi söyleyin.",
+    "ix": [
+      "Alkol: özellikle ağır veya aşırı içmede laktik asidoz riskini artırır; fazla içmekten kaçının.",
+      "Toplardamara verilen röntgen boyası (iyotlu kontrast madde): metformin genellikle öncesinde ve sonrasında kısa süre durdurulur; doktorunuzun önerisine uyun."
+    ],
+    "missed": "Unutulan dozu atlayın ve bir sonraki dozu her zamanki saatte yemekle birlikte alın. Asla iki dozu bir arada almayın.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Metformin böbreklere zarar verir mi?",
+        "a": "Hayır, sağlıklı böbreklere zarar vermez. Böbrekler onu vücuttan atar, bu yüzden doktorunuz böbrek kan testlerini kontrol eder ve böbrekler zayıflarsa dozu düşürebilir veya bırakabilir."
+      },
+      {
+        "q": "Ramazan'da oruç tutarken alabilir miyim?",
+        "a": "Birçok kişi tutabilir. Tek başına nadiren düşük şekere yol açar. Oruçtan önce doktorunuzla konuşun; zamanlama çoğu zaman iftar ve sahura kaydırılır. Titreme, terleme veya zihin karışıklığı hissederseniz orucu açın."
+      }
+    ]
+  },
+  "gliclazide": {
+    "name": "Gliklazid",
+    "what": "Tip 2 diyabette kan şekerini düşüren bir diyabet ilacı (sülfonilüre). Pankreasın daha fazla insülin salmasını sağlar.",
+    "take": [
+      "Kahvaltıyla birlikte alın; günde iki kez alıyorsanız öğünlerle birlikte alın.",
+      "Aldıktan sonra mutlaka yemek yiyin; yemek atlamak şekerinizin çok düşmesine yol açabilir.",
+      "Değiştirilmiş salınımlı tabletleri bütün olarak yutun; ezmeyin veya çiğnemeyin.",
+      "Şekeriniz düşerse diye yanınızda şeker, glukoz veya şekerleme taşıyın."
+    ],
+    "se": [
+      "Kan şekerinde düşme (hipoglisemi): terleme, titreme, açlık, hızlı kalp atışı, baş dönmesi, zihin karışıklığı",
+      "Karın ağrısı veya hazımsızlık",
+      "Bulantı",
+      "İshal veya kabızlık"
+    ],
+    "serious": [
+      "Şeker aldıktan sonra düzelmeyen düşük şeker ya da uyku hali, nöbet veya bayılma: acil yardım alın",
+      "Ciltte veya gözlerde sarılık ya da koyu renkli idrar",
+      "Şiddetli deri döküntüsü, kabarcıklar veya deri soyulması",
+      "Alerji: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı"
+    ],
+    "avoid": [
+      "Tip 1 diyabet veya diyabetik ketoasidoz",
+      "Ağır böbrek veya karaciğer hastalığı",
+      "Sülfonilürelere veya sülfa (sülfonamid) ilaçlarına alerji",
+      "G6PD eksikliği (alyuvarların yıkımına yol açabilir)",
+      "Yaşlıysanız, düzensiz besleniyorsanız veya alkol alıyorsanız doktorunuza söyleyin"
+    ],
+    "bf": "Bebeğin kan şekerini düşürebileceği için emzirirken önerilmez. Farklı bir ilaç için doktorunuza sorun.",
+    "ix": [
+      "Mikonazol (antifungal tabletler veya ağız jeli): şiddetli düşük şekere yol açabilir; birlikte almayın.",
+      "Flukonazol: gliklazid düzeyini yükseltebilir ve düşük şekere yol açabilir; doktorunuz şekerinizi daha sık kontrol edebilir.",
+      "Alkol: düşük şeker riskini artırır ve belirtilerini gizleyebilir.",
+      "Beta blokerler (propranolol gibi): düşük şekerin uyarı belirtilerini gizleyebilir."
+    ],
+    "missed": "Unutulan dozu atlayın ve bir sonraki dozu her zamanki saatte yemekle birlikte alın. Asla iki dozu bir arada almayın, çünkü şekeriniz çok düşebilir.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Şekerim düşerse ne yapmalıyım?",
+        "a": "Hemen hızlı etkili şeker alın: suda 3–4 çay kaşığı şeker veya bir bardak meyve suyu. 15 dakika sonra şekerinizi tekrar ölçün; hâlâ düşükse şekeri tekrar alın. Kendinizi iyi hissedince ekmek, bisküvi veya bir sonraki öğününüzü yiyin. Bu ilacın yol açtığı düşük şeker saatler içinde geri gelebilir, bu yüzden ölçmeye devam edin ve doktorunuza söyleyin. Kişi uykulu veya yutamıyorsa ağızdan hiçbir şey vermeyin ve acil yardım alın."
+      },
+      {
+        "q": "Ramazan'da oruç tutarken alabilir miyim?",
+        "a": "Oruç tutmadan önce doktorunuzla konuşun. Bu ilaç oruç sırasında düşük şekere yol açabilir, bu yüzden dozun veya zamanının çoğu zaman değiştirilmesi gerekir. Titreme, terleme veya zihin karışıklığı hissederseniz orucu hemen açın."
+      }
+    ]
+  },
+  "glimepiride": {
+    "name": "Glimepirid",
+    "what": "Tip 2 diyabette kan şekerini düşüren bir diyabet ilacı (sülfonilüre). Pankreasın daha fazla insülin salmasını sağlar.",
+    "take": [
+      "Günde bir kez kahvaltıyla veya ilk ana öğünle birlikte alın.",
+      "Su ile yutun; aldıktan sonra öğünü atlamayın.",
+      "Şekeriniz düşerse diye yanınızda şeker, glukoz veya şekerleme taşıyın.",
+      "Bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Kan şekerinde düşme (hipoglisemi): terleme, titreme, açlık, hızlı kalp atışı, baş dönmesi, zihin karışıklığı",
+      "Bulantı, karın ağrısı veya tokluk hissi",
+      "İshal",
+      "Şeker düzeyleri değiştiği için başlangıçta kısa süreli bulanık görme"
+    ],
+    "serious": [
+      "Şeker aldıktan sonra düzelmeyen düşük şeker ya da uyku hali, nöbet veya bayılma: acil yardım alın",
+      "Ciltte veya gözlerde sarılık ya da koyu renkli idrar",
+      "Alışılmadık morarma veya kanama",
+      "Alerji: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığıyla birlikte döküntü"
+    ],
+    "avoid": [
+      "Tip 1 diyabet veya diyabetik ketoasidoz",
+      "Ağır böbrek veya karaciğer hastalığı",
+      "Sülfonilürelere veya sülfa (sülfonamid) ilaçlarına alerji",
+      "G6PD eksikliği (alyuvarların yıkımına yol açabilir)",
+      "Yaşlıysanız, düzensiz besleniyorsanız veya alkol alıyorsanız doktorunuza söyleyin"
+    ],
+    "bf": "Emzirirken önerilmez: süte geçebilir ve bebeğin kan şekerini düşürebilir. Farklı bir ilaç için doktorunuza sorun.",
+    "ix": [
+      "Mikonazol (antifungal tabletler veya ağız jeli): glimepirid düzeyini yükseltebilir ve düşük şekere yol açabilir; kullanmadan önce doktorunuza veya eczacınıza söyleyin.",
+      "Flukonazol: glimepirid düzeyini yükseltebilir ve düşük şekere yol açabilir.",
+      "Alkol: düşük şeker riskini artırır ve belirtilerini gizleyebilir.",
+      "Beta blokerler (propranolol gibi): düşük şekerin uyarı belirtilerini gizleyebilir."
+    ],
+    "missed": "Unutulan dozu atlayın ve bir sonraki dozu her zamanki saatte yemekle birlikte alın. Asla iki dozu bir arada almayın, çünkü şekeriniz çok düşebilir.",
+    "store": null,
+    "faq": [
+      {
+        "q": "Şekerim düşerse ne yapmalıyım?",
+        "a": "Hemen hızlı etkili şeker alın: suda 3–4 çay kaşığı şeker veya bir bardak meyve suyu. 15 dakika sonra şekerinizi tekrar ölçün; hâlâ düşükse şekeri tekrar alın. Kendinizi iyi hissedince ekmek, bisküvi veya bir sonraki öğününüzü yiyin. Bu ilacın yol açtığı düşük şeker saatler içinde geri gelebilir, bu yüzden ölçmeye devam edin ve doktorunuza söyleyin. Kişi uykulu veya yutamıyorsa ağızdan hiçbir şey vermeyin ve acil yardım alın."
+      },
+      {
+        "q": "Ramazan'da oruç tutarken alabilir miyim?",
+        "a": "Oruç tutmadan önce doktorunuzla konuşun. Bu ilaç oruç sırasında düşük şekere yol açabilir, bu yüzden dozun veya zamanının çoğu zaman değiştirilmesi gerekir. Titreme, terleme veya zihin karışıklığı hissederseniz orucu hemen açın."
+      }
+    ]
+  },
+  "sitagliptin": {
+    "name": "Sitagliptin",
+    "what": "Tip 2 diyabette kan şekerini düşüren bir diyabet ilacı (DPP-4 inhibitörü, bir 'gliptin'). Vücudun yemeklerden sonra insülin salmasına yardımcı olur.",
+    "take": [
+      "Günde bir kez, yemekle birlikte veya yemeksiz alın.",
+      "Her gün aynı saatte alın.",
+      "Çoğu zaman metforminle birlikte alınır.",
+      "Bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Baş ağrısı",
+      "Burun tıkanıklığı veya akıntısı ve boğaz ağrısı",
+      "Sülfonilüre (gliklazid gibi) veya insülinle birlikte alındığında kan şekerinde düşme"
+    ],
+    "serious": [
+      "Geçmeyen şiddetli karın ağrısı, sırta yayılabilir, kusma olsun veya olmasın (olası pankreatit)",
+      "Alerji: yüzde, dudaklarda veya dilde şişlik, döküntü veya nefes darlığı",
+      "Kabarcıklar veya deri soyulması"
+    ],
+    "avoid": [
+      "Tip 1 diyabet veya diyabetik ketoasidoz",
+      "Geçmişte pankreas iltihabı (pankreatit)",
+      "Böbrek hastalığınız varsa doktorunuza söyleyin; dozun değiştirilmesi gerekebilir",
+      "Safra taşlarınız varsa veya çok alkol alıyorsanız doktorunuza söyleyin"
+    ],
+    "bf": "Emzirirken kullanımına dair bilgi yoktur, bu yüzden genellikle önerilmez. Doktorunuza sorun.",
+    "ix": [
+      "Sülfonilüreler (gliklazid veya glimepirid gibi) veya insülin: kan şekerinin düşme riski artar; doktor bunların dozunu düşürebilir."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Düşük şekere yol açar mı?",
+        "a": "Tek başına veya metforminle birlikte düşük şeker seyrektir. Gliklazid, glimepirid veya insülinle birlikte alındığında risk artar."
+      },
+      {
+        "q": "Ramazan'da oruç tutarken alabilir miyim?",
+        "a": "Düşük şeker riski az olduğu için birçok kişi oruç tutabilir. Yine de, özellikle başka diyabet ilaçları kullanıyorsanız, oruçtan önce doktorunuzla konuşun. Titreme, terleme veya zihin karışıklığı hissederseniz orucu açın."
+      }
+    ]
+  },
+  "vildagliptin": {
+    "name": "Vildagliptin",
+    "what": "Tip 2 diyabette kan şekerini düşüren bir diyabet ilacı (DPP-4 inhibitörü, bir 'gliptin'). Vücudun yemeklerden sonra insülin salmasına yardımcı olur.",
+    "take": [
+      "Sabah ve akşam, yemekle birlikte veya yemeksiz alın.",
+      "Çoğu zaman metforminle birlikte alınır.",
+      "Doktorunuz, özellikle ilk yıl, karaciğer kan testlerinizi kontrol edecektir.",
+      "Bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Baş dönmesi",
+      "Baş ağrısı",
+      "Titreme (tremor)",
+      "Bulantı",
+      "Sülfonilüre (gliklazid gibi) veya insülinle birlikte alındığında kan şekerinde düşme"
+    ],
+    "serious": [
+      "Ciltte veya gözlerde sarılık, koyu renkli idrar ya da alışılmadık yorgunlukla birlikte bulantı (olası karaciğer sorunu)",
+      "Geçmeyen şiddetli karın ağrısı, sırta yayılabilir (olası pankreatit)",
+      "Alerji: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı",
+      "Kabarcıklar veya deri soyulması"
+    ],
+    "avoid": [
+      "Karaciğer hastalığı veya geçmişte yüksek karaciğer testleri",
+      "Tip 1 diyabet veya diyabetik ketoasidoz",
+      "Geçmişte pankreas iltihabı (pankreatit)",
+      "Ağır kalp yetmezliği"
+    ],
+    "bf": "Anne sütüne geçip geçmediği bilinmiyor, bu yüzden emzirirken önerilmez. Doktorunuza sorun.",
+    "ix": [
+      "Sülfonilüreler (gliklazid veya glimepirid gibi) veya insülin: kan şekerinin düşme riski artar; doktor bunların dozunu düşürebilir.",
+      "ADE inhibitörleri (ramipril gibi): nadiren yüzde veya dudaklarda şişlik (anjiyoödem) biraz daha olası olabilir; olursa tıbbi yardım alın."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Düşük şekere yol açar mı?",
+        "a": "Tek başına veya metforminle birlikte düşük şeker seyrektir. Gliklazid, glimepirid veya insülinle birlikte alındığında risk artar."
+      },
+      {
+        "q": "Ramazan'da oruç tutarken alabilir miyim?",
+        "a": "Düşük şeker riski az olduğu için birçok kişi oruç tutabilir. Oruçtan önce doktorunuzla konuşun; dozlar genellikle iftar ve sahurda alınır. Titreme, terleme veya zihin karışıklığı hissederseniz orucu açın."
+      }
+    ]
+  },
+  "linagliptin": {
+    "name": "Linagliptin",
+    "what": "Tip 2 diyabette kan şekerini düşüren bir diyabet ilacı (DPP-4 inhibitörü, bir 'gliptin'). Vücudun yemeklerden sonra insülin salmasına yardımcı olur.",
+    "take": [
+      "Günde bir kez, yemekle birlikte veya yemeksiz alın.",
+      "Her gün aynı saatte alın.",
+      "Çoğu zaman metforminle birlikte alınır.",
+      "Bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Sülfonilüre (gliklazid gibi) veya insülinle birlikte alındığında kan şekerinde düşme",
+      "Burun tıkanıklığı veya akıntısı ve boğaz ağrısı",
+      "Öksürük"
+    ],
+    "serious": [
+      "Geçmeyen şiddetli karın ağrısı, sırta yayılabilir (olası pankreatit)",
+      "Alerji: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı",
+      "Kabarcıklar veya deri soyulması"
+    ],
+    "avoid": [
+      "Tip 1 diyabet veya diyabetik ketoasidoz",
+      "Geçmişte pankreas iltihabı (pankreatit)",
+      "Safra taşlarınız varsa veya çok alkol alıyorsanız doktorunuza söyleyin"
+    ],
+    "bf": "Emzirilen bebek için güvenli olup olmadığı bilinmiyor, bu yüzden genellikle önerilmez. Doktorunuza sorun.",
+    "ix": [
+      "Sülfonilüreler (gliklazid veya glimepirid gibi) veya insülin: kan şekerinin düşme riski artar; doktor bunların dozunu düşürebilir.",
+      "Rifampisin (tüberküloz ilacı): linagliptinin daha az etki etmesine yol açabilir."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "Böbrek hastalığım varsa alabilir miyim?",
+        "a": "Genellikle evet. Çoğu gliptinin aksine, zayıf böbrekler için dozunun değiştirilmesi gerekmez. Doktorunuz yine de böbrek testlerinizi kontrol edecektir."
+      },
+      {
+        "q": "Ramazan'da oruç tutarken alabilir miyim?",
+        "a": "Düşük şeker riski az olduğu için birçok kişi oruç tutabilir. Yine de, özellikle başka diyabet ilaçları kullanıyorsanız, oruçtan önce doktorunuzla konuşun. Titreme, terleme veya zihin karışıklığı hissederseniz orucu açın."
+      }
+    ]
+  },
+  "empagliflozin": {
+    "name": "Empagliflozin",
+    "what": "Fazla şekeri idrarla atan, tip 2 diyabet için bir ilaç (SGLT2 inhibitörü, bir 'gliflozin'). Diyabet olmasa bile kalp yetmezliğinde ve uzun süreli böbrek hastalığında da kullanılır.",
+    "take": [
+      "Günde bir kez, genellikle sabah, yemekle birlikte veya yemeksiz alın.",
+      "Gün boyunca, özellikle sıcak havada, yeterince su için.",
+      "Enfeksiyonu önlemeye yardımcı olmak için genital bölgeyi her gün yıkayıp kurulayın.",
+      "Bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Olağandan fazla idrar yapma ve susuzluk hissi",
+      "Genital bölgede pamukçuk (mantar enfeksiyonu): kaşıntı, ağrı veya akıntı",
+      "İdrar yolu enfeksiyonu: idrar yaparken yanma veya ağrı",
+      "Kaşıntı",
+      "Sülfonilüre (gliklazid gibi) veya insülinle birlikte alındığında kan şekerinde düşme"
+    ],
+    "serious": [
+      "Ketoasidoz belirtileri, şekeriniz çok yüksek olmasa bile: bulantı veya kusma, karın ağrısı, aşırı susuzluk, hızlı derin solunum, zihin karışıklığı, alışılmadık uyku hali, tatlı kokulu nefes",
+      "Genital bölgede veya arkasında ağrı, kızarıklık ya da şişlik ve ateş (nadir, ciddi bir enfeksiyon)",
+      "Sırt veya yan ağrısı, ağrılı idrar yapma ile birlikte ateş (böbrek enfeksiyonu)",
+      "Susuz kalmaya bağlı baş dönmesi veya bayılma",
+      "Alerji: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı"
+    ],
+    "avoid": [
+      "Tip 1 diyabet",
+      "Geçmişte diyabetik ketoasidoz",
+      "Sık idrar yolu veya genital enfeksiyonu geçiriyorsanız doktorunuza söyleyin",
+      "Yaşlıysanız, düşük tansiyonunuz varsa veya çok alkol alıyorsanız doktorunuza söyleyin",
+      "Çok düşük karbonhidratlı bir diyet uyguluyorsanız doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne geçip geçmediği bilinmiyor, bu yüzden emzirirken önerilmez. Doktorunuza sorun.",
+    "ix": [
+      "İdrar söktürücü tabletler (diüretikler, furosemid gibi): susuz kalma ve düşük tansiyon riski artar.",
+      "Sülfonilüreler (gliklazid gibi) veya insülin: kan şekerinin düşme riski artar; doktor bunların dozunu düşürebilir."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "İdrar testimde neden şeker çıkıyor?",
+        "a": "Bu beklenen bir durumdur. İlaç, şekeri idrarla atarak çalışır. İdrar şekeri testleri diyabetinizi kontrol etmek için kullanılamaz; bunun yerine kan testlerini kullanın."
+      },
+      {
+        "q": "Ramazan'da oruç tutarken alabilir miyim?",
+        "a": "Oruç tutmadan önce doktorunuzla konuşun. Bu ilaçla oruç tutmak susuz kalmaya yol açabilir, bu yüzden iftar ile sahur arasında bol su için. Baş dönmesi, aşırı susuzluk, titreme veya kendinizi iyi hissetmeme durumunda orucu açın."
+      }
+    ]
+  },
+  "dapagliflozin": {
+    "name": "Dapagliflozin",
+    "what": "Fazla şekeri idrarla atan, tip 2 diyabet için bir ilaç (SGLT2 inhibitörü, bir 'gliflozin'). Diyabet olmasa bile kalp yetmezliğinde ve uzun süreli böbrek hastalığında da kullanılır.",
+    "take": [
+      "Günde bir kez, aynı saatte, yemekle birlikte veya yemeksiz alın.",
+      "Tableti su ile bütün olarak yutun.",
+      "Gün boyunca, özellikle sıcak havada, yeterince su için.",
+      "Enfeksiyonu önlemeye yardımcı olmak için genital bölgeyi her gün yıkayıp kurulayın."
+    ],
+    "se": [
+      "Olağandan fazla idrar yapma",
+      "Genital bölgede pamukçuk (mantar enfeksiyonu): kaşıntı, ağrı veya akıntı",
+      "İdrar yolu enfeksiyonu: idrar yaparken yanma veya ağrı",
+      "Sırt ağrısı",
+      "Baş dönmesi",
+      "Sülfonilüre (gliklazid gibi) veya insülinle birlikte alındığında kan şekerinde düşme"
+    ],
+    "serious": [
+      "Ketoasidoz belirtileri, şekeriniz çok yüksek olmasa bile: bulantı veya kusma, karın ağrısı, aşırı susuzluk, hızlı derin solunum, zihin karışıklığı, alışılmadık uyku hali, tatlı kokulu nefes",
+      "Genital bölgede veya arkasında ağrı, kızarıklık ya da şişlik ve ateş (nadir, ciddi bir enfeksiyon)",
+      "Sırt veya yan ağrısı, ağrılı idrar yapma ile birlikte ateş (böbrek enfeksiyonu)",
+      "Susuz kalmaya bağlı baş dönmesi veya bayılma",
+      "Alerji: yüzde, dudaklarda veya dilde şişlik ya da nefes darlığı"
+    ],
+    "avoid": [
+      "Tip 1 diyabet",
+      "Geçmişte diyabetik ketoasidoz",
+      "Sık idrar yolu veya genital enfeksiyonu geçiriyorsanız doktorunuza söyleyin",
+      "Yaşlıysanız, düşük tansiyonunuz varsa veya çok alkol alıyorsanız doktorunuza söyleyin",
+      "Çok düşük karbonhidratlı bir diyet uyguluyorsanız doktorunuza söyleyin"
+    ],
+    "bf": "Anne sütüne geçip geçmediği bilinmiyor, bu yüzden emzirirken önerilmez. Doktorunuza sorun.",
+    "ix": [
+      "İdrar söktürücü tabletler (diüretikler, furosemid gibi): susuz kalma ve düşük tansiyon riski artar.",
+      "Sülfonilüreler (gliklazid gibi) veya insülin: kan şekerinin düşme riski artar; doktor bunların dozunu düşürebilir."
+    ],
+    "missed": null,
+    "store": null,
+    "faq": [
+      {
+        "q": "İdrar testimde neden şeker çıkıyor?",
+        "a": "Bu beklenen bir durumdur. İlaç, şekeri idrarla atarak çalışır. İdrar şekeri testleri diyabetinizi kontrol etmek için kullanılamaz; bunun yerine kan testlerini kullanın."
+      },
+      {
+        "q": "Ramazan'da oruç tutarken alabilir miyim?",
+        "a": "Oruç tutmadan önce doktorunuzla konuşun. Bu ilaçla oruç tutmak susuz kalmaya yol açabilir, bu yüzden iftar ile sahur arasında bol su için. Baş dönmesi, aşırı susuzluk, titreme veya kendinizi iyi hissetmeme durumunda orucu açın."
+      }
+    ]
+  },
+  "levothyroxine": {
+    "name": "Levotiroksin",
+    "what": "Bir tiroid hormonu tableti. Tiroid az çalıştığında (hipotiroidi) vücudunuzun yeterince üretemediği hormonun yerini alır.",
+    "take": [
+      "Günde bir kez, aç karnına, bir bardak suyla, kahvaltıdan önce alın.",
+      "Her gün aynı saatte alın.",
+      "Kendinizi daha iyi hissetmeniz birkaç hafta sürer; dozu düzenli kan testleri kontrol eder.",
+      "Genellikle ömür boyu gereklidir; bırakmadan önce doktorunuzla konuşun."
+    ],
+    "se": [
+      "Doz doğru olduğunda az yan etki",
+      "Dozun fazla olabileceğine dair belirtiler: hızlı veya güçlü çarpıntı, titreme, terleme, sıcak basması",
+      "İshal, kilo kaybı veya uyku sorunu (doz fazla olabilir)",
+      "Baş ağrısı veya huzursuzluk hissi",
+      "Dozun az olabileceğine dair belirtiler: yorgunluk, üşüme, kabızlık, kilo alma"
+    ],
+    "serious": [
+      "Göğüs ağrısı (anjina)",
+      "Çok hızlı veya düzensiz kalp atışı",
+      "Alerji: yüzde, dudaklarda veya dilde şişlik, döküntü veya nefes darlığı"
+    ],
+    "avoid": [
+      "Tedavi edilmeyen aşırı çalışan tiroid (hipertiroidi)",
+      "Tedavi edilmeyen zayıf böbrek üstü bezi (adrenal yetmezlik)",
+      "Yakın zamanda geçirilmiş kalp krizi veya kalp iltihabı",
+      "Kalp hastalığınız, yüksek tansiyonunuz veya diyabetiniz varsa doktorunuza söyleyin"
+    ],
+    "bf": "Emzirirken güvenlidir. Vücudun normalde ürettiği bir hormonun yerini alır; almaya devam edin.",
+    "ix": [
+      "Varfarin: kan sulandırıcı etkisi güçlenebilir; daha fazla INR kan testi gerekebilir.",
+      "Diyabet ilaçları: levotiroksine başlandığında veya doz değiştiğinde kan şekeri değişebilir; şekerinizi kontrol edin.",
+      "Karbamazepin (epilepsi ilacı): levotiroksinin daha az etki etmesine yol açabilir; dozun artırılması gerekebilir."
+    ],
+    "missed": null,
+    "store": "25 °C'nin altında, orijinal ambalajında, ışıktan ve nemden uzakta, çocukların ulaşamayacağı yerde saklayın; son kullanma tarihinden sonra kullanmayın.",
+    "faq": [
+      {
+        "q": "Çay veya kahveyle alabilir miyim?",
+        "a": "Hayır. Yalnızca sade suyla alın. Emilen miktarı azalttıkları için çay, kahve, süt veya kahvaltıdan önce 30–60 dakika bekleyin."
+      },
+      {
+        "q": "Ömür boyu kullanmam gerekir mi?",
+        "a": "Tiroidiniz az çalışıyorsa genellikle evet. Doz zamanla değişebilir, bu yüzden tiroid kan testlerinizi (TSH) aksatmayın."
+      }
+    ]
+  }
+}
