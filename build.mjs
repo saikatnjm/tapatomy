@@ -33,6 +33,14 @@ fs.cpSync("scan/dist/scan", "dist/scan", { recursive: true });
 execFileSync(process.execPath, ["ecg/build.mjs"], { stdio: "inherit" });
 fs.cpSync("ecg/dist/ecg", "dist/ecg", { recursive: true });
 
+/** Everyday names: content/lay-names.json plus the female structures' entries in content/female.json. */
+function layNames() {
+  const lay = fs.existsSync("content/lay-names.json") ? JSON.parse(fs.readFileSync("content/lay-names.json", "utf8")) : {};
+  const fem = fs.existsSync("content/female.json") ? JSON.parse(fs.readFileSync("content/female.json", "utf8")) : {};
+  for (const [n, v] of Object.entries(fem)) if (!n.startsWith("_") && v.lay) lay[n] = { lay: v.lay, plain: v.plain };
+  return lay;
+}
+
 // corrections to the exported 3D data (wrong regions, nerve supply, names): content/data-fixes.json
 {
   const man = JSON.parse(fs.readFileSync("public/data/body.json", "utf8"));
@@ -83,7 +91,7 @@ const COLOR = { skin: "#d9a58a", muscle: "#c0544b", organ: "#c98a6b", brain: "#e
 const REGION = { head_neck: "Head & neck", thorax: "Thorax", abdomen_pelvis: "Abdomen & pelvis", upper_limb: "Upper limb", lower_limb: "Lower limb" };
 const KIND = { injury: "Nerve injury", procedure: "Procedure anatomy", region: "Region & contents", list: "Exam list" };
 const KIND_PLURAL = { injury: "Nerve injuries", procedure: "Procedure anatomy", region: "Regions, spaces & systems", list: "Exam lists" };
-const FOOT = `<footer class="foot"><span class="muted small">For learning only. Not for diagnosis. · 3D data: Z-Anatomy (CC BY-SA 4.0), BodyParts3D © DBCLS (CC BY 4.0) · Text: Wikipedia (CC BY-SA 3.0)</span><span class="links"><a href="/topics/">Topics</a><a href="/a/">All structures</a><a href="https://github.com/saikatnjm/tapatomy">⭐ Star on GitHub</a><a href="https://buymeacoffee.com/njmsaikat">☕ Buy me a coffee</a></span></footer>`;
+const FOOT = `<footer class="foot"><span class="muted small">For learning only. Not for diagnosis. · 3D data: Z-Anatomy (CC BY-SA 4.0), BodyParts3D © DBCLS (CC BY 4.0) · Text: Wikipedia (CC BY-SA 3.0) · Female organs: HuBMAP HRA (CC BY 4.0)</span><span class="links"><a href="/topics/">Topics</a><a href="/a/">All structures</a><a href="https://github.com/saikatnjm/tapatomy">⭐ Star on GitHub</a><a href="https://buymeacoffee.com/njmsaikat">☕ Buy me a coffee</a></span></footer>`;
 
 function titleFor(s) {
   const what = {
@@ -151,7 +159,7 @@ function buildPages() {
     if (n) s.slug += `-${s.layer}`;
   }
   const byName = new Map(list.map((s) => [s.name, s]));
-  const LAYN = fs.existsSync("content/lay-names.json") ? JSON.parse(fs.readFileSync("content/lay-names.json", "utf8")) : {};
+  const LAYN = layNames();
   const layOf = (s) => { const v = LAYN[s.name]; return v && v.lay && v.plain && v.lay.toLowerCase() !== s.name.toLowerCase() ? v : null; };
   const suppliedBy = new Map();
   for (const s of list) for (const n of s.nerves || []) (suppliedBy.get(n) || suppliedBy.set(n, []).get(n)).push(s);
@@ -253,7 +261,7 @@ function buildPages() {
     fs.writeFileSync(`dist/${t.slug}/index.html`, html);
   }
   // everyday names + one-line plain explanations for Simple mode: { id: [everyday name, plain text] }
-  const LAY = fs.existsSync("content/lay-names.json") ? JSON.parse(fs.readFileSync("content/lay-names.json", "utf8")) : {};
+  const LAY = layNames();
   const lay = {};
   for (const [n, v] of Object.entries(LAY)) {
     if (!byName.has(n)) console.warn("lay-names: unknown structure", n);

@@ -1,0 +1,69 @@
+{
+ "_about": "Female structures added by tools/pack_female.mjs from HuBMAP HRA reference organs (CC BY 4.0). t = definition (Doctor words), lay/plain = Simple words. Male-only structures are listed in tools/pack_female.mjs.",
+ "Uterus": {
+  "region": "abdomen_pelvis", "group": ["Female internal genitalia", "Female genital system", "Genital systems"],
+  "t": "The uterus is a hollow, pear-shaped muscular organ in the female pelvis, lying between the urinary bladder in front and the rectum behind. It has a fundus, a body and a cervix. Its wall has three layers: the inner endometrium, a thick smooth-muscle myometrium and the outer perimetrium. It is usually anteverted and anteflexed. The embryo implants in the endometrium, and the myometrium contracts during labour.",
+  "lay": "Womb",
+  "plain": "The hollow, muscular organ in the lower belly where a baby grows during pregnancy. Its lining is shed each month as the period."
+ },
+ "Cervix of uterus": {
+  "region": "abdomen_pelvis", "group": ["Uterus", "Female internal genitalia", "Female genital system"],
+  "t": "The cervix is the narrow lower part of the uterus. Its canal runs from the internal os, which opens into the uterine cavity, to the external os, which opens into the vagina. The part that projects into the vagina is covered by squamous epithelium, and the canal is lined by mucus-secreting columnar epithelium. Most cervical cancers begin in the transformation zone, the area around the line where the two meet (the squamocolumnar junction), which is why this area is sampled in cervical screening.",
+  "lay": "Cervix (neck of the womb)",
+  "plain": "The narrow lower end of the womb that opens into the vagina. It widens during childbirth and is checked in the cervical screening (Pap) test."
+ },
+ "Uterine tube": {
+  "region": "abdomen_pelvis", "group": ["Female internal genitalia", "Female genital system", "Genital systems"],
+  "t": "The uterine (fallopian) tube runs from the upper corner of the uterus towards the ovary, in the upper border of the broad ligament. From lateral to medial it has the fimbriated infundibulum, the wide ampulla, the narrow isthmus and the intramural (uterine) part. Fertilisation usually takes place in the ampulla, which is also the commonest site of an ectopic pregnancy.",
+  "lay": "Fallopian tube",
+  "plain": "A thin tube on each side that runs from the womb towards the ovary and opens beside it. The egg travels along it, and this is usually where it meets the sperm."
+ },
+ "Ovary": {
+  "region": "abdomen_pelvis", "group": ["Female internal genitalia", "Female genital system", "Genital systems"],
+  "t": "The ovary is the paired female gonad, an almond-shaped organ about 3 cm long that usually lies in the ovarian fossa on the side wall of the pelvis (its position varies after pregnancy). It is attached to the back of the broad ligament by the mesovarium, to the uterus by the ovarian ligament, and to the pelvic wall by the suspensory ligament, which carries the ovarian vessels. It produces oocytes and the hormones oestrogen and progesterone.",
+  "lay": "Ovary",
+  "plain": "One of two small glands beside the womb. They release an egg about once a month and make the female hormones oestrogen and progesterone."
+ },
+ "Urinary bladder (female)": {
+  "region": "abdomen_pelvis", "group": ["Urinary system", "Visceral systems"],
+  "t": "The urinary bladder is a hollow muscular organ that stores urine. In women it lies behind the pubic symphysis, in front of the vagina and below the body of the uterus, which rests on it, and sits lower than in men because there is no prostate beneath it. The trigone, a smooth triangle on its base between the two ureteric openings and the internal urethral orifice, leads into the short female urethra, about 4 cm long.",
+  "lay": "Bladder",
+  "plain": "The stretchy bag that stores urine. In women it sits just in front of and below the womb, so a growing pregnancy presses on it."
+ },
+ "Breast": {
+  "region": "thorax", "group": ["Thorax", "Regions of human body"],
+  "t": "The breast lies on the front of the chest wall, over the pectoralis major and serratus anterior, roughly from the 2nd to the 6th rib and from the edge of the sternum to the midaxillary line. Its axillary tail extends towards the armpit. In a woman who is not breastfeeding, most of its bulk is fat surrounding the glandular tissue. Its lymph drains mainly to the axillary lymph nodes (about 75%; most of the rest goes to the parasternal nodes), which is why they are examined in breast cancer.",
+  "lay": "Breast",
+  "plain": "The rounded part on the front of the chest. It is mostly fat around the milk glands. Most lumps are not cancer, but get any new lump checked."
+ },
+ "Areola": {
+  "region": "thorax", "group": ["Breast", "Thorax"],
+  "t": "The areola is the circle of pigmented skin around the nipple. Its small raised bumps (Montgomery tubercles) contain sebaceous glands that lubricate and protect the nipple during breastfeeding. It usually darkens in pregnancy.",
+  "lay": "Areola",
+  "plain": "The darker ring of skin around the nipple. Its small bumps make an oily fluid that protects the skin during breastfeeding."
+ },
+ "Nipple": {
+  "region": "thorax", "group": ["Breast", "Thorax"],
+  "t": "The nipple is the raised projection near the centre of the breast. In men and young women it usually lies at the level of the fourth intercostal space, but its position varies a lot in women. The lactiferous ducts open on its tip. Textbooks classically describe 15 to 20 openings, one per lobe; studies usually find fewer (about 5 to 9), because several ducts join before reaching the surface. Smooth muscle in it makes it erect, which helps a baby latch on.",
+  "lay": "Nipple",
+  "plain": "The raised tip in the centre of the breast. Milk comes out through several tiny openings on it."
+ },
+ "Lobes of mammary gland": {
+  "region": "thorax", "group": ["Breast", "Thorax"],
+  "t": "The mammary gland is a modified sweat gland made of about 15 to 20 lobes arranged like the spokes of a wheel around the nipple and separated by fat and fibrous tissue. Each lobe is made of many lobules of milk-producing alveoli and drains through a lactiferous duct, some of which join before reaching the nipple. The glandular tissue grows in pregnancy and makes milk after birth under the control of prolactin.",
+  "lay": "Milk glands",
+  "plain": "The milk-making tissue inside the breast, arranged in segments around the nipple like the spokes of a wheel."
+ },
+ "Lactiferous ducts": {
+  "region": "thorax", "group": ["Breast", "Thorax"],
+  "t": "The lactiferous ducts carry milk from the lobes of the mammary gland to the nipple. Beneath the areola each duct widens a little (the lactiferous sinus) before it opens on the nipple. A blocked duct can cause a tender lump during breastfeeding.",
+  "lay": "Milk ducts",
+  "plain": "Small tubes that carry milk from the glands to the nipple."
+ },
+ "Suspensory ligaments of breast": {
+  "region": "thorax", "group": ["Breast", "Thorax"],
+  "t": "The suspensory ligaments (Cooper's ligaments) are fibrous bands that run from the skin (dermis) through the breast to the fascial layer behind the gland, which lies on the deep fascia over the pectoralis major. They support the breast. A cancer that involves them can pull on the skin and dimple it; the orange-peel look (peau d'orange) is caused instead by blocked lymph vessels in the skin.",
+  "lay": "Supporting bands of the breast",
+  "plain": "Bands of tissue that hold the breast up. A tumour pulling on them can make the skin dimple, a sign doctors look for."
+ }
+}

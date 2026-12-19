@@ -29,7 +29,7 @@ function stat(file, p) {
 let n = 0, fail = 0;
 for (const s of man.structures) for (const p of s.parts) {
   if (p.kind !== "mesh") continue;
-  const base = stat(`mesh-${s.layer}.bin`, p);
+  const base = stat(`mesh-${p.f || s.layer}.bin`, p);
   const span = Math.max(...base.mx.map((x, j) => x - base.mn[j]), 1);
   for (const tier of ["h", "u"]) {
     if (!p[tier]) continue;

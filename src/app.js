@@ -89,8 +89,56 @@ function labelMenu() {
   $("lang-wrap").dataset.label = s.menuLang;
   $("btn-theme").dataset.label = s.menuTheme;
   $("qual-wrap").dataset.label = s.menuQuality;
+  $("btn-sex").dataset.label = s.menuBody;
   $("accent-wrap").dataset.label = s.menuColor;
 }
+
+// ---------- body: male / female (female organs: HuBMAP HRA, added on the same skeleton and muscles) ----------
+let sex = localStorage.getItem("sex") === "f" ? "f" : "m";
+const fitsSex = (s) => !s.sex || s.sex === sex;
+let sexedLayers = new Set(); // mesh layers that hold structures of only one sex
+function renderSex() {
+  const b = $("btn-sex");
+  b.innerHTML = `<span class="sex-ic" aria-hidden="true">${sex === "f" ? "♀" : "♂"}</span><span>${t().sexName[sex]}</span>`;
+  b.title = `${t().menuBody}: ${t().sexName[sex]}`;
+  b.setAttribute("aria-label", b.title);
+}
+let sexGen = 0;
+/** Switch the body; reloads only the layers that differ. show: open organs so the change is visible. */
+async function setSex(next, show = false) {
+  if (next === sex) return;
+  sex = next;
+  localStorage.setItem("sex", sex);
+  renderSex();
+  const gen = ++sexGen;
+  if (data && viewer.selected != null && !fitsSex(data.structures[viewer.selected])) { viewer.select(null); hideInfo(); }
+  if (!data) return;
+  await Promise.all([...loading.values()].map((p) => p.catch(() => {})));
+  if (gen !== sexGen) return;
+  const tier = tierOf(quality());
+  for (const l of [...loaded]) {
+    if (!data.files.includes(l) || !sexedLayers.has(l)) continue;
+    try {
+      const got = await loadLayer("/data", data, l, tier, sex);
+      if (gen !== sexGen) return;
+      viewer.removeBatches(l, "mesh");
+      viewer.addBatch(got, "mesh", l);
+      layerTier.set(l, tier);
+    } catch (e) { console.error(e); toast(t().loadFail); break; }
+  }
+  if (tubeList.length) addTubes();
+  if (show && sex === "f") {
+    if (viewer.state.organ === "off") viewer.state.organ = "on";
+    if (viewer.state.muscle === "on") viewer.state.muscle = "ghost";
+    if (viewer.state.skin === "off") viewer.state.skin = "ghost";
+    viewer.applyLayers(viewer.marks);
+    renderLayers();
+    await Promise.all(["organ", "skin"].map((l) => ensureLayer(l)));
+  }
+  if (show) toast(sex === "f" ? t().femaleNote : t().sexName.m);
+  viewer.paint();
+}
+$("btn-sex").onclick = () => { closeMenu(); setSex(sex === "f" ? "m" : "f", true); };
 
 // ---------- quality (the user chooses; Auto picks by device) ----------
 const QUALS = ["auto", "light", "standard", "high", "ultra"];
@@ -133,7 +181,7 @@ async function applyQuality() {
   for (const l of [...loaded]) {
     if (!data.files.includes(l) || layerTier.get(l) === tier) continue;
     try {
-      const got = await loadLayer("/data", data, l, tier);
+      const got = await loadLayer("/data", data, l, tier, sex);
       if (gen !== qualGen) return;
       viewer.removeBatches(l, "mesh");
       viewer.addBatch(got, "mesh", l);
@@ -205,6 +253,7 @@ function applyLang() {
   $("btn-reset").title = s.reset;
   renderLevel();
   labelMenu();
+  renderSex();
   renderQuality();
   applyTheme();
   renderLayers();
@@ -349,9 +398,9 @@ function showInfo(id) {
   }
   const rel = $("info-related");
   rel.innerHTML = "";
-  const kids = data.structures.filter((x) => (x.group || [])[0] === s.name).slice(0, 8);
+  const kids = data.structures.filter((x) => fitsSex(x) && (x.group || [])[0] === s.name).slice(0, 8);
   const related = kids.length ? kids : data.structures
-    .filter((x) => x.id !== s.id && x.layer === s.layer && (x.group || [])[0] === (s.group || [])[0])
+    .filter((x) => x.id !== s.id && fitsSex(x) && x.layer === s.layer && (x.group || [])[0] === (s.group || [])[0])
     .slice(0, 6);
   if (related.length) {
     const b = document.createElement("b");
@@ -448,6 +497,8 @@ async function selectStructure(id, fly = false) {
     return;
   }
   const s = data.structures[id];
+  if (!fitsSex(s)) await setSex(s.sex);
+  if (my !== selectToken) return;
   if (!viewer.byId.has(id)) {
     toast(t().loadingLayer);
     await ensureLayer(s.layer);
@@ -512,7 +563,7 @@ function runSearch() {
     .slice(0, 3)
     .map((tp) => ({ topic: tp, name: getLang() === "bn" && tp.b ? tp.b : tp.n }));
   hits = data.structures
-    .filter((s) => s.layer !== "context" && (s.layer !== "skin" || q.length > 2))
+    .filter((s) => s.layer !== "context" && fitsSex(s) && (s.layer !== "skin" || q.length > 2))
     .map((s) => ({ s, n: s.name.toLowerCase(), l: lay[s.id] ? lay[s.id][0].toLowerCase() : "" }))
     .filter(({ n, l }) => words.every((w) => n.includes(w) || l.includes(w)))
     .map((x) => (x.l && words.every((w) => x.l.includes(w)) ? { ...x, n: x.l } : x))
@@ -716,12 +767,13 @@ async function startQuiz(tp, daily) {
   // Simple level: only structures that have an everyday name
   // (the daily round stays identical for everyone, so it always uses the full list)
   const simple = isSimple() && !daily;
-  const pool = simple && Object.keys(lay).length ? data.structures.filter((s) => lay[s.id]) : data.structures;
+  const body = data.structures.filter(fitsSex); // only what this body has
+  const pool = simple && Object.keys(lay).length ? body.filter((s) => lay[s.id]) : body;
   const exam = qkind === "exam" && !daily && tp !== "review";
-  const r = tp === "review" ? makeReview(data.structures)
+  const r = tp === "review" ? makeReview(body)
     : makeRound(pool, simple && tp === "supply" ? "mixed" : tp, daily, !daily && !simple && $("hard").checked, daily ? null : viewer.region, simple, exam ? EXAM_N : ROUND);
   if (!r.questions.length) return showSetup();
-  if ((qkind === "name" || qkind === "exam") && !daily) toSpotter(r, pool, nm, data.structures);
+  if ((qkind === "name" || qkind === "exam") && !daily) toSpotter(r, pool, nm, body);
   r.exam = exam;
   const need = new Set();
   for (const q of r.questions) {
@@ -1053,7 +1105,7 @@ const layerTier = new Map(); // layer -> tier its batch was built from
 let tubeList = []; // nerves and vessels (centre-lines kept, so tubes can be rebuilt at another quality)
 function addTubes() {
   const byLayer = {};
-  for (const s of tubeList) (byLayer[s.layer] ||= []).push(s);
+  for (const s of tubeList) if (fitsSex(s)) (byLayer[s.layer] ||= []).push(s);
   for (const [l, list] of Object.entries(byLayer)) { viewer.removeBatches(l, "tube"); viewer.addBatch(list, "tube", l); }
   return byLayer;
 }
@@ -1062,7 +1114,7 @@ function ensureLayer(layer) {
   if (!data || loaded.has(layer)) return Promise.resolve();
   if (!loading.has(layer)) {
     const tier = tierOf(quality());
-    loading.set(layer, loadLayer("/data", data, layer, tier).then((got) => {
+    loading.set(layer, loadLayer("/data", data, layer, tier, sex).then((got) => {
       performance.mark(`decoded:${layer}`);
       viewer.addBatch(got, "mesh", layer);
       layerTier.set(layer, tier);
@@ -1092,6 +1144,7 @@ loadManifest("/data")
       byName.set(s.name, s);
       for (const n of s.nerves || []) (suppliedBy.get(n) || suppliedBy.set(n, []).get(n)).push(s);
     }
+    for (const s of m.structures) if (s.sex) for (const p of s.parts) if (p.kind === "mesh") sexedLayers.add(s.layer);
     renderRegions();
     // 1) skeleton first: the body shape appears quickly
     await ensureLayer("bone");

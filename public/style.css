@@ -45,7 +45,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); backdrop-filter: blur(8px); }
 
-.search { position: absolute; top: 10px; left: 10px; right: 10px; max-width: 420px; }
+.search { position: absolute; top: 10px; left: 10px; right: 10px; max-width: 420px; z-index: 4; }
 .search input { width: 100%; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font: inherit; box-shadow: var(--shadow); }
 .results { list-style: none; margin: 4px 0 0; padding: 4px; max-height: 45vh; overflow: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); }
 .results li { padding: 8px 10px; border-radius: 8px; cursor: pointer; display: flex; justify-content: space-between; gap: 8px; }
@@ -342,3 +342,5 @@ button:active:not(:disabled), a.chip:active, .chip:active { scale: .95; }
 .ic-install { --i: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 3v11M7.5 9.5L12 14l4.5-4.5'/><path d='M4 15v3a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3v-3'/></svg>"); }
 #btn-install { display: inline-flex; align-items: center; gap: 6px; }
 #btn-install[hidden] { display: none; }
+.sex-btn { display: inline-flex; align-items: center; gap: 6px; }
+.sex-ic { font-size: 1.15em; line-height: 1; color: var(--accent-text, var(--accent)); }

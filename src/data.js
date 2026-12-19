@@ -57,21 +57,30 @@ export const tierBytes = (man, tier, layers) => layers.reduce((n, l) => n + ((ma
 /**
  * Decode one layer's meshes into s.meshes; returns the structures that got geometry.
  * tier: null for the light base set, "h" (high) or "u" (ultra). Parts with no finer version use the base.
+ * sex: "m" or "f". Structures tagged for the other sex are skipped; female parts live in mesh-female.bin
+ * (own quantisation box man.fq), fetched only when a female structure is needed.
  */
-export async function loadLayer(base, man, layer, tier = null) {
+export async function loadLayer(base, man, layer, tier = null, sex = "m") {
   if (!man.files.includes(layer)) return [];
   const useTier = tier && man.tiers && man.tiers[tier] && man.tiers[tier][layer];
-  const [baseBin, tierBin] = await Promise.all([layerBin(base, man, layer), useTier ? layerBin(base, man, `${layer}-${tier}`) : null]);
-  const { lo, span } = man;
-  const sx = span[0] / 65535, sy = span[1] / 65535, sz = span[2] / 65535;
+  const fits = (s) => s.layer === layer && (!s.sex || s.sex === sex);
+  const extra = new Set();
+  for (const s of man.structures) if (fits(s)) for (const p of s.parts) if (p.kind === "mesh" && p.f && p.f !== layer) extra.add(p.f);
+  const [baseBin, tierBin, ...more] = await Promise.all([layerBin(base, man, layer), useTier ? layerBin(base, man, `${layer}-${tier}`) : null,
+    ...[...extra].map((f) => layerBin(base, man, f))]);
+  const other = new Map([...extra].map((f, k) => [f, more[k]]));
   const got = [];
   for (const s of man.structures) {
     if (s.layer !== layer) continue;
     s.meshes = [];
+    if (!fits(s)) continue;
     for (const p0 of s.parts) {
       if (p0.kind !== "mesh") continue;
       const fine = useTier && p0[tier];
-      const p = fine || p0, bin = fine ? tierBin : baseBin;
+      const own = p0.f && p0.f !== layer;
+      const p = fine || p0, bin = fine ? tierBin : own ? other.get(p0.f) : baseBin;
+      const { lo, span } = own && p0.f === "female" && man.fq ? man.fq : man;
+      const sx = span[0] / 65535, sy = span[1] / 65535, sz = span[2] / 65535;
       const [voff, vcount, vlen] = p.v;
       const [ioff, icount, ilen] = p.i;
       const vraw = new Uint8Array(vcount * 8);
