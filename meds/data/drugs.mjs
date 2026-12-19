@@ -42,7 +42,7 @@ export const DRUGS = [
   { id: "pantoprazole", n: "Pantoprazole", a: ["Pantoprazole Sodium"], c: "ppi", u: ["gerd", "ulcer", "dyspepsia"],
     d: [{ a: "40 mg", f: "od", o: ["beforeBreakfast"] }], p: "avoidUnless", r: "none", l: "caution", x: ["ppiLong"] },
   { id: "rabeprazole", n: "Rabeprazole", a: ["Rabeprazole Sodium"], c: "ppi", u: ["gerd", "ulcer"],
-    d: [{ a: "10–20 mg", f: "od", o: ["beforeBreakfast"] }], p: "avoidUnless", r: "none", l: "caution", x: ["ppiLong"] },
+    d: [{ a: "10–20 mg", f: "od", o: ["beforeBreakfast"] }], p: "leafletNo", r: "none", l: "caution", x: ["ppiLong"] },
   { id: "famotidine", n: "Famotidine", c: "h2", u: ["gerd", "ulcer", "dyspepsia"],
     d: [{ a: "20 mg", f: "bd" }, { a: "40 mg", f: "hs" }], p: "ask", r: "adjust", l: "none", x: [] },
   { id: "antacid", n: "Aluminium Hydroxide + Magnesium Hydroxide", a: ["Antacid", "Aluminum Hydroxide", "Magnesium Hydroxide", "Magaldrate"], c: "antacid", u: ["dyspepsia", "gerd"],
