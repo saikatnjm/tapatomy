@@ -62,6 +62,7 @@ export const UI = {
   topics: { en: "Topics", bn: "টপিক", es: "Temas", pt: "Temas", fr: "Thèmes", ru: "Темы", tr: "Konular" },
   calcs: { en: "Calculators", bn: "ক্যালকুলেটর", es: "Calculadoras", pt: "Calculadoras", fr: "Calculateurs", ru: "Калькуляторы", tr: "Hesaplayıcılar" },
   repos: { en: "Open repos", bn: "ওপেন রিপো", es: "Repositorios", pt: "Repositórios", fr: "Dépôts", ru: "Репозитории", tr: "Depolar" },
+  about: { en: "About", bn: "পরিচিতি", es: "Acerca de", pt: "Sobre", fr: "À propos", ru: "О проекте", tr: "Hakkında" },
   language: { en: "Language", bn: "ভাষা", es: "Idioma", pt: "Idioma", fr: "Langue", ru: "Язык", tr: "Dil" },
   theme: { en: "Theme", bn: "থিম", es: "Tema visual", pt: "Tema visual", fr: "Thème visuel", ru: "Оформление", tr: "Tema" },
 };

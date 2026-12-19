@@ -3,6 +3,8 @@
 import { readHeader, framePixels, groupSeries, toRGBA, defaultWindow, distanceMm, supported, tsName, CT_PRESETS } from "./dicom.js";
 import { LANGS, UI, CREDITS, tr } from "./strings.js";
 import { printSignature } from "../../src/signature.js";
+import { isImageFile, addPhotos, photoActive, photoPick, photoView, photoMounted, photoFlash } from "./photo.js";
+import { PH } from "./photostrings.js";
 
 const $ = (s, el = document) => el.querySelector(s);
 const h = (tag, attrs = {}, ...kids) => {
@@ -48,7 +50,18 @@ const vs = () => view.get(SERIES[cur].key);
 
 // ---------- reading files (headers first, pixels only when a slice is shown)
 const HEAD_BYTES = 256 * 1024;
+// photos / image files of films and screens go to the photo viewer (photo.js)
+const photoEnv = () => ({ h, T, n2, render, openImages });
+async function openImages(files) {
+  status = T(PH.opening, { n: n2(files.length) });
+  if (!photoActive()) render();
+  const bad = await addPhotos(files, photoEnv());
+  status = bad.length ? T(PH.decodeFail, { names: bad.slice(0, 3).join(", ") }) : "";
+  render();
+}
 async function loadFiles(files) {
+  const imgs = [...files].filter(isImageFile);
+  if (imgs.length && imgs.length === files.length) return openImages(imgs);
   files = [...files].filter((f) => f.size > 132 && !/\.(jpe?g|png|gif|pdf|html?|txt|exe|inf|ini|xml|js|css|ico|dll|bmp)$/i.test(f.name));
   status = T(UI.loading, { n: n2(files.length) });
   render();
@@ -63,7 +76,7 @@ async function loadFiles(files) {
     if (++done % 25 === 0) { const p = $("#status"); if (p) p.textContent = `${T(UI.loading, { n: n2(files.length) })} ${n2(Math.round((done / files.length) * 100))}%`; }
   };
   for (let i = 0; i < files.length; i += 8) await Promise.all(files.slice(i, i + 8).map(one));
-  if (!items.length) { status = T(UI.noImages); render(); return; }
+  if (!items.length) { if (imgs.length) return openImages(imgs); status = T(UI.noImages); render(); return; }
   SERIES = groupSeries(items);
   view.clear();
   for (const s of SERIES) view.set(s.key, { i: Math.floor(s.frames.length / 2), win: null, invert: false, zoom: 1, px: 0, py: 0, preset: "", line: null });
@@ -263,7 +276,7 @@ function attachPointer() {
   }, { passive: false });
 }
 function onKey(e) {
-  if (!SERIES.length || /input|select|textarea/i.test(e.target.tagName)) return;
+  if (!SERIES.length || photoActive() || /input|select|textarea/i.test(e.target.tagName)) return;
   const st = vs(), n = SERIES[cur].frames.length;
   const k = { ArrowDown: 1, ArrowRight: 1, PageDown: 10, ArrowUp: -1, ArrowLeft: -1, PageUp: -10 }[e.key];
   if (k) { e.preventDefault(); go(st.i + k); }
@@ -334,7 +347,7 @@ function footer() {
       h("a", { href: "/topics/" }, T(UI.topics)),
       h("a", { href: "/calc/" }, T(UI.calcs)),
       h("a", { href: "/repos/" }, T(UI.repos)),
-      h("a", { href: "https://github.com/saikatnjm/tapatomy" }, "⭐ Star on GitHub"),
+      h("a", { href: "/about/" }, T(UI.about)),
       h("a", { href: "https://buymeacoffee.com/njmsaikat" }, "☕ Buy me a coffee")));
 }
 function pickers() {
@@ -353,6 +366,7 @@ function landing(main) {
   main.append(
     h("section", { class: "hero" }, h("h1", {}, T(UI.title)), h("p", { class: "lead" }, T(UI.lead)), h("p", { class: "privacy" }, "🔒 " + T(UI.privacy))),
     zone,
+    photoPick(photoEnv()),
     h("h2", {}, T(UI.howTitle)),
     h("ol", { class: "how" }, UI.how.map((s) => h("li", {}, T(s)))),
     h("p", { class: "muted small" }, "⚠️ " + T(UI.notDx)));
@@ -403,8 +417,10 @@ function updateBar() {
 function render() {
   document.documentElement.lang = lang;
   const main = h("main", { class: "wrap" });
-  if (SERIES.length) viewer(main); else landing(main);
+  const photo = photoActive();
+  if (photo) photoView(main, photoEnv()); else if (SERIES.length) viewer(main); else landing(main);
   document.body.replaceChildren(header(), main, footer());
+  if (photo) { canvas = ctx = null; current = null; applyTheme(localStorage.getItem("theme") || "system"); photoMounted(); if (status) { photoFlash(status); status = ""; } return; }
   applyTheme(localStorage.getItem("theme") || "system");
   canvas = $("#view");
   ctx = canvas ? canvas.getContext("2d") : null;

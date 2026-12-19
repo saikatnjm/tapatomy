@@ -8,6 +8,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { UI, CREDITS } from "./src/strings.js";
+import { PH } from "./src/photostrings.js";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.join(ROOT, "dist", "scan");
@@ -23,7 +24,7 @@ fs.copyFileSync(path.join(ROOT, "src/scan.css"), path.join(OUT, "scan.css"));
 
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const title = "Free DICOM viewer: open your CT, MRI or X-ray CD online, privately · Tapatomy";
-const desc = "Open a hospital CT, MRI, X-ray or ultrasound CD (DICOM) on any phone or computer. Scroll slices, adjust contrast, measure in mm and save a picture. Nothing is uploaded. English, বাংলা and 5 more languages.";
+const desc = "Open a hospital CT, MRI, X-ray or ultrasound CD (DICOM) on any phone or computer. Scroll slices, adjust contrast, measure in mm and save a picture. Or photograph an X-ray film to straighten, measure and label it. Nothing is uploaded. English, বাংলা and 5 more languages.";
 const html = `<!doctype html>
 <html lang="en" data-theme="system">
 <head>
@@ -56,6 +57,8 @@ const html = `<!doctype html>
 <p><b>${esc(UI.privacy.en)}</b></p>
 <h2>${esc(UI.howTitle.en)}</h2>
 <ol>${UI.how.map((s) => `<li>${esc(s.en)}</li>`).join("")}</ol>
+<h2>${esc(PH.pickTitle.en)}</h2>
+<p>${esc(PH.pickLead.en)}</p>
 <p>${esc(UI.notDx.en)}</p>
 <p>${esc(UI.credits.en)}: ${CREDITS.map((c) => `<a href="/repos/r/${c.repo.replace("/", "--").toLowerCase()}/">${esc(c.repo)}</a> (${esc(c.licence)})`).join(", ")}</p>
 <noscript><p>Turn on JavaScript to use the viewer.</p></noscript>
